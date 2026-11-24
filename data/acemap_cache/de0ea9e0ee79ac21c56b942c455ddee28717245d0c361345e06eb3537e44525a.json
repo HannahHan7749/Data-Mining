@@ -1,0 +1,4730 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=reinforcement+learning&order=desc&page=3&size=10",
+  "params": {
+    "keyword": "reinforcement learning",
+    "order": "desc",
+    "page": 3,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-18T12:42:44.888638+00:00",
+  "response_sha256": "d18db473a49eb6c96eef929100cd93381252a579924cd74de76a68cdf893cea9",
+  "response": {
+    "results": [
+      {
+        "id": "ZEJBRkE4ODlHN0Y",
+        "title": "Transfer Learning in Deep Reinforcement Learning: A Survey",
+        "doi": "10.1109/tpami.2023.3292075",
+        "display_name": "Transfer Learning in Deep Reinforcement Learning: A Survey",
+        "publication_year": 2023,
+        "publication_date": "2023-07-04",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tpami.2023.3292075",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhHR0dCQkVGOQ",
+            "display_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "issn_l": "0162-8828",
+            "issn": [
+              "0162-8828",
+              "1939-3539",
+              "2160-9292"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdCQUc",
+            "host_organization_name": "IEEE Computer Society",
+            "host_organization_lineage": [
+              "V0JBODdBOTdCQUc",
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "IEEE Computer Society",
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2009.07888",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUdCOUZGNzg",
+              "display_name": "Zhuangdi Zhu",
+              "orcid": "https://orcid.org/0000-0002-7418-731X"
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhuangdi Zhu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Michigan State University, East Lansing, MI, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCQkE3RUU",
+              "display_name": "Kaixiang Lin",
+              "orcid": "https://orcid.org/0000-0002-8626-8934"
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kaixiang Lin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Michigan State University, East Lansing, MI, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdEOEFERUU",
+              "display_name": "Anil K. Jain",
+              "orcid": "https://orcid.org/0000-0002-6369-6995"
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anil K. Jain",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Michigan State University, East Lansing, MI, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkU5OENFRUY",
+              "display_name": "Jiayu Zhou",
+              "orcid": "https://orcid.org/0000-0003-4336-6777"
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jiayu Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Michigan State University, East Lansing, MI, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 401,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RTdC",
+            "display_name": "Mobile Crowdsensing and Crowdsourcing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9854,
+            "subfield": {
+              "display_name": "Computer Science Applications",
+              "id": "ejFpbXBsc2t6LzhFN0Q"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Transfer of learning",
+            "id": "cmw1M3Z5a3ovMHlodXptbHktdm0tc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.7063099
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.84356564
+          },
+          {
+            "id": "SjhDN0ZHR0I4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1820378",
+            "display_name": "Transfer of learning",
+            "level": 2,
+            "score": 0.7063099
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6432965
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.62664866
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.50060487
+          },
+          {
+            "id": "SkVFR0RFRDhF",
+            "wikidata": "https://www.wikidata.org/wiki/Q4677561",
+            "display_name": "Active learning (machine learning)",
+            "level": 2,
+            "score": 0.42909667
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.41936508
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3447129
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Reinforcement learning is a learning paradigm for solving sequential decision-making problems. Recent years have witnessed remarkable progress in reinforcement learning upon the fast development of deep neural networks. Along with the promising prospects of reinforcement learning in numerous domains such as robotics and game-playing, transfer learning has arisen to tackle various challenges faced by reinforcement learning, by transferring knowledge from external expertise to facilitate the efficiency and effectiveness of the learning process. In this survey, we systematically investigate the recent progress of transfer learning approaches in the context of deep reinforcement learning. Specifically, we provide a framework for categorizing the state-of-the-art transfer learning approaches, under which we analyze their goals, methodologies, compatible reinforcement learning backbones, and practical applications. We also draw connections between transfer learning and other relevant topics from the reinforcement learning perspective and explore their potential challenges that await future research progress.",
+        "cite_info": {
+          "GB/T 7714": "Zhu Z, Lin K, Jain A K, et al. Transfer Learning in Deep Reinforcement Learning: A Survey[J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2023, 45(11): 13344-13362.",
+          "MLA": "Zhu, Z, et al. \"Transfer Learning in Deep Reinforcement Learning: A Survey.\" IEEE Transactions on Pattern Analysis and Machine Intelligence 45.11 (2023): 13344-13362.",
+          "APA": "Zhu, Z., Lin, K., Jain, A. K.,  & Zhou, J. (2023). Transfer Learning in Deep Reinforcement Learning: A Survey. IEEE Transactions on Pattern Analysis and Machine Intelligence, 45(11), 13344-13362.",
+          "BibTeX": "@article{10.1109/tpami.2023.3292075,\n  title={Transfer Learning in Deep Reinforcement Learning: A Survey},\n  author={Zhu, Zhuangdi and Lin, Kaixiang and Jain, Anil K. and Zhou, Jiayu},\n  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},\n  volume={45},\n  issue={11},\n  pages={13344--13362},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": "45",
+          "issue": "11",
+          "first_page": "13344",
+          "last_page": "13362"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 177
+      },
+      {
+        "id": "ZEE4Q0Q5R0NCRUY",
+        "title": "Multi-agent deep reinforcement learning: a survey",
+        "doi": "10.1007/s10462-021-09996-w",
+        "display_name": "Multi-agent deep reinforcement learning: a survey",
+        "publication_year": 2021,
+        "publication_date": "2021-04-15",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s10462-021-09996-w",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10462-021-09996-w.pdf",
+          "source": {
+            "id": "Wjg5OUY4QkdHNw",
+            "display_name": "Artificial Intelligence Review",
+            "issn_l": "0269-2821",
+            "issn": [
+              "0269-2821",
+              "1573-7462"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-021-09996-w.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OTdHRjdHN0Q",
+              "display_name": "Sven Gronauer",
+              "orcid": "https://orcid.org/0000-0002-0047-5116"
+            },
+            "institutions": [
+              {
+                "id": "UEQ5RzhEQzdG",
+                "display_name": "Technical University of Munich",
+                "ror": "https://ror.org/02kkvpp62",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEQ5RzhEQzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sven Gronauer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, Technical University of Munich (TUM), Arcisstr. 21, 80333, Munich, Germany"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUJBQkQ3REM",
+              "display_name": "Klaus Diepold",
+              "orcid": "https://orcid.org/0000-0003-0439-7511"
+            },
+            "institutions": [
+              {
+                "id": "UEQ5RzhEQzdG",
+                "display_name": "Technical University of Munich",
+                "ror": "https://ror.org/02kkvpp62",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEQ5RzhEQzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Klaus Diepold",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, Technical University of Munich (TUM), Arcisstr. 21, 80333, Munich, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 534,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.97,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9668,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.88589346
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7122007
+          },
+          {
+            "id": "SkRFOTdBQUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321905",
+            "display_name": "Reinforcement",
+            "level": 2,
+            "score": 0.4824215
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.45643154
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.45170203
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.3424691
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.083917946
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkRER0FGQUZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q633538",
+            "display_name": "Structural engineering",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract The advances in reinforcement learning have recorded sublime success in various domains. Although the multi-agent domain has been overshadowed by its single-agent counterpart during this progress, multi-agent reinforcement learning gains rapid traction, and the latest accomplishments address problems with real-world complexity. This article provides an overview of the current developments in the field of multi-agent deep reinforcement learning. We focus primarily on literature from recent years that combines deep reinforcement learning methods with a multi-agent scenario. To survey the works that constitute the contemporary landscape, the main contents are divided into three parts. First, we analyze the structure of training schemes that are applied to train multiple agents. Second, we consider the emergent patterns of agent behavior in cooperative, competitive and mixed scenarios. Third, we systematically enumerate challenges that exclusively arise in the multi-agent domain and review methods that are leveraged to cope with these challenges. To conclude this survey, we discuss advances, identify trends, and outline possible directions for future work in this research area.",
+        "cite_info": {
+          "GB/T 7714": "Gronauer S, Diepold K. Multi-agent deep reinforcement learning: a survey[J]. Artificial Intelligence Review, 2021, 55(2): 895-943.",
+          "MLA": "Gronauer, S, and Klaus Diepold. \"Multi-agent deep reinforcement learning: a survey.\" Artificial Intelligence Review 55.2 (2021): 895-943.",
+          "APA": "Gronauer, S.,  & Diepold, K. (2021). Multi-agent deep reinforcement learning: a survey. Artificial Intelligence Review, 55(2), 895-943.",
+          "BibTeX": "@article{10.1007/s10462-021-09996-w,\n  title={Multi-agent deep reinforcement learning: a survey},\n  author={Gronauer, Sven and Diepold, Klaus},\n  journal={Artificial Intelligence Review},\n  volume={55},\n  issue={2},\n  pages={895--943},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "55",
+          "issue": "2",
+          "first_page": "895",
+          "last_page": "943"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 235
+      },
+      {
+        "id": "ZDhHRUVEQ0NCQzk",
+        "title": "Reinforcement learning in robotics: A survey",
+        "doi": "10.1177/0278364913495721",
+        "display_name": "Reinforcement learning in robotics: A survey",
+        "publication_year": 2013,
+        "publication_date": "2013-08-23",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1177/0278364913495721",
+          "pdf_url": null,
+          "source": {
+            "id": "WkVBQkZCODc4",
+            "display_name": "The International Journal of Robotics Research",
+            "issn_l": "0278-3649",
+            "issn": [
+              "0278-3649",
+              "1741-3176"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3OEU",
+            "host_organization_name": "SAGE Publishing",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3OEU"
+            ],
+            "host_organization_lineage_names": [
+              "SAGE Publishing"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://figshare.com/articles/journal_contribution/Reinforcement_Learning_in_Robotics_A_Survey/6560648/1/files/12042932.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUM5OUdGOUc",
+              "display_name": "Jens Kober",
+              "orcid": "https://orcid.org/0000-0001-7257-5434"
+            },
+            "institutions": [
+              {
+                "id": "UDk3ODk4QkND",
+                "display_name": "Bielefeld University",
+                "ror": "https://ror.org/02hpadn98",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDk3ODk4QkND"
+                ]
+              },
+              {
+                "id": "UEI5ODc4ODk5Q0E",
+                "display_name": "Honda (Germany)",
+                "ror": "https://ror.org/022c1xk47",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5RkFCRUFEQkE",
+                  "UEI5ODc4ODk5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jens Kober",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Bielefeld University, CoR-Lab Research Institute for Cognition and Robotics, Bielefeld, Germany",
+              "Honda Research Institute Europe, Offenbach/Main, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODlCODhBRkQ",
+              "display_name": "J. Andrew Bagnell",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVCR0VBOEFH",
+                "display_name": "Carnegie Mellon University",
+                "ror": "https://ror.org/05x2bcf33",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCR0VBOEFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "J. Andrew Bagnell",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Carnegie Mellon University, Robotics Institute, Pittsburgh, PA, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RThBREU5Q0E",
+              "display_name": "Jan Peters",
+              "orcid": "https://orcid.org/0000-0002-5266-8091"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QUNDOTg",
+                "display_name": "Max Planck Institute for Intelligent Systems",
+                "ror": "https://ror.org/04fq9j139",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhCR0ZHRzg4RQ",
+                  "UEI5ODc4QUNDOTg"
+                ]
+              },
+              {
+                "id": "UEE4Qzg5RUY5",
+                "display_name": "Technical University of Darmstadt",
+                "ror": "https://ror.org/05n911h24",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEE4Qzg5RUY5"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jan Peters",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Max Planck Institute for Intelligent Systems, Department of Empirical Inference, Tübingen, Germany",
+              "Technische Universität Darmstadt, FB Informatik, FG Intelligent Autonomous Systems, Darmstadt, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 2811,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9959,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9793,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RkJG",
+            "display_name": "Advanced Multi-Objective Optimization Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9345,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.90214837
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.7241174
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.6924639
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.5696313
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.561563
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.55540276
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.546507
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.46990556
+          },
+          {
+            "id": "SkRFOTdBQUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321905",
+            "display_name": "Reinforcement",
+            "level": 2,
+            "score": 0.44813403
+          },
+          {
+            "id": "SjhGRkZGRjlDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353390",
+            "display_name": "Robot learning",
+            "level": 4,
+            "score": 0.42768732
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.38264418
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.32115823
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.22845322
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.14559814
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.13350287
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkRER0FGQUZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q633538",
+            "display_name": "Structural engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Reinforcement learning offers to robotics a framework and set of tools for the design of sophisticated and hard-to-engineer behaviors. Conversely, the challenges of robotic problems provide both inspiration, impact, and validation for developments in reinforcement learning. The relationship between disciplines has sufficient promise to be likened to that between physics and mathematics. In this article, we attempt to strengthen the links between the two research communities by providing a survey of work in reinforcement learning for behavior generation in robots. We highlight both key challenges in robot reinforcement learning as well as notable successes. We discuss how contributions tamed the complexity of the domain and study the role of algorithms, representations, and prior knowledge in achieving these successes. As a result, a particular focus of our paper lies on the choice between model-based and model-free as well as between value-function-based and policy-search methods. By analyzing a simple problem in some detail we demonstrate how reinforcement learning approaches may be profitably applied, and we note throughout open questions and the tremendous potential for future research.",
+        "cite_info": {
+          "GB/T 7714": "Kober J, Bagnell J A, Peters J. Reinforcement learning in robotics: A survey[J]. The International Journal of Robotics Research, 2013, 32(11): 1238-1274.",
+          "MLA": "Kober, J, J. Andrew Bagnell, and Jan Peters. \"Reinforcement learning in robotics: A survey.\" The International Journal of Robotics Research 32.11 (2013): 1238-1274.",
+          "APA": "Kober, J., Bagnell, J. A.,  & Peters, J. (2013). Reinforcement learning in robotics: A survey. The International Journal of Robotics Research, 32(11), 1238-1274.",
+          "BibTeX": "@article{10.1177/0278364913495721,\n  title={Reinforcement learning in robotics: A survey},\n  author={Kober, Jens and Bagnell, J. Andrew and Peters, Jan},\n  journal={The International Journal of Robotics Research},\n  volume={32},\n  issue={11},\n  pages={1238--1274},\n  year={2013},\n}"
+        },
+        "biblio": {
+          "volume": "32",
+          "issue": "11",
+          "first_page": "1238",
+          "last_page": "1274"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 261
+      },
+      {
+        "id": "ZEE4N0FDQ0dFRTc",
+        "title": "Deep Reinforcement Learning: An Overview",
+        "doi": "10.1007/978-3-319-56991-8_32",
+        "display_name": "Deep Reinforcement Learning: An Overview",
+        "publication_year": 2017,
+        "publication_date": "2017-08-22",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-319-56991-8_32",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4REc4Q0Q",
+            "display_name": "Lecture notes in networks and systems",
+            "issn_l": "2367-3389",
+            "issn": [
+              "2367-3389",
+              "2367-3370"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHRTk",
+            "host_organization_name": "Springer International Publishing",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHRTk"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer International Publishing"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": "http://arxiv.org/pdf/1806.08894",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUM4REFFRDk",
+              "display_name": "Seyed Sajad Mousavi",
+              "orcid": "https://orcid.org/0000-0002-3148-2060"
+            },
+            "institutions": [
+              {
+                "id": "UDhGRkVEN0FDNw",
+                "display_name": "Ollscoil na Gaillimhe – University of Galway",
+                "ror": "https://ror.org/03bea9k73",
+                "country_code": "IE",
+                "type": "funder",
+                "lineage": [
+                  "UDhGRkVEN0FDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "IE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Seyed Sajad Mousavi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The College of Engineering and Informatics, National University of Ireland, Galway, Republic of Ireland"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdDQzhFOTk",
+              "display_name": "Michael Schukat",
+              "orcid": "https://orcid.org/0000-0002-6908-6100"
+            },
+            "institutions": [
+              {
+                "id": "UDhGRkVEN0FDNw",
+                "display_name": "Ollscoil na Gaillimhe – University of Galway",
+                "ror": "https://ror.org/03bea9k73",
+                "country_code": "IE",
+                "type": "funder",
+                "lineage": [
+                  "UDhGRkVEN0FDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "IE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michael Schukat",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The College of Engineering and Informatics, National University of Ireland, Galway, Republic of Ireland"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUJCQzk5Qjc",
+              "display_name": "Enda Howley",
+              "orcid": "https://orcid.org/0000-0003-2687-4630"
+            },
+            "institutions": [
+              {
+                "id": "UDhGRkVEN0FDNw",
+                "display_name": "Ollscoil na Gaillimhe – University of Galway",
+                "ror": "https://ror.org/03bea9k73",
+                "country_code": "IE",
+                "type": "funder",
+                "lineage": [
+                  "UDhGRkVEN0FDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "IE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Enda Howley",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The College of Engineering and Informatics, National University of Ireland, Galway, Republic of Ireland"
+            ]
+          }
+        ],
+        "cited_by_count": 800,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9958,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5REVE",
+            "display_name": "Machine Learning and ELM",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9944,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.82359695
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.7478861
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.73965406
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7175072
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.56892693
+          },
+          {
+            "id": "SjhHOTk3R0Q5RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q190909",
+            "display_name": "Focus (optics)",
+            "level": 2,
+            "score": 0.42709592
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.41303733
+          },
+          {
+            "id": "Sjg5N0REQ0ZBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q14620",
+            "display_name": "Optics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Mousavi S S, Schukat M, Howley E. Deep Reinforcement Learning: An Overview[M]. Lecture notes in networks and systems, 2017: 426-440.",
+          "MLA": "Mousavi, S S, Michael Schukat, and Enda Howley. \"Deep Reinforcement Learning: An Overview.\" Lecture notes in networks and systems (2017): 426-440.",
+          "APA": "Mousavi, S. S., Schukat, M.,  & Howley, E. (2017). Deep Reinforcement Learning: An Overview. Lecture notes in networks and systems, 426-440.",
+          "BibTeX": "@article{10.1007/978-3-319-56991-8_32,\n  title={Deep Reinforcement Learning: An Overview},\n  author={Mousavi, Seyed Sajad and Schukat, Michael and Howley, Enda},\n  journal={Lecture notes in networks and systems},\n  pages={426--440},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "426",
+          "last_page": "440"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 55
+      },
+      {
+        "id": "ZDlFRDhGRUFERkI",
+        "title": "Rainbow: Combining Improvements in Deep Reinforcement Learning",
+        "doi": "10.1609/aaai.v32i1.11796",
+        "display_name": "Rainbow: Combining Improvements in Deep Reinforcement Learning",
+        "publication_year": 2018,
+        "publication_date": "2018-04-29",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/aaai.v32i1.11796",
+          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/11796/11655",
+          "source": {
+            "id": "WkI5ODc4RzhCQ0Y",
+            "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+            "issn_l": "2159-5399",
+            "issn": [
+              "2159-5399",
+              "2374-3468"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3Q0Y",
+            "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3Q0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for the Advancement of Artificial Intelligence"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/11796/11655",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QURHN0ZGRUI",
+              "display_name": "Matteo Hessel",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Matteo Hessel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0I3REM5RkI",
+              "display_name": "Joseph Modayil",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Joseph Modayil",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUE4QUNDR0Q",
+              "display_name": "Hado van Hasselt",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hado Van Hasselt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhBOTk3OEY",
+              "display_name": "Tom Schaul",
+              "orcid": "https://orcid.org/0000-0002-2961-8782"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tom Schaul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEREOEZBQ0M",
+              "display_name": "Georg Ostrovski",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Georg Ostrovski",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUVHRjhCRjg",
+              "display_name": "Will Dabney",
+              "orcid": "https://orcid.org/0000-0003-4600-5520"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Will Dabney",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdBQUZGR0I",
+              "display_name": "Dan Horgan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dan Horgan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0E3QUE5OEM",
+              "display_name": "Bilal Piot",
+              "orcid": "https://orcid.org/0000-0003-3906-950X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bilal Piot",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkFBQ0NERTc",
+              "display_name": "Mohammad Gheshlaghi Azar",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohammad Azar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Silver",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind"
+            ]
+          }
+        ],
+        "cited_by_count": 1545,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9967,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUZC",
+            "display_name": "Modular Robots and Swarm Intelligence",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9336,
+            "subfield": {
+              "display_name": "Mechanical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODc"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.8609216
+          },
+          {
+            "display_name": "Component (thermodynamics)",
+            "id": "cmw1M3Z5a3ovanZ0d3Z1bHUw",
+            "keyword": null,
+            "score": 0.558446
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.9139241
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.8609216
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.74388504
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.631387
+          },
+          {
+            "id": "SjhERjhERTdEOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1117970",
+            "display_name": "Component (thermodynamics)",
+            "level": 2,
+            "score": 0.558446
+          },
+          {
+            "id": "SkRFOTdBQUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321905",
+            "display_name": "Reinforcement",
+            "level": 2,
+            "score": 0.51256514
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.50527126
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.4137013
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.09997365
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkRER0FGQUZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q633538",
+            "display_name": "Structural engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdFQUNDRkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q11473",
+            "display_name": "Thermodynamics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The deep reinforcement learning community has made several independent improvements to the DQN algorithm. However, it is unclear which of these extensions are complementary and can be fruitfully combined. This paper examines six extensions to the DQN algorithm and empirically studies their combination. Our experiments show that the combination provides state-of-the-art performance on the Atari 2600 benchmark, both in terms of data efficiency and final performance. We also provide results from a detailed ablation study that shows the contribution of each component to overall performance.",
+        "cite_info": {
+          "GB/T 7714": "Hessel M, Modayil J, Hasselt H v, et al. Rainbow: Combining Improvements in Deep Reinforcement Learning[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2018, 32(1).",
+          "MLA": "Hessel, M, et al. \"Rainbow: Combining Improvements in Deep Reinforcement Learning.\" Proceedings of the AAAI Conference on Artificial Intelligence. 2018.",
+          "APA": "Hessel, M., Modayil, J., Hasselt, H. v., Schaul, T., Ostrovski, G., Dabney, W., ... & Silver, D. (2018). Rainbow: Combining Improvements in Deep Reinforcement Learning. Proceedings of the AAAI Conference on Artificial Intelligence, 32(1).",
+          "BibTeX": "@inproceedings{10.1609/aaai.v32i1.11796,\n  title={Rainbow: Combining Improvements in Deep Reinforcement Learning},\n  author={Hessel, Matteo and Modayil, Joseph and Hasselt, Hado van and Schaul, Tom and Ostrovski, Georg and Dabney, Will and Horgan, Dan and Piot, Bilal and Azar, Mohammad Gheshlaghi and Silver, David},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "32",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 43
+      },
+      {
+        "id": "ZEJBOThBRzk4QTc",
+        "title": "Deep reinforcement learning from human preferences",
+        "doi": "10.48550/arxiv.1706.03741",
+        "display_name": "Deep reinforcement learning from human preferences",
+        "publication_year": 2017,
+        "publication_date": "2017-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1706.03741",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1706.03741",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0dDNzk3REQ",
+              "display_name": "Paul Christiano",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Christiano, Paul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdDRzlBOTg",
+              "display_name": "Jan Leike",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Leike, Jan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUdCRENERkM",
+              "display_name": "T. B. Brown",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Brown, Tom B.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUNEQzhGOTc",
+              "display_name": "Miljan Martic",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Martic, Miljan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZHRkVFQTk",
+              "display_name": "Shane Legg",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Legg, Shane",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REQ4R0VBR0I",
+              "display_name": "Dario Amodei",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Amodei, Dario",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 628,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9938,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9209,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.89300245
+          },
+          {
+            "id": "SjlFRjdDR0ZBN0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q65921492",
+            "display_name": "Flexibility (engineering)",
+            "level": 2,
+            "score": 0.8272027
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.753171
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.57689375
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5242482
+          },
+          {
+            "id": "SjhBREQ5Rzg3",
+            "wikidata": "https://www.wikidata.org/wiki/Q193139",
+            "display_name": "Trajectory",
+            "level": 2,
+            "score": 0.4904656
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.48747492
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.4664822
+          },
+          {
+            "id": "SkJGODdBQkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q599031",
+            "display_name": "State (computer science)",
+            "level": 2,
+            "score": 0.4310581
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RURHQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q333",
+            "display_name": "Astronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "For sophisticated reinforcement learning (RL) systems to interact usefully with real-world environments, we need to communicate complex goals to these systems. In this work, we explore goals defined in terms of (non-expert) human preferences between pairs of trajectory segments. We show that this approach can effectively solve complex RL tasks without access to the reward function, including Atari games and simulated robot locomotion, while providing feedback on less than one percent of our agent's interactions with the environment. This reduces the cost of human oversight far enough that it can be practically applied to state-of-the-art RL systems. To demonstrate the flexibility of our approach, we show that we can successfully train complex novel behaviors with about an hour of human time. These behaviors and environments are considerably more complex than any that have been previously learned from human feedback.",
+        "cite_info": {
+          "GB/T 7714": "Christiano P, Leike J, Brown T B, et al. Deep reinforcement learning from human preferences[A]. arXiv (Cornell University), 2017.",
+          "MLA": "Christiano, P, et al. \"Deep reinforcement learning from human preferences.\" arXiv (Cornell University) (2017).",
+          "APA": "Christiano, P., Leike, J., Brown, T. B., Martic, M., Legg, S.,  & Amodei, D. (2017). Deep reinforcement learning from human preferences. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1706.03741,\n  title={Deep reinforcement learning from human preferences},\n  author={Christiano, Paul and Leike, Jan and Brown, T. B. and Martic, Miljan and Legg, Shane and Amodei, Dario},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlHRjlBOERGQ0U",
+        "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+        "doi": "10.1038/s41586-019-1724-z",
+        "display_name": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+        "publication_year": 2019,
+        "publication_date": "2019-10-30",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1038/s41586-019-1724-z",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBRUVFQUQ3Rg",
+            "display_name": "Nature",
+            "issn_l": "0028-0836",
+            "issn": [
+              "0028-0836",
+              "1476-4687"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0FDRDk4Nzg",
+              "display_name": "Oriol Vinyals",
+              "orcid": "https://orcid.org/0000-0001-7848-7283"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Oriol Vinyals",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkM5QkI3OTg",
+              "display_name": "I. Babuschkin",
+              "orcid": "https://orcid.org/0000-0001-5156-5333"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Igor Babuschkin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REJBRTlBQkQ",
+              "display_name": "Wojciech Marian Czarnecki",
+              "orcid": "https://orcid.org/0000-0002-2641-9542"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wojciech M. Czarnecki",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEQ4QUM4QkY",
+              "display_name": "Michaël Mathieu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michaël Mathieu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkQ3OUZGN0I",
+              "display_name": "Andrew Dudzik",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andrew Dudzik",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkJDQzdDQ0E",
+              "display_name": "Jun‐Young Chung",
+              "orcid": "https://orcid.org/0000-0002-7408-8215"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Junyoung Chung",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNHR0JERDg",
+              "display_name": "David Choi",
+              "orcid": "https://orcid.org/0000-0001-8277-1797"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David H. Choi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDc5OEY3N0c",
+              "display_name": "Richard D. Powell",
+              "orcid": "https://orcid.org/0000-0001-6746-6778"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Richard Powell",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUU3OUY4Rjk",
+              "display_name": "Timo Ewalds",
+              "orcid": "https://orcid.org/0000-0002-9693-7986"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Timo Ewalds",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjdERDlGRTg",
+              "display_name": "Petko Georgiev",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Petko Georgiev",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzg4RjhCQUE",
+              "display_name": "Junhyuk Oh",
+              "orcid": "https://orcid.org/0000-0003-4383-6396"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Junhyuk Oh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdBQUZGR0I",
+              "display_name": "Dan Horgan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dan Horgan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qjk3RUdEQ0U",
+              "display_name": "Matthias Kroiß",
+              "orcid": "https://orcid.org/0000-0002-7628-3161"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Manuel Kroiss",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJHRURBNzk",
+              "display_name": "Ivo Danihelka",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ivo Danihelka",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0Q3ODg3Qjk",
+              "display_name": "Aja Huang",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Aja Huang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FBNzhCN0M",
+              "display_name": "Laurent Sifre",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Laurent Sifre",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qkc4OEU4QUE",
+              "display_name": "Trevor Cai",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Trevor Cai",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEU3Q0Q3R0M",
+              "display_name": "John Agapiou",
+              "orcid": "https://orcid.org/0000-0003-2642-2845"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "John P. Agapiou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0I4Q0E4N0c",
+              "display_name": "Max Jaderberg",
+              "orcid": "https://orcid.org/0000-0002-9033-2695"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Max Jaderberg",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdERkJCOEU",
+              "display_name": "Alexander Sasha Vezhnevets",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alexander S. Vezhnevets",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OURDOUM3OTg",
+              "display_name": "Rémi Leblond",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Rémi Leblond",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0JDRkU5N0U",
+              "display_name": "Tobias Pohlen",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tobias Pohlen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkJHOUdBREU",
+              "display_name": "Valentin Dalibard",
+              "orcid": "https://orcid.org/0009-0005-4944-6745"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Valentin Dalibard",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0E5QUZGN0U",
+              "display_name": "David Budden",
+              "orcid": "https://orcid.org/0000-0003-4372-8985"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Budden",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUZERUI4RDg",
+              "display_name": "Yury Sulsky",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yury Sulsky",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0Y3QzhCRjg",
+              "display_name": "James Molloy",
+              "orcid": "https://orcid.org/0000-0002-9024-7618"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "James Molloy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODdEQkNFRDc",
+              "display_name": "Tom Le Paine",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tom L. Paine",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qjg4QkNERkY",
+              "display_name": "Çaǧlar Gülçehre",
+              "orcid": "https://orcid.org/0009-0003-4124-1687"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Caglar Gulcehre",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCOTdHOEM",
+              "display_name": "Ziyu Wang",
+              "orcid": "https://orcid.org/0000-0002-2844-395X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ziyu Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDg5RUVBQkU",
+              "display_name": "Tobias Pfaff",
+              "orcid": "https://orcid.org/0000-0002-9201-4949"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tobias Pfaff",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUJHNzhFREE",
+              "display_name": "Yuhuai Wu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yuhuai Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkdHRTlHQkI",
+              "display_name": "Roman Ring",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Roman Ring",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdBQkVER0I",
+              "display_name": "Dani Yogatama",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dani Yogatama",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkU4ODc3RkU",
+              "display_name": "Dario Wünsch",
+              "orcid": "https://orcid.org/0000-0003-0774-9850"
+            },
+            "institutions": [],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dario Wünsch",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Team Liquid, Utrecht, Netherlands"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUY5Q0VDREE",
+              "display_name": "Katrina McKinney",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Katrina McKinney",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkU5RUNCREQ",
+              "display_name": "Oliver Smith",
+              "orcid": "https://orcid.org/0000-0001-7149-0789"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Oliver Smith",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhBOTk3OEY",
+              "display_name": "Tom Schaul",
+              "orcid": "https://orcid.org/0000-0002-2961-8782"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tom Schaul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REQ5R0I5Q0I",
+              "display_name": "Timothy Lillicrap",
+              "orcid": "https://orcid.org/0000-0001-8918-486X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Timothy Lillicrap",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdBQjhFN0M",
+              "display_name": "Koray Kavukcuoglu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Koray Kavukcuoglu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NBQkc5OEE",
+              "display_name": "Demis Hassabis",
+              "orcid": "https://orcid.org/0000-0003-2812-9917"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Demis Hassabis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUc4OTdCRkI",
+              "display_name": "Chris Apps",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chris Apps",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Silver",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          }
+        ],
+        "cited_by_count": 3038,
+        "topics": [
+          {
+            "id": "YTg4Q0VC",
+            "display_name": "Artificial Intelligence in Games",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OEdF",
+            "display_name": "Digital Games and Media",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Sociology and Political Science",
+              "id": "ejFpbXBsc2t6L0FBODk"
+            },
+            "field": {
+              "display_name": "Social Sciences",
+              "id": "bXBsc2t6L0FB"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4RTdD",
+            "display_name": "Gambling Behavior and Treatments",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9902,
+            "subfield": {
+              "display_name": "Clinical Psychology",
+              "id": "ejFpbXBsc2t6L0E5N0E"
+            },
+            "field": {
+              "display_name": "Psychology",
+              "id": "bXBsc2t6L0E5"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Relevance",
+            "id": "cmw1M3Z5a3oveWxzbDJodWps",
+            "keyword": null,
+            "score": 0.56883126
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.7505033
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6803572
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6200367
+          },
+          {
+            "id": "SjhDRjhDQkM4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7310970",
+            "display_name": "Relevance (law)",
+            "level": 2,
+            "score": 0.56883126
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.5280752
+          },
+          {
+            "id": "SjhEQzdEQkZCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321061",
+            "display_name": "Matching (statistics)",
+            "level": 2,
+            "score": 0.460459
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.08067906
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Vinyals O, Babuschkin I, Czarnecki W M, et al. Grandmaster level in StarCraft II using multi-agent reinforcement learning[J]. Nature, 2019, 575(7782): 350-354.",
+          "MLA": "Vinyals, O, et al. \"Grandmaster level in StarCraft II using multi-agent reinforcement learning.\" Nature 575.7782 (2019): 350-354.",
+          "APA": "Vinyals, O., Babuschkin, I., Czarnecki, W. M., Mathieu, M., Dudzik, A., Chung, J., ... & Silver, D. (2019). Grandmaster level in StarCraft II using multi-agent reinforcement learning. Nature, 575(7782), 350-354.",
+          "BibTeX": "@article{10.1038/s41586-019-1724-z,\n  title={Grandmaster level in StarCraft II using multi-agent reinforcement learning},\n  author={Vinyals, Oriol and Babuschkin, I. and Czarnecki, Wojciech Marian and Mathieu, Michaël and Dudzik, Andrew and Chung, Jun‐Young and Choi, David and Powell, Richard D. and Ewalds, Timo and Georgiev, Petko and Oh, Junhyuk and Horgan, Dan and Kroiß, Matthias and Danihelka, Ivo and Huang, Aja and Sifre, Laurent and Cai, Trevor and Agapiou, John and Jaderberg, Max and Vezhnevets, Alexander Sasha and Leblond, Rémi and Pohlen, Tobias and Dalibard, Valentin and Budden, David and Sulsky, Yury and Molloy, James and Paine, Tom Le and Gülçehre, Çaǧlar and Wang, Ziyu and Pfaff, Tobias and Wu, Yuhuai and Ring, Roman and Yogatama, Dani and Wünsch, Dario and McKinney, Katrina and Smith, Oliver and Schaul, Tom and Lillicrap, Timothy and Kavukcuoglu, Koray and Hassabis, Demis and Apps, Chris and Silver, David},\n  journal={Nature},\n  volume={575},\n  issue={7782},\n  pages={350--354},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "575",
+          "issue": "7782",
+          "first_page": "350",
+          "last_page": "354"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 46
+      },
+      {
+        "id": "ZDlHQUZBOThBQ0I",
+        "title": "Reinforcement Learning, Fast and Slow",
+        "doi": "10.1016/j.tics.2019.02.006",
+        "display_name": "Reinforcement Learning, Fast and Slow",
+        "publication_year": 2019,
+        "publication_date": "2019-04-17",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.tics.2019.02.006",
+          "pdf_url": "https://www.cell.com/article/S1364661319300610/pdf",
+          "source": {
+            "id": "WjhHOTdDODg5Qw",
+            "display_name": "Trends in Cognitive Sciences",
+            "issn_l": "1364-6613",
+            "issn": [
+              "1364-6613",
+              "1879-307X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://www.cell.com/article/S1364661319300610/pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkFFRTg4Rjc",
+              "display_name": "Matthew Botvinick",
+              "orcid": "https://orcid.org/0000-0001-7758-6896"
+            },
+            "institutions": [
+              {
+                "id": "UEJDODlHOUNB",
+                "display_name": "University College London",
+                "ror": "https://ror.org/02jx3x895",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkFDRUdCRQ",
+                  "UEJDODlHOUNB"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Matthew Botvinick",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK",
+              "University College London, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUQ3QkI4RUE",
+              "display_name": "Sam Ritter",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UDk3N0ZHRkJB",
+                "display_name": "Princeton University",
+                "ror": "https://ror.org/00hx57361",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3N0ZHRkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sam Ritter",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK",
+              "Princeton University, Princeton, NJ, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0JGQUE4Rjk",
+              "display_name": "Jane X. Wang",
+              "orcid": "https://orcid.org/0000-0003-1339-5040"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jane X. Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUJEOEY4QkE",
+              "display_name": "Zeb Kurth‐Nelson",
+              "orcid": "https://orcid.org/0000-0002-0119-1289"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEJDODlHOUNB",
+                "display_name": "University College London",
+                "ror": "https://ror.org/02jx3x895",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkFDRUdCRQ",
+                  "UEJDODlHOUNB"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zeb Kurth-Nelson",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK",
+              "University College London, London, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlGR0ZFQ0I",
+              "display_name": "Charles Blundell",
+              "orcid": "https://orcid.org/0000-0003-0336-0696"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Charles Blundell",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0NBQkc5OEE",
+              "display_name": "Demis Hassabis",
+              "orcid": "https://orcid.org/0000-0003-2812-9917"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEJDODlHOUNB",
+                "display_name": "University College London",
+                "ror": "https://ror.org/02jx3x895",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkFDRUdCRQ",
+                  "UEJDODlHOUNB"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Demis Hassabis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind, London, UK",
+              "University College London, London, UK"
+            ]
+          }
+        ],
+        "cited_by_count": 646,
+        "topics": [
+          {
+            "id": "YTg3Q0Y4",
+            "display_name": "Neural dynamics and brain function",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9925,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3N0I5",
+            "display_name": "Neural and Behavioral Psychology Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9919,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3QkJG",
+            "display_name": "Memory and Neural Mechanisms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9679,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.81882524
+          },
+          {
+            "id": "SkRFOTdBQUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321905",
+            "display_name": "Reinforcement",
+            "level": 2,
+            "score": 0.71650386
+          },
+          {
+            "id": "SjhGRjhCRUZHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q147638",
+            "display_name": "Cognitive science",
+            "level": 1,
+            "score": 0.50847566
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.4741166
+          },
+          {
+            "id": "SjhGN0VCRTlBQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q23373",
+            "display_name": "Cognitive psychology",
+            "level": 1,
+            "score": 0.44350958
+          },
+          {
+            "id": "SjhER0VEN0NCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q207011",
+            "display_name": "Neuroscience",
+            "level": 1,
+            "score": 0.38524863
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.16904691
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.1496369
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.073453635
+          }
+        ],
+        "abstract": "Recent AI research has given rise to powerful techniques for deep reinforcement learning. In their combination of representation learning with reward-driven behavior, deep reinforcement learning would appear to have inherent interest for psychology and neuroscience. One reservation has been that deep reinforcement learning procedures demand large amounts of training data, suggesting that these algorithms may differ fundamentally from those underlying human learning. While this concern applies to the initial wave of deep RL techniques, subsequent AI work has established methods that allow deep RL systems to learn more quickly and efficiently. Two particularly interesting and promising techniques center, respectively, on episodic memory and meta-learning. Alongside their interest as AI techniques, deep RL methods leveraging episodic memory and meta-learning have direct and interesting implications for psychology and neuroscience. One subtle but critically important insight which these techniques bring into focus is the fundamental connection between fast and slow forms of learning. Deep reinforcement learning (RL) methods have driven impressive advances in artificial intelligence in recent years, exceeding human performance in domains ranging from Atari to Go to no-limit poker. This progress has drawn the attention of cognitive scientists interested in understanding human learning. However, the concern has been raised that deep RL may be too sample-inefficient – that is, it may simply be too slow – to provide a plausible model of how humans learn. In the present review, we counter this critique by describing recently developed techniques that allow deep RL to operate more nimbly, solving problems much more quickly than previous methods. Although these techniques were developed in an AI context, we propose that they may have rich implications for psychology and neuroscience. A key insight, arising from these AI methods, concerns the fundamental connection between fast RL and slower, more incremental forms of learning. Deep reinforcement learning (RL) methods have driven impressive advances in artificial intelligence in recent years, exceeding human performance in domains ranging from Atari to Go to no-limit poker. This progress has drawn the attention of cognitive scientists interested in understanding human learning. However, the concern has been raised that deep RL may be too sample-inefficient – that is, it may simply be too slow – to provide a plausible model of how humans learn. In the present review, we counter this critique by describing recently developed techniques that allow deep RL to operate more nimbly, solving problems much more quickly than previous methods. Although these techniques were developed in an AI context, we propose that they may have rich implications for psychology and neuroscience. A key insight, arising from these AI methods, concerns the fundamental connection between fast RL and slower, more incremental forms of learning. Over just the past few years, revolutionary advances have occurred in artificial intelligence (AI) research, where a resurgence in neural network or 'deep learning' methods [1LeCun Y. et al.Deep learning.Nature. 2015; 521: 436Crossref PubMed Scopus (42113) Google Scholar, 2Goodfellow I. et al.Deep Learning. Vol. 1. MIT Press, 2016Google Scholar] has fueled breakthroughs in image understanding [3Krizhevsky A. et al.Imagenet classification with deep convolutional neural networks.Adv. Neural Inf. Process. Syst. 2012; : 1097-1105Google Scholar, 4Eslami S.M.A. et al.Neural scene representation and rendering.Science. 2018; 360: 1204-1210Crossref PubMed Scopus (264) Google Scholar], natural language processing [5Bahdanau D. et al.Neural machine translation by jointly learning to align and translate.arXiv. 2014; : 1409.0473Google Scholar, 6Van Den Oord A. et al.Wavenet: a generative model for raw audio.arXiv. 2016; : 1609.03499Google Scholar], and many other areas. These developments have attracted growing interest from psychologists, psycholinguists, and neuroscientists, curious about whether developments in AI might suggest new hypotheses concerning human cognition and brain function [7Marblestone A.H. et al.Toward an integration of deep learning and neuroscience.Front. Comput. Neurosci. 2016; 10: 94Crossref PubMed Scopus (316) Google Scholar, 8Song H.F. et al.Reward-based training of recurrent neural networks for cognitive and value-based tasks.eLife. 2017; 6: e21492Crossref PubMed Scopus (1) Google Scholar, 9Yamins D.L.K. DiCarlo J.J. Using goal-driven deep learning models to understand sensory cortex.Nat. Neurosci. 2016; 19: 356Crossref PubMed Scopus (650) Google Scholar, 10Sussillo D. et al.A neural network that finds a naturalistic solution for the production of muscle activity.Nat. Neurosci. 2015; 18: 1025Crossref PubMed Scopus (229) Google Scholar, 11Khaligh-Razavi S.-M. Kriegeskorte N. Deep supervised, but not unsupervised, models may explain it cortical representation.PLoS Comput. Biol. 2014; 10: e1003915Crossref PubMed Scopus (554) Google Scholar]. One area of AI research that appears particularly inviting from this perspective is deep RL (Box 1). Deep RL marries neural network modeling (see Glossary) with reinforcement learning, a set of methods for learning from rewards and punishments rather than from more explicit instruction [12Sutton R.S. Barto A.G. Reinforcement Learning: An Introduction. MIT Press, 2018Google Scholar]. After decades as an aspirational rather than practical idea, deep RL has within the past 5 years exploded into one of the most intense areas of AI research, generating super-human performance in tasks from video games [13Mnih V. et al.Human-level control through deep reinforcement learning.Nature. 2015; 518: 529Crossref PubMed Scopus (13741) Google Scholar] to poker [14Moravčík M. et al.Deepstack: expert-level artificial intelligence in heads-up no-limit poker.Science. 2017; 356: 508-513Crossref PubMed Scopus (431) Google Scholar], multiplayer contests [15Jaderberg M. et al.Human-level performance in first-person multiplayer games with population-based deep reinforcement learning.arXiv. 2018; : 1807.01281Google Scholar], and complex board games, including go and chess [16Silver D. et al.Mastering the game of go with deep neural networks and tree search.Nature. 2016; 529: 484Crossref PubMed Scopus (8554) Google Scholar, 17Silver D. et al.Mastering chess and shogi by self-play with a general reinforcement learning algorithm.arXiv. 2017; : 1712.01815Google Scholar, 18Silver D. et al.Mastering the game of go without human knowledge.Nature. 2017; 550: 354Crossref PubMed Scopus (4476) Google Scholar, 19Silver D. et al.A general reinforcement learning algorithm that masters chess, shogi, and go through self-play.Science. 2018; 362: 1140-1144Crossref PubMed Scopus (1270) Google Scholar].Box 1Deep Reinforcement LearningRL centers on the problem of learning a behavioral policy, a mapping from states or situations to actions, which maximizes cumulative long-term reward [12Sutton R.S. Barto A.G. Reinforcement Learning: An Introduction. MIT Press, 2018Google Scholar]. In simple settings, the policy can be represented as a look-up table, listing the appropriate action for any state. In richer environments, however, this kind of simple listing is infeasible, and the policy must instead be encoded implicitly as a parameterized function. Pioneering work in the 1990s showed how this function could be approximated using a multilayer (or deep) neural network ([78Tesauro G. Temporal difference learning and td-gammon.Commun. ACM. 1995; 38: 58-68Crossref Scopus (964) Google Scholar], L.J. Lin, PhD Thesis, Carnegie Melon University, 1993), allowing gradient-descent learning to discover rich, nonlinear mappings from perceptual inputs to actions (see panel A and below). However, technical challenges prevented the integration of deep neural networks with RL until 2015, when breakthrough work demonstrated how deep RL could be made to work in complex domains such as Atari video games [13Mnih V. et al.Human-level control through deep reinforcement learning.Nature. 2015; 518: 529Crossref PubMed Scopus (13741) Google Scholar] (see Figure IB and below). Since then, rapid progress has been made toward improving and scaling deep RL [79Hessel M. et al.Rainbow: combining improvements in deep reinforcement learning.arXiv. 2017; : 1710.02298Google Scholar], allowing its application to complex task domains such as Go [16Silver D. et al.Mastering the game of go with deep neural networks and tree search.Nature. 2016; 529: 484Crossref PubMed Scopus (8554) Google Scholar] and Capture the Flag [80Jaderberg M. et al.Population based training of neural networks.arXiv. 2017; : 1711.09846Google Scholar]. In many cases, the later advances have involved integrating deep RL with architectural and algorithmic complements, such as tree search [16Silver D. et al.Mastering the game of go with deep neural networks and tree search.Nature. 2016; 529: 484Crossref PubMed Scopus (8554) Google Scholar] or slot-based, episodic-like memory [52Graves A. et al.Hybrid computing using a neural network with dynamic external memory.Nature. 2016; 538: 471Crossref PubMed Scopus (801) Google Scholar] (see Figure IC and below). Other developments have focused on the goal of learning speed, allowing deep RL to make progress based on just a few observations, as reviewed in the main text.The figure illustrates the evolution of deep RL methods, starting in panel A with Tesauro's groundbreaking backgammon-playing system 'TD-gammon' [78Tesauro G. Temporal difference learning and td-gammon.Commun. ACM. 1995; 38: 58-68Crossref Scopus (964) Google Scholar]. This centered on a neural network which took as input a representation of the board and learned to output an estimate of the 'state value,' defined as expected cumulative future rewards, here equal simply to the estimated probability of eventually winning a game from the current position. Panel B shows the Atari-playing DQN network reported by Mnih and colleagues [13Mnih V. et al.Human-level control through deep reinforcement learning.Nature. 2015; 518: 529Crossref PubMed Scopus (13741) Google Scholar]. Here, a convolutional neural network (see [3Krizhevsky A. et al.Imagenet classification with deep convolutional neural networks.Adv. Neural Inf. Process. Syst. 2012; : 1097-1105Google Scholar]) takes screen pixels as input and learns to output joystick actions. Panel C shows a schematic representation of a state-of-the art deep RL system reported by Wayne and colleagues [51Wayne G. et al.Unsupervised predictive memory in a goal-directed agent.arXiv. 2018; : 1803.10760Google Scholar]. A full description of the detailed 'wiring' of this RL agent is beyond the scope of the present paper (but can be found in [51Wayne G. et al.Unsupervised predictive memory in a goal-directed agent.arXiv. 2018; : 1803.10760Google Scholar]). However, as the figure indicates, the architecture comprises multiple modules, including a neural network that leverages an episodic-like memory to predict upcoming events, which 'speaks' to a reinforcement-learning module that selects actions based on the predictor module's current state. The system learns, among other tasks, to perform goal-directed navigation in maze-like environments, as shown in Figure I. RL centers on the problem of learning a behavioral policy, a mapping from states or situations to actions, which maximizes cumulative long-term reward [12Sutton R.S. Barto A.G. Reinforcement Learning: An Introduction. MIT Press, 2018Google Scholar]. In simple settings, the policy can be represented as a look-up table, listing the appropriate action for any state. In richer environments, however, this kind of simple listing is infeasible, and the policy must instead be encoded implicitly as a parameterized function. Pioneering work in the 1990s showed how this function could be approximated using a multilayer (or deep) neural network ([78Tesauro G. Temporal difference learning and td-gammon.Commun. ACM. 1995; 38: 58-68Crossref Scopus (964) Google Scholar], L.J. Lin, PhD Thesis, Carnegie Melon University, 1993), allowing gradient-descent learning to discover rich, nonlinear mappings from perceptual inputs to actions (see panel A and below). However, technical challenges prevented the integration of deep neural networks with RL until 2015, when breakthrough work demonstrated how deep RL could be made to work in complex domains such as Atari video games [13Mnih V. et al.Human-level control through deep reinforcement learning.Nature. 2015; 518: 529Crossref PubMed Scopus (13741) Google Scholar] (see Figure IB and below). Since then, rapid progress has been made toward improving and scaling deep RL [79Hessel M. et al.Rainbow: combining improvements in deep reinforcement learning.arXiv. 2017; : 1710.02298Google Scholar], allowing its application to complex task domains such as Go [16Silver D. et al.Mastering the game of go with deep neural networks and tree search.Nature. 2016; 529: 484Crossref PubMed Scopus (8554) Google Scholar] and Capture the Flag [80Jaderberg M. et al.Population based training of neural networks.arXiv. 2017; : 1711.09846Google Scholar]. In many cases, the later advances have involved integrating deep RL with architectural and algorithmic complements, such as tree search [16Silver D. et al.Mastering the game of go with deep neural networks and tree search.Nature. 2016; 529: 484Crossref PubMed Scopus (8554) Google Scholar] or slot-based, episodic-like memory [52Graves A. et al.Hybrid computing using a neural network with dynamic external memory.Nature. 2016; 538: 471Crossref PubMed Scopus (801) Google Scholar] (see Figure IC and below). Other developments have focused on the goal of learning speed, allowing deep RL to make progress based on just a few observations, as reviewed in the main text. The figure illustrates the evolution of deep RL methods, starting in panel A with Tesauro's groundbreaking backgammon-playing system 'TD-gammon' [78Tesauro G. Temporal difference learning and td-gammon.Commun. ACM. 1995; 38: 58-68Crossref Scopus (964) Google Scholar]. This centered on a neural network which took as input a representation of the board and learned to output an estimate of the 'state value,' defined as expected cumulative future rewards, here equal simply to the estimated probability of eventually winning a game from the current position. Panel B shows the Atari-playing DQN network reported by Mnih and colleagues [13Mnih V. et al.Human-level control through deep reinforcement learning.Nature. 2015; 518: 529Crossref PubMed Scopus (13741) Google Scholar]. Here, a convolutional neural network (see [3Krizhevsky A. et al.Imagenet classification with deep convolutional neural networks.Adv. Neural Inf. Process. Syst. 2012; : 1097-1105Google Scholar]) takes screen pixels as input and learns to output joystick actions. Panel C shows a schematic representation of a state-of-the art deep RL system reported by Wayne and colleagues [51Wayne G. et al.Unsupervised predictive memory in a goal-directed agent.arXiv. 2018; : 1803.10760Google Scholar]. A full description of the detailed 'wiring' of this RL agent is beyond the scope of the present paper (but can be found in [51Wayne G. et al.Unsupervised predictive memory in a goal-directed agent.arXiv. 2018; : 1803.10760Google Scholar]). However, as the figure indicates, the architecture comprises multiple modules, including a neural network that leverages an episodic-like memory to predict upcoming events, which 'speaks' to a reinforcement-learning module that selects actions based on the predictor module's current state. The system learns, among other tasks, to perform goal-directed navigation in maze-like environments, as shown in Figure I. Beyond its inherent interest as an AI topic, deep RL would appear to hold special interest for psychology and neuroscience. The mechanisms that drive learning in deep RL were originally inspired by animal conditioning research [20Sutton R.S. Barto A.G. Toward a modern theory of adaptive networks: expectation and prediction.Psychol. Rev. 1981; 88: 135Crossref PubMed Scopus (924) Google Scholar] and are believed to relate closely to neural mechanisms for reward-based learning centering on dopamine [21Schultz W. et al.A neural substrate of prediction and reward.Science. 1997; 275: 1593-1599Crossref PubMed Scopus (5895) Google Scholar]. At the same time, deep RL leverages neural networks to learn powerful representations that support generalization and transfer, key abilities of biological brains. Given these connections, deep RL would appear to offer a rich source of ideas and hypotheses for researchers interested in human and animal learning, both at the behavioral and neuroscientific levels. And indeed, researchers have started to take notice [7Marblestone A.H. et al.Toward an integration of deep learning and neuroscience.Front. Comput. Neurosci. 2016; 10: 94Crossref PubMed Scopus (316) Google Scholar, 8Song H.F. et al.Reward-based training of recurrent neural networks for cognitive and value-based tasks.eLife. 2017; 6: e21492Crossref PubMed Scopus (1) Google Scholar]. At the same time, commentary on the first wave of deep RL research has also sounded a note of caution. On first blush it appears that deep RL systems learn in a fashion quite different from humans. The hallmark of this difference, it has been argued, lies in the sample efficiency of human learning versus deep RL. Sample efficiency refers to the amount of data required for a learning system to attain any chosen target level of performance. On this measure, the initial wave of deep RL systems indeed appear drastically different from human learners. To attain expert human-level performance on tasks such as Atari video games or chess, deep RL systems have required many orders of magnitude more training data than human experts themselves [22Tsividis P.A. et al.Human learning in Atari.2017 AAAI Spring Symposium Series. 2017; Google Scholar]. In short, deep RL, at least in its initial incarnation, appears much too slow to offer a plausible model for human learning. Or so the argument has gone [23Lake B.M. et al.Human-level concept learning through probabilistic program induction.Science. 2015; 350: 1332-1338Crossref PubMed Scopus (1414) Google Scholar, 24Marcus G. Deep learning: a critical appraisal.arXiv. 2018; : 1801.00631Google Scholar]. The critique is indeed applicable to the first wave of deep RL methods, reported beginning around 2013 (e.g., [25Mnih V. et al.Playing atari with deep reinforcement learning.arXiv. 2013; : 1312.5602Google Scholar]). However, even in the short time since then, important innovations have occurred in deep RL research, which show how the sample efficiency of deep RL can be dramatically increased. These methods mitigate the original demands made by deep RL for huge amounts of training data, effectively allowing deep RL to be fast. The emergence of these computational techniques revives deep RL as a candidate model of human learning and a source of insight for psychology and neuroscience. In the present review, we consider two key deep RL methods that mitigate the sample efficiency problem: episodic deep RL and meta-RL. We examine how these techniques enable fast deep RL and consider their potential implications for psychology and neuroscience. A key starting point for considering techniques for fast RL is to examine why initial methods for deep RL were in fact so slow. Here, we describe two of the primary sources of sample inefficiency. At the end of the paper, we will circle back to examine how the constellations of issues described by these two concepts are in fact connected. The first source of slowness in deep RL is the requirement for incremental parameter adjustment. Initial deep RL methods (which are still very widely used in AI research) employed gradient descent to sculpt the connectivity of a deep neural network mapping from perceptual inputs to action outputs (Box 1). As has been widely discussed not only in AI but also in psychology [26Kumaran D. et al.What learning systems do intelligent agents need? complementary learning systems theory updated.Trends Cogn. Sci. 2016; 20: 512-534Abstract Full Text Full Text PDF PubMed Scopus (278) Google Scholar], the adjustments made during this form of learning must be small, in order to maximize generalization [27Hardt M. et al.Train faster, generalize better: stability of stochastic gradient descent.arXiv. 2015; : 1509.01240Google Scholar] and avoid overwriting the effects of earlier learning (an effect sometimes referred to as 'catastrophic interference'). This demand for small step-sizes in learning is one source of slowness in the methods originally proposed for deep RL. A second source is weak inductive bias. A basic lesson of learning theory is that any learning procedure necessarily faces a bias–variance trade-off: the stronger the initial assumptions the learning procedure makes about the patterns to be learned (i.e., the stronger the initial inductive bias of the learning procedure) the less data will be required for learning to be accomplished (assuming the initial inductive bias matches what's in the data!). A learning procedure with weak inductive bias will be able to master a wider range of patterns (greater variance), but will in general be less sample-efficient [28Bishop C.M. Pattern Recognition and Machine Learning (information science and statistics). Springer-Verlag, 2006Google Scholar]. In effect, strong inductive bias is what allows fast learning. A learning system that only considers a narrow range of hypotheses when interpreting incoming data will, perforce, hone in on the correct hypothesis more rapidly than a system with weaker inductive biases (again, assuming the correct hypothesis falls within that narrow initial range). Importantly, generic neural networks are extremely low-bias learning systems; they have many parameters (connection weights) and are capable of using these to fit a wide range of data. As dictated by the bias–variance trade-off, this means that neural networks, in the generic form employed in the first deep RL models (Box 1) tend to be sample-inefficient, requiring large amounts of data to learn. Together, these two factors—incremental parameter adjustment and weak inductive bias—explain the slowness of first-generation deep RL models. However, subsequent research has made clear that both of these factors can be mitigated, allowing deep RL to proceed in a much more sample-efficient manner. In what follows, we consider two specific techniques, one of which confronts the incremental parameter adjustment problem, and the other of which confronts the problem of weak inductive bias. In addition to their implications within the AI field, both of these AI techniques bear suggestive links with psychology and neuroscience, as we shall detail. If incremental parameter adjustment is one source of slowness in deep RL, then one way to learn faster might be to avoid such incremental updating. Naively increasing the learning rate governing gradient descent optimization leads to the problem of catastrophic interference. However, recent research shows that there is another way to accomplish the same goal, which is to keep an explicit record of past events, and use this record directly as a point of reference in making new decisions. This idea, referred to as episodic RL [29Pritzel A. et al.Neural episodic control.arXiv. 2017; : 1703.01988Google Scholar, 30Gershman S.J. Daw N.D. Reinforcement learning and episodic memory in humans and animals: an integrative framework.Annu. Rev. Psychol. 2017; 68: 101-128Crossref PubMed Scopus (47) Google Scholar, 42Lengyel M. Dayan P. Hippocampal contributions to control: the third way.Adv. Neural Inf. Process. Syst. 2008; : 889-896Google Scholar], parallels 'non-parametric' approaches in machine learning [28Bishop C.M. Pattern Recognition and Machine Learning (information science and statistics). Springer-Verlag, 2006Google Scholar] and resembles 'instance-' or 'exemplar-based' theories of learning in psychology [31Logan G.D. Toward an instance theory of automatization.Psychol. Rev. 1988; 95: 492Crossref Scopus (2336) Google Scholar, 32Smith E.E. Medin D.L. Categories and Concepts. Vol. 9. Harvard University Press, 1981Google Scholar]. When a new situation is encountered and a decision must be made concerning what action to take, the procedure is to compare an internal representation of the current situation with stored representations of past situations. The action chosen is then the one associated with the highest value, based on the outcomes of the past situations that are most similar to the present. When the internal state representation is computed by a multilayer neural network, we refer to the resulting algorithm as 'episodic deep RL'. A more detailed explanation of the mechanics of episodic deep RL is presented in Box 2.Box 2Episodic Deep RLEpisodic RL algorithms estimate the value of actions and states using episodic memories [30Gershman S.J. Daw N.D. Reinforcement learning and episodic memory in humans and animals: an integrative framework.Annu. Rev. Psychol. 2017; 68: 101-128Crossref PubMed Scopus (47) Google Scholar, 43Bornstein A.M. et al.Reminders of past choices bias decisions for reward in humans.Nat. Commun. 2017; 8: 15958Crossref PubMed Scopus (106) Google Scholar, 44Bornstein A.M. Norman K.A. Reinstated episodic context guides sampling-based decisions for reward.Nat. Neurosci. 2017; 20: 997Crossref PubMed Scopus (82) Google Scholar]. Consider, for example, the episodic valuation algorithm depicted in Figure I, wherein the agent stores each encountered state along with the discounted sum of rewards obtained during the next n time steps. These two stored items comprise an episodic memory of the encountered state and the reward that followed. To estimate the value of a new state, the agent computes a sum of the stored discounted rewards, weighted by the similarity (sim.) between stored states and the new state. This algorithm can be extended to estimate action values by recording the actions taken along with the states and reward sums in the memory store, then querying the store to find only memories in which the to-be-evaluated action was taken. In fact, [81Blundell C. et al.Model-free episodic control.arXiv. 2016; : 1606.04460Google Scholar] used such an episodic RL algorithm to achieve strong performance on Atari games.The success of episodic RL depends on the state representations used to compute state similarity. In a follow-up to [81Blundell C. et al.Model-free episodic control.arXiv. 2016; : 1606.04460Google Scholar], Pritzel et al. [29Pritzel A. et al.Neural episodic control.arXiv. 2017; : 1703.01988Google Scholar] showed that performance could be improved by gradually shaping these state representations using gradient descent learning. These results demonstrated strong performance and state of the art data efficiency on the 57 games in the Atari Learning Environment [29Pritzel A. et al.Neural episodic control.arXiv. 2017; : 1703.01988Google Scholar], showcasing the benefits of combining slow (representation) learning and fast (value) learning. Episodic RL algorithms estimate the value of actions and states using episodic memories [30Gershman S.J. Daw N.D. Reinforcement learning and episodic memory in humans and animals: an integrative framework.Annu. Rev. Psychol. 2017; 68: 101-128Crossref PubMed Scopus (47) Google Scholar, 43Bornstein A.M. et al.Reminders of past choices bias decisions for reward in humans.Nat. Commun. 2017; 8: 15958Crossref PubMed Scopus (106) Google Scholar, 44Bornstein A.M. Norman K.A. Reinstated episodic context guides sampling-based decisions for reward.Nat. Neurosci. 2017; 20: 997Crossref PubMed Scopus (82) Google Scholar]. Consider, for example, the episodic valuation algorithm depicted in Figure I, wherein the agent stores each encountered state along with the discounted sum of rewards obtained during the next n time steps. These two stored items comprise an episodic memory of the encountered state and the reward that followed. To estimate the value of a new state, the agent computes a sum of the stored discounted rewards, weighted by the similarity (sim.) between stored states and the new state. This algorithm can be extended to estimate action values by recording the actions taken along with the states and reward sums in the memory store, then querying the store to find only memories in which the to-be-evaluated action was taken. In fact, [81Blundell C. et al.Model-free episodic control.arXiv. 2016; : 1606.04460Google Scholar] used such an episodic RL algorithm to achieve strong performance on Atari games. The success of episodic RL depends on the state representations used to compute state similarity. In a follow-up to [81Blundell C. et al.Model-free episodic control.arXiv. 2016; : 1606.04460Google Scholar], Pritzel et al. [29Pritzel A. et al.Neural episodic control.arXiv. 2017; : 1703.01988Google Scholar] showed that performance could be improved by gradually shaping these state representations using gradient descent learning. These results demonstrated strong performance and state of the art data efficiency on the 57 games in the Atari Learning Environment [29Pritzel A. et al.Neural episodic control.arXiv. 2017; : 1703.01988Google Scholar], showcasing the benefits of combining slow (representation) learning and fast (value) learning. In episodic deep RL, unlike the standard incremental approach, the information gained through each experienced event can be leveraged immediately to guide behavior. However, whereas episodic deep RL is able to go 'fast' where earlier methods for deep RL went 'slow,' there is a twist to this story: the fast learning of episodic",
+        "cite_info": {
+          "GB/T 7714": "Botvinick M, Ritter S, Wang J X, et al. Reinforcement Learning, Fast and Slow[J]. Trends in Cognitive Sciences, 2019, 23(5): 408-422.",
+          "MLA": "Botvinick, M, et al. \"Reinforcement Learning, Fast and Slow.\" Trends in Cognitive Sciences 23.5 (2019): 408-422.",
+          "APA": "Botvinick, M., Ritter, S., Wang, J. X., Kurth‐Nelson, Z., Blundell, C.,  & Hassabis, D. (2019). Reinforcement Learning, Fast and Slow. Trends in Cognitive Sciences, 23(5), 408-422.",
+          "BibTeX": "@article{10.1016/j.tics.2019.02.006,\n  title={Reinforcement Learning, Fast and Slow},\n  author={Botvinick, Matthew and Ritter, Sam and Wang, Jane X. and Kurth‐Nelson, Zeb and Blundell, Charles and Hassabis, Demis},\n  journal={Trends in Cognitive Sciences},\n  volume={23},\n  issue={5},\n  pages={408--422},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "23",
+          "issue": "5",
+          "first_page": "408",
+          "last_page": "422"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 114
+      },
+      {
+        "id": "ZEE5OEREQ0RFQUM",
+        "title": "Reinforcement Learning in Healthcare: A Survey",
+        "doi": "10.1145/3477600",
+        "display_name": "Reinforcement Learning in Healthcare: A Survey",
+        "publication_year": 2021,
+        "publication_date": "2021-11-23",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3477600",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhDRUc5OEJERg",
+            "display_name": "ACM Computing Surveys",
+            "issn_l": "0360-0300",
+            "issn": [
+              "0360-0300",
+              "1557-7341"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1908.08796",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUJERjg4REE",
+              "display_name": "Chao Yu",
+              "orcid": "https://orcid.org/0000-0002-4371-3663"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUVFQUFDRg",
+                "display_name": "Sun Yat-sen University",
+                "ror": "https://ror.org/0064kty71",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUVFQUFDRg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chao Yu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sun Yat-sen University, Guangzhou, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDlBRUM5OUU",
+              "display_name": "Jiming Liu",
+              "orcid": "https://orcid.org/0000-0002-8669-9064"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOENERkdGRQ",
+                "display_name": "Hong Kong Baptist University",
+                "ror": "https://ror.org/0145fw131",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOENERkdGRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jiming Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hong Kong Baptist University, Kowloon Tong, Hong Kong, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0Q4Rzk3QUU",
+              "display_name": "Shamim Nemati",
+              "orcid": "https://orcid.org/0000-0002-0520-4948"
+            },
+            "institutions": [
+              {
+                "id": "UEFEOUNGR0NH",
+                "display_name": "University of California, San Diego",
+                "ror": "https://ror.org/0168r3w48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEFEOUNGR0NH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shamim Nemati",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "UC San Diego, La Jolla, CA, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Rjc4QzhFOTk",
+              "display_name": "Guosheng Yin",
+              "orcid": "https://orcid.org/0000-0003-3276-1392"
+            },
+            "institutions": [
+              {
+                "id": "UEZGR0JDRkZHQw",
+                "display_name": "University of Hong Kong",
+                "ror": "https://ror.org/02zhqgq86",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UEZGR0JDRkZHQw"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Guosheng Yin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The University of Hong Kong, Pokfulam, Hong Kong, China"
+            ]
+          }
+        ],
+        "cited_by_count": 362,
+        "topics": [
+          {
+            "id": "YThBRTc5",
+            "display_name": "Machine Learning in Healthcare",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9916,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBOUJG",
+            "display_name": "Healthcare Technology and Patient Monitoring",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9653,
+            "subfield": {
+              "display_name": "Surgery",
+              "id": "ejFpbXBsc2t6LzlFQkQ"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg4Nzk4",
+            "display_name": "ECG Monitoring and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9622,
+            "subfield": {
+              "display_name": "Cardiology and Cardiovascular Medicine",
+              "id": "ejFpbXBsc2t6LzlFN0M"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Open research",
+            "id": "cmw1M3Z5a3ovdndsdS15bHpsaHlqbw",
+            "keyword": null,
+            "score": 0.53095216
+          },
+          {
+            "display_name": "Supervised Learning",
+            "id": "cmw1M3Z5a3ovejF3bHkycHpsay1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.4614884
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.85897624
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.801466
+          },
+          {
+            "id": "SjhEN0VBQ0JHOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q31207",
+            "display_name": "Health care",
+            "level": 2,
+            "score": 0.61775744
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5457411
+          },
+          {
+            "id": "SjlFRUZCREJEQzk",
+            "wikidata": "https://www.wikidata.org/wiki/Q309849",
+            "display_name": "Open research",
+            "level": 2,
+            "score": 0.53095216
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5203233
+          },
+          {
+            "id": "SjhBRDhHRUJEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1729295",
+            "display_name": "Variety (cybernetics)",
+            "level": 2,
+            "score": 0.5111204
+          },
+          {
+            "id": "SjhBREFGR0Q5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q334384",
+            "display_name": "Supervised learning",
+            "level": 3,
+            "score": 0.4614884
+          },
+          {
+            "id": "SjlEQzhFRkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q228039",
+            "display_name": "Key (lock)",
+            "level": 2,
+            "score": 0.4436009
+          },
+          {
+            "id": "Sjk3REU5RzhFRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+            "display_name": "Scheduling (production processes)",
+            "level": 2,
+            "score": 0.4411785
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.07964203
+          },
+          {
+            "id": "Sjk4Q0JFNzhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+            "display_name": "Operations management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBREVEQjc5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q466",
+            "display_name": "World Wide Web",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "As a subfield of machine learning, reinforcement learning (RL) aims at optimizing decision making by using interaction samples of an agent with its environment and the potentially delayed feedbacks. In contrast to traditional supervised learning that typically relies on one-shot, exhaustive, and supervised reward signals, RL tackles sequential decision-making problems with sampled, evaluative, and delayed feedbacks simultaneously. Such a distinctive feature makes RL techniques a suitable candidate for developing powerful solutions in various healthcare domains, where diagnosing decisions or treatment regimes are usually characterized by a prolonged period with delayed feedbacks. By first briefly examining theoretical foundations and key methods in RL research, this survey provides an extensive overview of RL applications in a variety of healthcare domains, ranging from dynamic treatment regimes in chronic diseases and critical care, automated medical diagnosis, and many other control or scheduling problems that have infiltrated every aspect of the healthcare system. In addition, we discuss the challenges and open issues in the current research and highlight some potential solutions and directions for future research.",
+        "cite_info": {
+          "GB/T 7714": "Yu C, Liu J, Nemati S, et al. Reinforcement Learning in Healthcare: A Survey[J]. ACM Computing Surveys, 2021, 55(1): 1-36.",
+          "MLA": "Yu, C, et al. \"Reinforcement Learning in Healthcare: A Survey.\" ACM Computing Surveys 55.1 (2021): 1-36.",
+          "APA": "Yu, C., Liu, J., Nemati, S.,  & Yin, G. (2021). Reinforcement Learning in Healthcare: A Survey. ACM Computing Surveys, 55(1), 1-36.",
+          "BibTeX": "@article{10.1145/3477600,\n  title={Reinforcement Learning in Healthcare: A Survey},\n  author={Yu, Chao and Liu, Jiming and Nemati, Shamim and Yin, Guosheng},\n  journal={ACM Computing Surveys},\n  volume={55},\n  issue={1},\n  pages={1--36},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "55",
+          "issue": "1",
+          "first_page": "1",
+          "last_page": "36"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 177
+      },
+      {
+        "id": "ZEE4RTc4ODk3RUU",
+        "title": "Reinforcement learning for combinatorial optimization: A survey",
+        "doi": "10.1016/j.cor.2021.105400",
+        "display_name": "Reinforcement learning for combinatorial optimization: A survey",
+        "publication_year": 2021,
+        "publication_date": "2021-05-29",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.cor.2021.105400",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhFQTlDRDlFNw",
+            "display_name": "Computers & Operations Research",
+            "issn_l": "0305-0548",
+            "issn": [
+              "0305-0548",
+              "1873-765X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/2003.03600",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OTdHQkFDRkY",
+              "display_name": "Nina Mazyavkina",
+              "orcid": "https://orcid.org/0000-0002-0874-4165"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Q0dGR0VDRA",
+                "display_name": "Skolkovo Institute of Science and Technology",
+                "ror": "https://ror.org/03f9nc143",
+                "country_code": "RU",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Q0dGR0VDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "RU"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Nina Mazyavkina",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Skolkovo Institute of Science and Technology, Russia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkM4Qzg4N0E",
+              "display_name": "Sergey Sviridov",
+              "orcid": "https://orcid.org/0000-0003-3281-4984"
+            },
+            "institutions": [],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sergey Sviridov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Optimate AI, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUNGOEFFRkM",
+              "display_name": "Sergei Ivanov",
+              "orcid": "https://orcid.org/0000-0002-2366-9458"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Q0dGR0VDRA",
+                "display_name": "Skolkovo Institute of Science and Technology",
+                "ror": "https://ror.org/03f9nc143",
+                "country_code": "RU",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Q0dGR0VDRA"
+                ]
+              },
+              {
+                "id": "UEI5ODc4RDhCNzg",
+                "display_name": "Criteo (France)",
+                "ror": "https://ror.org/04vyg0r47",
+                "country_code": "FR",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc4RDhCNzg"
+                ]
+              }
+            ],
+            "countries": [
+              "FR",
+              "RU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sergei Ivanov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Criteo AI Lab, France",
+              "Skolkovo Institute of Science and Technology, Russia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkZHQzdCQzk",
+              "display_name": "Evgeny Burnaev",
+              "orcid": "https://orcid.org/0000-0001-8424-0690"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Q0dGR0VDRA",
+                "display_name": "Skolkovo Institute of Science and Technology",
+                "ror": "https://ror.org/03f9nc143",
+                "country_code": "RU",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Q0dGR0VDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "RU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Evgeny Burnaev",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Skolkovo Institute of Science and Technology, Russia"
+            ]
+          }
+        ],
+        "cited_by_count": 517,
+        "topics": [
+          {
+            "id": "YTg5OUZG",
+            "display_name": "Optimization and Search Problems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3ODc3",
+            "display_name": "Metaheuristic Optimization Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0M4",
+            "display_name": "Scheduling and Optimization Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9961,
+            "subfield": {
+              "display_name": "Industrial and Manufacturing Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0c"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Heuristics",
+            "id": "cmw1M3Z5a3ovb2wxeXB6MHBqeg",
+            "keyword": null,
+            "score": 0.8771871
+          },
+          {
+            "display_name": "Time line",
+            "id": "cmw1M3Z5a3ovMHB0bHNwdWw",
+            "keyword": null,
+            "score": 0.6469555
+          },
+          {
+            "display_name": "Hyper-heuristic",
+            "id": "cmw1M3Z5a3ovbzV3bHktb2wxeXB6MHBq",
+            "keyword": null,
+            "score": 0.47418794
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg5RUU3Qzk3Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q5748245",
+            "display_name": "Heuristics",
+            "level": 2,
+            "score": 0.8771871
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.83324873
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7389812
+          },
+          {
+            "id": "SkM5REc5QzdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1333872",
+            "display_name": "Combinatorial optimization",
+            "level": 2,
+            "score": 0.6965622
+          },
+          {
+            "id": "SkJCQUZGQ0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q186117",
+            "display_name": "Timeline",
+            "level": 2,
+            "score": 0.6469555
+          },
+          {
+            "id": "SjlFRjdGNzhCOUM",
+            "wikidata": "https://www.wikidata.org/wiki/Q5164392",
+            "display_name": "Construct (python library)",
+            "level": 2,
+            "score": 0.5566502
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5117674
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.49712542
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.4831547
+          },
+          {
+            "id": "Sjg4RTlFNzk5Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q5957539",
+            "display_name": "Hyper-heuristic",
+            "level": 5,
+            "score": 0.47418794
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.43699813
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.38558093
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.23266765
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.16433027
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.08209455
+          },
+          {
+            "id": "SjhGRkZGRjlDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353390",
+            "display_name": "Robot learning",
+            "level": 4,
+            "score": 0.061380684
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Mazyavkina N, Sviridov S, Ivanov S, et al. Reinforcement learning for combinatorial optimization: A survey[J]. Computers & Operations Research, 2021, 134: 105400-105400.",
+          "MLA": "Mazyavkina, N, et al. \"Reinforcement learning for combinatorial optimization: A survey.\" Computers & Operations Research 134 (2021): 105400-105400.",
+          "APA": "Mazyavkina, N., Sviridov, S., Ivanov, S.,  & Burnaev, E. (2021). Reinforcement learning for combinatorial optimization: A survey. Computers & Operations Research, 134, 105400-105400.",
+          "BibTeX": "@article{10.1016/j.cor.2021.105400,\n  title={Reinforcement learning for combinatorial optimization: A survey},\n  author={Mazyavkina, Nina and Sviridov, Sergey and Ivanov, Sergei and Burnaev, Evgeny},\n  journal={Computers & Operations Research},\n  volume={134},\n  pages={105400--105400},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "134",
+          "issue": null,
+          "first_page": "105400",
+          "last_page": "105400"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 133
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 3,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 4,
+      "prev_page": 2
+    }
+  }
+}

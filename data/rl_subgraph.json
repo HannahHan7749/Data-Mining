@@ -1,0 +1,1542 @@
+{
+  "source": "https://cso.kmi.open.ac.uk/download/version-3.5/CSO.3.5.csv.zip",
+  "version": "3.5",
+  "license": "CC BY 4.0",
+  "license_source": "https://cso.kmi.open.ac.uk/faq",
+  "attribution": "Computer Science Ontology (CSO), Knowledge Media Institute, The Open University; Salatino et al.",
+  "archive_sha256": "5b16a3902e90b704bc90536034665022b2b3d074c7bf3fbf4291e5d6cc0aae20",
+  "source_csv": "CSO.3.5.csv",
+  "source_triples": 166519,
+  "root": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+  "nodes": [
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/action_selection",
+      "label": "action selection",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/action_selection",
+          "label": "action selection"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/action_spaces",
+      "label": "action spaces",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/action_spaces",
+          "label": "action spaces"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/actor-critic_algorithms",
+      "label": "actor-critic algorithms",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/actor-critic_algorithms",
+          "label": "actor-critic algorithms"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/actor_critic",
+      "label": "actor critic",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/actor_critic",
+          "label": "actor critic"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/adaptive_critic_designs",
+      "label": "adaptive critic designs",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/adaptive_critic_designs",
+          "label": "adaptive critic designs"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/adaptive_dynamic_programming",
+      "label": "adaptive dynamic programming",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/adaptive_dynamic_programming",
+          "label": "adaptive dynamic programming"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+      "label": "approximate dynamic programming",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+          "label": "approximate dynamic programming"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/average_reward",
+      "label": "average reward",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/average_reward",
+          "label": "average reward"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/continuous_state",
+      "label": "continuous state",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/continuous_state",
+          "label": "continuous state"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/continuous_state_space",
+      "label": "continuous state space",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/continuous_state_space",
+          "label": "continuous state space"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/function_approximation",
+      "label": "function approximation",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/function_approximation",
+          "label": "function approximation"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/function_approximators",
+      "label": "function approximators",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/function_approximators",
+          "label": "function approximators"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "label": "goal-conditioned learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+          "label": "goal-conditioned learning"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+          "label": "goal-conditioned reinforcement learning"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+          "label": "goal-conditioned rl"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "label": "hierarchical reinforcement learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+          "label": "hierarchical reinforcement learning"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
+          "label": "hierarchical rl"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/imitation_learning",
+      "label": "imitation learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/imitation_learning",
+          "label": "imitation learning"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "label": "kernelized reinforcement learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+          "label": "kernelized reinforcement learning"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/kernelized_rl",
+          "label": "kernelized rl"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/learning_agents",
+      "label": "learning agents",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/learning_agents",
+          "label": "learning agents"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/model_free",
+      "label": "model free",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/model_free",
+          "label": "model free"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "label": "multi-agent learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+          "label": "multi-agent learning"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+          "label": "multiagent learning"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
+      "label": "multi-agent reinforcement learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
+          "label": "multi-agent reinforcement learning"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "label": "partially observable markov decision process",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+          "label": "partially observable markov decision process"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+          "label": "partially observable markov decision processes"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/planning_under_uncertainty",
+      "label": "planning under uncertainty",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/planning_under_uncertainty",
+          "label": "planning under uncertainty"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/policy_evaluation",
+      "label": "policy evaluation",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/policy_evaluation",
+          "label": "policy evaluation"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/policy_iteration",
+      "label": "policy iteration",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/policy_iteration",
+          "label": "policy iteration"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "label": "pomdp",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/pomdp",
+          "label": "pomdp"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "label": "q-learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/q-learning",
+          "label": "q-learning"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/q-learning_algorithms",
+      "label": "q-learning algorithms",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/q-learning_algorithms",
+          "label": "q-learning algorithms"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/q-values",
+      "label": "q-values",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/q-values",
+          "label": "q-values"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "label": "reinforcement learning",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+          "label": "reinforcement learning"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+          "label": "reinforcement learning (rl)"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_agent",
+      "label": "reinforcement learning agent",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_agent",
+          "label": "reinforcement learning agent"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_approach",
+      "label": "reinforcement learning approach",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_approach",
+          "label": "reinforcement learning approach"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_method",
+      "label": "reinforcement learning method",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_method",
+          "label": "reinforcement learning method"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques",
+      "label": "reinforcement learning techniques",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques",
+          "label": "reinforcement learning techniques"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "label": "reinforcement learning with human feedback",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+          "label": "reinforcement learning with human feedback"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/rlhf",
+          "label": "rlhf"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/reward_function",
+      "label": "reward function",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/reward_function",
+          "label": "reward function"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/sequential_decision_making",
+      "label": "sequential decision making",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/sequential_decision_making",
+          "label": "sequential decision making"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "label": "temporal differences",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+          "label": "temporal difference learning"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+          "label": "temporal differences"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/value_function_approximation",
+      "label": "value function approximation",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/value_function_approximation",
+          "label": "value function approximation"
+        }
+      ]
+    },
+    {
+      "id": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "label": "value functions",
+      "aliases": [
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/value_function",
+          "label": "value function"
+        },
+        {
+          "id": "https://cso.kmi.open.ac.uk/topics/value_functions",
+          "label": "value functions"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "source_line": 15540,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "source_line": 15541,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/q-learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/q-learning_algorithms",
+      "source_line": 15542,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/q-learning_algorithms"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/q-values",
+      "source_line": 15543,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/q-values"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
+      "source_line": 15544,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_method",
+      "source_line": 15545,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_method"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/learning_agents",
+      "source_line": 15546,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/learning_agents"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/action_spaces",
+      "source_line": 15547,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/action_spaces"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/action_spaces",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/continuous_state",
+      "source_line": 15548,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/action_spaces",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/continuous_state"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques",
+      "source_line": 15549,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "source_line": 15550,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "source_line": 15551,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
+      "source_line": 15552,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "source_line": 15553,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
+      "source_line": 15554,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "source_line": 15555,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques",
+      "source_line": 15556,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/action_spaces",
+      "source_line": 15557,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/action_spaces"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/function_approximation",
+      "source_line": 15558,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/function_approximation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/function_approximation",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/function_approximators",
+      "source_line": 15559,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/function_approximation",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/function_approximators"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_approach",
+      "source_line": 15560,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_approach"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reward_function",
+      "source_line": 15561,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reward_function"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/policy_iteration",
+      "source_line": 15562,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/policy_iteration"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/policy_iteration",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/policy_evaluation",
+      "source_line": 15563,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/policy_iteration",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/policy_evaluation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/action_selection",
+      "source_line": 15564,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/action_selection"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "source_line": 15565,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/learning_agents",
+      "source_line": 15566,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/learning_agents"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_agent",
+      "source_line": 15567,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_agent"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/model_free",
+      "source_line": 15568,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/model_free"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+      "source_line": 15569,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/adaptive_dynamic_programming",
+      "source_line": 15570,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/adaptive_dynamic_programming"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/adaptive_critic_designs",
+      "source_line": 15571,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/adaptive_critic_designs"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/actor_critic",
+      "source_line": 15572,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/actor_critic"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/continuous_state_space",
+      "source_line": 15573,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/continuous_state_space"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "source_line": 15574,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+      "source_line": 15575,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "source_line": 15576,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/pomdp"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/planning_under_uncertainty",
+      "source_line": 15577,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/planning_under_uncertainty"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+      "source_line": 15578,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "source_line": 15579,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/pomdp"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/planning_under_uncertainty",
+      "source_line": 15580,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/planning_under_uncertainty"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "source_line": 15581,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "source_line": 15582,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "source_line": 15583,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "source_line": 15584,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation",
+      "source_line": 15585,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_function",
+      "source_line": 15587,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_function",
+      "source_line": 15588,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/value_function",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "source_line": 15589,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/value_function",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation",
+      "source_line": 15590,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+      "source_line": 15592,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "source_line": 15593,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/policy_evaluation",
+      "source_line": 15594,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/policy_evaluation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation",
+      "source_line": 15595,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "source_line": 15596,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/policy_evaluation",
+      "source_line": 15597,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/policy_evaluation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "relation": "contributesTo",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation",
+      "source_line": 15598,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_function_approximation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+      "source_line": 15599,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/imitation_learning",
+      "source_line": 15600,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/imitation_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/average_reward",
+      "source_line": 15601,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/average_reward"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/sequential_decision_making",
+      "source_line": 15602,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/sequential_decision_making"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "source_line": 15672,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/q-learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques",
+      "source_line": 15673,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/action_spaces",
+      "source_line": 15674,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/action_spaces"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/function_approximation",
+      "source_line": 15675,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/function_approximation"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_approach",
+      "source_line": 15676,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_approach"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reward_function",
+      "source_line": 15677,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reward_function"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/policy_iteration",
+      "source_line": 15678,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/policy_iteration"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/action_selection",
+      "source_line": 15679,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/action_selection"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "source_line": 15680,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/learning_agents",
+      "source_line": 15681,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/learning_agents"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_agent",
+      "source_line": 15682,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_agent"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/model_free",
+      "source_line": 15683,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/model_free"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming",
+      "source_line": 15684,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/actor_critic",
+      "source_line": 15685,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/actor_critic"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/continuous_state_space",
+      "source_line": 15686,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/continuous_state_space"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "source_line": 15687,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+      "source_line": 15688,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "source_line": 15689,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "source_line": 15690,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "source_line": 15691,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_function",
+      "source_line": 15692,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+      "source_line": 15693,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "source_line": 15694,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/imitation_learning",
+      "source_line": 15695,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/imitation_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/average_reward",
+      "source_line": 15696,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/average_reward"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/sequential_decision_making",
+      "source_line": 15697,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/sequential_decision_making"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "source_line": 15711,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_difference_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "source_line": 123109,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "source_line": 123110,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/temporal_differences",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/temporal_differences"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "source_line": 123323,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "source_line": 123324,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/multi-agent_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "source_line": 125194,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/value_function",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "source_line": 125195,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/value_functions",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/value_functions"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_processes",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "source_line": 125395,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "source_line": 125396,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "source_line": 126155,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "source_line": 126156,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+      "source_line": 136808,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "source_line": 136809,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "source_line": 136810,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "source_line": 136811,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+      "source_line": 136812,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+      "source_line": 136813,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+      "source_line": 136814,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "source_line": 136815,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "source_line": 136816,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
+      "source_line": 136817,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "source_line": 136818,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "source_line": 136819,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "source_line": 136820,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
+      "source_line": 136821,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
+      "source_line": 136822,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/hierarchical_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_rl",
+      "source_line": 136823,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/kernelized_rl",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "source_line": 136824,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "source_line": 136825,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/kernelized_rl",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "source_line": 136826,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/rlhf",
+      "source_line": 136839,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/rlhf",
+      "relation": "relatedEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "source_line": 136840,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "source_line": 136841,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/rlhf",
+      "relation": "preferentialEquivalent",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "source_line": 136842,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/actor-critic_algorithms",
+      "source_line": 136869,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/actor-critic_algorithms"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/actor-critic_algorithms",
+      "source_line": 136870,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/actor-critic_algorithms"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+      "source_line": 137017,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "source_line": 137018,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+      "source_line": 137019,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_reinforcement_learning",
+      "source_line": 137020,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning",
+      "source_line": 137021,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_rl",
+      "source_line": 137022,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/goal-conditioned_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_rl",
+      "source_line": 137025,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "source_line": 137026,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_rl",
+      "source_line": 137027,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning",
+      "source_line": 137028,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/kernelized_reinforcement_learning"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/rlhf",
+      "source_line": 137033,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_%28rl%29",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "source_line": 137034,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/rlhf",
+      "source_line": 137035,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    },
+    {
+      "subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "relation": "superTopicOf",
+      "object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback",
+      "source_line": 137036,
+      "canonical_subject": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "canonical_object": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_with_human_feedback"
+    }
+  ],
+  "interpretation": "superTopicOf follows CSO asserted broader-to-narrower direction; relatedEquivalent/preferentialEquivalent define alias groups. Assertions are not guaranteed error-free."
+}

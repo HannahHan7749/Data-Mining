@@ -1,0 +1,3425 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=hierarchical+rl&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "hierarchical rl",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-18T12:42:55.667303+00:00",
+  "response_sha256": "8b36c6187d95cf132e20baa40ef0011eb687d9a061643ba70803ab0a25f86f7d",
+  "response": {
+    "results": [
+      {
+        "id": "ZEE4QUZDOEQ4RTg",
+        "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+        "doi": "10.1109/iccv48922.2021.00986",
+        "display_name": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+        "publication_year": 2021,
+        "publication_date": "2021-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iccv48922.2021.00986",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFREI",
+            "display_name": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/2103.14030",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdBQkdCQzg",
+              "display_name": "Ze Liu",
+              "orcid": "https://orcid.org/0000-0001-8512-5408"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              },
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ze Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia",
+              "University of Science and Technology of China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlFR0ZBRDg",
+              "display_name": "Yutong Lin",
+              "orcid": "https://orcid.org/0000-0001-8038-4064"
+            },
+            "institutions": [
+              {
+                "id": "UEZFQkJDQkVE",
+                "display_name": "Xi'an Jiaotong University",
+                "ror": "https://ror.org/017zhmm22",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEZFQkJDQkVE"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yutong Lin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia",
+              "Xian Jiaotong University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhDR0FERDk",
+              "display_name": "Yue Cao",
+              "orcid": "https://orcid.org/0000-0002-1679-0444"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yue Cao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHRURDRUQ",
+              "display_name": "Han Hu",
+              "orcid": "https://orcid.org/0000-0001-5104-6146"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Han Hu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0c5QkZHQ0E",
+              "display_name": "Yixuan Wei",
+              "orcid": "https://orcid.org/0000-0003-1775-7301"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              },
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yixuan Wei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia",
+              "Tsinghua University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCQ0c4REY",
+              "display_name": "Zheng Zhang",
+              "orcid": "https://orcid.org/0000-0003-1470-6998"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zheng Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUM4OEJEQkY",
+              "display_name": "Stephen Lin",
+              "orcid": "https://orcid.org/0000-0002-5616-558X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Stephen Lin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzhEREQ3ODg",
+              "display_name": "Baining Guo",
+              "orcid": "https://orcid.org/0000-0001-8349-8868"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Baining Guo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research Asia"
+            ]
+          }
+        ],
+        "cited_by_count": 20782,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDlF",
+            "display_name": "Advanced Image and Video Retrieval Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.70966995
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7091165
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.53266704
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5039403
+          },
+          {
+            "id": "SkJDQUVCQ0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q12525525",
+            "display_name": "Computation",
+            "level": 2,
+            "score": 0.47424808
+          },
+          {
+            "id": "SjhEN0RBQURFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q355198",
+            "display_name": "Pixel",
+            "level": 2,
+            "score": 0.4375456
+          },
+          {
+            "id": "Sjg5QURDRUdHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12271",
+            "display_name": "Architecture",
+            "level": 2,
+            "score": 0.41989022
+          },
+          {
+            "id": "Sjg5QkM3QjdHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q56933",
+            "display_name": "Image segmentation",
+            "level": 3,
+            "score": 0.41790587
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.4067193
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.16333866
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.13118842
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.13036874
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This paper presents a new vision Transformer, called Swin Transformer, that capably serves as a general-purpose backbone for computer vision. Challenges in adapting Transformer from language to vision arise from differences between the two domains, such as large variations in the scale of visual entities and the high resolution of pixels in images compared to words in text. To address these differences, we propose a hierarchical Transformer whose representation is computed with Shifted windows. The shifted windowing scheme brings greater efficiency by limiting self-attention computation to non-overlapping local windows while also allowing for cross-window connection. This hierarchical architecture has the flexibility to model at various scales and has linear computational complexity with respect to image size. These qualities of Swin Transformer make it compatible with a broad range of vision tasks, including image classification (87.3 top-1 accuracy on ImageNet-1K) and dense prediction tasks such as object detection (58.7 box AP and 51.1 mask AP on COCO test-dev) and semantic segmentation (53.5 mIoU on ADE20K val). Its performance surpasses the previous state-of-the-art by a large margin of +2.7 box AP and +2.6 mask AP on COCO, and +3.2 mIoU on ADE20K, demonstrating the potential of Transformer-based models as vision backbones. The hierarchical design and the shifted window approach also prove beneficial for all-MLP architectures. The code and models are publicly available at https://github.com/microsoft/Swin-Transformer.",
+        "cite_info": {
+          "GB/T 7714": "Liu Z, Lin Y, Cao Y, et al. Swin Transformer: Hierarchical Vision Transformer using Shifted Windows[C]//2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021: 9992-10002.",
+          "MLA": "Liu, Z, et al. \"Swin Transformer: Hierarchical Vision Transformer using Shifted Windows.\" 2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021.",
+          "APA": "Liu, Z., Lin, Y., Cao, Y., Hu, H., Wei, Y., Zhang, Z., ... & Guo, B. (2021). Swin Transformer: Hierarchical Vision Transformer using Shifted Windows. 2021 IEEE/CVF International Conference on Computer Vision (ICCV) (pp. 9992-10002).",
+          "BibTeX": "@inproceedings{10.1109/iccv48922.2021.00986,\n  title={Swin Transformer: Hierarchical Vision Transformer using Shifted Windows},\n  author={Liu, Ze and Lin, Yutong and Cao, Yue and Hu, Han and Wei, Yixuan and Zhang, Zheng and Lin, Stephen and Guo, Baining},\n  booktitle={2021 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages={9992--10002},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "9992",
+          "last_page": "10002"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 98
+      },
+      {
+        "id": "ZDk4N0ZDR0Y5QkE",
+        "title": "ImageNet: A large-scale hierarchical image database",
+        "doi": "10.1109/cvpr.2009.5206848",
+        "display_name": "ImageNet: A large-scale hierarchical image database",
+        "publication_year": 2009,
+        "publication_date": "2009-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr.2009.5206848",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFR0M",
+            "display_name": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhDQjk4Q0Y",
+              "display_name": "Jia Deng",
+              "orcid": "https://orcid.org/0000-0001-9594-4554"
+            },
+            "institutions": [
+              {
+                "id": "UDk3N0ZHRkJB",
+                "display_name": "Princeton University",
+                "ror": "https://ror.org/00hx57361",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3N0ZHRkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jia Deng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Princeton University, Princeton , NJ, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkRERzlCR0M",
+              "display_name": "Wei Dong",
+              "orcid": "https://orcid.org/0000-0003-3067-8720"
+            },
+            "institutions": [
+              {
+                "id": "UDk3N0ZHRkJB",
+                "display_name": "Princeton University",
+                "ror": "https://ror.org/00hx57361",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3N0ZHRkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wei Dong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Princeton University, Princeton , NJ, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0dHQ0NDQUI",
+              "display_name": "Richard Socher",
+              "orcid": "https://orcid.org/0000-0002-3577-639X"
+            },
+            "institutions": [
+              {
+                "id": "UDk3N0ZHRkJB",
+                "display_name": "Princeton University",
+                "ror": "https://ror.org/00hx57361",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3N0ZHRkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Richard Socher",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Princeton University, Princeton , NJ, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0c3QkdDNzc",
+              "display_name": "Li-Jia Li",
+              "orcid": "https://orcid.org/0000-0001-5850-7013"
+            },
+            "institutions": [
+              {
+                "id": "UDk3N0ZHRkJB",
+                "display_name": "Princeton University",
+                "ror": "https://ror.org/00hx57361",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3N0ZHRkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Li-Jia Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Princeton University, Princeton , NJ, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBR0dHRTk",
+              "display_name": "Kai Li",
+              "orcid": "https://orcid.org/0000-0003-1560-0853"
+            },
+            "institutions": [
+              {
+                "id": "UDk3N0ZHRkJB",
+                "display_name": "Princeton University",
+                "ror": "https://ror.org/00hx57361",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3N0ZHRkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "None Kai Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Princeton University, Princeton , NJ, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdCQzdCRDk",
+              "display_name": "Li Fei-Fei",
+              "orcid": "https://orcid.org/0000-0002-7481-0810"
+            },
+            "institutions": [
+              {
+                "id": "UDk3N0ZHRkJB",
+                "display_name": "Princeton University",
+                "ror": "https://ror.org/00hx57361",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3N0ZHRkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "None Li Fei-Fei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Princeton University, Princeton , NJ, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 56212,
+        "topics": [
+          {
+            "id": "YTg3RDlF",
+            "display_name": "Advanced Image and Video Retrieval Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RjlC",
+            "display_name": "Image Retrieval and Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9938,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.86953413
+          },
+          {
+            "id": "SjhDRURDRzg4QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q533822",
+            "display_name": "WordNet",
+            "level": 2,
+            "score": 0.8275002
+          },
+          {
+            "id": "SkE4OEU3QUc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q188619",
+            "display_name": "Hierarchy",
+            "level": 2,
+            "score": 0.5417235
+          },
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.52592784
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5181483
+          },
+          {
+            "id": "SjlBODlBOTk3",
+            "wikidata": "https://www.wikidata.org/wiki/Q816826",
+            "display_name": "Information retrieval",
+            "level": 1,
+            "score": 0.50324196
+          },
+          {
+            "id": "SjlFRUZFQ0M3RUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q10858537",
+            "display_name": "Scale (ratio)",
+            "level": 2,
+            "score": 0.5020468
+          },
+          {
+            "id": "SjlFRjg5QUY3R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q175026",
+            "display_name": "Object (grammar)",
+            "level": 2,
+            "score": 0.50035214
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.47625065
+          },
+          {
+            "id": "SjlDRjg3RERC",
+            "wikidata": "https://www.wikidata.org/wiki/Q44325",
+            "display_name": "Ontology",
+            "level": 2,
+            "score": 0.4443924
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.39223295
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3257388
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.3202352
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFCQkJFQzhH",
+            "wikidata": "https://www.wikidata.org/wiki/Q179522",
+            "display_name": "Market economy",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The explosion of image data on the Internet has the potential to foster more sophisticated and robust models and algorithms to index, retrieve, organize and interact with images and multimedia data. But exactly how such data can be harnessed and organized remains a critical problem. We introduce here a new database called \"ImageNet\", a large-scale ontology of images built upon the backbone of the WordNet structure. ImageNet aims to populate the majority of the 80,000 synsets of WordNet with an average of 500–1000 clean and full resolution images. This will result in tens of millions of annotated images organized by the semantic hierarchy of WordNet. This paper offers a detailed analysis of ImageNet in its current state: 12 subtrees with 5247 synsets and 3.2 million images in total. We show that ImageNet is much larger in scale and diversity and much more accurate than the current image datasets. Constructing such a large-scale database is a challenging task. We describe the data collection scheme with Amazon Mechanical Turk. Lastly, we illustrate the usefulness of ImageNet through three simple applications in object recognition, image classification and automatic object clustering. We hope that the scale, accuracy, diversity and hierarchical structure of ImageNet can offer unparalleled opportunities to researchers in the computer vision community and beyond.",
+        "cite_info": {
+          "GB/T 7714": "Deng J, Dong W, Socher R, et al. ImageNet: A large-scale hierarchical image database[C]//2009 IEEE Conference on Computer Vision and Pattern Recognition. 2009.",
+          "MLA": "Deng, J, et al. \"ImageNet: A large-scale hierarchical image database.\" 2009 IEEE Conference on Computer Vision and Pattern Recognition. 2009.",
+          "APA": "Deng, J., Dong, W., Socher, R., Li, L., Li, K.,  & Fei-Fei, L. (2009). ImageNet: A large-scale hierarchical image database. 2009 IEEE Conference on Computer Vision and Pattern Recognition.",
+          "BibTeX": "@inproceedings{10.1109/cvpr.2009.5206848,\n  title={ImageNet: A large-scale hierarchical image database},\n  author={Deng, Jia and Dong, Wei and Socher, Richard and Li, Li-Jia and Li, Kai and Fei-Fei, Li},\n  booktitle={2009 IEEE Conference on Computer Vision and Pattern Recognition},\n  pages={},\n  year={2009},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 26
+      },
+      {
+        "id": "ZDlHRkNBREFDREc",
+        "title": "Gnu-RL",
+        "doi": "10.1145/3360322.3360849",
+        "display_name": "Gnu-RL",
+        "publication_year": 2019,
+        "publication_date": "2019-11-05",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3360322.3360849",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3360322.3360849",
+          "source": null,
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3360322.3360849",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDdBQ0I4Q0M",
+              "display_name": "Bingqing Chen",
+              "orcid": "https://orcid.org/0009-0006-5357-1175"
+            },
+            "institutions": [
+              {
+                "id": "UEVCR0VBOEFH",
+                "display_name": "Carnegie Mellon University",
+                "ror": "https://ror.org/05x2bcf33",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCR0VBOEFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bingqing Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Carnegie Mellon University, Pittsburgh, PA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlCR0VHRjc",
+              "display_name": "Zicheng Cai",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkdCQUM",
+                "display_name": "DELL (United States)",
+                "ror": "https://ror.org/05rejmm18",
+                "country_code": "US",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc4QkdCQUM"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zicheng Cai",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Dell Technologies, Austin, TX, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REJCQ0ZFRUM",
+              "display_name": "Mario Bergés",
+              "orcid": "https://orcid.org/0000-0003-2948-9236"
+            },
+            "institutions": [
+              {
+                "id": "UEVCR0VBOEFH",
+                "display_name": "Carnegie Mellon University",
+                "ror": "https://ror.org/05x2bcf33",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCR0VBOEFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mario Bergés",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Carnegie Mellon University, Pittsburgh, PA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 123,
+        "topics": [
+          {
+            "id": "YTg3ODk4",
+            "display_name": "Building Energy and Comfort Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.997,
+            "subfield": {
+              "display_name": "Building and Construction",
+              "id": "ejFpbXBsc2t6Lzk5OEM"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDdB",
+            "display_name": "Smart Grid Energy Management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9954,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9916,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "Sjg5OUFCREVCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1798773",
+            "display_name": "HVAC",
+            "level": 3,
+            "score": 0.8844428
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.7305378
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.71637946
+          },
+          {
+            "id": "SkJGN0JCQ0VG",
+            "wikidata": "https://www.wikidata.org/wiki/Q727490",
+            "display_name": "Scalability",
+            "level": 2,
+            "score": 0.69144726
+          },
+          {
+            "id": "Sjg3Q0FBR0FEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+            "display_name": "Software deployment",
+            "level": 2,
+            "score": 0.68456864
+          },
+          {
+            "id": "Sjg3QUVCOUdHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q173725",
+            "display_name": "Air conditioning",
+            "level": 2,
+            "score": 0.52763766
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.34772527
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.21660551
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.21629483
+          },
+          {
+            "id": "Sjg4Q0c3QUZERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q80993",
+            "display_name": "Software engineering",
+            "level": 1,
+            "score": 0.15161681
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.11661491
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.06672391
+          }
+        ],
+        "abstract": "Reinforcement learning (RL) was first demonstrated to be a feasible approach to controlling heating, ventilation, and air conditioning (HVAC) systems more than a decade ago. However, there has been limited progress towards a practical and scalable RL solution for HVAC control. While one can train an RL agent in simulation, it is not cost-effective to create a model for each thermal zone or building. Likewise, existing RL agents generally take a long time to learn and are opaque to expert interrogation, making them unattractive for real-world deployment.",
+        "cite_info": {
+          "GB/T 7714": "Chen B, Cai Z, Bergés M. Gnu-RL[Z]. , 2019: 316-325.",
+          "MLA": "Chen, B, Zicheng Cai, and Mario Bergés. \"Gnu-RL.\"  (2019): 316-325.",
+          "APA": "Chen, B., Cai, Z.,  & Bergés, M. (2019). Gnu-RL. , 316-325.",
+          "BibTeX": "@article{10.1145/3360322.3360849,\n  title={Gnu-RL},\n  author={Chen, Bingqing and Cai, Zicheng and Bergés, Mario},\n  journal={},\n  pages={316--325},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "316",
+          "last_page": "325"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 44
+      },
+      {
+        "id": "ZEI5OUI3QUNFQUM",
+        "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+        "doi": "10.48550/arxiv.2204.06125",
+        "display_name": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2204.06125",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2204.06125",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhER0RBRUM",
+              "display_name": "Aditya Ramesh",
+              "orcid": "https://orcid.org/0000-0001-5984-8282"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ramesh, Aditya",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RURCOEZFRUQ",
+              "display_name": "Prafulla Dhariwal",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dhariwal, Prafulla",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0Y3RUQ4Rjg",
+              "display_name": "Alex Nichol",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Nichol, Alex",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODlDOUVDOUQ",
+              "display_name": "Casey Chu",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Chu, Casey",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QTdHQUNHQ0E",
+              "display_name": "Mark Chen",
+              "orcid": "https://orcid.org/0000-0001-9369-5830"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Chen, Mark",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 2054,
+        "topics": [
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.988,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9612,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Leverage (statistics)",
+            "id": "cmw1M3Z5a3ovc2wybHlobmw",
+            "keyword": null,
+            "score": 0.52855074
+          },
+          {
+            "display_name": "Image editing",
+            "id": "cmw1M3Z5a3ovcHRobmwtbGtwMHB1bg",
+            "keyword": null,
+            "score": 0.4659755
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.45348805
+          },
+          {
+            "display_name": "Similarity (geometry)",
+            "id": "cmw1M3Z5a3ovenB0cHNoeXAwNQ",
+            "keyword": null,
+            "score": 0.45212156
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4RDdGOTc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q980509",
+            "display_name": "Embedding",
+            "level": 2,
+            "score": 0.69915354
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.67445624
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6314529
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.55474234
+          },
+          {
+            "id": "SjhDQTdGQUU4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6535263",
+            "display_name": "Leverage (statistics)",
+            "level": 2,
+            "score": 0.52855074
+          },
+          {
+            "id": "SjlFRURERUJHRkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q545981",
+            "display_name": "Image editing",
+            "level": 3,
+            "score": 0.4659755
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.45730144
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.45348805
+          },
+          {
+            "id": "Sjg3QTlFRkJHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q254465",
+            "display_name": "Similarity (geometry)",
+            "level": 3,
+            "score": 0.45212156
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.35305586
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Contrastive models like CLIP have been shown to learn robust representations of images that capture both semantics and style. To leverage these representations for image generation, we propose a two-stage model: a prior that generates a CLIP image embedding given a text caption, and a decoder that generates an image conditioned on the image embedding. We show that explicitly generating image representations improves image diversity with minimal loss in photorealism and caption similarity. Our decoders conditioned on image representations can also produce variations of an image that preserve both its semantics and style, while varying the non-essential details absent from the image representation. Moreover, the joint embedding space of CLIP enables language-guided image manipulations in a zero-shot fashion. We use diffusion models for the decoder and experiment with both autoregressive and diffusion models for the prior, finding that the latter are computationally more efficient and produce higher-quality samples.",
+        "cite_info": {
+          "GB/T 7714": "Ramesh A, Dhariwal P, Nichol A, et al. Hierarchical Text-Conditional Image Generation with CLIP Latents[A]. arXiv (Cornell University), 2022.",
+          "MLA": "Ramesh, A, et al. \"Hierarchical Text-Conditional Image Generation with CLIP Latents.\" arXiv (Cornell University) (2022).",
+          "APA": "Ramesh, A., Dhariwal, P., Nichol, A., Chu, C.,  & Chen, M. (2022). Hierarchical Text-Conditional Image Generation with CLIP Latents. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2204.06125,\n  title={Hierarchical Text-Conditional Image Generation with CLIP Latents},\n  author={Ramesh, Aditya and Dhariwal, Prafulla and Nichol, Alex and Chu, Casey and Chen, Mark},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlENzg5QkE5Qzg",
+        "title": "hdbscan: Hierarchical density based clustering",
+        "doi": "10.21105/joss.00205",
+        "display_name": "hdbscan: Hierarchical density based clustering",
+        "publication_year": 2017,
+        "publication_date": "2017-03-21",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.21105/joss.00205",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc5OEI5RUE",
+            "display_name": "The Journal of Open Source Software",
+            "issn_l": "2475-9066",
+            "issn": [
+              "2475-9066"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOENGQ0E",
+            "host_organization_name": "Open Journals",
+            "host_organization_lineage": [
+              "V0JBODdBOENGQ0E"
+            ],
+            "host_organization_lineage_names": [
+              "Open Journals"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://doi.org/10.21105/joss.00205",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RTlDREI5R0I",
+              "display_name": "Leland McInnes",
+              "orcid": "https://orcid.org/0000-0003-2143-6834"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Leland McInnes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlHQ0E5RUQ",
+              "display_name": "John Healy",
+              "orcid": "https://orcid.org/0000-0001-7511-6874"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "John Healy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0JERENDQzc",
+              "display_name": "Steve Astels",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Steve Astels",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 2039,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9987,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RjhH",
+            "display_name": "Data-Driven Disease Surveillance",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9892,
+            "subfield": {
+              "display_name": "Epidemiology",
+              "id": "ejFpbXBsc2t6LzlFOEE"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Hierarchical clustering",
+            "id": "cmw1M3Z5a3ovb3BseWh5am9wamhzLWpzMXowbHlwdW4",
+            "keyword": null,
+            "score": 0.5171551
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.5675781
+          },
+          {
+            "id": "Skc5RkFDODlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1277447",
+            "display_name": "Hierarchical clustering",
+            "level": 3,
+            "score": 0.5171551
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4158178
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.26741207
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "McInnes L, Healy J, Astels S. hdbscan: Hierarchical density based clustering[J]. The Journal of Open Source Software, 2017, 2(11): 205-205.",
+          "MLA": "McInnes, L, John Healy, and Steve Astels. \"hdbscan: Hierarchical density based clustering.\" The Journal of Open Source Software 2.11 (2017): 205-205.",
+          "APA": "McInnes, L., Healy, J.,  & Astels, S. (2017). hdbscan: Hierarchical density based clustering. The Journal of Open Source Software, 2(11), 205-205.",
+          "BibTeX": "@article{10.21105/joss.00205,\n  title={hdbscan: Hierarchical density based clustering},\n  author={McInnes, Leland and Healy, John and Astels, Steve},\n  journal={The Journal of Open Source Software},\n  volume={2},\n  issue={11},\n  pages={205--205},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "2",
+          "issue": "11",
+          "first_page": "205",
+          "last_page": "205"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 4
+      },
+      {
+        "id": "ZEI5RkU5RUFGQkc",
+        "title": "Maximum Entropy RL (Provably) Solves Some Robust RL Problems",
+        "doi": "10.48550/arxiv.2103.06257",
+        "display_name": "Maximum Entropy RL (Provably) Solves Some Robust RL Problems",
+        "publication_year": 2021,
+        "publication_date": "2021-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2103.06257",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2103.06257",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUM3Qzg3N0Y",
+              "display_name": "Benjamin Eysenbach",
+              "orcid": "https://orcid.org/0009-0000-7136-6307"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Eysenbach, Benjamin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OURBOTk5Nzc",
+              "display_name": "Sergey Levine",
+              "orcid": "https://orcid.org/0000-0001-6764-2743"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Levine, Sergey",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 39,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9947,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OEVG",
+            "display_name": "Receptor Mechanisms and Signaling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.964,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3RDk4",
+            "display_name": "Gene Regulatory Network Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9201,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Hyperparameter",
+            "id": "cmw1M3Z5a3ovbzV3bHl3aHlodGwwbHk",
+            "keyword": null,
+            "score": 0.71035343
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.43112174
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdERUc3OEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1417473",
+            "display_name": "Principle of maximum entropy",
+            "level": 2,
+            "score": 0.786608
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.72581244
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.71780086
+          },
+          {
+            "id": "SkZEQjlHR0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q4171168",
+            "display_name": "Hyperparameter",
+            "level": 2,
+            "score": 0.71035343
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.5170108
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.43326336
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.43112174
+          },
+          {
+            "id": "Sjg3REE3OEFCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q4117933",
+            "display_name": "Entropy (arrow of time)",
+            "level": 2,
+            "score": 0.41840124
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.4156531
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.37460458
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.23644203
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Many potential applications of reinforcement learning (RL) require guarantees that the agent will perform well in the face of disturbances to the dynamics or reward function. In this paper, we prove theoretically that maximum entropy (MaxEnt) RL maximizes a lower bound on a robust RL objective, and thus can be used to learn policies that are robust to some disturbances in the dynamics and the reward function. While this capability of MaxEnt RL has been observed empirically in prior work, to the best of our knowledge our work provides the first rigorous proof and theoretical characterization of the MaxEnt RL robust set. While a number of prior robust RL algorithms have been designed to handle similar disturbances to the reward function or dynamics, these methods typically require additional moving parts and hyperparameters on top of a base RL algorithm. In contrast, our results suggest that MaxEnt RL by itself is robust to certain disturbances, without requiring any additional modifications. While this does not imply that MaxEnt RL is the best available robust RL method, MaxEnt RL is a simple robust RL method with appealing formal guarantees.",
+        "cite_info": {
+          "GB/T 7714": "Eysenbach B, Levine S. Maximum Entropy RL (Provably) Solves Some Robust RL Problems[A]. arXiv (Cornell University), 2021.",
+          "MLA": "Eysenbach, B, and Sergey Levine. \"Maximum Entropy RL (Provably) Solves Some Robust RL Problems.\" arXiv (Cornell University) (2021).",
+          "APA": "Eysenbach, B.,  & Levine, S. (2021). Maximum Entropy RL (Provably) Solves Some Robust RL Problems. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2103.06257,\n  title={Maximum Entropy RL (Provably) Solves Some Robust RL Problems},\n  author={Eysenbach, Benjamin and Levine, Sergey},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBRkdCRTg3Qjg",
+        "title": "Hierarchical RL-Guided Large-scale Navigation of a Snake Robot",
+        "doi": "10.48550/arxiv.2312.03223",
+        "display_name": "Hierarchical RL-Guided Large-scale Navigation of a Snake Robot",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2312.03223",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2312.03223",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Qzg5OUJEN0E",
+              "display_name": "Shuo Jiang",
+              "orcid": "https://orcid.org/0000-0003-3645-6301"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jiang, Shuo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OENDQUNFOUI",
+              "display_name": "Adarsh Salagame",
+              "orcid": "https://orcid.org/0000-0003-4345-3299"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Salagame, Adarsh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODhBQ0REQUM",
+              "display_name": "Alireza Ramezani",
+              "orcid": "https://orcid.org/0000-0002-1925-1251"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ramezani, Alireza",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QTlFRzhDN0E",
+              "display_name": "Lawson L. S. Wong",
+              "orcid": "https://orcid.org/0000-0002-9944-7587"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wong, Lawson",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 1,
+        "topics": [
+          {
+            "id": "YTg3RkRG",
+            "display_name": "Soft Robotics and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.989,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUZC",
+            "display_name": "Modular Robots and Swarm Intelligence",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9836,
+            "subfield": {
+              "display_name": "Mechanical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODc"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9596,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Digital pattern generator",
+            "id": "cmw1M3Z5a3ova3BucDBocy13aDAwbHl1LW5sdWx5aDB2eQ",
+            "keyword": null,
+            "score": 0.4688253
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.668208
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.66202164
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.6282339
+          },
+          {
+            "id": "SjlFRURCQ0dHR0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q2119376",
+            "display_name": "Fidelity",
+            "level": 2,
+            "score": 0.5586816
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.51155907
+          },
+          {
+            "id": "SjhDOEY3N0NGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2370000",
+            "display_name": "Gait",
+            "level": 2,
+            "score": 0.5084871
+          },
+          {
+            "id": "SjhER0JDQURGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1054066",
+            "display_name": "Central pattern generator",
+            "level": 3,
+            "score": 0.508224
+          },
+          {
+            "id": "SjhDOEFCREQ5Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5276129",
+            "display_name": "Digital pattern generator",
+            "level": 3,
+            "score": 0.4688253
+          },
+          {
+            "id": "SjlFRjdHRzk3Nzc",
+            "wikidata": "https://www.wikidata.org/wiki/Q17016113",
+            "display_name": "Generator (circuit theory)",
+            "level": 3,
+            "score": 0.43808782
+          },
+          {
+            "id": "SjhEQTlDRjlCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25342",
+            "display_name": "Power (physics)",
+            "level": 2,
+            "score": 0.06990743
+          },
+          {
+            "id": "SkI5QjdFQUNF",
+            "wikidata": "https://www.wikidata.org/wiki/Q521",
+            "display_name": "Physiology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEQzc3QzlHQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1074500",
+            "display_name": "Chip",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQ0FCQUJBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q170406",
+            "display_name": "Rhythm",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3RTdBRjdCRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q35986",
+            "display_name": "Aesthetics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Classical snake robot control leverages mimicking snake-like gaits tuned for specific environments. However, to operate adaptively in unstructured environments, gait generation must be dynamically scheduled. In this work, we present a four-layer hierarchical control scheme to enable the snake robot to navigate freely in large-scale environments. The proposed model decomposes navigation into global planning, local planning, gait generation, and gait tracking. Using reinforcement learning (RL) and a central pattern generator (CPG), our method learns to navigate in complex mazes within hours and can be directly deployed to arbitrary new environments in a zero-shot fashion. We use the high-fidelity model of Northeastern's slithering robot COBRA to test the effectiveness of the proposed hierarchical control approach.",
+        "cite_info": {
+          "GB/T 7714": "Jiang S, Salagame A, Ramezani A, et al. Hierarchical RL-Guided Large-scale Navigation of a Snake Robot[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Jiang, S, et al. \"Hierarchical RL-Guided Large-scale Navigation of a Snake Robot.\" arXiv (Cornell University) (2023).",
+          "APA": "Jiang, S., Salagame, A., Ramezani, A.,  & Wong, L. L. S. (2023). Hierarchical RL-Guided Large-scale Navigation of a Snake Robot. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2312.03223,\n  title={Hierarchical RL-Guided Large-scale Navigation of a Snake Robot},\n  author={Jiang, Shuo and Salagame, Adarsh and Ramezani, Alireza and Wong, Lawson L. S.},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlHREFEQkNFQ0Q",
+        "title": "RL-RRT: Kinodynamic Motion Planning via Learning Reachability Estimators From RL Policies",
+        "doi": "10.1109/lra.2019.2931199",
+        "display_name": "RL-RRT: Kinodynamic Motion Planning via Learning Reachability Estimators From RL Policies",
+        "publication_year": 2019,
+        "publication_date": "2019-07-25",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/lra.2019.2931199",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/7083369/8764082/08772207.pdf",
+          "source": {
+            "id": "WkI5ODc4REdFRUI",
+            "display_name": "IEEE Robotics and Automation Letters",
+            "issn_l": "2377-3766",
+            "issn": [
+              "2377-3766"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/7083369/8764082/08772207.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REZCRjc3R0E",
+              "display_name": "Hao-Tien Lewis Chiang",
+              "orcid": "https://orcid.org/0000-0001-5418-6371"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hao-Tien Lewis Chiang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Google AI, Mountain View, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzc3OUJEODc",
+              "display_name": "Jasmine Hsu",
+              "orcid": "https://orcid.org/0000-0002-2342-8312"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jasmine Hsu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Google AI, Mountain View, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0I3R0NHODk",
+              "display_name": "Marek Fišer",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marek Fiser",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Google AI, Mountain View, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdFQ0FFRUI",
+              "display_name": "Lydia Tapia",
+              "orcid": "https://orcid.org/0000-0002-7822-7091"
+            },
+            "institutions": [
+              {
+                "id": "UDhER0M5OEdFQQ",
+                "display_name": "University of New Mexico",
+                "ror": "https://ror.org/05fs6jp91",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhER0M5OEdFQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lydia Tapia",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of New Mexico, Albuquerque, NM, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3NzlHRThCQUM",
+              "display_name": "Aleksandra Faust",
+              "orcid": "https://orcid.org/0000-0002-3268-8685"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Aleksandra Faust",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Google AI, Mountain View, CA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 137,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9897,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0dH",
+            "display_name": "Autonomous Vehicle Technology and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9845,
+            "subfield": {
+              "display_name": "Automotive Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0E"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhBRERCQUFCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1361526",
+            "display_name": "Reachability",
+            "level": 2,
+            "score": 0.73853266
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.688944
+          },
+          {
+            "id": "SjhGQ0I5R0c3RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1130160",
+            "display_name": "Estimator",
+            "level": 2,
+            "score": 0.612553
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5979523
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.5479604
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4487891
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.4246585
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.4094094
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.33438057
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.25020045
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.15671769
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This letter addresses two challenges facing samplingbased kinodynamic motion planning: a way to identify good candidate states for local transitions and the subsequent computationally intractable steering between these candidate states. Through the combination of sampling-based planning, a Rapidly Exploring Randomized Tree (RRT) and an efficient kinodynamic motion planner through machine learning, we propose an efficient solution to long-range planning for kinodynamic motion planning. First, we use deep reinforcement learning to learn an obstacle-avoiding policy that maps a robot's sensor observations to actions, which is used as a local planner during planning and as a controller during execution. Second, we train a reachability estimator in a supervised manner, which predicts the RL policy's time to reach a state in the presence of obstacles. Lastly, we introduce RL-RRT that uses the RL policy as a local planner, and the reachability estimator as the distance function to bias tree-growth towards promising regions. We evaluate our method on three kinodynamic systems, including physical robot experiments. Results across all three robots tested indicate that RL-RRT outperforms state of the art kinodynamic planners in efficiency, and also provides a shorter path finish time than a steering function free method. The learned local planner policy and accompanying reachability estimator demonstrate transferability to the previously unseen experimental environments, making RL-RRT fast because the expensive computations are replaced with simple neural network inference.",
+        "cite_info": {
+          "GB/T 7714": "Chiang H L, Hsu J, Fišer M, et al. RL-RRT: Kinodynamic Motion Planning via Learning Reachability Estimators From RL Policies[J]. IEEE Robotics and Automation Letters, 2019, 4(4): 4298-4305.",
+          "MLA": "Chiang, H L, et al. \"RL-RRT: Kinodynamic Motion Planning via Learning Reachability Estimators From RL Policies.\" IEEE Robotics and Automation Letters 4.4 (2019): 4298-4305.",
+          "APA": "Chiang, H. L., Hsu, J., Fišer, M., Tapia, L.,  & Faust, A. (2019). RL-RRT: Kinodynamic Motion Planning via Learning Reachability Estimators From RL Policies. IEEE Robotics and Automation Letters, 4(4), 4298-4305.",
+          "BibTeX": "@article{10.1109/lra.2019.2931199,\n  title={RL-RRT: Kinodynamic Motion Planning via Learning Reachability Estimators From RL Policies},\n  author={Chiang, Hao-Tien Lewis and Hsu, Jasmine and Fišer, Marek and Tapia, Lydia and Faust, Aleksandra},\n  journal={IEEE Robotics and Automation Letters},\n  volume={4},\n  issue={4},\n  pages={4298--4305},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "4",
+          "issue": "4",
+          "first_page": "4298",
+          "last_page": "4305"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 26
+      },
+      {
+        "id": "ZEI5ODg3OUJDQUI",
+        "title": "Hierarchical photocatalysts",
+        "doi": "10.1039/c5cs00838g",
+        "display_name": "Hierarchical photocatalysts",
+        "publication_year": 2016,
+        "publication_date": "2016-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1039/c5cs00838g",
+          "pdf_url": null,
+          "source": {
+            "id": "WkE4REJBRg",
+            "display_name": "Chemical Society Reviews",
+            "issn_l": "0306-0012",
+            "issn": [
+              "0306-0012",
+              "1460-4744"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdDQ0Q",
+            "host_organization_name": "Royal Society of Chemistry",
+            "host_organization_lineage": [
+              "V0JBODdBOTdDQ0Q"
+            ],
+            "host_organization_lineage_names": [
+              "Royal Society of Chemistry"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdBQ0FGRjc",
+              "display_name": "Xin Li",
+              "orcid": "https://orcid.org/0000-0002-4842-5054"
+            },
+            "institutions": [
+              {
+                "id": "UDg3OEJFR0NGQw",
+                "display_name": "South China Agricultural University",
+                "ror": "https://ror.org/05v9jqt67",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3OEJFR0NGQw"
+                ]
+              },
+              {
+                "id": "UEI5ODc4ODc3Rzc",
+                "display_name": "Culture Resource",
+                "ror": "https://ror.org/02pzza935",
+                "country_code": "EG",
+                "type": "nonprofit",
+                "lineage": [
+                  "UEI5ODc4ODc3Rzc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "EG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xin Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Materials and Energy, South China Agricultural University, Guangzhou, P. R. China",
+              "Guangzhou",
+              "Key Laboratory of Energy Plants Resource and Utilization",
+              "Key Laboratory of Energy Plants Resource and Utilization, Ministry of Agriculture, Key Laboratory of Biomass Energy of Guangdong Regular Higher Education Institutions, Institute of New Energy and New Materials, South China Agricultural University, Guangzhou 510642, P. R. China",
+              "P. R. China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCOUE4QUc",
+              "display_name": "Jiaguo Yu",
+              "orcid": "https://orcid.org/0000-0002-0612-8633"
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzhEQUVGRA",
+                "display_name": "King Abdulaziz University",
+                "ror": "https://ror.org/02ma4wv74",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzhEQUVGRA"
+                ]
+              },
+              {
+                "id": "UDhHRERHRzg4RA",
+                "display_name": "Wuhan University of Technology",
+                "ror": "https://ror.org/03fe7t173",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRERHRzg4RA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "SA"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Jiaguo Yu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Physics",
+              "Department of Physics, Faculty of Science, King Abdulaziz University, Jeddah 21589, Saudi Arabia",
+              "P. R. China",
+              "State Key Laboratory of Advanced Technology for Material Synthesis and Processing, Wuhan University of Technology, Wuhan, P. R. China",
+              "Wuhan"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RENER0E3REU",
+              "display_name": "Mietek Jaroniec",
+              "orcid": "https://orcid.org/0000-0002-1178-5611"
+            },
+            "institutions": [
+              {
+                "id": "UDhCR0c4NzlBRg",
+                "display_name": "Kent State University",
+                "ror": "https://ror.org/049pfb863",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhCR0c4NzlBRg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Mietek Jaroniec",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Chemistry and Biochemistry, Kent State University, Kent, OH 44242, USA",
+              "Kent State University"
+            ]
+          }
+        ],
+        "cited_by_count": 1703,
+        "topics": [
+          {
+            "id": "YTg3N0VG",
+            "display_name": "Advanced Photocatalysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Renewable Energy, Sustainability and the Environment",
+              "id": "ejFpbXBsc2t6Lzk4N0M"
+            },
+            "field": {
+              "display_name": "Energy",
+              "id": "bXBsc2t6Lzk4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RzdF",
+            "display_name": "Copper-based nanomaterials and applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9989,
+            "subfield": {
+              "display_name": "Materials Chemistry",
+              "id": "ejFpbXBsc2t6LzlDN0M"
+            },
+            "field": {
+              "display_name": "Materials Science",
+              "id": "bXBsc2t6LzlD"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ4",
+            "display_name": "Gas Sensing Nanomaterials and Sensors",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9965,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhFODlDN0E3Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q11468",
+            "display_name": "Nanotechnology",
+            "level": 1,
+            "score": 0.3163604
+          },
+          {
+            "id": "SjhHOUNEOUI3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q228736",
+            "display_name": "Materials science",
+            "level": 0,
+            "score": 0.2873689
+          }
+        ],
+        "abstract": "The design, fabrication, performance and applications of hierarchical semiconductor photocatalysts are thoroughly reviewed and apprised.",
+        "cite_info": {
+          "GB/T 7714": "Li X, Yu J, Jaroniec M. Hierarchical photocatalysts[J]. Chemical Society Reviews, 2016, 45(9): 2603-2636.",
+          "MLA": "Li, X, Jiaguo Yu, and Mietek Jaroniec. \"Hierarchical photocatalysts.\" Chemical Society Reviews 45.9 (2016): 2603-2636.",
+          "APA": "Li, X., Yu, J.,  & Jaroniec, M. (2016). Hierarchical photocatalysts. Chemical Society Reviews, 45(9), 2603-2636.",
+          "BibTeX": "@article{10.1039/c5cs00838g,\n  title={Hierarchical photocatalysts},\n  author={Li, Xin and Yu, Jiaguo and Jaroniec, Mietek},\n  journal={Chemical Society Reviews},\n  volume={45},\n  issue={9},\n  pages={2603--2636},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": "45",
+          "issue": "9",
+          "first_page": "2603",
+          "last_page": "2636"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 441
+      },
+      {
+        "id": "ZEE3OERDN0VERkY",
+        "title": "Long-Range Indoor Navigation With PRM-RL",
+        "doi": "10.1109/tro.2020.2975428",
+        "display_name": "Long-Range Indoor Navigation With PRM-RL",
+        "publication_year": 2020,
+        "publication_date": "2020-04-15",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/tro.2020.2975428",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/8860/9159950/09068484.pdf",
+          "source": {
+            "id": "WjhCQkQ5N0dBNw",
+            "display_name": "IEEE Transactions on Robotics",
+            "issn_l": "1552-3098",
+            "issn": [
+              "1552-3098",
+              "1941-0468"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/8860/9159950/09068484.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkE5REZHQTg",
+              "display_name": "Anthony Francis",
+              "orcid": "https://orcid.org/0000-0001-7772-7601"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anthony Francis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Mountain View, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzlHRThCQUM",
+              "display_name": "Aleksandra Faust",
+              "orcid": "https://orcid.org/0000-0002-3268-8685"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Aleksandra Faust",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Mountain View, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REZCRjc3R0E",
+              "display_name": "Hao-Tien Lewis Chiang",
+              "orcid": "https://orcid.org/0000-0001-5418-6371"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hao-Tien Lewis Chiang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Mountain View, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzc3OUJEODc",
+              "display_name": "Jasmine Hsu",
+              "orcid": "https://orcid.org/0000-0002-2342-8312"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jasmine Hsu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Mountain View, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUM5RkQ4N0Y",
+              "display_name": "J. Chase Kew",
+              "orcid": "https://orcid.org/0000-0003-2850-0894"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "J. Chase Kew",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Mountain View, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0I3R0NHODk",
+              "display_name": "Marek Fišer",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marek Fiser",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Mountain View, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUVCOUNBOUQ",
+              "display_name": "Tsang-Wei Edward Lee",
+              "orcid": "https://orcid.org/0000-0002-9462-015X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tsang-Wei Edward Lee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Robotics at Google, Mountain View, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 142,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9981,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9975,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Obstacle avoidance",
+            "id": "cmw1M3Z5a3ovdml6MGhqc2wtaDJ2cGtodWps",
+            "keyword": null,
+            "score": 0.65879166
+          },
+          {
+            "display_name": "Probabilistic roadmap",
+            "id": "cmw1M3Z5a3ovd3l2aWhpcHNwejBwai15dmhrdGh3",
+            "keyword": null,
+            "score": 0.4208397
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.74335927
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6912171
+          },
+          {
+            "id": "SkRERkE5Q0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q7075535",
+            "display_name": "Obstacle avoidance",
+            "level": 4,
+            "score": 0.65879166
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.56615835
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.5647636
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.5062105
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.49234593
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.47814596
+          },
+          {
+            "id": "SkdHQkdGR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+            "display_name": "Noise (video)",
+            "level": 3,
+            "score": 0.44476235
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.43968767
+          },
+          {
+            "id": "SkJHR0FFQkNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q2599292",
+            "display_name": "Probabilistic logic",
+            "level": 2,
+            "score": 0.43412882
+          },
+          {
+            "id": "SjlFRUZGN0FBRkc",
+            "wikidata": "https://www.wikidata.org/wiki/Q7246866",
+            "display_name": "Probabilistic roadmap",
+            "level": 4,
+            "score": 0.4208397
+          },
+          {
+            "id": "SkVHQjdBRjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q3988",
+            "display_name": "Real-time computing",
+            "level": 1,
+            "score": 0.35509256
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.34617513
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.32877943
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.09230903
+          },
+          {
+            "id": "SjhEREdDRURCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q23498",
+            "display_name": "Archaeology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Long-range indoor navigation requires guiding robots with noisy sensors and controls through cluttered environments along paths that span a variety of buildings. We achieve this with PRM-RL, a hierarchical robot navigation method in which reinforcement learning (RL) agents that map noisy sensors to robot controls learn to solve short-range obstacle avoidance tasks, and then sampling-based planners map where these agents can reliably navigate in simulation; these roadmaps and agents are then deployed on robots, guiding them along the shortest path where the agents are likely to succeed. In this article, we use probabilistic roadmaps (PRMs) as the sampling-based planner, and AutoRL as the RL method in the indoor navigation context. We evaluate the method with a simulation for kinematic differential drive and kinodynamic car-like robots in several environments, and on differential-drive robots at three physical sites. Our results show that PRM-RL with AutoRL is more successful than several baselines, is robust to noise, and can guide robots over hundreds of meters in the face of noise and obstacles in both simulation and on robots, including over 5.8 km of physical robot navigation.",
+        "cite_info": {
+          "GB/T 7714": "Francis A, Faust A, Chiang H L, et al. Long-Range Indoor Navigation With PRM-RL[J]. IEEE Transactions on Robotics, 2020, 36(4): 1115-1134.",
+          "MLA": "Francis, A, et al. \"Long-Range Indoor Navigation With PRM-RL.\" IEEE Transactions on Robotics 36.4 (2020): 1115-1134.",
+          "APA": "Francis, A., Faust, A., Chiang, H. L., Hsu, J., Kew, J. C., Fišer, M.,  & Lee, T. E. (2020). Long-Range Indoor Navigation With PRM-RL. IEEE Transactions on Robotics, 36(4), 1115-1134.",
+          "BibTeX": "@article{10.1109/tro.2020.2975428,\n  title={Long-Range Indoor Navigation With PRM-RL},\n  author={Francis, Anthony and Faust, Aleksandra and Chiang, Hao-Tien Lewis and Hsu, Jasmine and Kew, J. Chase and Fišer, Marek and Lee, Tsang-Wei Edward},\n  journal={IEEE Transactions on Robotics},\n  volume={36},\n  issue={4},\n  pages={1115--1134},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "36",
+          "issue": "4",
+          "first_page": "1115",
+          "last_page": "1134"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 72
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

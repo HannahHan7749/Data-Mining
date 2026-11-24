@@ -1,0 +1,3504 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=action+spaces&order=desc&page=2&size=10",
+  "params": {
+    "keyword": "action spaces",
+    "order": "desc",
+    "page": 2,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-18T13:28:02.192563+00:00",
+  "response_sha256": "8103cd16102c7488ee629823097e0f9509686817046069d7ab4915b39f7e26a9",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlCOEM5OEREODg",
+        "title": "Rearrangement planning using object-centric and robot-centric action spaces",
+        "doi": "10.1109/icra.2016.7487583",
+        "display_name": "Rearrangement planning using object-centric and robot-centric action spaces",
+        "publication_year": 2016,
+        "publication_date": "2016-05-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/icra.2016.7487583",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://hal.science/hal-04286919/document",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RENGQUdFRUQ",
+              "display_name": "Jennifer E. King",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVCR0VBOEFH",
+                "display_name": "Carnegie Mellon University",
+                "ror": "https://ror.org/05x2bcf33",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCR0VBOEFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jennifer E. King",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "CMU - Carnegie Mellon University [Pittsburgh] (5000 Forbes Ave,  Pittsburgh, PA 15213 - United States)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkQ5QTdDRkI",
+              "display_name": "Marco Cognetti",
+              "orcid": "https://orcid.org/0000-0003-4996-5914"
+            },
+            "institutions": [
+              {
+                "id": "UEZEOEZDQUM4QQ",
+                "display_name": "Sapienza University of Rome",
+                "ror": "https://ror.org/02be6w209",
+                "country_code": "IT",
+                "type": "funder",
+                "lineage": [
+                  "UEZEOEZDQUM4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marco Cognetti",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DIAG UNIROMA - Dipartimento di Ingegneria informatica automatica e gestionale [Roma] (Università degli Studi di Roma 'La Sapienza' - Piazzale Aldo Moro 5, 00185 Roma / Department of Computer, Control, and Management Engineering Antonio Ruberti - Italy)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUVFOEdDOUc",
+              "display_name": "Siddhartha S Srinivasa",
+              "orcid": "https://orcid.org/0000-0002-5091-106X"
+            },
+            "institutions": [
+              {
+                "id": "UEVCR0VBOEFH",
+                "display_name": "Carnegie Mellon University",
+                "ror": "https://ror.org/05x2bcf33",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCR0VBOEFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Siddhartha S. Srinivasa",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "CMU - Carnegie Mellon University [Pittsburgh] (5000 Forbes Ave,  Pittsburgh, PA 15213 - United States)"
+            ]
+          }
+        ],
+        "cited_by_count": 79,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUZC",
+            "display_name": "Modular Robots and Swarm Intelligence",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9971,
+            "subfield": {
+              "display_name": "Mechanical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODc"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Planner",
+            "id": "cmw1M3Z5a3ovd3NodXVseQ",
+            "keyword": null,
+            "score": 0.81706214
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRURHR0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2349274",
+            "display_name": "Planner",
+            "level": 2,
+            "score": 0.81706214
+          },
+          {
+            "id": "SjlFRjg5QUY3R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q175026",
+            "display_name": "Object (grammar)",
+            "level": 2,
+            "score": 0.7590791
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.7104337
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.69007266
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.61694574
+          },
+          {
+            "id": "SjhBREQ5Rzg3",
+            "wikidata": "https://www.wikidata.org/wiki/Q193139",
+            "display_name": "Trajectory",
+            "level": 2,
+            "score": 0.59911734
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.5905205
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.57255846
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.5270011
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.45941764
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.41039324
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RURHQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q333",
+            "display_name": "Astronomy",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This paper addresses the problem of rearrangement planning, i.e. to find a feasible trajectory for a robot that must interact with multiple objects in order to achieve a goal. We propose a planner to solve the rearrangement planning problem by considering two different types of actions: robot-centric and object-centric. Object-centric actions guide the planner to perform specific actions on specific objects. Robot-centric actions move the robot without object relevant intent, easily allowing simultaneous object contact and whole arm interaction. We formulate a hybrid planner that uses both action types. We evaluate the planner on tasks for a mobile robot and a household manipulator.",
+        "cite_info": {
+          "GB/T 7714": "King J E, Cognetti M, Srinivasa S S. Rearrangement planning using object-centric and robot-centric action spaces[Z]. , 2016.",
+          "MLA": "King, J E, Marco Cognetti, and Siddhartha S Srinivasa. \"Rearrangement planning using object-centric and robot-centric action spaces.\"  (2016).",
+          "APA": "King, J. E., Cognetti, M.,  & Srinivasa, S. S. (2016). Rearrangement planning using object-centric and robot-centric action spaces. .",
+          "BibTeX": "@article{10.1109/icra.2016.7487583,\n  title={Rearrangement planning using object-centric and robot-centric action spaces},\n  author={King, Jennifer E. and Cognetti, Marco and Srinivasa, Siddhartha S},\n  journal={},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 19
+      },
+      {
+        "id": "ZDlFR0NCR0Q4R0U",
+        "title": "Online Algorithms for POMDPs with Continuous State, Action, and Observation Spaces",
+        "doi": "10.1609/icaps.v28i1.13882",
+        "display_name": "Online Algorithms for POMDPs with Continuous State, Action, and Observation Spaces",
+        "publication_year": 2018,
+        "publication_date": "2018-06-15",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/icaps.v28i1.13882",
+          "pdf_url": "https://ojs.aaai.org/index.php/ICAPS/article/download/13882/13731",
+          "source": {
+            "id": "WkJBRkU5RkFENzg",
+            "display_name": "Proceedings of the International Conference on Automated Planning and Scheduling",
+            "issn_l": "2334-0835",
+            "issn": [
+              "2334-0835",
+              "2334-0843"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://ojs.aaai.org/index.php/ICAPS/article/download/13882/13731",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0JERkRGQ0M",
+              "display_name": "Zachary N. Sunberg",
+              "orcid": "https://orcid.org/0000-0001-9707-3035"
+            },
+            "institutions": [
+              {
+                "id": "UEdFNzhGNzdC",
+                "display_name": "Stanford University",
+                "ror": "https://ror.org/00f54p054",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdFNzhGNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zachary Sunberg",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Stanford University"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REZBOURBRUU",
+              "display_name": "Mykel J. Kochenderfer",
+              "orcid": "https://orcid.org/0000-0002-7238-9663"
+            },
+            "institutions": [
+              {
+                "id": "UEdFNzhGNzdC",
+                "display_name": "Stanford University",
+                "ror": "https://ror.org/00f54p054",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdFNzhGNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mykel Kochenderfer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Stanford University"
+            ]
+          }
+        ],
+        "cited_by_count": 121,
+        "topics": [
+          {
+            "id": "YTg5N0U5",
+            "display_name": "Machine Learning and Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9906,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5REVE",
+            "display_name": "Machine Learning and ELM",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9898,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5OUZG",
+            "display_name": "Optimization and Search Problems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9812,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.52187526
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.6592595
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.64049006
+          },
+          {
+            "id": "SkJGODdBQkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q599031",
+            "display_name": "State (computer science)",
+            "level": 2,
+            "score": 0.63108575
+          },
+          {
+            "id": "Sjg3RDhGR0FHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q176789",
+            "display_name": "Markov decision process",
+            "level": 3,
+            "score": 0.6307787
+          },
+          {
+            "id": "SkM5Qjk4QTdD",
+            "wikidata": "https://www.wikidata.org/wiki/Q1151499",
+            "display_name": "Particle filter",
+            "level": 3,
+            "score": 0.56235087
+          },
+          {
+            "id": "SkJDQUVCQ0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q12525525",
+            "display_name": "Computation",
+            "level": 2,
+            "score": 0.5397175
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.52187526
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.51575065
+          },
+          {
+            "id": "SkE5RkJGRzhG",
+            "wikidata": "https://www.wikidata.org/wiki/Q845789",
+            "display_name": "Observable",
+            "level": 2,
+            "score": 0.49960303
+          },
+          {
+            "id": "SkdGRURBRERH",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov chain",
+            "level": 2,
+            "score": 0.49600682
+          },
+          {
+            "id": "Sjk3RTc5QkVFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q621673",
+            "display_name": "Search tree",
+            "level": 3,
+            "score": 0.42518634
+          },
+          {
+            "id": "SkNDREZHRUFG",
+            "wikidata": "https://www.wikidata.org/wiki/Q15963867",
+            "display_name": "Discrete time and continuous time",
+            "level": 2,
+            "score": 0.41244787
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.3946693
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.3611117
+          },
+          {
+            "id": "SjhDR0ZGRDhCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov process",
+            "level": 2,
+            "score": 0.35919204
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.25665674
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.24518257
+          },
+          {
+            "id": "Sjg5Q0NGQURFRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q755673",
+            "display_name": "Search algorithm",
+            "level": 2,
+            "score": 0.24180031
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.15683442
+          },
+          {
+            "id": "SjhDRTlGRERCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q846780",
+            "display_name": "Kalman filter",
+            "level": 2,
+            "score": 0.102262765
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Online solvers for partially observable Markov decision processes have been applied to problems with large discrete state spaces, but continuous state, action, and observation spaces remain a challenge. This paper begins by investigating double progressive widening (DPW) as a solution to this challenge. However, we prove that this modification alone is not sufficient because the belief representations in the search tree collapse to a single particle causing the algorithm to converge to a policy that is suboptimal regardless of the computation time. This paper proposes and evaluates two new algorithms, POMCPOW and PFT-DPW, that overcome this deficiency by using weighted particle filtering. Simulation results show that these modifications allow the algorithms to be successful where previous approaches fail.",
+        "cite_info": {
+          "GB/T 7714": "Sunberg Z N, Kochenderfer M J. Online Algorithms for POMDPs with Continuous State, Action, and Observation Spaces[J]. Proceedings of the International Conference on Automated Planning and Scheduling, 2018, 28: 259-263.",
+          "MLA": "Sunberg, Z N, and Mykel J. Kochenderfer. \"Online Algorithms for POMDPs with Continuous State, Action, and Observation Spaces.\" Proceedings of the International Conference on Automated Planning and Scheduling 28 (2018): 259-263.",
+          "APA": "Sunberg, Z. N.,  & Kochenderfer, M. J. (2018). Online Algorithms for POMDPs with Continuous State, Action, and Observation Spaces. Proceedings of the International Conference on Automated Planning and Scheduling, 28, 259-263.",
+          "BibTeX": "@article{10.1609/icaps.v28i1.13882,\n  title={Online Algorithms for POMDPs with Continuous State, Action, and Observation Spaces},\n  author={Sunberg, Zachary N. and Kochenderfer, Mykel J.},\n  journal={Proceedings of the International Conference on Automated Planning and Scheduling},\n  volume={28},\n  pages={259--263},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "28",
+          "issue": null,
+          "first_page": "259",
+          "last_page": "263"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 25
+      },
+      {
+        "id": "ZDlHREI4Rjc5Qkc",
+        "title": "Sample Efficient Deep Reinforcement Learning for Dialogue Systems With Large Action Spaces",
+        "doi": "10.1109/taslp.2018.2851664",
+        "display_name": "Sample Efficient Deep Reinforcement Learning for Dialogue Systems With Large Action Spaces",
+        "publication_year": 2018,
+        "publication_date": "2018-07-03",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/taslp.2018.2851664",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4REc5R0U",
+            "display_name": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+            "issn_l": "2329-9290",
+            "issn": [
+              "2329-9290",
+              "2329-9304"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://www.repository.cam.ac.uk/bitstreams/0b233a2f-1746-4f7e-821e-c7b45bb3a5ca/download",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODhGRzlERjk",
+              "display_name": "Gellért Weisz",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UDlCOEVCRw",
+                "display_name": "University of Cambridge",
+                "ror": "https://ror.org/013meh722",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDlCOEVCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gellert Weisz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DeepMind Technologies, London, U.K.",
+              "Department of Engineering, University of Cambridge, Cambridge, U.K."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkY5ODdEQUc",
+              "display_name": "Paweł Budzianowski",
+              "orcid": "https://orcid.org/0000-0003-0013-7931"
+            },
+            "institutions": [
+              {
+                "id": "UDlCOEVCRw",
+                "display_name": "University of Cambridge",
+                "ror": "https://ror.org/013meh722",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDlCOEVCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Pawel Budzianowski",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Engineering, University of Cambridge, Cambridge, U.K."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjdHOTlBREM",
+              "display_name": "Pei-Hao Su",
+              "orcid": "https://orcid.org/0000-0002-6606-6016"
+            },
+            "institutions": [
+              {
+                "id": "UDlCOEVCRw",
+                "display_name": "University of Cambridge",
+                "ror": "https://ror.org/013meh722",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDlCOEVCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Pei-Hao Su",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Engineering, University of Cambridge, Cambridge, U.K.",
+              "PolyAI, London, U.K."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QzhGRkc4OEM",
+              "display_name": "Milica Gašić",
+              "orcid": "https://orcid.org/0000-0003-0318-9147"
+            },
+            "institutions": [
+              {
+                "id": "UDlCOEVCRw",
+                "display_name": "University of Cambridge",
+                "ror": "https://ror.org/013meh722",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDlCOEVCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Milica Gasic",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Engineering, University of Cambridge, Cambridge, U.K."
+            ]
+          }
+        ],
+        "cited_by_count": 75,
+        "topics": [
+          {
+            "id": "YTg5N0E4",
+            "display_name": "Speech and dialogue systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Converse",
+            "id": "cmw1M3Z5a3ovanZ1Mmx5emw",
+            "keyword": null,
+            "score": 0.66464067
+          },
+          {
+            "display_name": "Sample (material)",
+            "id": "cmw1M3Z5a3ovemh0d3Ns",
+            "keyword": null,
+            "score": 0.46050498
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8621984
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.76699895
+          },
+          {
+            "id": "SjlFRURGN0dGRUM",
+            "wikidata": "https://www.wikidata.org/wiki/Q1375963",
+            "display_name": "Converse",
+            "level": 2,
+            "score": 0.66464067
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.62984645
+          },
+          {
+            "id": "SjhHN0ZBR0RGQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2448197",
+            "display_name": "Train",
+            "level": 2,
+            "score": 0.5707879
+          },
+          {
+            "id": "SjhGQ0I5R0c3RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1130160",
+            "display_name": "Estimator",
+            "level": 2,
+            "score": 0.5261378
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.51505923
+          },
+          {
+            "id": "SkU5QkFCQUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q230930",
+            "display_name": "State space",
+            "level": 2,
+            "score": 0.4747289
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.46843228
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.4619264
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.46140948
+          },
+          {
+            "id": "SjhHRkNBOEM5OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q485146",
+            "display_name": "Sample (material)",
+            "level": 2,
+            "score": 0.46050498
+          },
+          {
+            "id": "SjhHRDdGQUc5OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7915758",
+            "display_name": "Variance (accounting)",
+            "level": 2,
+            "score": 0.44025916
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.11373523
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNGREI3QkJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42515",
+            "display_name": "Cartography",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEdDQ0RBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+            "display_name": "Accounting",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkJBRDhFQUQ5",
+            "wikidata": "https://www.wikidata.org/wiki/Q170050",
+            "display_name": "Chromatography",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In spoken dialogue systems, we aim to deploy artificial intelligence to build automated dialogue agents that can converse with humans. A part of this effort is the policy optimization task, which attempts to find a policy describing how to respond to humans, in the form of a function taking the current state of the dialogue and returning the response of the system. In this paper, we investigate deep reinforcement learning approaches to solve this problem. Particular attention is given to actor-critic methods, off-policy reinforcement learning with experience replay, and various methods aimed at reducing the bias and variance of estimators. When combined, these methods result in the previously proposed ACER algorithm that gave competitive results in gaming environments. These environments, however, are fully observable and have a relatively small action set so, in this paper, we examine the application of ACER to dialogue policy optimization. We show that this method beats the current state of the art in deep learning approaches for spoken dialogue systems. This not only leads to a more sample efficient algorithm that can train faster, but also allows us to apply the algorithm in more difficult environments than before. We thus experiment with learning in a very large action space, which has two orders of magnitude more actions than previously considered. We find that ACER trains significantly faster than the current state of the art.",
+        "cite_info": {
+          "GB/T 7714": "Weisz G, Budzianowski P, Su P, et al. Sample Efficient Deep Reinforcement Learning for Dialogue Systems With Large Action Spaces[J]. IEEE/ACM Transactions on Audio Speech and Language Processing, 2018, 26(11): 2083-2097.",
+          "MLA": "Weisz, G, et al. \"Sample Efficient Deep Reinforcement Learning for Dialogue Systems With Large Action Spaces.\" IEEE/ACM Transactions on Audio Speech and Language Processing 26.11 (2018): 2083-2097.",
+          "APA": "Weisz, G., Budzianowski, P., Su, P.,  & Gašić, M. (2018). Sample Efficient Deep Reinforcement Learning for Dialogue Systems With Large Action Spaces. IEEE/ACM Transactions on Audio Speech and Language Processing, 26(11), 2083-2097.",
+          "BibTeX": "@article{10.1109/taslp.2018.2851664,\n  title={Sample Efficient Deep Reinforcement Learning for Dialogue Systems With Large Action Spaces},\n  author={Weisz, Gellért and Budzianowski, Paweł and Su, Pei-Hao and Gašić, Milica},\n  journal={IEEE/ACM Transactions on Audio Speech and Language Processing},\n  volume={26},\n  issue={11},\n  pages={2083--2097},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "26",
+          "issue": "11",
+          "first_page": "2083",
+          "last_page": "2097"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 48
+      },
+      {
+        "id": "ZEE3N0FDOUI5Nzc",
+        "title": "A Comparison of Action Spaces for Learning Manipulation Tasks",
+        "doi": "10.1109/iros40897.2019.8967946",
+        "display_name": "A Comparison of Action Spaces for Learning Manipulation Tasks",
+        "publication_year": 2019,
+        "publication_date": "2019-11-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iros40897.2019.8967946",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFQUI",
+            "display_name": "2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/1908.08659",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUdCREQ5QkY",
+              "display_name": "Patrick Varin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBRDhHR0dGQg",
+                "display_name": "Harvard University",
+                "ror": "https://ror.org/03vek6s52",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRDhHR0dGQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Patrick Varin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Engineering and Applied Sciences, Harvard University, Cambridge, MA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0ZHQUc3Rkc",
+              "display_name": "Lev Grossman",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBRDhHR0dGQg",
+                "display_name": "Harvard University",
+                "ror": "https://ror.org/03vek6s52",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRDhHR0dGQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lev Grossman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Engineering and Applied Sciences, Harvard University, Cambridge, MA, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkdHRjhGQTc",
+              "display_name": "Scott Kuindersma",
+              "orcid": "https://orcid.org/0000-0003-0645-6626"
+            },
+            "institutions": [
+              {
+                "id": "UDhBRDhHR0dGQg",
+                "display_name": "Harvard University",
+                "ror": "https://ror.org/03vek6s52",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRDhHR0dGQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Scott Kuindersma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Engineering and Applied Sciences, Harvard University, Cambridge, MA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 39,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9994,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUZC",
+            "display_name": "Muscle activation and electromyography studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9287,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Inverse dynamics",
+            "id": "cmw1M3Z5a3ovcHUybHl6bC1rNXVodHBqeg",
+            "keyword": null,
+            "score": 0.54002213
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.855418
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.72430694
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.6048799
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.5751148
+          },
+          {
+            "id": "Sjk3QUJFR0c5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+            "display_name": "Controller (irrigation)",
+            "level": 2,
+            "score": 0.542438
+          },
+          {
+            "id": "SjhGRUM5QTg5RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q17098330",
+            "display_name": "Inverse dynamics",
+            "level": 3,
+            "score": 0.54002213
+          },
+          {
+            "id": "SjlFRUZDRTlGQUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q380933",
+            "display_name": "Space (punctuation)",
+            "level": 2,
+            "score": 0.4977658
+          },
+          {
+            "id": "SjhCQjhFOEVEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q48103",
+            "display_name": "Torque",
+            "level": 2,
+            "score": 0.48739964
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.48222765
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.43652093
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.38895005
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.38561934
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.35196334
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.122134656
+          },
+          {
+            "id": "SkFHRzk3QjhG",
+            "wikidata": "https://www.wikidata.org/wiki/Q11476",
+            "display_name": "Kinematics",
+            "level": 2,
+            "score": 0.10567954
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkdFQUNDRkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q11473",
+            "display_name": "Thermodynamics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OEdHQ0FCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q682496",
+            "display_name": "Systems engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Designing reinforcement learning (RL) problems that can produce delicate and precise manipulation policies requires careful choice of the reward function, state, and action spaces. Much prior work on applying RL to manipulation tasks has defined the action space in terms of direct joint torques or reference positions for a joint-space proportional derivative (PD) controller. In practice, it is often possible to add additional structure by taking advantage of model-based controllers that support both accurate positioning and control of the dynamic response of the manipulator. In this paper, we evaluate how the choice of action space for dynamic manipulation tasks affects the sample complexity as well as the final quality of learned policies. We compare learning performance across three tasks (peg insertion, hammering, and pushing), four action spaces (torque, joint PD, inverse dynamics, and impedance control), and using two modern reinforcement learning algorithms (Proximal Policy optimization and Soft Actor-Critic). Our results lend support to the hypothesis that learning references for a task-space impedance controller significantly reduces the number of samples needed to achieve good performance across all tasks and algorithms.",
+        "cite_info": {
+          "GB/T 7714": "Varin P, Grossman L, Kuindersma S. A Comparison of Action Spaces for Learning Manipulation Tasks[C]//2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2019: 6015-6021.",
+          "MLA": "Varin, P, Lev Grossman, and Scott Kuindersma. \"A Comparison of Action Spaces for Learning Manipulation Tasks.\" 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2019.",
+          "APA": "Varin, P., Grossman, L.,  & Kuindersma, S. (2019). A Comparison of Action Spaces for Learning Manipulation Tasks. 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 6015-6021).",
+          "BibTeX": "@inproceedings{10.1109/iros40897.2019.8967946,\n  title={A Comparison of Action Spaces for Learning Manipulation Tasks},\n  author={Varin, Patrick and Grossman, Lev and Kuindersma, Scott},\n  booktitle={2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n  pages={6015--6021},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "6015",
+          "last_page": "6021"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 43
+      },
+      {
+        "id": "ZEJBREFERThDQjc",
+        "title": "Interval Markov Decision Processes with Continuous Action-Spaces",
+        "doi": "10.1145/3575870.3587117",
+        "display_name": "Interval Markov Decision Processes with Continuous Action-Spaces",
+        "publication_year": 2023,
+        "publication_date": "2023-05-08",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3575870.3587117",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3575870.3587117",
+          "source": null,
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3575870.3587117",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEFHRjdCRzc",
+              "display_name": "Giannis Delimpaltadakis",
+              "orcid": "https://orcid.org/0000-0002-2651-0629"
+            },
+            "institutions": [
+              {
+                "id": "UEZBNzhHQUU3",
+                "display_name": "Eindhoven University of Technology",
+                "ror": "https://ror.org/02c2kyt77",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UEZBNzhHQUU3"
+                ]
+              }
+            ],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Giannis Delimpaltadakis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Control Systems Technology Group, Mechanical Engineering, Eindhoven University of Technology, Netherlands"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REdDREJDQ0c",
+              "display_name": "Morteza Lahijanian",
+              "orcid": "https://orcid.org/0000-0001-7549-4365"
+            },
+            "institutions": [
+              {
+                "id": "UDhGRkNBRkRENw",
+                "display_name": "University of Colorado Boulder",
+                "ror": "https://ror.org/02ttsq026",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhGRkNBRkRENw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Morteza Lahijanian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Aerospace Engineering Sciences, University of Colorado Boulder, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEc5QjhDQkQ",
+              "display_name": "Manuel Mazo",
+              "orcid": "https://orcid.org/0000-0002-5638-5283"
+            },
+            "institutions": [
+              {
+                "id": "UEdGQUNGRkVC",
+                "display_name": "Delft University of Technology",
+                "ror": "https://ror.org/02e2c7k09",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UEdGQUNGRkVC"
+                ]
+              }
+            ],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Manuel Mazo Jr.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Delft Center for Systems and Control, Delft University of Technology, Netherlands"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0dERDc5Rjk",
+              "display_name": "Luca Laurenti",
+              "orcid": "https://orcid.org/0000-0003-1190-6097"
+            },
+            "institutions": [
+              {
+                "id": "UEdGQUNGRkVC",
+                "display_name": "Delft University of Technology",
+                "ror": "https://ror.org/02e2c7k09",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UEdGQUNGRkVC"
+                ]
+              }
+            ],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Luca Laurenti",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Delft Center for Systems and Control, Delft University of Technology, Netherlands"
+            ]
+          }
+        ],
+        "cited_by_count": 7,
+        "topics": [
+          {
+            "id": "YTg3OEI5",
+            "display_name": "Formal Methods in Verification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4ODlD",
+            "display_name": "Petri Nets in System Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9971,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3R0FB",
+            "display_name": "Real-Time Systems Scheduling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9915,
+            "subfield": {
+              "display_name": "Hardware and Architecture",
+              "id": "ejFpbXBsc2t6LzhFN0Y"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "Sjg3RDhGR0FHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q176789",
+            "display_name": "Markov decision process",
+            "level": 3,
+            "score": 0.5946621
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.56747764
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.55918354
+          },
+          {
+            "id": "SjhDR0ZGRDhCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov process",
+            "level": 2,
+            "score": 0.5288366
+          },
+          {
+            "id": "SjlFRUY3REVEQkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q166507",
+            "display_name": "Interval (graph theory)",
+            "level": 2,
+            "score": 0.52736574
+          },
+          {
+            "id": "SkdGRURBRERH",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov chain",
+            "level": 2,
+            "score": 0.43870652
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.26327777
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.15008464
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.13050947
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.07816422
+          },
+          {
+            "id": "Sjg4QkQ4QkM3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q76592",
+            "display_name": "Combinatorics",
+            "level": 1,
+            "score": 0.06783116
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Interval Markov Decision Processes (IMDPs) are finite-state uncertain Markov models, where the transition probabilities belong to intervals. Recently, there has been a surge of research on employing IMDPs as abstractions of stochastic systems for control synthesis. However, due to the absence of algorithms for synthesis over IMDPs with continuous action-spaces, the action-space is assumed discrete a-priori, which is a restrictive assumption for many applications. Motivated by this, we introduce continuous-action IMDPs (caIMDPs), where the bounds on transition probabilities are functions of the action variables, and study value iteration for maximizing expected cumulative rewards. Specifically, we decompose the max-min problem associated to value iteration to $|\\mathcal{Q}|$ max problems, where $|\\mathcal{Q}|$ is the number of states of the caIMDP. Then, exploiting the simple form of these max problems, we identify cases where value iteration over caIMDPs can be solved efficiently (e.g., with linear or convex programming). We also gain other interesting insights: e.g., in certain cases where the action set $\\mathcal{A}$ is a polytope, synthesis over a discrete-action IMDP, where the actions are the vertices of $\\mathcal{A}$, is sufficient for optimality. We demonstrate our results on a numerical example. Finally, we include a short discussion on employing caIMDPs as abstractions for control synthesis.",
+        "cite_info": {
+          "GB/T 7714": "Delimpaltadakis G, Lahijanian M, Mazo M, et al. Interval Markov Decision Processes with Continuous Action-Spaces[Z]. , 2023: 1-10.",
+          "MLA": "Delimpaltadakis, G, et al. \"Interval Markov Decision Processes with Continuous Action-Spaces.\"  (2023): 1-10.",
+          "APA": "Delimpaltadakis, G., Lahijanian, M., Mazo, M.,  & Laurenti, L. (2023). Interval Markov Decision Processes with Continuous Action-Spaces. , 1-10.",
+          "BibTeX": "@article{10.1145/3575870.3587117,\n  title={Interval Markov Decision Processes with Continuous Action-Spaces},\n  author={Delimpaltadakis, Giannis and Lahijanian, Morteza and Mazo, Manuel and Laurenti, Luca},\n  journal={},\n  pages={1--10},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1",
+          "last_page": "10"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref"
+        ],
+        "referenced_works_count": 12
+      },
+      {
+        "id": "ZEJBODk5RDg4N0c",
+        "title": "A-TD3: An Adaptive Asynchronous Twin Delayed Deep Deterministic for Continuous Action Spaces",
+        "doi": "10.1109/access.2022.3226446",
+        "display_name": "A-TD3: An Adaptive Asynchronous Twin Delayed Deep Deterministic for Continuous Action Spaces",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2022.3226446",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlCRkNDQUVCOEM",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://doi.org/10.1109/access.2022.3226446",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0NCRkNEQ0Q",
+              "display_name": "Jiaolv Wu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg4RzdCQzlDOA",
+                "display_name": "Huaqiao University",
+                "ror": "https://ror.org/03frdh605",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg4RzdCQzlDOA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jiaolv Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The College of Engineering Institute, Huaqiao University, Quanzhou, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFQThFOUI",
+              "display_name": "Q. M. Jonathan Wu",
+              "orcid": "https://orcid.org/0000-0002-5208-7975"
+            },
+            "institutions": [
+              {
+                "id": "UEVCQjhBQzc3",
+                "display_name": "University of Windsor",
+                "ror": "https://ror.org/01gw3d370",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UEVCQjhBQzc3"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Q. M. Jonathan Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, University of Windsor, Windsor, ON, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RERDN0NHREM",
+              "display_name": "Shuyue Chen",
+              "orcid": "https://orcid.org/0000-0002-4751-5242"
+            },
+            "institutions": [
+              {
+                "id": "UDhGN0U5REdEOA",
+                "display_name": "Shenzhen University",
+                "ror": "https://ror.org/01vy4gh70",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhGN0U5REdEOA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shuyue Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The College of Mathematics and Statistic, Shenzhen University, Shenzhen, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QThERzg3QTg",
+              "display_name": "Farhad Pourpanah",
+              "orcid": "https://orcid.org/0000-0002-7122-9975"
+            },
+            "institutions": [
+              {
+                "id": "UEVCQjhBQzc3",
+                "display_name": "University of Windsor",
+                "ror": "https://ror.org/01gw3d370",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UEVCQjhBQzc3"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Farhad Pourpanah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, University of Windsor, Windsor, ON, Canada"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEQ3RUJGOUQ",
+              "display_name": "Detian Huang",
+              "orcid": "https://orcid.org/0000-0002-8542-3728"
+            },
+            "institutions": [
+              {
+                "id": "UDg4RzdCQzlDOA",
+                "display_name": "Huaqiao University",
+                "ror": "https://ror.org/03frdh605",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg4RzdCQzlDOA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Detian Huang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The College of Engineering Institute, Huaqiao University, Quanzhou, China"
+            ]
+          }
+        ],
+        "cited_by_count": 18,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9794,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0dH",
+            "display_name": "Autonomous Vehicle Technology and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9413,
+            "subfield": {
+              "display_name": "Automotive Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0E"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhDOEE4R0dDRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q752739",
+            "display_name": "Asynchronous communication",
+            "level": 2,
+            "score": 0.7502303
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.70516455
+          },
+          {
+            "id": "SjlFRUVBN0FCN0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q759757",
+            "display_name": "Convergence (economics)",
+            "level": 2,
+            "score": 0.5924322
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.5787302
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.48083672
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.41055042
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.16404456
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.13036767
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.098792255
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Twin delayed deep deterministic (TD3) policy gradient is an effective algorithm for continuous action spaces. However, it cannot efficiently explore the spatial space and suffers from slow convergence, which is mainly due to the serial mode strategy in learning policies. On the other hand, asynchronous reinforcement learning algorithms, e.g., asynchronous advantageous actor-critic (A3C), are effective in exploring the environment, but they ignore the gradient information of different local agents, resulting in limiting their performance. To solve the above problems, in this study, we propose an asynchronous twin delayed deep deterministic, denoted as A-TD3, algorithm with an adaptive update strategy for continuous action spaces. Specifically, a parallel mechanism is used to improve the convergence speed, along with two adaptive weight functions based on Off-policy learning to dynamically adjust the weights of the local agents. The experimental results show that the proposed A-TD3 algorithm is able to produce comparable results in terms of training execution time and convergence speed as compared with that of conventional TD3 and other state-of-the-art algorithms.",
+        "cite_info": {
+          "GB/T 7714": "Wu J, Wu Q M J, Chen S, et al. A-TD3: An Adaptive Asynchronous Twin Delayed Deep Deterministic for Continuous Action Spaces[J]. IEEE Access, 2022, 10: 128077-128089.",
+          "MLA": "Wu, J, et al. \"A-TD3: An Adaptive Asynchronous Twin Delayed Deep Deterministic for Continuous Action Spaces.\" IEEE Access 10 (2022): 128077-128089.",
+          "APA": "Wu, J., Wu, Q. M. J., Chen, S., Pourpanah, F.,  & Huang, D. (2022). A-TD3: An Adaptive Asynchronous Twin Delayed Deep Deterministic for Continuous Action Spaces. IEEE Access, 10, 128077-128089.",
+          "BibTeX": "@article{10.1109/access.2022.3226446,\n  title={A-TD3: An Adaptive Asynchronous Twin Delayed Deep Deterministic for Continuous Action Spaces},\n  author={Wu, Jiaolv and Wu, Q. M. Jonathan and Chen, Shuyue and Pourpanah, Farhad and Huang, Detian},\n  journal={IEEE Access},\n  volume={10},\n  pages={128077--128089},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "10",
+          "issue": null,
+          "first_page": "128077",
+          "last_page": "128089"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 36
+      },
+      {
+        "id": "ZEE5ODg4N0ZFOEY",
+        "title": "Policy learning in SE(3) action spaces",
+        "doi": "10.48550/arxiv.2010.02798",
+        "display_name": "Policy learning in SE(3) action spaces",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2010.02798",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2010.02798",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdER0M3QUQ",
+              "display_name": "Dian Wang",
+              "orcid": "https://orcid.org/0000-0003-2521-3478"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dian Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkU4OURHQ0c",
+              "display_name": "Colin Kohler",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Colin Kohler",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RTlDRUZDRjg",
+              "display_name": "Robert W. Platt",
+              "orcid": "https://orcid.org/0000-0002-5981-8443"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Robert Platt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 10,
+        "topics": [
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9935,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9537,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5OEc3",
+            "display_name": "Innovations in Concrete and Construction Materials",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9317,
+            "subfield": {
+              "display_name": "Building and Construction",
+              "id": "ejFpbXBsc2t6Lzk5OEM"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.6135898
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.77268195
+          },
+          {
+            "id": "SjlFRUZDRTlGQUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q380933",
+            "display_name": "Space (punctuation)",
+            "level": 2,
+            "score": 0.67586195
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6236531
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.62364393
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.61851853
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.6135898
+          },
+          {
+            "id": "SjlFRUU5ODdFRTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q4927124",
+            "display_name": "Block (permutation group theory)",
+            "level": 2,
+            "score": 0.58419216
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.49410394
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.49038696
+          },
+          {
+            "id": "Sjg3Qjg4QjhFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q79782",
+            "display_name": "Motion (physics)",
+            "level": 2,
+            "score": 0.4749199
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.43504065
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.4179098
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.2518552
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.058637798
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.058136553
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEREdDRURCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q23498",
+            "display_name": "Archaeology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In the spatial action representation, the action space spans the space of target poses for robot motion commands, i.e. SE(2) or SE(3). This approach has been used to solve challenging robotic manipulation problems and shows promise. However, the method is often limited to a three dimensional action space and short horizon tasks. This paper proposes ASRSE3, a new method for handling higher dimensional spatial action spaces that transforms an original MDP with high dimensional action space into a new MDP with reduced action space and augmented state space. We also propose SDQfD, a variation of DQfD designed for large action spaces. ASRSE3 and SDQfD are evaluated in the context of a set of challenging block construction tasks. We show that both methods outperform standard baselines and can be used in practice on real robotics systems.",
+        "cite_info": {
+          "GB/T 7714": "Wang D, Kohler C, Platt R W. Policy learning in SE(3) action spaces[A]. arXiv (Cornell University), 2020.",
+          "MLA": "Wang, D, Colin Kohler, and Robert W. Platt. \"Policy learning in SE(3) action spaces.\" arXiv (Cornell University) (2020).",
+          "APA": "Wang, D., Kohler, C.,  & Platt, R. W. (2020). Policy learning in SE(3) action spaces. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2010.02798,\n  title={Policy learning in SE(3) action spaces},\n  author={Wang, Dian and Kohler, Colin and Platt, Robert W.},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBN0ZDOUVHRTg",
+        "title": "Cascaded Reinforcement Learning Agents for Large Action Spaces in Autonomous Penetration Testing",
+        "doi": "10.3390/app122111265",
+        "display_name": "Cascaded Reinforcement Learning Agents for Large Action Spaces in Autonomous Penetration Testing",
+        "publication_year": 2022,
+        "publication_date": "2022-11-07",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/app122111265",
+          "pdf_url": "https://www.mdpi.com/2076-3417/12/21/11265/pdf?version=1667812297",
+          "source": {
+            "id": "WkI5ODc5N0NGODk",
+            "display_name": "Applied Sciences",
+            "issn_l": "2076-3417",
+            "issn": [
+              "2076-3417"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2076-3417/12/21/11265/pdf?version=1667812297",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUNBQ0dCOTc",
+              "display_name": "Khuong Tran",
+              "orcid": "https://orcid.org/0000-0002-7004-9999"
+            },
+            "institutions": [
+              {
+                "id": "UDg4Qjc4RUJERA",
+                "display_name": "University of Technology Sydney",
+                "ror": "https://ror.org/03f0f6041",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Qjc4RUJERA"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Khuong Tran",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, University of Technology Sydney, Ultimo, NSW 2007, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkZFQTdGQkc",
+              "display_name": "Maxwell Standen",
+              "orcid": "https://orcid.org/0000-0003-2229-4532"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0FCRUI3OEI",
+                "display_name": "Defence Science and Technology Group",
+                "ror": "https://ror.org/05ddrvt52",
+                "country_code": "AU",
+                "type": "government",
+                "lineage": [
+                  "UDhBN0FCRUI3OEI",
+                  "UDlGNzhCQ0FEN0Q",
+                  "UEE4QUdHQzk5Qzg"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Maxwell Standen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Defence Science and Technology Group, Edinburgh, SA 5111, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0Y5R0dHQUI",
+              "display_name": "Junae Kim",
+              "orcid": "https://orcid.org/0000-0003-2288-8699"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0FCRUI3OEI",
+                "display_name": "Defence Science and Technology Group",
+                "ror": "https://ror.org/05ddrvt52",
+                "country_code": "AU",
+                "type": "government",
+                "lineage": [
+                  "UDhBN0FCRUI3OEI",
+                  "UDlGNzhCQ0FEN0Q",
+                  "UEE4QUdHQzk5Qzg"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Junae Kim",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Defence Science and Technology Group, Edinburgh, SA 5111, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0RGODk5RUI",
+              "display_name": "David Bowman",
+              "orcid": "https://orcid.org/0000-0002-2064-7624"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0FCRUI3OEI",
+                "display_name": "Defence Science and Technology Group",
+                "ror": "https://ror.org/05ddrvt52",
+                "country_code": "AU",
+                "type": "government",
+                "lineage": [
+                  "UDhBN0FCRUI3OEI",
+                  "UDlGNzhCQ0FEN0Q",
+                  "UEE4QUdHQzk5Qzg"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Bowman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Defence Science and Technology Group, Edinburgh, SA 5111, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzc4ODdHREY",
+              "display_name": "Toby J. Richer",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0FCRUI3OEI",
+                "display_name": "Defence Science and Technology Group",
+                "ror": "https://ror.org/05ddrvt52",
+                "country_code": "AU",
+                "type": "government",
+                "lineage": [
+                  "UDhBN0FCRUI3OEI",
+                  "UDlGNzhCQ0FEN0Q",
+                  "UEE4QUdHQzk5Qzg"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Toby Richer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Defence Science and Technology Group, Edinburgh, SA 5111, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUU5RzlDQkM",
+              "display_name": "Ashlesha Akella",
+              "orcid": "https://orcid.org/0000-0002-8719-5466"
+            },
+            "institutions": [
+              {
+                "id": "UDg4Qjc4RUJERA",
+                "display_name": "University of Technology Sydney",
+                "ror": "https://ror.org/03f0f6041",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Qjc4RUJERA"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ashlesha Akella",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, University of Technology Sydney, Ultimo, NSW 2007, Australia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0ZHQUQ5QUc",
+              "display_name": "Chin‐Teng Lin",
+              "orcid": "https://orcid.org/0000-0001-8371-8197"
+            },
+            "institutions": [
+              {
+                "id": "UDg4Qjc4RUJERA",
+                "display_name": "University of Technology Sydney",
+                "ror": "https://ror.org/03f0f6041",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Qjc4RUJERA"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Chin-Teng Lin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, University of Technology Sydney, Ultimo, NSW 2007, Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 11,
+        "topics": [
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9986,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OUI4",
+            "display_name": "Advanced Malware Detection Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9956,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Qjc3",
+            "display_name": "Network Security and Intrusion Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9906,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Penetration (warfare)",
+            "id": "cmw1M3Z5a3ovd2x1bDB5aDBwdnU",
+            "keyword": null,
+            "score": 0.5588297
+          },
+          {
+            "display_name": "Autonomous learning",
+            "id": "cmw1M3Z5a3ovaDEwdnV2dHYxei1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.42774078
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.81874514
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.69167936
+          },
+          {
+            "id": "SkY3ODdFOUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q7162625",
+            "display_name": "Penetration (warfare)",
+            "level": 2,
+            "score": 0.5588297
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.46141374
+          },
+          {
+            "id": "SjlHRkE5RThGQUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q29644074",
+            "display_name": "Autonomous learning",
+            "level": 2,
+            "score": 0.42774078
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.4254917
+          },
+          {
+            "id": "Sjg5N0E4QkdGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q180634",
+            "display_name": "Distributed computing",
+            "level": 1,
+            "score": 0.40615195
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.17619008
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.1128923
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.07414922
+          },
+          {
+            "id": "SjhCQ0I5N0c4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q853077",
+            "display_name": "Mathematics education",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Organised attacks on a computer system to test existing defences, i.e., penetration testing, have been used extensively to evaluate network security. However, penetration testing is a time-consuming process. Additionally, establishing a strategy that resembles a real cyber-attack typically requires in-depth knowledge of the cybersecurity domain. This paper presents a novel architecture, named deep cascaded reinforcement learning agents, or CRLA, that addresses large discrete action spaces in an autonomous penetration testing simulator, where the number of actions exponentially increases with the complexity of the designed cybersecurity network. Employing an algebraic action decomposition strategy, CRLA is shown to find the optimal attack policy in scenarios with large action spaces faster and more stably than a conventional deep Q-learning agent, which is commonly used as a method for applying artificial intelligence to autonomous penetration testing.",
+        "cite_info": {
+          "GB/T 7714": "Tran K, Standen M, Kim J, et al. Cascaded Reinforcement Learning Agents for Large Action Spaces in Autonomous Penetration Testing[J]. Applied Sciences, 2022, 12(21): 11265-11265.",
+          "MLA": "Tran, K, et al. \"Cascaded Reinforcement Learning Agents for Large Action Spaces in Autonomous Penetration Testing.\" Applied Sciences 12.21 (2022): 11265-11265.",
+          "APA": "Tran, K., Standen, M., Kim, J., Bowman, D., Richer, T. J., Akella, A.,  & Lin, C. (2022). Cascaded Reinforcement Learning Agents for Large Action Spaces in Autonomous Penetration Testing. Applied Sciences, 12(21), 11265-11265.",
+          "BibTeX": "@article{10.3390/app122111265,\n  title={Cascaded Reinforcement Learning Agents for Large Action Spaces in Autonomous Penetration Testing},\n  author={Tran, Khuong and Standen, Maxwell and Kim, Junae and Bowman, David and Richer, Toby J. and Akella, Ashlesha and Lin, Chin‐Teng},\n  journal={Applied Sciences},\n  volume={12},\n  issue={21},\n  pages={11265--11265},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "12",
+          "issue": "21",
+          "first_page": "11265",
+          "last_page": "11265"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 12
+      },
+      {
+        "id": "ZEE4Q0RDQkFHN0Q",
+        "title": "Generalising Discrete Action Spaces with Conditional Action Trees",
+        "doi": "10.1109/cog52621.2021.9619093",
+        "display_name": "Generalising Discrete Action Spaces with Conditional Action Trees",
+        "publication_year": 2021,
+        "publication_date": "2021-08-17",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cog52621.2021.9619093",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0ZBQUM",
+            "display_name": "2021 IEEE Conference on Games (CoG)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2104.07294",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Nzg3R0U3OUc",
+              "display_name": "Christopher Bamford",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhEREFBRTdFRw",
+                "display_name": "Queen Mary University of London",
+                "ror": "https://ror.org/026zzn846",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkFDRUdCRQ",
+                  "UDhEREFBRTdFRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Christopher Bamford",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Game AI Group, Queen Mary University of London, London, UK"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODdHOUVERkE",
+              "display_name": "Alvaro Ovalle",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhEREFBRTdFRw",
+                "display_name": "Queen Mary University of London",
+                "ror": "https://ror.org/026zzn846",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkFDRUdCRQ",
+                  "UDhEREFBRTdFRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alvaro Ovalle",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Game AI Group, Queen Mary University of London, London, UK"
+            ]
+          }
+        ],
+        "cited_by_count": 6,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Q0VC",
+            "display_name": "Artificial Intelligence in Games",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9963,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9938,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Structuring",
+            "id": "cmw1M3Z5a3ovejB5MWowMXlwdW4",
+            "keyword": null,
+            "score": 0.57318664
+          },
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.53131574
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.7964502
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6334643
+          },
+          {
+            "id": "SjlFRUZDRTlGQUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q380933",
+            "display_name": "Space (punctuation)",
+            "level": 2,
+            "score": 0.6151041
+          },
+          {
+            "id": "SjlFRUNHQkNEQ0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q381442",
+            "display_name": "Structuring",
+            "level": 2,
+            "score": 0.57318664
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.53131574
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.49845552
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.46352416
+          },
+          {
+            "id": "SkVFRDhGOUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1155772",
+            "display_name": "Scheme (mathematics)",
+            "level": 2,
+            "score": 0.46152395
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.40888792
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3319656
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.32651675
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.11050701
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3OEFGQUI5",
+            "wikidata": "https://www.wikidata.org/wiki/Q43015",
+            "display_name": "Finance",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "There are relatively few conventions followed in reinforcement learning (RL) environments to structure the action spaces. As a consequence the application of RL algorithms to tasks with large action spaces with multiple components require additional effort to adjust to different formats. In this paper we introduce Conditional Action Trees with two main objectives: (1) as a method of structuring action spaces in RL to generalise across several action space specifications, and (2) to formalise a process to significantly reduce the action space by decomposing it into multiple sub-spaces, favoring a multi-staged decision making approach. We show several proof-of-concept experiments validating our scheme, ranging from environments with basic discrete action spaces to those with large combinatorial action spaces commonly found in Real Time Strategy (RTS) style games.",
+        "cite_info": {
+          "GB/T 7714": "Bamford C, Ovalle A. Generalising Discrete Action Spaces with Conditional Action Trees[C]//2021 IEEE Conference on Games (CoG). 2021: 1-8.",
+          "MLA": "Bamford, C, and Alvaro Ovalle. \"Generalising Discrete Action Spaces with Conditional Action Trees.\" 2021 IEEE Conference on Games (CoG). 2021.",
+          "APA": "Bamford, C.,  & Ovalle, A. (2021). Generalising Discrete Action Spaces with Conditional Action Trees. 2021 IEEE Conference on Games (CoG) (pp. 1-8).",
+          "BibTeX": "@inproceedings{10.1109/cog52621.2021.9619093,\n  title={Generalising Discrete Action Spaces with Conditional Action Trees},\n  author={Bamford, Christopher and Ovalle, Alvaro},\n  booktitle={2021 IEEE Conference on Games (CoG)},\n  pages={1--8},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1",
+          "last_page": "8"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 29
+      },
+      {
+        "id": "ZDk4NzhDQUdHOEM",
+        "title": "Reinforcement Learning in Continuous Action Spaces",
+        "doi": "10.1109/adprl.2007.368199",
+        "display_name": "Reinforcement Learning in Continuous Action Spaces",
+        "publication_year": 2007,
+        "publication_date": "2007-04-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/adprl.2007.368199",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://dspace.library.uu.nl/bitstream/handle/1874/25514/wiering_07_reinforcementlearning.pdf?sequence=1&isAllowed=y",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUE4QUNDR0Q",
+              "display_name": "Hado van Hasselt",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhHQUREOUFDQQ",
+                "display_name": "Utrecht University",
+                "ror": "https://ror.org/04pp8hn57",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UDhHQUREOUFDQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hado van Hasselt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Dept. of Inf. & Comput. Sci., Utrecht Univ."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDdDR0RCQ0E",
+              "display_name": "Marco Wiering",
+              "orcid": "https://orcid.org/0000-0003-4331-7537"
+            },
+            "institutions": [
+              {
+                "id": "UDhHQUREOUFDQQ",
+                "display_name": "Utrecht University",
+                "ror": "https://ror.org/04pp8hn57",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UDhHQUREOUFDQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marco A. Wiering",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Dept. of Inf. & Comput. Sci., Utrecht Univ."
+            ]
+          }
+        ],
+        "cited_by_count": 203,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUdC",
+            "display_name": "Adaptive Dynamic Programming Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9994,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUc4",
+            "display_name": "Advanced Control Systems Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9648,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Learning Automata",
+            "id": "cmw1M3Z5a3ovc2xoeXVwdW4taDEwdnRoMGg",
+            "keyword": null,
+            "score": 0.52102256
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8354396
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7257676
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.59051377
+          },
+          {
+            "id": "SjlFRUZDRTlGQUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q380933",
+            "display_name": "Space (punctuation)",
+            "level": 2,
+            "score": 0.5277748
+          },
+          {
+            "id": "SjlFRURGN0VGN0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q6510160",
+            "display_name": "Learning automata",
+            "level": 3,
+            "score": 0.52102256
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5142314
+          },
+          {
+            "id": "SjlFRUU5ODlBRDg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5127848",
+            "display_name": "Class (philosophy)",
+            "level": 2,
+            "score": 0.4992094
+          },
+          {
+            "id": "Sjg4OUM3QzlDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q787116",
+            "display_name": "Automaton",
+            "level": 2,
+            "score": 0.4962986
+          },
+          {
+            "id": "SjhEQUU4REE4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q901177",
+            "display_name": "Gaussian",
+            "level": 2,
+            "score": 0.41053885
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.3542943
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.33212
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.32249475
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Quite some research has been done on reinforcement learning in continuous environments, but the research on problems where the actions can also be chosen from a continuous space is much more limited. We present a new class of algorithms named continuous actor critic learning automaton (CACLA) that can handle continuous states and actions. The resulting algorithm is straightforward to implement. An experimental comparison is made between this algorithm and other algorithms that can handle continuous action spaces. These experiments show that CACLA performs much better than the other algorithms, especially when it is combined with a Gaussian exploration method",
+        "cite_info": {
+          "GB/T 7714": "Hasselt H v, Wiering M. Reinforcement Learning in Continuous Action Spaces[Z]. , 2007.",
+          "MLA": "Hasselt, H v, and Marco Wiering. \"Reinforcement Learning in Continuous Action Spaces.\"  (2007).",
+          "APA": "Hasselt, H. v.,  & Wiering, M. (2007). Reinforcement Learning in Continuous Action Spaces. .",
+          "BibTeX": "@article{10.1109/adprl.2007.368199,\n  title={Reinforcement Learning in Continuous Action Spaces},\n  author={Hasselt, Hado van and Wiering, Marco},\n  journal={},\n  pages={},\n  year={2007},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 15
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 2,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 3,
+      "prev_page": 1
+    }
+  }
+}

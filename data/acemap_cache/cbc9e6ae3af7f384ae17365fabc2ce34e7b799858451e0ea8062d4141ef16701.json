@@ -1,0 +1,4329 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=reinforcement+learning+with+human+feedback&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "reinforcement learning with human feedback",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-18T12:43:05.364195+00:00",
+  "response_sha256": "dddb553f719a456254e418050dd7cbb882513505269b5ced73a74243a03d8dd5",
+  "response": {
+    "results": [
+      {
+        "id": "ZEI5OUFHN0ZCOTg",
+        "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+        "doi": "10.48550/arxiv.2204.05862",
+        "display_name": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2204.05862",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2204.05862",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RzhGRDc3N0Q",
+              "display_name": "Yuntao Bai",
+              "orcid": "https://orcid.org/0000-0003-3998-7837"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Bai, Yuntao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODhEQUQ3Qjk",
+              "display_name": "Andy Jones",
+              "orcid": "https://orcid.org/0000-0002-3130-9313"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jones, Andy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUZHRTdGQUM",
+              "display_name": "Kamal Ndousse",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ndousse, Kamal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdBN0NHR0Y",
+              "display_name": "Amanda Askell",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Askell, Amanda",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0RCQURFREU",
+              "display_name": "Anna Chen",
+              "orcid": "https://orcid.org/0000-0002-5946-6572"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Chen, Anna",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTlERDc3Q0I",
+              "display_name": "Nova DasSarma",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "DasSarma, Nova",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0c3OTg5REI",
+              "display_name": "Dawn Drain",
+              "orcid": "https://orcid.org/0000-0002-6606-4141"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Drain, Dawn",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjlER0RBOUM",
+              "display_name": "Stanislav Fort",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Fort, Stanislav",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0Q5R0I5Nzg",
+              "display_name": "Deep Ganguli",
+              "orcid": "https://orcid.org/0009-0007-9435-3817"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ganguli, Deep",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdFRkREODc",
+              "display_name": "Tom Henighan",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Henighan, Tom",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTk3RkY5QUQ",
+              "display_name": "Nicholas Joseph",
+              "orcid": "https://orcid.org/0000-0002-1972-0783"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Joseph, Nicholas",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDhDN0RCRkY",
+              "display_name": "Saurav Kadavath",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kadavath, Saurav",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REM3RUZHOEI",
+              "display_name": "Jackson Kernion",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kernion, Jackson",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0c3RUE5OUQ",
+              "display_name": "Tom Conerly",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Conerly, Tom",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qkc3REZFREU",
+              "display_name": "Sheer El-Showk",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "El-Showk, Sheer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTdERkFEOTc",
+              "display_name": "Nelson Elhage",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Elhage, Nelson",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTdCNzlDRkc",
+              "display_name": "Zac Hatfield-Dodds",
+              "orcid": "https://orcid.org/0000-0002-8646-8362"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hatfield-Dodds, Zac",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdCQjlHR0U",
+              "display_name": "Danny Hernandez",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hernandez, Danny",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkFGOENDQzc",
+              "display_name": "Tristan Hume",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hume, Tristan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhGRkY3RUM",
+              "display_name": "Scott G. Johnston",
+              "orcid": "https://orcid.org/0000-0002-5826-5613"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Johnston, Scott",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0c4ODlERjg",
+              "display_name": "Shauna Kravec",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kravec, Shauna",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OURFRkJDNzg",
+              "display_name": "Liane Lovitt",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lovitt, Liane",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhERjdHQUQ",
+              "display_name": "Neel Nanda",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Nanda, Neel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0Y5OUNDQjc",
+              "display_name": "Catherine Olsson",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Olsson, Catherine",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REQ4R0VBR0I",
+              "display_name": "Dario Amodei",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Amodei, Dario",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJDREM5QUM",
+              "display_name": "Tom Brown",
+              "orcid": "https://orcid.org/0000-0002-6538-3036"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Brown, Tom",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODlFOEE5QkY",
+              "display_name": "Jack A. Clark",
+              "orcid": "https://orcid.org/0000-0002-7424-1670"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Clark, Jack",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0JGRkVFRUE",
+              "display_name": "Sam McCandlish",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "McCandlish, Sam",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUdFQzg4Q0M",
+              "display_name": "Chris Olah",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Olah, Chris",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODdHQkdERkc",
+              "display_name": "Ben Mann",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mann, Ben",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0E5OEFENzg",
+              "display_name": "Jared Kaplan",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kaplan, Jared",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 276,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9967,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9911,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9783,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Initialization",
+            "id": "cmw1M3Z5a3ovcHVwMHBoc3A2aDBwdnU",
+            "keyword": null,
+            "score": 0.635649
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.62021756
+          },
+          {
+            "display_name": "Python",
+            "id": "cmw1M3Z5a3ovdzUwb3Z1",
+            "keyword": null,
+            "score": 0.51514184
+          },
+          {
+            "display_name": "Training set",
+            "id": "cmw1M3Z5a3ovMHlocHVwdW4temww",
+            "keyword": null,
+            "score": 0.45446482
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7607796
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.659506
+          },
+          {
+            "id": "Sjg4QkJEREdDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6034165",
+            "display_name": "Initialization",
+            "level": 2,
+            "score": 0.635649
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.62021756
+          },
+          {
+            "id": "SjhFN0ZDRkNDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1394144",
+            "display_name": "Automatic summarization",
+            "level": 2,
+            "score": 0.5741572
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5529985
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5159772
+          },
+          {
+            "id": "SkM4R0dHOEJGRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q28865",
+            "display_name": "Python (programming language)",
+            "level": 2,
+            "score": 0.51514184
+          },
+          {
+            "id": "SkM4REE5N0dH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+            "display_name": "Training set",
+            "level": 2,
+            "score": 0.45446482
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.44795763
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We apply preference modeling and reinforcement learning from human feedback (RLHF) to finetune language models to act as helpful and harmless assistants. We find this alignment training improves performance on almost all NLP evaluations, and is fully compatible with training for specialized skills such as python coding and summarization. We explore an iterated online mode of training, where preference models and RL policies are updated on a weekly cadence with fresh human feedback data, efficiently improving our datasets and models. Finally, we investigate the robustness of RLHF training, and identify a roughly linear relation between the RL reward and the square root of the KL divergence between the policy and its initialization. Alongside our main results, we perform peripheral analyses on calibration, competing objectives, and the use of OOD detection, compare our models with human writers, and provide samples from our models using prompts appearing in recent related work.",
+        "cite_info": {
+          "GB/T 7714": "Bai Y, Jones A, Ndousse K, et al. Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback[A]. arXiv (Cornell University), 2022.",
+          "MLA": "Bai, Y, et al. \"Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback.\" arXiv (Cornell University) (2022).",
+          "APA": "Bai, Y., Jones, A., Ndousse, K., Askell, A., Chen, A., DasSarma, N., ... & Kaplan, J. (2022). Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2204.05862,\n  title={Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback},\n  author={Bai, Yuntao and Jones, Andy and Ndousse, Kamal and Askell, Amanda and Chen, Anna and DasSarma, Nova and Drain, Dawn and Fort, Stanislav and Ganguli, Deep and Henighan, Tom and Joseph, Nicholas and Kadavath, Saurav and Kernion, Jackson and Conerly, Tom and El-Showk, Sheer and Elhage, Nelson and Hatfield-Dodds, Zac and Hernandez, Danny and Hume, Tristan and Johnston, Scott G. and Kravec, Shauna and Lovitt, Liane and Nanda, Neel and Olsson, Catherine and Amodei, Dario and Brown, Tom and Clark, Jack A. and McCandlish, Sam and Olah, Chris and Mann, Ben and Kaplan, Jared},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBRkRCQUVCRUM",
+        "title": "RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback",
+        "doi": "10.48550/arxiv.2309.00267",
+        "display_name": "RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2309.00267",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2309.00267",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0NFQkdBOUY",
+              "display_name": "Harrison Lee",
+              "orcid": "https://orcid.org/0000-0001-8879-894X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lee, Harrison",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODdDN0M3Qjc",
+              "display_name": "Samrat Phatale",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Phatale, Samrat",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkdFR0NFQzk",
+              "display_name": "Hassan Mansoor",
+              "orcid": "https://orcid.org/0000-0002-7198-0582"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mansoor, Hassan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkNCRTg4OEQ",
+              "display_name": "Kellie Lu",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lu, Kellie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjlBQUI3RTc",
+              "display_name": "Thomas Mesnard",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mesnard, Thomas",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4OEI4QUJFRDg",
+              "display_name": "Colton Bishop",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Bishop, Colton",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUdFQjc5Q0I",
+              "display_name": "Victor Cărbune",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Carbune, Victor",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkVERkVDNzg",
+              "display_name": "Abhinav Rastogi",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Rastogi, Abhinav",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 46,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9975,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5N0E4",
+            "display_name": "Speech and dialogue systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9914,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9817,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Baseline (sea)",
+            "id": "cmw1M3Z5a3ovaWh6bHNwdWw",
+            "keyword": null,
+            "score": 0.47755036
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhFN0ZDRkNDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1394144",
+            "display_name": "Automatic summarization",
+            "level": 2,
+            "score": 0.83751094
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.76289016
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.6682714
+          },
+          {
+            "id": "SjlFRjg5Qkc3RkI",
+            "wikidata": "https://www.wikidata.org/wiki/Q908656",
+            "display_name": "Preference",
+            "level": 2,
+            "score": 0.65819764
+          },
+          {
+            "id": "SkJGN0JCQ0VG",
+            "wikidata": "https://www.wikidata.org/wiki/Q727490",
+            "display_name": "Scalability",
+            "level": 2,
+            "score": 0.59859335
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.58333105
+          },
+          {
+            "id": "SjlFRUdDQTdFQ0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q1207505",
+            "display_name": "Quality (philosophy)",
+            "level": 2,
+            "score": 0.504387
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.47834513
+          },
+          {
+            "id": "Sjg5RTlDQkdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q810247",
+            "display_name": "Baseline (sea)",
+            "level": 2,
+            "score": 0.47755036
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.06705952
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEFERkM3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q43518",
+            "display_name": "Oceanography",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUE4QUI4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1069",
+            "display_name": "Geology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Reinforcement learning from human feedback (RLHF) has proven effective in aligning large language models (LLMs) with human preferences. However, gathering high-quality human preference labels can be a time-consuming and expensive endeavor. RL from AI Feedback (RLAIF), introduced by Bai et al., offers a promising alternative that leverages a powerful off-the-shelf LLM to generate preferences in lieu of human annotators. Across the tasks of summarization, helpful dialogue generation, and harmless dialogue generation, RLAIF achieves comparable or superior performance to RLHF, as rated by human evaluators. Furthermore, RLAIF demonstrates the ability to outperform a supervised fine-tuned baseline even when the LLM preference labeler is the same size as the policy. In another experiment, directly prompting the LLM for reward scores achieves superior performance to the canonical RLAIF setup, where LLM preference labels are first distilled into a reward model. Finally, we conduct extensive studies on techniques for generating aligned AI preferences. Our results suggest that RLAIF can achieve human-level performance, offering a potential solution to the scalability limitations of RLHF.",
+        "cite_info": {
+          "GB/T 7714": "Lee H, Phatale S, Mansoor H, et al. RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Lee, H, et al. \"RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback.\" arXiv (Cornell University) (2023).",
+          "APA": "Lee, H., Phatale, S., Mansoor, H., Lu, K., Mesnard, T., Bishop, C., ... & Rastogi, A. (2023). RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2309.00267,\n  title={RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback},\n  author={Lee, Harrison and Phatale, Samrat and Mansoor, Hassan and Lu, Kellie and Mesnard, Thomas and Bishop, Colton and Cărbune, Victor and Rastogi, Abhinav},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDk4QkNBQUc5N0U",
+        "title": "Human-level control through deep reinforcement learning",
+        "doi": "10.1038/nature14236",
+        "display_name": "Human-level control through deep reinforcement learning",
+        "publication_year": 2015,
+        "publication_date": "2015-02-24",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1038/nature14236",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBRUVFQUQ3Rg",
+            "display_name": "Nature",
+            "issn_l": "0028-0836",
+            "issn": [
+              "0028-0836",
+              "1476-4687"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0ZHN0I4Qjk",
+              "display_name": "Volodymyr Mnih",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Volodymyr Mnih",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdBQjhFN0M",
+              "display_name": "Koray Kavukcuoglu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Koray Kavukcuoglu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Silver",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhFQjlBOUU",
+              "display_name": "Andrei A. Rusu",
+              "orcid": "https://orcid.org/0000-0001-9395-8223"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andrei A. Rusu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdFN0c3OTg",
+              "display_name": "Joel Veness",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Joel Veness",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzg3RkU5Rzk",
+              "display_name": "Marc G. Bellemare",
+              "orcid": "https://orcid.org/0000-0002-6096-0105"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marc G. Bellemare",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkFCRUE3Rkc",
+              "display_name": "Alex Graves",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alex Graves",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhBOUE5RUM",
+              "display_name": "Martin Riedmiller",
+              "orcid": "https://orcid.org/0000-0002-8465-5690"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Martin Riedmiller",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlGRENDRkU",
+              "display_name": "Andreas Fidjeland",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andreas K. Fidjeland",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEREOEZBQ0M",
+              "display_name": "Georg Ostrovski",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Georg Ostrovski",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzc4N0c4REI",
+              "display_name": "Stig Petersen",
+              "orcid": "https://orcid.org/0000-0002-5043-2325"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Stig Petersen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEZBRkZGQ0I",
+              "display_name": "Charles Beattie",
+              "orcid": "https://orcid.org/0000-0003-1840-054X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Charles Beattie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODk5QzdERkE",
+              "display_name": "Amir Sadik",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Amir Sadik",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTg5OEVBRkE",
+              "display_name": "Ioannis Antonoglou",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ioannis Antonoglou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkZBRTg4R0M",
+              "display_name": "Helen King",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Helen King",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkZDQzhCRDc",
+              "display_name": "Dharshan Kumaran",
+              "orcid": "https://orcid.org/0000-0001-5995-5264"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dharshan Kumaran",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FHRzdDQTg",
+              "display_name": "Daan Wierstra",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Daan Wierstra",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZHRkVFQTk",
+              "display_name": "Shane Legg",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shane Legg",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0NBQkc5OEE",
+              "display_name": "Demis Hassabis",
+              "orcid": "https://orcid.org/0000-0003-2812-9917"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Demis Hassabis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          }
+        ],
+        "cited_by_count": 26756,
+        "topics": [
+          {
+            "id": "YTg3Q0Y4",
+            "display_name": "Neural dynamics and brain function",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3QkJG",
+            "display_name": "Memory and Neural Mechanisms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9912,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3N0I5",
+            "display_name": "Neural and Behavioral Psychology Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9879,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8512902
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7745994
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.66364443
+          },
+          {
+            "id": "SjhBRDhHRUJEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1729295",
+            "display_name": "Variety (cybernetics)",
+            "level": 2,
+            "score": 0.49360955
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.47887415
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.4245751
+          },
+          {
+            "id": "SjlERUQ3RUI4",
+            "wikidata": "https://www.wikidata.org/wiki/Q160402",
+            "display_name": "Perception",
+            "level": 2,
+            "score": 0.42322847
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.41536796
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3331061
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhER0VEN0NCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q207011",
+            "display_name": "Neuroscience",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Mnih V, Kavukcuoglu K, Silver D, et al. Human-level control through deep reinforcement learning[J]. Nature, 2015, 518(7540): 529-533.",
+          "MLA": "Mnih, V, et al. \"Human-level control through deep reinforcement learning.\" Nature 518.7540 (2015): 529-533.",
+          "APA": "Mnih, V., Kavukcuoglu, K., Silver, D., Rusu, A. A., Veness, J., Bellemare, M. G., ... & Hassabis, D. (2015). Human-level control through deep reinforcement learning. Nature, 518(7540), 529-533.",
+          "BibTeX": "@article{10.1038/nature14236,\n  title={Human-level control through deep reinforcement learning},\n  author={Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A. and Veness, Joel and Bellemare, Marc G. and Graves, Alex and Riedmiller, Martin and Fidjeland, Andreas and Ostrovski, Georg and Petersen, Stig and Beattie, Charles and Sadik, Amir and Antonoglou, Ioannis and King, Helen and Kumaran, Dharshan and Wierstra, Daan and Legg, Shane and Hassabis, Demis},\n  journal={Nature},\n  volume={518},\n  issue={7540},\n  pages={529--533},\n  year={2015},\n}"
+        },
+        "biblio": {
+          "volume": "518",
+          "issue": "7540",
+          "first_page": "529",
+          "last_page": "533"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 38
+      },
+      {
+        "id": "ZEJBRUc4QUVBQUE",
+        "title": "Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism",
+        "doi": "10.48550/arxiv.2305.18438",
+        "display_name": "Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2305.18438",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2305.18438",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdBQjlFR0I",
+              "display_name": "Zihao Li",
+              "orcid": "https://orcid.org/0000-0002-2766-7521"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Li, Zihao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhFOUVHQkY",
+              "display_name": "Zhuoran Yang",
+              "orcid": "https://orcid.org/0000-0001-5269-9958"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Yang, Zhuoran",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdFN0VCRDc",
+              "display_name": "Mengdi Wang",
+              "orcid": "https://orcid.org/0000-0002-2101-9507"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wang, Mengdi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 9,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9581,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDdB",
+            "display_name": "Smart Grid Energy Management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9354,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RDhF",
+            "display_name": "Energy, Environment, and Transportation Policies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9139,
+            "subfield": {
+              "display_name": "Renewable Energy, Sustainability and the Environment",
+              "id": "ejFpbXBsc2t6Lzk4N0M"
+            },
+            "field": {
+              "display_name": "Energy",
+              "id": "bXBsc2t6Lzk4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Bounded rationality",
+            "id": "cmw1M3Z5a3ovaXYxdWtsay15aDBwdnVoc3AwNQ",
+            "keyword": null,
+            "score": 0.7357961
+          },
+          {
+            "display_name": "Pessimism",
+            "id": "cmw1M3Z5a3ovd2x6enB0cHp0",
+            "keyword": null,
+            "score": 0.66222584
+          },
+          {
+            "display_name": "Q-learning",
+            "id": "cmw1M3Z5a3oveC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.52668655
+          },
+          {
+            "display_name": "Value (mathematics)",
+            "id": "cmw1M3Z5a3ovMmhzMWw",
+            "keyword": null,
+            "score": 0.4402857
+          },
+          {
+            "display_name": "Revealed preference",
+            "id": "cmw1M3Z5a3oveWwybGhzbGstd3lsbWx5bHVqbA",
+            "keyword": null,
+            "score": 0.42573372
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.798885
+          },
+          {
+            "id": "SkNGREdCRUU4",
+            "wikidata": "https://www.wikidata.org/wiki/Q814385",
+            "display_name": "Bounded rationality",
+            "level": 2,
+            "score": 0.7357961
+          },
+          {
+            "id": "SkdHRzk4QTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q484954",
+            "display_name": "Pessimism",
+            "level": 2,
+            "score": 0.66222584
+          },
+          {
+            "id": "SjhCREJEQjdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1430750",
+            "display_name": "Bellman equation",
+            "level": 2,
+            "score": 0.6588933
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.54343593
+          },
+          {
+            "id": "SjhGRjg4RDdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2664563",
+            "display_name": "Q-learning",
+            "level": 3,
+            "score": 0.52668655
+          },
+          {
+            "id": "SkU5QkFCQUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q230930",
+            "display_name": "State space",
+            "level": 2,
+            "score": 0.51980627
+          },
+          {
+            "id": "SkFBREVERDhB",
+            "wikidata": "https://www.wikidata.org/wiki/Q13415176",
+            "display_name": "Dimension (graph theory)",
+            "level": 2,
+            "score": 0.47247478
+          },
+          {
+            "id": "SjlFRUQ5RzhEQjc",
+            "wikidata": "https://www.wikidata.org/wiki/Q2912517",
+            "display_name": "Value (mathematics)",
+            "level": 2,
+            "score": 0.4402857
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.43539673
+          },
+          {
+            "id": "SjlFRUc4ODc4Nzk",
+            "wikidata": "https://www.wikidata.org/wiki/Q1323737",
+            "display_name": "Revealed preference",
+            "level": 2,
+            "score": 0.42573372
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.41856647
+          },
+          {
+            "id": "SkFCQUZGQkFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q2267362",
+            "display_name": "Bounded function",
+            "level": 2,
+            "score": 0.41569802
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.41313744
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.3924778
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.32750133
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.2889005
+          },
+          {
+            "id": "SjhCR0VGOTg5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q160039",
+            "display_name": "Econometrics",
+            "level": 1,
+            "score": 0.22928673
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.22808078
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.14794871
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In this paper, we study offline Reinforcement Learning with Human Feedback (RLHF) where we aim to learn the human's underlying reward and the MDP's optimal policy from a set of trajectories induced by human choices. RLHF is challenging for multiple reasons: large state space but limited human feedback, the bounded rationality of human decisions, and the off-policy distribution shift. In this paper, we focus on the Dynamic Discrete Choice (DDC) model for modeling and understanding human choices. DCC, rooted in econometrics and decision theory, is widely used to model a human decision-making process with forward-looking and bounded rationality. We propose a \\underline{D}ynamic-\\underline{C}hoice-\\underline{P}essimistic-\\underline{P}olicy-\\underline{O}ptimization (DCPPO) method. \\ The method involves a three-stage process: The first step is to estimate the human behavior policy and the state-action value function via maximum likelihood estimation (MLE); the second step recovers the human reward function via minimizing Bellman mean squared error using the learned value functions; the third step is to plug in the learned reward and invoke pessimistic value iteration for finding a near-optimal policy. With only single-policy coverage (i.e., optimal policy) of the dataset, we prove that the suboptimality of DCPPO almost matches the classical pessimistic offline RL algorithm in terms of suboptimality's dependency on distribution shift and dimension. To the best of our knowledge, this paper presents the first theoretical guarantees for off-policy offline RLHF with dynamic discrete choice model.",
+        "cite_info": {
+          "GB/T 7714": "Li Z, Yang Z, Wang M. Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Li, Z, Zhuoran Yang, and Mengdi Wang. \"Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism.\" arXiv (Cornell University) (2023).",
+          "APA": "Li, Z., Yang, Z.,  & Wang, M. (2023). Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2305.18438,\n  title={Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism},\n  author={Li, Zihao and Yang, Zhuoran and Wang, Mengdi},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBOEZBQzdGREY",
+        "title": "Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons",
+        "doi": "10.48550/arxiv.2301.11270",
+        "display_name": "Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2301.11270",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2301.11270",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QThEOEFEN0Y",
+              "display_name": "Banghua Zhu",
+              "orcid": "https://orcid.org/0000-0002-7320-3533"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhu, Banghua",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUI4Rzk4RUE",
+              "display_name": "Jiantao Jiao",
+              "orcid": "https://orcid.org/0000-0003-3766-8031"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jiao, Jiantao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkdGODlDOUU",
+              "display_name": "Michael I. Jordan",
+              "orcid": "https://orcid.org/0000-0001-8935-817X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jordan, Michael I.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 10,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9974,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9372,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUdC",
+            "display_name": "Adaptive Dynamic Programming Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9193,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Sample complexity",
+            "id": "cmw1M3Z5a3ovemh0d3NsLWp2dHdzbDRwMDU",
+            "keyword": null,
+            "score": 0.42932516
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhGQkZHRkFGRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1435712",
+            "display_name": "Pairwise comparison",
+            "level": 2,
+            "score": 0.8379097
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.7013045
+          },
+          {
+            "id": "SjhGQ0I5R0c3RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1130160",
+            "display_name": "Estimator",
+            "level": 2,
+            "score": 0.63616174
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5617539
+          },
+          {
+            "id": "Sjg3REE3OEFCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q4117933",
+            "display_name": "Entropy (arrow of time)",
+            "level": 2,
+            "score": 0.47336718
+          },
+          {
+            "id": "Sjk3RUJERTg4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4385666",
+            "display_name": "Inverse",
+            "level": 2,
+            "score": 0.46362165
+          },
+          {
+            "id": "SkdERUc3OEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1417473",
+            "display_name": "Principle of maximum entropy",
+            "level": 2,
+            "score": 0.44474587
+          },
+          {
+            "id": "SjlFRUZCQkM3R0M",
+            "wikidata": "https://www.wikidata.org/wiki/Q18354077",
+            "display_name": "Sample complexity",
+            "level": 2,
+            "score": 0.42932516
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.37626252
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3741027
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.36915362
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.34136206
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.2148706
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We provide a theoretical framework for Reinforcement Learning with Human Feedback (RLHF). Our analysis shows that when the true reward function is linear, the widely used maximum likelihood estimator (MLE) converges under both the Bradley-Terry-Luce (BTL) model and the Plackett-Luce (PL) model. However, we show that when training a policy based on the learned reward model, MLE fails while a pessimistic MLE provides policies with improved performance under certain coverage assumptions. Additionally, we demonstrate that under the PL model, the true MLE and an alternative MLE that splits the $K$-wise comparison into pairwise comparisons both converge. Moreover, the true MLE is asymptotically more efficient. Our results validate the empirical success of existing RLHF algorithms in InstructGPT and provide new insights for algorithm design. Furthermore, our results unify the problem of RLHF and max-entropy Inverse Reinforcement Learning (IRL), and provide the first sample complexity bound for max-entropy IRL.",
+        "cite_info": {
+          "GB/T 7714": "Zhu B, Jiao J, Jordan M I. Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Zhu, B, Jiantao Jiao, and Michael I. Jordan. \"Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons.\" arXiv (Cornell University) (2023).",
+          "APA": "Zhu, B., Jiao, J.,  & Jordan, M. I. (2023). Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2301.11270,\n  title={Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons},\n  author={Zhu, Banghua and Jiao, Jiantao and Jordan, Michael I.},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBOUFDREc4RUU",
+        "title": "Perspectives on the Social Impacts of Reinforcement Learning with Human Feedback",
+        "doi": "10.48550/arxiv.2303.02891",
+        "display_name": "Perspectives on the Social Impacts of Reinforcement Learning with Human Feedback",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2303.02891",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2303.02891",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkU4QzlCOEE",
+              "display_name": "Gabrielle Kaili-May Liu",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": true,
+            "raw_author_name": "Liu, Gabrielle Kaili-May",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 7,
+        "topics": [
+          {
+            "id": "YTg3RkZB",
+            "display_name": "Ethics and Social Impacts of AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.4653,
+            "subfield": {
+              "display_name": "Safety Research",
+              "id": "ejFpbXBsc2t6L0FBODg"
+            },
+            "field": {
+              "display_name": "Social Sciences",
+              "id": "bXBsc2t6L0FB"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg5RENH",
+            "display_name": "Innovation Diffusion and Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.416,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Social Learning",
+            "id": "cmw1M3Z5a3ovenZqcGhzLXNsaHl1cHVu",
+            "keyword": null,
+            "score": 0.46322277
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.6626172
+          },
+          {
+            "id": "SkVHQjhERUFF",
+            "wikidata": "https://www.wikidata.org/wiki/Q2305519",
+            "display_name": "Social learning",
+            "level": 2,
+            "score": 0.46322277
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4378911
+          },
+          {
+            "id": "SjhGRjhCRUZHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q147638",
+            "display_name": "Cognitive science",
+            "level": 1,
+            "score": 0.3599798
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.35585755
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.32139137
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.29030943
+          },
+          {
+            "id": "SkNERUFHN0JE",
+            "wikidata": "https://www.wikidata.org/wiki/Q192060",
+            "display_name": "Knowledge management",
+            "level": 1,
+            "score": 0.20214188
+          }
+        ],
+        "abstract": "Is it possible for machines to think like humans? And if it is, how should we go about teaching them to do so? As early as 1950, Alan Turing stated that we ought to teach machines in the way of teaching a child. Reinforcement learning with human feedback (RLHF) has emerged as a strong candidate toward allowing agents to learn from human feedback in a naturalistic manner. RLHF is distinct from traditional reinforcement learning as it provides feedback from a human teacher in addition to a reward signal. It has been catapulted into public view by multiple high-profile AI applications, including OpenAI's ChatGPT, DeepMind's Sparrow, and Anthropic's Claude. These highly capable chatbots are already overturning our understanding of how AI interacts with humanity. The wide applicability and burgeoning success of RLHF strongly motivate the need to evaluate its social impacts. In light of recent developments, this paper considers an important question: can RLHF be developed and used without negatively affecting human societies? Our objectives are threefold: to provide a systematic study of the social effects of RLHF; to identify key social and ethical issues of RLHF; and to discuss social impacts for stakeholders. Although text-based applications of RLHF have received much attention, it is crucial to consider when evaluating its social implications the diverse range of areas to which it may be deployed. We describe seven primary ways in which RLHF-based technologies will affect society by positively transforming human experiences with AI. This paper ultimately proposes that RLHF has potential to net positively impact areas of misinformation, AI value-alignment, bias, AI access, cross-cultural dialogue, industry, and workforce. As RLHF raises concerns that echo those of existing AI technologies, it will be important for all to be aware and intentional in the adoption of RLHF.",
+        "cite_info": {
+          "GB/T 7714": "Liu G K. Perspectives on the Social Impacts of Reinforcement Learning with Human Feedback[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Liu, G K. \"Perspectives on the Social Impacts of Reinforcement Learning with Human Feedback.\" arXiv (Cornell University) (2023).",
+          "APA": "Liu, G. K. (2023). Perspectives on the Social Impacts of Reinforcement Learning with Human Feedback. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2303.02891,\n  title={Perspectives on the Social Impacts of Reinforcement Learning with Human Feedback},\n  author={Liu, Gabrielle Kaili-May},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlFQkRDQ0FCREQ",
+        "title": "Deep Reinforcement Learning with Double Q-Learning",
+        "doi": "10.1609/aaai.v30i1.10295",
+        "display_name": "Deep Reinforcement Learning with Double Q-Learning",
+        "publication_year": 2016,
+        "publication_date": "2016-03-02",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/aaai.v30i1.10295",
+          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/10295/10154",
+          "source": {
+            "id": "WkI5ODc4RzhCQ0Y",
+            "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+            "issn_l": "2159-5399",
+            "issn": [
+              "2159-5399",
+              "2374-3468"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3Q0Y",
+            "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3Q0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for the Advancement of Artificial Intelligence"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/10295/10154",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUE4QUNDR0Q",
+              "display_name": "Hado van Hasselt",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hado Van Hasselt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0dBN0NGQUU",
+              "display_name": "Arthur Guez",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Arthur Guez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Silver",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          }
+        ],
+        "cited_by_count": 5341,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.944,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Q-learning",
+            "id": "cmw1M3Z5a3oveC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.63696307
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8319107
+          },
+          {
+            "id": "SjhGRjg4RDdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2664563",
+            "display_name": "Q-learning",
+            "level": 3,
+            "score": 0.63696307
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.60598254
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5513192
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.50744957
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.5072024
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.47359923
+          },
+          {
+            "id": "SjlFRUVBREFDRjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q15098235",
+            "display_name": "Harm",
+            "level": 2,
+            "score": 0.45515957
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.44587258
+          },
+          {
+            "id": "SjhBR0Y3RTdDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q352374",
+            "display_name": "Adaptation (eye)",
+            "level": 2,
+            "score": 0.4439945
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.41267717
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.39071214
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.35926074
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.32013348
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.07697722
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhER0VEN0NCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q207011",
+            "display_name": "Neuroscience",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The popular Q-learning algorithm is known to overestimate action values under certain conditions. It was not previously known whether, in practice, such overestimations are common, whether they harm performance, and whether they can generally be prevented. In this paper, we answer all these questions affirmatively. In particular, we first show that the recent DQN algorithm, which combines Q-learning with a deep neural network, suffers from substantial overestimations in some games in the Atari 2600 domain. We then show that the idea behind the Double Q-learning algorithm, which was introduced in a tabular setting, can be generalized to work with large-scale function approximation. We propose a specific adaptation to the DQN algorithm and show that the resulting algorithm not only reduces the observed overestimations, as hypothesized, but that this also leads to much better performance on several games.",
+        "cite_info": {
+          "GB/T 7714": "Hasselt H v, Guez A, Silver D. Deep Reinforcement Learning with Double Q-Learning[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2016, 30(1).",
+          "MLA": "Hasselt, H v, Arthur Guez, and David Silver. \"Deep Reinforcement Learning with Double Q-Learning.\" Proceedings of the AAAI Conference on Artificial Intelligence. 2016.",
+          "APA": "Hasselt, H. v., Guez, A.,  & Silver, D. (2016). Deep Reinforcement Learning with Double Q-Learning. Proceedings of the AAAI Conference on Artificial Intelligence, 30(1).",
+          "BibTeX": "@inproceedings{10.1609/aaai.v30i1.10295,\n  title={Deep Reinforcement Learning with Double Q-Learning},\n  author={Hasselt, Hado van and Guez, Arthur and Silver, David},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": "30",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 22
+      },
+      {
+        "id": "ZDlHREFGREJCOTg",
+        "title": "Continuous control with deep reinforcement learning",
+        "doi": null,
+        "display_name": "Continuous control with deep reinforcement learning",
+        "publication_year": 2016,
+        "publication_date": "2016-07-22",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://arxiv.org/pdf/1509.02971.pdf",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REQ5R0I5Q0I",
+              "display_name": "Timothy Lillicrap",
+              "orcid": "https://orcid.org/0000-0001-8918-486X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Timothy P. Lillicrap",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkRDQkVCQzc",
+              "display_name": "Jonathan J. Hunt",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jonathan J. Hunt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDlGRkFEREE",
+              "display_name": "Alexander Pritzel",
+              "orcid": "https://orcid.org/0000-0002-4233-9040"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alexander Pritzel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDlHQzhBQjg",
+              "display_name": "Nicolas Heess",
+              "orcid": "https://orcid.org/0000-0001-7876-9256"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicolas Heess",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdGR0VGN0M",
+              "display_name": "Tom Erez",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tom Erez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0Y5Q0dGRkc",
+              "display_name": "Yuval Tassa",
+              "orcid": "https://orcid.org/0000-0002-1197-288X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yuval Tassa",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Silver",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0FHRzdDQTg",
+              "display_name": "Daan Wierstra",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Daan Wierstra",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind;"
+            ]
+          }
+        ],
+        "cited_by_count": 7137,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9963,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OTdE",
+            "display_name": "Model Reduction and Neural Networks",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.986,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.86498123
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7106869
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.5819684
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.55689055
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.5273629
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.50327915
+          },
+          {
+            "id": "SkRDRENDR0VC",
+            "wikidata": "https://www.wikidata.org/wiki/Q14867674",
+            "display_name": "Swing",
+            "level": 2,
+            "score": 0.49125952
+          },
+          {
+            "id": "Sjg5QURDRUdHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12271",
+            "display_name": "Architecture",
+            "level": 2,
+            "score": 0.43012166
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.42526045
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.16738981
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.1227397
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract: We adapt the ideas underlying the success of Deep Q-Learning to the continuous action domain. We present an actor-critic, model-free algorithm based on the deterministic policy gradient that can operate over continuous action spaces. Using the same learning algorithm, network architecture and hyper-parameters, our algorithm robustly solves more than 20 simulated physics tasks, including classic problems such as cartpole swing-up, dexterous manipulation, legged locomotion and car driving. Our algorithm is able to find policies whose performance is competitive with those found by a planning algorithm with full access to the dynamics of the domain and its derivatives. We further demonstrate that for many of the tasks the algorithm can learn policies end-to-end: directly from raw pixel inputs.",
+        "cite_info": {
+          "GB/T 7714": "Lillicrap T, Hunt J J, Pritzel A, et al. Continuous control with deep reinforcement learning[A]. arXiv (Cornell University), 2016.",
+          "MLA": "Lillicrap, T, et al. \"Continuous control with deep reinforcement learning.\" arXiv (Cornell University) (2016).",
+          "APA": "Lillicrap, T., Hunt, J. J., Pritzel, A., Heess, N., Erez, T., Tassa, Y., ... & Wierstra, D. (2016). Continuous control with deep reinforcement learning. arXiv (Cornell University).",
+          "BibTeX": "@article{None,\n  title={Continuous control with deep reinforcement learning},\n  author={Lillicrap, Timothy and Hunt, Jonathan J. and Pritzel, Alexander and Heess, Nicolas and Erez, Tom and Tassa, Yuval and Silver, David and Wierstra, Daan},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [],
+        "referenced_works_count": 31
+      },
+      {
+        "id": "ZEJCNzhCOERCOUM",
+        "title": "Reinforcement Learning with Human Feedback for Realistic Traffic Simulation",
+        "doi": "10.1109/icra57147.2024.10610878",
+        "display_name": "Reinforcement Learning with Human Feedback for Realistic Traffic Simulation",
+        "publication_year": 2024,
+        "publication_date": "2024-05-13",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/icra57147.2024.10610878",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2309.00709",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdCQUNCQkQ",
+              "display_name": "Yulong Cao",
+              "orcid": "https://orcid.org/0009-0005-5126-5679"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0I3RkNEOEM",
+                "display_name": "Nvidia (United Kingdom)",
+                "ror": "https://ror.org/02kr42612",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDhBN0I3RkNEOEM",
+                  "UEI5ODc4OUVGRUM"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yulong Cao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "NVIDIA Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzhGREdBRkM",
+              "display_name": "Boris Ivanovic",
+              "orcid": "https://orcid.org/0000-0002-8698-202X"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0I3RkNEOEM",
+                "display_name": "Nvidia (United Kingdom)",
+                "ror": "https://ror.org/02kr42612",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDhBN0I3RkNEOEM",
+                  "UEI5ODc4OUVGRUM"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Boris Ivanovic",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "NVIDIA Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NGQkE3QkQ",
+              "display_name": "Chaowei Xiao",
+              "orcid": "https://orcid.org/0000-0002-7043-4926"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0I3RkNEOEM",
+                "display_name": "Nvidia (United Kingdom)",
+                "ror": "https://ror.org/02kr42612",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDhBN0I3RkNEOEM",
+                  "UEI5ODc4OUVGRUM"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chaowei Xiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "NVIDIA Research"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Qzc3N0E3Nzc",
+              "display_name": "Marco Pavone",
+              "orcid": "https://orcid.org/0000-0002-0206-4337"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0I3RkNEOEM",
+                "display_name": "Nvidia (United Kingdom)",
+                "ror": "https://ror.org/02kr42612",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDhBN0I3RkNEOEM",
+                  "UEI5ODc4OUVGRUM"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marco Pavone",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "NVIDIA Research"
+            ]
+          }
+        ],
+        "cited_by_count": 5,
+        "topics": [
+          {
+            "id": "YTg4N0dH",
+            "display_name": "Autonomous Vehicle Technology and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9967,
+            "subfield": {
+              "display_name": "Automotive Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0E"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QzlC",
+            "display_name": "Traffic control and management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9967,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QzlD",
+            "display_name": "Human-Automation Interaction and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.977,
+            "subfield": {
+              "display_name": "Social Psychology",
+              "id": "ejFpbXBsc2t6L0E5N0U"
+            },
+            "field": {
+              "display_name": "Psychology",
+              "id": "bXBsc2t6L0E5"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Error-driven learning",
+            "id": "cmw1M3Z5a3ovbHl5dnkta3lwMmx1LXNsaHl1cHVu",
+            "keyword": null,
+            "score": 0.456472
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.81440675
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7458318
+          },
+          {
+            "id": "SkJFR0E5QzdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5395689",
+            "display_name": "Error-driven learning",
+            "level": 3,
+            "score": 0.456472
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.45201075
+          },
+          {
+            "id": "SkRFOTdBQUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321905",
+            "display_name": "Reinforcement",
+            "level": 2,
+            "score": 0.41095942
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.39804146
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.38620675
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.13278067
+          },
+          {
+            "id": "SkRER0FGQUZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q633538",
+            "display_name": "Structural engineering",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Cao Y, Ivanovic B, Xiao C, et al. Reinforcement Learning with Human Feedback for Realistic Traffic Simulation[Z]. , 2024: 14428-14434.",
+          "MLA": "Cao, Y, et al. \"Reinforcement Learning with Human Feedback for Realistic Traffic Simulation.\"  (2024): 14428-14434.",
+          "APA": "Cao, Y., Ivanovic, B., Xiao, C.,  & Pavone, M. (2024). Reinforcement Learning with Human Feedback for Realistic Traffic Simulation. , 14428-14434.",
+          "BibTeX": "@article{10.1109/icra57147.2024.10610878,\n  title={Reinforcement Learning with Human Feedback for Realistic Traffic Simulation},\n  author={Cao, Yulong and Ivanovic, Boris and Xiao, Chaowei and Pavone, Marco},\n  journal={},\n  pages={14428--14434},\n  year={2024},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "14428",
+          "last_page": "14434"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 25
+      },
+      {
+        "id": "ZEI5R0ZGQ0VHREQ",
+        "title": "Playing Atari with Deep Reinforcement Learning",
+        "doi": "10.48550/arxiv.1312.5602",
+        "display_name": "Playing Atari with Deep Reinforcement Learning",
+        "publication_year": 2013,
+        "publication_date": "2013-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1312.5602",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1312.5602",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0ZHN0I4Qjk",
+              "display_name": "Volodymyr Mnih",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mnih, Volodymyr",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdBQjhFN0M",
+              "display_name": "Koray Kavukcuoglu",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kavukcuoglu, Koray",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Silver, David",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkFCRUE3Rkc",
+              "display_name": "Alex Graves",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Graves, Alex",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTg5OEVBRkE",
+              "display_name": "Ioannis Antonoglou",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Antonoglou, Ioannis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FHRzdDQTg",
+              "display_name": "Daan Wierstra",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wierstra, Daan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QjhBOUE5RUM",
+              "display_name": "Martin Riedmiller",
+              "orcid": "https://orcid.org/0000-0002-8465-5690"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Riedmiller, Martin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 5831,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.991,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Q0VC",
+            "display_name": "Artificial Intelligence in Games",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9682,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5ODc4",
+            "display_name": "Advanced Bandit Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9397,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Value (mathematics)",
+            "id": "cmw1M3Z5a3ovMmhzMWw",
+            "keyword": null,
+            "score": 0.47957677
+          },
+          {
+            "display_name": "Q-learning",
+            "id": "cmw1M3Z5a3oveC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.43904543
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.911521
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.738649
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.7202749
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.55041146
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.5474395
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.5255177
+          },
+          {
+            "id": "SjlFRUQ5RzhEQjc",
+            "wikidata": "https://www.wikidata.org/wiki/Q2912517",
+            "display_name": "Value (mathematics)",
+            "level": 2,
+            "score": 0.47957677
+          },
+          {
+            "id": "SjhCREJEQjdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1430750",
+            "display_name": "Bellman equation",
+            "level": 2,
+            "score": 0.47545645
+          },
+          {
+            "id": "Sjg5QURDRUdHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12271",
+            "display_name": "Architecture",
+            "level": 2,
+            "score": 0.45427167
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.44159564
+          },
+          {
+            "id": "SjhGRjg4RDdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2664563",
+            "display_name": "Q-learning",
+            "level": 3,
+            "score": 0.43904543
+          },
+          {
+            "id": "SkRFOTdBQUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321905",
+            "display_name": "Reinforcement",
+            "level": 2,
+            "score": 0.4269783
+          },
+          {
+            "id": "SjhEN0RBQURFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q355198",
+            "display_name": "Pixel",
+            "level": 2,
+            "score": 0.4224295
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.39606065
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.09222147
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.08697504
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.076031
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkRER0FGQUZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q633538",
+            "display_name": "Structural engineering",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We present the first deep learning model to successfully learn control policies directly from high-dimensional sensory input using reinforcement learning. The model is a convolutional neural network, trained with a variant of Q-learning, whose input is raw pixels and whose output is a value function estimating future rewards. We apply our method to seven Atari 2600 games from the Arcade Learning Environment, with no adjustment of the architecture or learning algorithm. We find that it outperforms all previous approaches on six of the games and surpasses a human expert on three of them.",
+        "cite_info": {
+          "GB/T 7714": "Mnih V, Kavukcuoglu K, Silver D, et al. Playing Atari with Deep Reinforcement Learning[A]. arXiv (Cornell University), 2013.",
+          "MLA": "Mnih, V, et al. \"Playing Atari with Deep Reinforcement Learning.\" arXiv (Cornell University) (2013).",
+          "APA": "Mnih, V., Kavukcuoglu, K., Silver, D., Graves, A., Antonoglou, I., Wierstra, D.,  & Riedmiller, M. (2013). Playing Atari with Deep Reinforcement Learning. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1312.5602,\n  title={Playing Atari with Deep Reinforcement Learning},\n  author={Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Graves, Alex and Antonoglou, Ioannis and Wierstra, Daan and Riedmiller, Martin},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2013},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

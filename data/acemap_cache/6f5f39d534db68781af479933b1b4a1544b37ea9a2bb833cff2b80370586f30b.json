@@ -1,0 +1,4046 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=reinforcement+learning+with+human+feedback&order=desc&page=2&size=10",
+  "params": {
+    "keyword": "reinforcement learning with human feedback",
+    "order": "desc",
+    "page": 2,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-18T12:43:07.856255+00:00",
+  "response_sha256": "f68075a014dbc43a5bf39a82fec8b590eb2525b84a2c3f1fc7de163fe7e56f5a",
+  "response": {
+    "results": [
+      {
+        "id": "ZEI5OUQ5RUZCNzg",
+        "title": "Training language models to follow instructions with human feedback",
+        "doi": "10.48550/arxiv.2203.02155",
+        "display_name": "Training language models to follow instructions with human feedback",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2203.02155",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2203.02155",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REZHQkc4RUI",
+              "display_name": "Long Ouyang",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ouyang, Long",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0VDRTdFN0U",
+              "display_name": "Jeff Wu",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wu, Jeff",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0FHQUI3QUY",
+              "display_name": "Xu Jiang",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jiang, Xu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0I5RkNDRDc",
+              "display_name": "Diogo Almeida",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Almeida, Diogo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTk3RURHREM",
+              "display_name": "Carroll L. Wainwright",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wainwright, Carroll L.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUZFRTlBRjg",
+              "display_name": "Pamela Mishkin",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mishkin, Pamela",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBR0FGR0c",
+              "display_name": "Chong Zhang",
+              "orcid": "https://orcid.org/0000-0002-2162-4344"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhang, Chong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0U5RkdBOUE",
+              "display_name": "Sandhini Agarwal",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Agarwal, Sandhini",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTk5N0NCQjk",
+              "display_name": "Katarina Slama",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Slama, Katarina",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REM3Nzk4REU",
+              "display_name": "Alex Ray",
+              "orcid": "https://orcid.org/0000-0001-5760-7821"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ray, Alex",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4Nzk4REY5RUY",
+              "display_name": "John Schulman",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Schulman, John",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0VGRDhFRUU",
+              "display_name": "Jacob Hilton",
+              "orcid": "https://orcid.org/0000-0003-1931-9516"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hilton, Jacob",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODg5N0VBN0M",
+              "display_name": "Fraser Kelton",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kelton, Fraser",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUU4RzlBREc",
+              "display_name": "Luke E. Miller",
+              "orcid": "https://orcid.org/0000-0002-7865-881X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Miller, Luke",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODhFOEdFRjk",
+              "display_name": "Maddie Simens",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Simens, Maddie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdBN0NHR0Y",
+              "display_name": "Amanda Askell",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Askell, Amanda",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODdERUJGQjg",
+              "display_name": "Peter Welinder",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Welinder, Peter",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0dDNzk3REQ",
+              "display_name": "Paul Christiano",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Christiano, Paul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdDRzlBOTg",
+              "display_name": "Jan Leike",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Leike, Jan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUZGRjlDRkY",
+              "display_name": "Ryan Lowe",
+              "orcid": "https://orcid.org/0000-0002-7080-8406"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lowe, Ryan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 3154,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9944,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9629,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5NzlE",
+            "display_name": "Explainable Artificial Intelligence (XAI)",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.962,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Training set",
+            "id": "cmw1M3Z5a3ovMHlocHVwdW4temww",
+            "keyword": null,
+            "score": 0.5044843
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8601968
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.78678775
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.77025944
+          },
+          {
+            "id": "SjlFRjdDRkRGRjk",
+            "wikidata": "https://www.wikidata.org/wiki/Q7520643",
+            "display_name": "Simple (philosophy)",
+            "level": 2,
+            "score": 0.5595702
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.5496878
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5492983
+          },
+          {
+            "id": "Sjk3QkE5QThDOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q905424",
+            "display_name": "Range (aeronautics)",
+            "level": 2,
+            "score": 0.5058255
+          },
+          {
+            "id": "SkM4REE5N0dH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+            "display_name": "Training set",
+            "level": 2,
+            "score": 0.5044843
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.44980398
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.39584786
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.32342207
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.097115844
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHOUNEOUI3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q228736",
+            "display_name": "Materials science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDR0dGQzc4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q181790",
+            "display_name": "Composite material",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, our results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent.",
+        "cite_info": {
+          "GB/T 7714": "Ouyang L, Wu J, Jiang X, et al. Training language models to follow instructions with human feedback[A]. arXiv (Cornell University), 2022.",
+          "MLA": "Ouyang, L, et al. \"Training language models to follow instructions with human feedback.\" arXiv (Cornell University) (2022).",
+          "APA": "Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C. L., Mishkin, P., ... & Lowe, R. (2022). Training language models to follow instructions with human feedback. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2203.02155,\n  title={Training language models to follow instructions with human feedback},\n  author={Ouyang, Long and Wu, Jeff and Jiang, Xu and Almeida, Diogo and Wainwright, Carroll L. and Mishkin, Pamela and Zhang, Chong and Agarwal, Sandhini and Slama, Katarina and Ray, Alex and Schulman, John and Hilton, Jacob and Kelton, Fraser and Miller, Luke E. and Simens, Maddie and Askell, Amanda and Welinder, Peter and Christiano, Paul and Leike, Jan and Lowe, Ryan},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBOUI5R0VGRzg",
+        "title": "Deploying Offline Reinforcement Learning with Human Feedback",
+        "doi": "10.48550/arxiv.2303.07046",
+        "display_name": "Deploying Offline Reinforcement Learning with Human Feedback",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2303.07046",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2303.07046",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkNFQUJEOUQ",
+              "display_name": "Ziniu Li",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Li, Ziniu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdERENGOEI",
+              "display_name": "Ke Xu",
+              "orcid": "https://orcid.org/0000-0003-2587-8517"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Xu, Ke",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBOUJBNzg",
+              "display_name": "Liu Liu",
+              "orcid": "https://orcid.org/0000-0003-4218-8008"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Liu, Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REU5QTlGOUM",
+              "display_name": "Lanqing Li",
+              "orcid": "https://orcid.org/0000-0003-1998-4022"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Li, Lanqing",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODlGRkNGR0I",
+              "display_name": "Deheng Ye",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ye, Deheng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OENHRzg5QUI",
+              "display_name": "Peilin Zhao",
+              "orcid": "https://orcid.org/0000-0001-8543-3953"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhao, Peilin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 2,
+        "topics": [
+          {
+            "id": "YTg3QzlC",
+            "display_name": "Traffic control and management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9765,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RTdC",
+            "display_name": "Mobile Crowdsensing and Crowdsourcing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9738,
+            "subfield": {
+              "display_name": "Computer Science Applications",
+              "id": "ejFpbXBsc2t6LzhFN0Q"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9726,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Offline learning",
+            "id": "cmw1M3Z5a3ovdm1tc3B1bC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.58267474
+          },
+          {
+            "display_name": "Online and offline",
+            "id": "cmw1M3Z5a3ovdnVzcHVsLWh1ay12bW1zcHVs",
+            "keyword": null,
+            "score": 0.42791075
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8966379
+          },
+          {
+            "id": "Sjg3Q0FBR0FEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+            "display_name": "Software deployment",
+            "level": 2,
+            "score": 0.8921771
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8255199
+          },
+          {
+            "id": "SjlFRjdCRzc4QUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q7079636",
+            "display_name": "Offline learning",
+            "level": 3,
+            "score": 0.58267474
+          },
+          {
+            "id": "SjhEQ0JEQkJBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1570441",
+            "display_name": "Parameterized complexity",
+            "level": 2,
+            "score": 0.5759314
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5749209
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.57228
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.52041066
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.45452985
+          },
+          {
+            "id": "SjlHRkQ3RkVCN0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q15946010",
+            "display_name": "Online learning",
+            "level": 2,
+            "score": 0.43032387
+          },
+          {
+            "id": "SjlFRjc4Nzk4OUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q10928179",
+            "display_name": "Online and offline",
+            "level": 2,
+            "score": 0.42791075
+          },
+          {
+            "id": "SkJHRUVCOENC",
+            "wikidata": "https://www.wikidata.org/wiki/Q131765",
+            "display_name": "Multimedia",
+            "level": 1,
+            "score": 0.09828949
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Reinforcement learning (RL) has shown promise for decision-making tasks in real-world applications. One practical framework involves training parameterized policy models from an offline dataset and subsequently deploying them in an online environment. However, this approach can be risky since the offline training may not be perfect, leading to poor performance of the RL models that may take dangerous actions. To address this issue, we propose an alternative framework that involves a human supervising the RL models and providing additional feedback in the online deployment phase. We formalize this online deployment problem and develop two approaches. The first approach uses model selection and the upper confidence bound algorithm to adaptively select a model to deploy from a candidate set of trained offline RL models. The second approach involves fine-tuning the model in the online deployment phase when a supervision signal arrives. We demonstrate the effectiveness of these approaches for robot locomotion control and traffic light control tasks through empirical validation.",
+        "cite_info": {
+          "GB/T 7714": "Li Z, Xu K, Liu L, et al. Deploying Offline Reinforcement Learning with Human Feedback[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Li, Z, et al. \"Deploying Offline Reinforcement Learning with Human Feedback.\" arXiv (Cornell University) (2023).",
+          "APA": "Li, Z., Xu, K., Liu, L., Li, L., Ye, D.,  & Zhao, P. (2023). Deploying Offline Reinforcement Learning with Human Feedback. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2303.07046,\n  title={Deploying Offline Reinforcement Learning with Human Feedback},\n  author={Li, Ziniu and Xu, Ke and Liu, Liu and Li, Lanqing and Ye, Deheng and Zhao, Peilin},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBOThBRzk4QTc",
+        "title": "Deep reinforcement learning from human preferences",
+        "doi": "10.48550/arxiv.1706.03741",
+        "display_name": "Deep reinforcement learning from human preferences",
+        "publication_year": 2017,
+        "publication_date": "2017-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1706.03741",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1706.03741",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0dDNzk3REQ",
+              "display_name": "Paul Christiano",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Christiano, Paul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdDRzlBOTg",
+              "display_name": "Jan Leike",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Leike, Jan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUdCRENERkM",
+              "display_name": "T. B. Brown",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Brown, Tom B.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUNEQzhGOTc",
+              "display_name": "Miljan Martic",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Martic, Miljan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZHRkVFQTk",
+              "display_name": "Shane Legg",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Legg, Shane",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REQ4R0VBR0I",
+              "display_name": "Dario Amodei",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Amodei, Dario",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 628,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9938,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9209,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.89300245
+          },
+          {
+            "id": "SjlFRjdDR0ZBN0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q65921492",
+            "display_name": "Flexibility (engineering)",
+            "level": 2,
+            "score": 0.8272027
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.753171
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.57689375
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5242482
+          },
+          {
+            "id": "SjhBREQ5Rzg3",
+            "wikidata": "https://www.wikidata.org/wiki/Q193139",
+            "display_name": "Trajectory",
+            "level": 2,
+            "score": 0.4904656
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.48747492
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.4664822
+          },
+          {
+            "id": "SkJGODdBQkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q599031",
+            "display_name": "State (computer science)",
+            "level": 2,
+            "score": 0.4310581
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RURHQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q333",
+            "display_name": "Astronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "For sophisticated reinforcement learning (RL) systems to interact usefully with real-world environments, we need to communicate complex goals to these systems. In this work, we explore goals defined in terms of (non-expert) human preferences between pairs of trajectory segments. We show that this approach can effectively solve complex RL tasks without access to the reward function, including Atari games and simulated robot locomotion, while providing feedback on less than one percent of our agent's interactions with the environment. This reduces the cost of human oversight far enough that it can be practically applied to state-of-the-art RL systems. To demonstrate the flexibility of our approach, we show that we can successfully train complex novel behaviors with about an hour of human time. These behaviors and environments are considerably more complex than any that have been previously learned from human feedback.",
+        "cite_info": {
+          "GB/T 7714": "Christiano P, Leike J, Brown T B, et al. Deep reinforcement learning from human preferences[A]. arXiv (Cornell University), 2017.",
+          "MLA": "Christiano, P, et al. \"Deep reinforcement learning from human preferences.\" arXiv (Cornell University) (2017).",
+          "APA": "Christiano, P., Leike, J., Brown, T. B., Martic, M., Legg, S.,  & Amodei, D. (2017). Deep reinforcement learning from human preferences. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1706.03741,\n  title={Deep reinforcement learning from human preferences},\n  author={Christiano, Paul and Leike, Jan and Brown, T. B. and Martic, Miljan and Legg, Shane and Amodei, Dario},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEI5RkVERUI4Rjg",
+        "title": "Learning to summarize from human feedback",
+        "doi": "10.48550/arxiv.2009.01325",
+        "display_name": "Learning to summarize from human feedback",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2009.01325",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2009.01325",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEdDRUNENzg",
+              "display_name": "Nisan Stiennon",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Stiennon, Nisan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REZHQkc4RUI",
+              "display_name": "Long Ouyang",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ouyang, Long",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0VDRTdFN0U",
+              "display_name": "Jeff Wu",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wu, Jeff",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0dDQzhBR0I",
+              "display_name": "Daniel M. Ziegler",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ziegler, Daniel M.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUZGRjlDRkY",
+              "display_name": "Ryan Lowe",
+              "orcid": "https://orcid.org/0000-0002-7080-8406"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lowe, Ryan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzhFQkFBREc",
+              "display_name": "Chelsea Voss",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Voss, Chelsea",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzg5QzdFREU",
+              "display_name": "Alec Radford",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Radford, Alec",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REQ4R0VBR0I",
+              "display_name": "Dario Amodei",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Amodei, Dario",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0dDNzk3REQ",
+              "display_name": "Paul Christiano",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Christiano, Paul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 375,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9956,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBN0ZB",
+            "display_name": "Advanced Text Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9851,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Transfer of learning",
+            "id": "cmw1M3Z5a3ovMHlodXptbHktdm0tc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.5997111
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhFN0ZDRkNDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1394144",
+            "display_name": "Automatic summarization",
+            "level": 2,
+            "score": 0.90348995
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.78889954
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.62989867
+          },
+          {
+            "id": "SjhDN0ZHR0I4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1820378",
+            "display_name": "Transfer of learning",
+            "level": 2,
+            "score": 0.5997111
+          },
+          {
+            "id": "SjlFRUdDQTdFQ0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q1207505",
+            "display_name": "Quality (philosophy)",
+            "level": 2,
+            "score": 0.5964182
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5958729
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.57453114
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.5340416
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.32282823
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRUVBRDdFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+            "display_name": "Management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "As language models become more powerful, training and evaluation are increasingly bottlenecked by the data and metrics used for a particular task. For example, summarization models are often trained to predict human reference summaries and evaluated using ROUGE, but both of these metrics are rough proxies for what we really care about -- summary quality. In this work, we show that it is possible to significantly improve summary quality by training a model to optimize for human preferences. We collect a large, high-quality dataset of human comparisons between summaries, train a model to predict the human-preferred summary, and use that model as a reward function to fine-tune a summarization policy using reinforcement learning. We apply our method to a version of the TL;DR dataset of Reddit posts and find that our models significantly outperform both human reference summaries and much larger models fine-tuned with supervised learning alone. Our models also transfer to CNN/DM news articles, producing summaries nearly as good as the human reference without any news-specific fine-tuning. We conduct extensive analyses to understand our human feedback dataset and fine-tuned models We establish that our reward model generalizes to new datasets, and that optimizing our reward model results in better summaries than optimizing ROUGE according to humans. We hope the evidence from our paper motivates machine learning researchers to pay closer attention to how their training loss affects the model behavior they actually want.",
+        "cite_info": {
+          "GB/T 7714": "Stiennon N, Ouyang L, Wu J, et al. Learning to summarize from human feedback[A]. arXiv (Cornell University), 2020.",
+          "MLA": "Stiennon, N, et al. \"Learning to summarize from human feedback.\" arXiv (Cornell University) (2020).",
+          "APA": "Stiennon, N., Ouyang, L., Wu, J., Ziegler, D. M., Lowe, R., Voss, C., ... & Christiano, P. (2020). Learning to summarize from human feedback. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2009.01325,\n  title={Learning to summarize from human feedback},\n  author={Stiennon, Nisan and Ouyang, Long and Wu, Jeff and Ziegler, Daniel M. and Lowe, Ryan and Voss, Chelsea and Radford, Alec and Amodei, Dario and Christiano, Paul},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlDQ0FBN0E5OUI",
+        "title": "Neural Architecture Search with Reinforcement Learning",
+        "doi": "10.48550/arxiv.1611.01578",
+        "display_name": "Neural Architecture Search with Reinforcement Learning",
+        "publication_year": 2016,
+        "publication_date": "2016-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1611.01578",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1611.01578",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUQ3REJCOUU",
+              "display_name": "Barret Zoph",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Barret Zoph",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkZDQzg3R0E",
+              "display_name": "Quoc V. Le",
+              "orcid": "https://orcid.org/0000-0002-1087-2844"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Quoc V. Le",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 3808,
+        "topics": [
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9985,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9976,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9964,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.77092266
+          },
+          {
+            "id": "Sjg5QURDRUdHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12271",
+            "display_name": "Architecture",
+            "level": 2,
+            "score": 0.6495098
+          },
+          {
+            "id": "SkRFOTdBQUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321905",
+            "display_name": "Reinforcement",
+            "level": 2,
+            "score": 0.5947933
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5225584
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.42598996
+          },
+          {
+            "id": "SjhGRjhCRUZHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q147638",
+            "display_name": "Cognitive science",
+            "level": 1,
+            "score": 0.33258706
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.30658767
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.10619584
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.091008395
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.05524382
+          }
+        ],
+        "abstract": "Neural networks are powerful and flexible models that work well for many difficult learning tasks in image, speech and natural language understanding. Despite their success, neural networks are still hard to design. In this paper, we use a recurrent network to generate the model descriptions of neural networks and train this RNN with reinforcement learning to maximize the expected accuracy of the generated architectures on a validation set. On the CIFAR-10 dataset, our method, starting from scratch, can design a novel network architecture that rivals the best human-invented architecture in terms of test set accuracy. Our CIFAR-10 model achieves a test error rate of 3.65, which is 0.09 percent better and 1.05x faster than the previous state-of-the-art model that used a similar architectural scheme. On the Penn Treebank dataset, our model can compose a novel recurrent cell that outperforms the widely-used LSTM cell, and other state-of-the-art baselines. Our cell achieves a test set perplexity of 62.4 on the Penn Treebank, which is 3.6 perplexity better than the previous state-of-the-art model. The cell can also be transferred to the character language modeling task on PTB and achieves a state-of-the-art perplexity of 1.214.",
+        "cite_info": {
+          "GB/T 7714": "Zoph B, Le Q V. Neural Architecture Search with Reinforcement Learning[A]. arXiv (Cornell University), 2016.",
+          "MLA": "Zoph, B, and Quoc V. Le. \"Neural Architecture Search with Reinforcement Learning.\" arXiv (Cornell University) (2016).",
+          "APA": "Zoph, B.,  & Le, Q. V. (2016). Neural Architecture Search with Reinforcement Learning. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1611.01578,\n  title={Neural Architecture Search with Reinforcement Learning},\n  author={Zoph, Barret and Le, Quoc V.},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 45
+      },
+      {
+        "id": "ZDk3R0ZCQjhDOEY",
+        "title": "Policy Shaping: Integrating Human Feedback with Reinforcement Learning",
+        "doi": null,
+        "display_name": "Policy Shaping: Integrating Human Feedback with Reinforcement Learning",
+        "publication_year": 2013,
+        "publication_date": "2013-12-05",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://papers.nips.cc/paper/5187-policy-shaping-integrating-human-feedback-with-reinforcement-learning.pdf",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCOTdEN0c",
+            "display_name": "Neural Information Processing Systems",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDhFQUdERUY",
+              "display_name": "Shane Griffith",
+              "orcid": "https://orcid.org/0000-0003-4215-4537"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shane Griffith",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College Of Computing, Georgia Institute of Technology, Atlanta, GA#TAB#"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTdHOEM4Qjg",
+              "display_name": "K.A. Subramanian",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kaushik Subramanian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College Of Computing, Georgia Institute of Technology, Atlanta, GA#TAB#"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUVHRkJEQkE",
+              "display_name": "Jonathan Scholz",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jonathan Scholz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College Of Computing, Georgia Institute of Technology, Atlanta, GA#TAB#"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Rzg5ODlFOUE",
+              "display_name": "Charles L. Isbell",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Charles Isbell",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College Of Computing, Georgia Institute of Technology, Atlanta, GA#TAB#"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RERFR0VBOUU",
+              "display_name": "Andrea L. Thomaz",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andrea L Thomaz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College Of Computing, Georgia Institute of Technology, Atlanta, GA#TAB#"
+            ]
+          }
+        ],
+        "cited_by_count": 299,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUQ3",
+            "display_name": "Software Engineering Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9832,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9801,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Policy learning",
+            "id": "cmw1M3Z5a3ovd3ZzcGo1LXNsaHl1cHVu",
+            "keyword": null,
+            "score": 0.48420548
+          },
+          {
+            "display_name": "Feedback Control",
+            "id": "cmw1M3Z5a3ovbWxsa2loanItanZ1MHl2cw",
+            "keyword": null,
+            "score": 0.41794902
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8460744
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.75085956
+          },
+          {
+            "id": "SkQ4RUdFQkRD",
+            "wikidata": "https://www.wikidata.org/wiki/Q1188986",
+            "display_name": "Term (time)",
+            "level": 2,
+            "score": 0.50149536
+          },
+          {
+            "id": "Sjg3RURFQUY4QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q812534",
+            "display_name": "Bayesian probability",
+            "level": 2,
+            "score": 0.500129
+          },
+          {
+            "id": "SjlFRUdCQURCQTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q30672407",
+            "display_name": "Policy learning",
+            "level": 2,
+            "score": 0.48420548
+          },
+          {
+            "id": "SkJGODdBQkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q599031",
+            "display_name": "State (computer science)",
+            "level": 2,
+            "score": 0.48261154
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.46955565
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.46228388
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.450078
+          },
+          {
+            "id": "SkE3OEZEQzhENzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q183635",
+            "display_name": "Feedback control",
+            "level": 2,
+            "score": 0.41794902
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.3280958
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.1044665
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.08847794
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.0756214
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "A long term goal of Interactive Reinforcement Learning is to incorporate nonexpert human feedback to solve complex tasks. Some state-of-the-art methods have approached this problem by mapping human information to rewards and values and iterating over them to compute better control policies. In this paper we argue for an alternate, more effective characterization of human feedback: Policy Shaping. We introduce Advise, a Bayesian approach that attempts to maximize the information gained from human feedback by utilizing it as direct policy labels. We compare Advise to state-of-the-art approaches and show that it can outperform them and is robust to infrequent and inconsistent human feedback.",
+        "cite_info": {
+          "GB/T 7714": "Griffith S, Subramanian K, Scholz J, et al. Policy Shaping: Integrating Human Feedback with Reinforcement Learning[C]//Neural Information Processing Systems. 2013, 26: 2625-2633.",
+          "MLA": "Griffith, S, et al. \"Policy Shaping: Integrating Human Feedback with Reinforcement Learning.\" Neural Information Processing Systems. 2013.",
+          "APA": "Griffith, S., Subramanian, K., Scholz, J., Isbell, C. L.,  & Thomaz, A. L. (2013). Policy Shaping: Integrating Human Feedback with Reinforcement Learning. Neural Information Processing Systems, 26 (pp. 2625-2633).",
+          "BibTeX": "@inproceedings{None,\n  title={Policy Shaping: Integrating Human Feedback with Reinforcement Learning},\n  author={Griffith, Shane and Subramanian, K.A. and Scholz, Jonathan and Isbell, Charles L. and Thomaz, Andrea L.},\n  booktitle={Neural Information Processing Systems},\n  pages={2625--2633},\n  year={2013},\n}"
+        },
+        "biblio": {
+          "volume": "26",
+          "issue": null,
+          "first_page": "2625",
+          "last_page": "2633"
+        },
+        "indexed_in": [],
+        "referenced_works_count": 23
+      },
+      {
+        "id": "ZDlHREE4RENCNzc",
+        "title": "Human-like autonomous car-following model with deep reinforcement learning",
+        "doi": "10.1016/j.trc.2018.10.024",
+        "display_name": "Human-like autonomous car-following model with deep reinforcement learning",
+        "publication_year": 2018,
+        "publication_date": "2018-11-11",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.trc.2018.10.024",
+          "pdf_url": null,
+          "source": {
+            "id": "WkRCQzg4ODc5",
+            "display_name": "Transportation Research Part C Emerging Technologies",
+            "issn_l": "0968-090X",
+            "issn": [
+              "0968-090X",
+              "1879-2359"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": "https://arxiv.org/pdf/1901.00569",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0ZCODc4Rzk",
+              "display_name": "Meixin Zhu",
+              "orcid": "https://orcid.org/0000-0003-3291-3616"
+            },
+            "institutions": [
+              {
+                "id": "UDhBOUU5QUVEN0c",
+                "display_name": "Ministry of Education of the People's Republic of China",
+                "ror": "https://ror.org/01mv9t934",
+                "country_code": "CN",
+                "type": "government",
+                "lineage": [
+                  "UDhBOUU5QUVEN0c",
+                  "UEI5ODc4OUVBRzc"
+                ]
+              },
+              {
+                "id": "UDg4REdDQUVGNw",
+                "display_name": "Tongji University",
+                "ror": "https://ror.org/03rc6as71",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg4REdDQUVGNw"
+                ]
+              },
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Meixin Zhu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Civil and Environmental Engineering, University of Washington, Seattle, WA 98195-2700, USA",
+              "Key Laboratory of Road and Traffic Engineering, Ministry of Education, Shanghai 201804, China",
+              "School of Transportation Engineering, Tongji University, Shanghai 201804, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQUREQkI",
+              "display_name": "Xuesong Wang",
+              "orcid": "https://orcid.org/0000-0001-8046-3213"
+            },
+            "institutions": [
+              {
+                "id": "UDhBOUU5QUVEN0c",
+                "display_name": "Ministry of Education of the People's Republic of China",
+                "ror": "https://ror.org/01mv9t934",
+                "country_code": "CN",
+                "type": "government",
+                "lineage": [
+                  "UDhBOUU5QUVEN0c",
+                  "UEI5ODc4OUVBRzc"
+                ]
+              },
+              {
+                "id": "UDg4REdDQUVGNw",
+                "display_name": "Tongji University",
+                "ror": "https://ror.org/03rc6as71",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg4REdDQUVGNw"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Xuesong Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Key Laboratory of Road and Traffic Engineering, Ministry of Education, Shanghai 201804, China",
+              "School of Transportation Engineering, Tongji University, Shanghai 201804, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3ODk5REZERkU",
+              "display_name": "Yinhai Wang",
+              "orcid": "https://orcid.org/0000-0002-4180-5628"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yinhai Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Civil and Environmental Engineering, University of Washington, Seattle, WA 98195-2700, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 432,
+        "topics": [
+          {
+            "id": "YTg3QzlC",
+            "display_name": "Traffic control and management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3REdG",
+            "display_name": "Transportation Planning and Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9983,
+            "subfield": {
+              "display_name": "Transportation",
+              "id": "ejFpbXBsc2t6L0FBOEE"
+            },
+            "field": {
+              "display_name": "Social Sciences",
+              "id": "bXBsc2t6L0FB"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4N0dH",
+            "display_name": "Autonomous Vehicle Technology and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9972,
+            "subfield": {
+              "display_name": "Automotive Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0E"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Function Approximation",
+            "id": "cmw1M3Z5a3ovbTF1ajBwdnUtaHd3eXY0cHRoMHB2dQ",
+            "keyword": null,
+            "score": 0.459984
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8005874
+          },
+          {
+            "id": "SjhFRThCRkE4Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q170084",
+            "display_name": "Generalization",
+            "level": 2,
+            "score": 0.6678311
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.65818083
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.59972095
+          },
+          {
+            "id": "Sjg4RUZHREZENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q11376",
+            "display_name": "Acceleration",
+            "level": 2,
+            "score": 0.5996855
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5468211
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.53272307
+          },
+          {
+            "id": "SkJFRUdEQkM3",
+            "wikidata": "https://www.wikidata.org/wiki/Q508378",
+            "display_name": "Intelligent transportation system",
+            "level": 2,
+            "score": 0.5226771
+          },
+          {
+            "id": "Skc4RkVBRTlD",
+            "wikidata": "https://www.wikidata.org/wiki/Q3445816",
+            "display_name": "Function approximation",
+            "level": 3,
+            "score": 0.459984
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.41970626
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.37626386
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3614363
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.20909643
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.12934226
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCRThFREdDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q77590",
+            "display_name": "Civil engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Zhu M, Wang X, Wang Y. Human-like autonomous car-following model with deep reinforcement learning[J]. Transportation Research Part C Emerging Technologies, 2018, 97: 348-368.",
+          "MLA": "Zhu, M, Xuesong Wang, and Yinhai Wang. \"Human-like autonomous car-following model with deep reinforcement learning.\" Transportation Research Part C Emerging Technologies 97 (2018): 348-368.",
+          "APA": "Zhu, M., Wang, X.,  & Wang, Y. (2018). Human-like autonomous car-following model with deep reinforcement learning. Transportation Research Part C Emerging Technologies, 97, 348-368.",
+          "BibTeX": "@article{10.1016/j.trc.2018.10.024,\n  title={Human-like autonomous car-following model with deep reinforcement learning},\n  author={Zhu, Meixin and Wang, Xuesong and Wang, Yinhai},\n  journal={Transportation Research Part C Emerging Technologies},\n  volume={97},\n  pages={348--368},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "97",
+          "issue": null,
+          "first_page": "348",
+          "last_page": "368"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 42
+      },
+      {
+        "id": "ZDlHREI4OEJENzk",
+        "title": "Feedback Control For Cassie With Deep Reinforcement Learning",
+        "doi": "10.1109/iros.2018.8593722",
+        "display_name": "Feedback Control For Cassie With Deep Reinforcement Learning",
+        "publication_year": 2018,
+        "publication_date": "2018-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iros.2018.8593722",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFQUI",
+            "display_name": "2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/1803.05580",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlGRkU5REQ",
+              "display_name": "Zhaoming Xie",
+              "orcid": "https://orcid.org/0000-0003-1948-1767"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOEdCQ0JHNw",
+                "display_name": "University of British Columbia",
+                "ror": "https://ror.org/03rmrcq20",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOEdCQ0JHNw",
+                  "UEI5ODc4OUZDQUI",
+                  "UEJBRkU4Q0JHOEc"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhaoming Xie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of British Columbia, Vancouver, BC, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkNBQzhGODc",
+              "display_name": "Glen Berseth",
+              "orcid": "https://orcid.org/0000-0001-7351-8028"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOEdCQ0JHNw",
+                "display_name": "University of British Columbia",
+                "ror": "https://ror.org/03rmrcq20",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOEdCQ0JHNw",
+                  "UEI5ODc4OUZDQUI",
+                  "UEJBRkU4Q0JHOEc"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Glen Berseth",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of British Columbia, Vancouver, BC, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkFBN0FFRDg",
+              "display_name": "Patrick Clary",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBODlCR0ZCRw",
+                "display_name": "Oregon State University",
+                "ror": "https://ror.org/00ysfqy60",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBODlCR0ZCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Patrick Clary",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Dynamic Robotics Laboratory, Oregon State University, Corvallis, OR, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OURCN0VFRzk",
+              "display_name": "Jonathan Hurst",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBODlCR0ZCRw",
+                "display_name": "Oregon State University",
+                "ror": "https://ror.org/00ysfqy60",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBODlCR0ZCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jonathan Hurst",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Dynamic Robotics Laboratory, Oregon State University, Corvallis, OR, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QzlFQkY5QkQ",
+              "display_name": "Michiel van de Panne",
+              "orcid": "https://orcid.org/0000-0002-9123-3672"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOEdCQ0JHNw",
+                "display_name": "University of British Columbia",
+                "ror": "https://ror.org/03rmrcq20",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOEdCQ0JHNw",
+                  "UEI5ODc4OUZDQUI",
+                  "UEJBRkU4Q0JHOEc"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michiel van de Panne",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of British Columbia, Vancouver, BC, Canada"
+            ]
+          }
+        ],
+        "cited_by_count": 167,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9978,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9962,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.72365093
+          },
+          {
+            "display_name": "Feedback linearization",
+            "id": "cmw1M3Z5a3ovbWxsa2loanItc3B1bGh5cDZoMHB2dQ",
+            "keyword": null,
+            "score": 0.4760311
+          },
+          {
+            "display_name": "Linearization",
+            "id": "cmw1M3Z5a3ovc3B1bGh5cDZoMHB2dQ",
+            "keyword": null,
+            "score": 0.46208972
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.7657031
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.72365093
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.71556395
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.555532
+          },
+          {
+            "id": "Sjg3RDhGR0FHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q176789",
+            "display_name": "Markov decision process",
+            "level": 3,
+            "score": 0.51049435
+          },
+          {
+            "id": "SkZDRUFERkVC",
+            "wikidata": "https://www.wikidata.org/wiki/Q672139",
+            "display_name": "Feedback linearization",
+            "level": 3,
+            "score": 0.4760311
+          },
+          {
+            "id": "SjhCQ0NEQ0E5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q852514",
+            "display_name": "Motion control",
+            "level": 3,
+            "score": 0.46259135
+          },
+          {
+            "id": "Sjg4OTg3Nzk4",
+            "wikidata": "https://www.wikidata.org/wiki/Q1520713",
+            "display_name": "Linearization",
+            "level": 3,
+            "score": 0.46208972
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.4595953
+          },
+          {
+            "id": "SkE4Q0E4RzhF",
+            "wikidata": "https://www.wikidata.org/wiki/Q915157",
+            "display_name": "Robust control",
+            "level": 3,
+            "score": 0.44128737
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.43162772
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.426689
+          },
+          {
+            "id": "SjhEOEZCN0M4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q186131",
+            "display_name": "Terrain",
+            "level": 2,
+            "score": 0.41644108
+          },
+          {
+            "id": "SjhFQzc3RzlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q959968",
+            "display_name": "Control system",
+            "level": 2,
+            "score": 0.27375355
+          },
+          {
+            "id": "SjhDR0ZGRDhCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov process",
+            "level": 2,
+            "score": 0.24104354
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.20987836
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.17653197
+          },
+          {
+            "id": "SjhDRkQ5OUdBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q660848",
+            "display_name": "Nonlinear system",
+            "level": 2,
+            "score": 0.13084295
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.08318362
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRzdBOUdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7150",
+            "display_name": "Ecology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Bipedal locomotion skills are challenging to develop. Control strategies often use local linearization of the dynamics in conjunction with reduced-order abstractions to yield tractable solutions. In these model-based control strategies, the controller is often not fully aware of many details, including torque limits, joint limits, and other non-linearities that are necessarily excluded from the control computations for simplicity. Deep reinforcement learning (DRL) offers a promising model-free approach for controlling bipedal locomotion which can more fully exploit the dynamics. However, current results in the machine learning literature are often based on ad-hoc simulation models that are not based on corresponding hardware. Thus it remains unclear how well DRL will succeed on realizable bipedal robots. In this paper, we demonstrate the effectiveness of DRL using a realistic model of Cassie, a bipedal robot. By formulating a feedback control problem as finding the optimal policy for a Markov Decision Process, we are able to learn robust walking controllers that imitate a reference motion with DRL. Controllers for different walking speeds are learned by imitating simple time-scaled versions of the original reference motion. Controller robustness is demonstrated through several challenging tests, including sensory delay, walking blindly on irregular terrain and unexpected pushes at the pelvis. We also show we can interpolate between individual policies and that robustness can be improved with an interpolated policy.",
+        "cite_info": {
+          "GB/T 7714": "Xie Z, Berseth G, Clary P, et al. Feedback Control For Cassie With Deep Reinforcement Learning[C]//2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2018: 1241-1246.",
+          "MLA": "Xie, Z, et al. \"Feedback Control For Cassie With Deep Reinforcement Learning.\" 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2018.",
+          "APA": "Xie, Z., Berseth, G., Clary, P., Hurst, J.,  & Panne, M. v. d. (2018). Feedback Control For Cassie With Deep Reinforcement Learning. 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 1241-1246).",
+          "BibTeX": "@inproceedings{10.1109/iros.2018.8593722,\n  title={Feedback Control For Cassie With Deep Reinforcement Learning},\n  author={Xie, Zhaoming and Berseth, Glen and Clary, Patrick and Hurst, Jonathan and Panne, Michiel van de},\n  booktitle={2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n  pages={1241--1246},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1241",
+          "last_page": "1246"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 24
+      },
+      {
+        "id": "ZEE4Nzk4RjdDQkU",
+        "title": "Reinforcement Learning with Neural Networks for Quantum Feedback",
+        "doi": "10.1103/physrevx.8.031084",
+        "display_name": "Reinforcement Learning with Neural Networks for Quantum Feedback",
+        "publication_year": 2018,
+        "publication_date": "2018-09-27",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1103/physrevx.8.031084",
+          "pdf_url": "http://link.aps.org/pdf/10.1103/PhysRevX.8.031084",
+          "source": {
+            "id": "WjhBRTdCOUFCOA",
+            "display_name": "Physical Review X",
+            "issn_l": "2160-3308",
+            "issn": [
+              "2160-3308"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTc5RDg",
+            "host_organization_name": "American Physical Society",
+            "host_organization_lineage": [
+              "V0JBODdBOTc5RDg"
+            ],
+            "host_organization_lineage_names": [
+              "American Physical Society"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "http://link.aps.org/pdf/10.1103/PhysRevX.8.031084",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4OEE4RDhHQUQ",
+              "display_name": "Thomas Fösel",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4ODc5Qjc",
+                "display_name": "Max Planck Institute for the Science of Light",
+                "ror": "https://ror.org/020as7681",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhCR0ZHRzg4RQ",
+                  "UEI5ODc4ODc5Qjc"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Thomas Fösel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Max Planck Institute for the Science of Light, Staudtstraße 2, 91058 Erlangen, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkVCR0JGREc",
+              "display_name": "Petru Tighineanu",
+              "orcid": "https://orcid.org/0000-0002-6025-0824"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4ODc5Qjc",
+                "display_name": "Max Planck Institute for the Science of Light",
+                "ror": "https://ror.org/020as7681",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhCR0ZHRzg4RQ",
+                  "UEI5ODc4ODc5Qjc"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Petru Tighineanu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Max Planck Institute for the Science of Light, Staudtstraße 2, 91058 Erlangen, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJBQkdEODk",
+              "display_name": "Talitha Weiß",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4ODc5Qjc",
+                "display_name": "Max Planck Institute for the Science of Light",
+                "ror": "https://ror.org/020as7681",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhCR0ZHRzg4RQ",
+                  "UEI5ODc4ODc5Qjc"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Talitha Weiss",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Max Planck Institute for the Science of Light, Staudtstraße 2, 91058 Erlangen, Germany"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0dFQkRERTk",
+              "display_name": "Florian Marquardt",
+              "orcid": "https://orcid.org/0000-0003-4566-1753"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4ODc5Qjc",
+                "display_name": "Max Planck Institute for the Science of Light",
+                "ror": "https://ror.org/020as7681",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhCR0ZHRzg4RQ",
+                  "UEI5ODc4ODc5Qjc"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Florian Marquardt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Max Planck Institute for the Science of Light, Staudtstraße 2, 91058 Erlangen, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 252,
+        "topics": [
+          {
+            "id": "YTg3REY5",
+            "display_name": "Quantum Computing Algorithms and Architecture",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Nzk3",
+            "display_name": "Quantum Information and Cryptography",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9986,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RDg4",
+            "display_name": "Neural Networks and Reservoir Computing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9981,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.81490505
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.60491323
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.6020561
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4948656
+          },
+          {
+            "id": "SkNGN0NBQkc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q176555",
+            "display_name": "Quantum computer",
+            "level": 3,
+            "score": 0.48630914
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.44885325
+          },
+          {
+            "id": "SjlFRUZGN0NDODg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1713",
+            "display_name": "Citation",
+            "level": 2,
+            "score": 0.41183144
+          },
+          {
+            "id": "SkZCODhCRUU3",
+            "wikidata": "https://www.wikidata.org/wiki/Q46344",
+            "display_name": "Quantum",
+            "level": 2,
+            "score": 0.35626793
+          },
+          {
+            "id": "SjhBREVEQjc5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q466",
+            "display_name": "World Wide Web",
+            "level": 1,
+            "score": 0.10283324
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Machine learning with artificial neural networks is revolutionizing science. The most advanced challenges require discovering answers autonomously. This is the domain of reinforcement learning, where control strategies are improved according to a reward function. The power of neural-network-based reinforcement learning has been highlighted by spectacular recent successes, such as playing Go, but its benefits for physics are yet to be demonstrated. Here, we show how a network-based \"agent\" can discover complete quantum-error-correction strategies, protecting a collection of qubits against noise. These strategies require feedback adapted to measurement outcomes. Finding them from scratch, without human guidance, tailored to different hardware resources, is a formidable challenge due to the combinatorially large search space. To solve this, we develop two ideas: two-stage learning with teacher/student networks and a reward quantifying the capability to recover the quantum information stored in a multi-qubit system. Beyond its immediate impact on quantum computation, our work more generally demonstrates the promise of neural-network-based reinforcement learning in physics.",
+        "cite_info": {
+          "GB/T 7714": "Fösel T, Tighineanu P, Weiß T, et al. Reinforcement Learning with Neural Networks for Quantum Feedback[J]. Physical Review X, 2018, 8(3).",
+          "MLA": "Fösel, T, et al. \"Reinforcement Learning with Neural Networks for Quantum Feedback.\" Physical Review X 8.3 (2018).",
+          "APA": "Fösel, T., Tighineanu, P., Weiß, T.,  & Marquardt, F. (2018). Reinforcement Learning with Neural Networks for Quantum Feedback. Physical Review X, 8(3).",
+          "BibTeX": "@article{10.1103/physrevx.8.031084,\n  title={Reinforcement Learning with Neural Networks for Quantum Feedback},\n  author={Fösel, Thomas and Tighineanu, Petru and Weiß, Talitha and Marquardt, Florian},\n  journal={Physical Review X},\n  volume={8},\n  issue={3},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "8",
+          "issue": "3",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite",
+          "doaj"
+        ],
+        "referenced_works_count": 82
+      },
+      {
+        "id": "ZEJBRkNCQURDQ0E",
+        "title": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
+        "doi": "10.48550/arxiv.2307.15217",
+        "display_name": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2307.15217",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2307.15217",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0Y5QUVHN0Q",
+              "display_name": "Stephen Casper",
+              "orcid": "https://orcid.org/0000-0003-2915-8592"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Casper, Stephen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEdGRkE3Nzg",
+              "display_name": "Xander Davies",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Davies, Xander",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhBOEc3RUc",
+              "display_name": "Claudia Shi",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Shi, Claudia",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0E4QjhERUM",
+              "display_name": "Thomas Krendl Gilbert",
+              "orcid": "https://orcid.org/0000-0003-1029-4535"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Gilbert, Thomas Krendl",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REJFQkJHRzg",
+              "display_name": "Jérémy Scheurer",
+              "orcid": "https://orcid.org/0000-0002-6859-6029"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Scheurer, Jérémy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0JEQkQ5REc",
+              "display_name": "Javier Rando",
+              "orcid": "https://orcid.org/0000-0002-2723-7660"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Rando, Javier",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUZBNzlCQUQ",
+              "display_name": "Rachel Freedman",
+              "orcid": "https://orcid.org/0000-0003-3299-4313"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Freedman, Rachel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzk5ODhERUc",
+              "display_name": "Tomasz Korbak",
+              "orcid": "https://orcid.org/0000-0002-6258-2013"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Korbak, Tomasz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0dDR0VCRjc",
+              "display_name": "David Lindner",
+              "orcid": "https://orcid.org/0000-0001-7051-7433"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lindner, David",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUQ3REdDNzc",
+              "display_name": "Pedro J. Freire",
+              "orcid": "https://orcid.org/0000-0003-3145-1018"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Freire, Pedro",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhDN0Y5RTk",
+              "display_name": "Tony Wang",
+              "orcid": "https://orcid.org/0000-0002-6074-3127"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wang, Tony",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUVHRkVGOUU",
+              "display_name": "Samuel D. Marks",
+              "orcid": "https://orcid.org/0000-0001-6677-3274"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Marks, Samuel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEZFRzg4R0E",
+              "display_name": "Charbel-Raphaël Ségerie",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Segerie, Charbel-Raphaël",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUdGOENHRTk",
+              "display_name": "Micah Carroll",
+              "orcid": "https://orcid.org/0000-0002-0716-8071"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Carroll, Micah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTdHOThHR0E",
+              "display_name": "Andi Peng",
+              "orcid": "https://orcid.org/0000-0001-8136-6175"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Peng, Andi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUFBQUdHRzk",
+              "display_name": "Phillip Christoffersen",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Christoffersen, Phillip",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qjc3RkFEQjk",
+              "display_name": "Mehul Damani",
+              "orcid": "https://orcid.org/0000-0001-5790-376X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Damani, Mehul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OURCRkJCQkU",
+              "display_name": "Stewart Slocum",
+              "orcid": "https://orcid.org/0000-0003-1740-3407"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Slocum, Stewart",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkFERDhCODk",
+              "display_name": "Anwar Usman",
+              "orcid": "https://orcid.org/0000-0002-8199-2931"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Anwar, Usman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUVBQkFDQkI",
+              "display_name": "Anand Siththaranjan",
+              "orcid": "https://orcid.org/0000-0001-7679-0414"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Siththaranjan, Anand",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJHOEY5OUM",
+              "display_name": "Max Nadeau",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Nadeau, Max",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTg3QkY5Qzg",
+              "display_name": "Eric J. Michaud",
+              "orcid": "https://orcid.org/0000-0001-7912-1953"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Michaud, Eric J.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODdHQUFFREE",
+              "display_name": "Jacob Pfau",
+              "orcid": "https://orcid.org/0000-0002-5771-8465"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Pfau, Jacob",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FFODlDN0Q",
+              "display_name": "Dmitrii Krasheninnikov",
+              "orcid": "https://orcid.org/0009-0009-4387-8407"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Krasheninnikov, Dmitrii",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhER0NDQjc",
+              "display_name": "Xin Chen",
+              "orcid": "https://orcid.org/0000-0002-5115-6481"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Chen, Xin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTc5RkM4Rkc",
+              "display_name": "Lauro Langosco",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Langosco, Lauro",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzlDRUJEQUE",
+              "display_name": "Peter Hase",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hase, Peter",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QThCOURCNzg",
+              "display_name": "Erdem Bıyık",
+              "orcid": "https://orcid.org/0000-0002-9516-3130"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Bıyık, Erdem",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NHR0U5Rjg",
+              "display_name": "Anca D. Dragan",
+              "orcid": "https://orcid.org/0000-0001-6312-5466"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dragan, Anca",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUc3OUNHOEI",
+              "display_name": "David Krueger",
+              "orcid": "https://orcid.org/0000-0001-7256-0937"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Krueger, David",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdFOUM5OUM",
+              "display_name": "Dorsa Sadigh",
+              "orcid": "https://orcid.org/0000-0002-7802-9183"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sadigh, Dorsa",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RURFQ0VDRDg",
+              "display_name": "Dylan Hadfield-Menell",
+              "orcid": "https://orcid.org/0000-0002-6168-4763"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hadfield-Menell, Dylan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 63,
+        "topics": [
+          {
+            "id": "YTg5QjlB",
+            "display_name": "Software Reliability and Analysis Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9409,
+            "subfield": {
+              "display_name": "Software",
+              "id": "ejFpbXBsc2t6LzhFODk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Popularity",
+            "id": "cmw1M3Z5a3ovd3Z3MXNoeXAwNQ",
+            "keyword": null,
+            "score": 0.78995764
+          },
+          {
+            "display_name": "SAFER",
+            "id": "cmw1M3Z5a3ovemhtbHk",
+            "keyword": null,
+            "score": 0.652547
+          },
+          {
+            "display_name": "Complement",
+            "id": "cmw1M3Z5a3ovanZ0d3NsdGx1MA",
+            "keyword": null,
+            "score": 0.60638165
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjdDRkRHRTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1357284",
+            "display_name": "Popularity",
+            "level": 2,
+            "score": 0.78995764
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.66335785
+          },
+          {
+            "id": "SjlFRUREQ0JHN0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q2601463",
+            "display_name": "SAFER",
+            "level": 2,
+            "score": 0.652547
+          },
+          {
+            "id": "Sjg4OUE4QURBQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7886648",
+            "display_name": "Complement (music)",
+            "level": 5,
+            "score": 0.60638165
+          },
+          {
+            "id": "SjhHR0M5OEJHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q181487",
+            "display_name": "Audit",
+            "level": 2,
+            "score": 0.5495665
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4908932
+          },
+          {
+            "id": "SjhGRUQ5REJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42213",
+            "display_name": "Work (physics)",
+            "level": 2,
+            "score": 0.45328903
+          },
+          {
+            "id": "SkNDQ0ZFQUFB",
+            "wikidata": "https://www.wikidata.org/wiki/Q1133029",
+            "display_name": "Engineering ethics",
+            "level": 1,
+            "score": 0.33152014
+          },
+          {
+            "id": "SkNERUFHN0JE",
+            "wikidata": "https://www.wikidata.org/wiki/Q192060",
+            "display_name": "Knowledge management",
+            "level": 1,
+            "score": 0.32951748
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.27825487
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.2326442
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.19345078
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.15869972
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.15229493
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.12699586
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEdDQ0RBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+            "display_name": "Accounting",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRjdGOURCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1780899",
+            "display_name": "Complementation",
+            "level": 4,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUU4RERCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q104053",
+            "display_name": "Phenotype",
+            "level": 3,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Reinforcement learning from human feedback (RLHF) is a technique for training AI systems to align with human goals. RLHF has emerged as the central method used to finetune state-of-the-art large language models (LLMs). Despite this popularity, there has been relatively little public work systematizing its flaws. In this paper, we (1) survey open problems and fundamental limitations of RLHF and related methods; (2) overview techniques to understand, improve, and complement RLHF in practice; and (3) propose auditing and disclosure standards to improve societal oversight of RLHF systems. Our work emphasizes the limitations of RLHF and highlights the importance of a multi-faceted approach to the development of safer AI systems.",
+        "cite_info": {
+          "GB/T 7714": "Casper S, Davies X, Shi C, et al. Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Casper, S, et al. \"Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback.\" arXiv (Cornell University) (2023).",
+          "APA": "Casper, S., Davies, X., Shi, C., Gilbert, T. K., Scheurer, J., Rando, J., ... & Hadfield-Menell, D. (2023). Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2307.15217,\n  title={Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback},\n  author={Casper, Stephen and Davies, Xander and Shi, Claudia and Gilbert, Thomas Krendl and Scheurer, Jérémy and Rando, Javier and Freedman, Rachel and Korbak, Tomasz and Lindner, David and Freire, Pedro J. and Wang, Tony and Marks, Samuel D. and Ségerie, Charbel-Raphaël and Carroll, Micah and Peng, Andi and Christoffersen, Phillip and Damani, Mehul and Slocum, Stewart and Usman, Anwar and Siththaranjan, Anand and Nadeau, Max and Michaud, Eric J. and Pfau, Jacob and Krasheninnikov, Dmitrii and Chen, Xin and Langosco, Lauro and Hase, Peter and Bıyık, Erdem and Dragan, Anca D. and Krueger, David and Sadigh, Dorsa and Hadfield-Menell, Dylan},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 2,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 3,
+      "prev_page": 1
+    }
+  }
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>强化学习 · 图谱增强检索</title>
+  <style>
+    __CSS__
+  </style>
+  <main>
+    <p class="muted">版本 v1.1 · 多页对照与输入提示版</p>
+    <h1>强化学习 · 图谱增强论文检索</h1>
+    <p class="intro">
+      输入一个概念，查看图谱扩展了哪些查询，以及哪些论文因此进入结果。
+    </p>
+    <div class="search-controls">
+      <div class="field">
+        <label for="examples">查看已保存示例</label>
+        <select id="examples" aria-describedby="examples-help"></select>
+        <small id="examples-help">
+          选择后直接显示示例结果，并填入右侧输入框。这里不是搜索范围筛选。
+        </small>
+      </div>
+      <div class="field">
+        <label for="query">输入要搜索的关键词</label>
+        <div class="query-row">
+          <input
+            id="query"
+            aria-describedby="query-help"
+            placeholder="例如 action spaces 或 RL"
+          />
+          <button id="go">搜索</button>
+        </div>
+        <small id="query-help">
+          可修改示例词，也可输入其他英文概念；点击“搜索”后按所选模式检索。
+        </small>
+      </div>
+      <div class="field">
+        <label for="mode">选择数据获取方式</label>
+        <select id="mode" aria-describedby="mode-help">
+          <option value="cache">离线复现</option>
+          <option value="online">在线获取（优先缓存）</option>
+        </select>
+        <small id="mode-help">
+          离线：只读取已保存数据。在线：缺少数据时请求 Acemap 并保存。
+        </small>
+      </div>
+    </div>
+    <p id="notice" class="muted"></p>
+    <div id="out"></div>
+    <p class="muted">
+      知识来源：
+      <a href="https://cso.kmi.open.ac.uk/downloads">CSO 3.5</a>
+      （CC BY 4.0）；论文来自 Acemap
+      实际接口响应。排序为规则融合，尚未证明相关性优于原始检索。
+    </p>
+  </main>
+  <script>
+    window.SEARCH_DATA = __DATA__;
+  </script>
+  <script>
+    __JS__;
+  </script>
+</html>
