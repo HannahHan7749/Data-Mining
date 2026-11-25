@@ -1,0 +1,3658 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=association+rules&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "association rules",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-25T13:45:57.749850+00:00",
+  "response_sha256": "b939a3f367105c2b908ee422c9d57e796bae0acd3e748d3c9eb89a4ae1252d34",
+  "response": {
+    "results": [
+      {
+        "id": "ZDk4RERDQ0dFN0M",
+        "title": "Mining association rules between sets of items in large databases",
+        "doi": "10.1145/170035.170072",
+        "display_name": "Mining association rules between sets of items in large databases",
+        "publication_year": 1993,
+        "publication_date": "1993-06-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/170035.170072",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/170036.170072",
+          "source": null,
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/170036.170072",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0ZBOEM5OUM",
+              "display_name": "Rakesh Agrawal",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkNHQUM",
+                "display_name": "IBM Research - Almaden",
+                "ror": "https://ror.org/005w8dd04",
+                "country_code": "US",
+                "type": "facility",
+                "lineage": [
+                  "UDhBQjhCODk5OUU",
+                  "UEI5ODc3RkNHQUM",
+                  "UEI5ODc4OEI4OEM"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Rakesh Agrawal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Almaden Research Center, 650 Harry Road, San Jose, CA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUFCQzhHOTk",
+              "display_name": "Tomasz Imieliński",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg3OUE5OThCOQ",
+                "display_name": "Rutgers, The State University of New Jersey",
+                "ror": "https://ror.org/05vt9qd57",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg3OUE5OThCOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tomasz Imieliński",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science Department, Rutgers University, New Brunswick, NJ"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4OEFCRkI5RUU",
+              "display_name": "Arun Swami",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkNHQUM",
+                "display_name": "IBM Research - Almaden",
+                "ror": "https://ror.org/005w8dd04",
+                "country_code": "US",
+                "type": "facility",
+                "lineage": [
+                  "UDhBQjhCODk5OUU",
+                  "UEI5ODc3RkNHQUM",
+                  "UEI5ODc4OEI4OEM"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Arun Swami",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Almaden Research Center, 650 Harry Road, San Jose, CA"
+            ]
+          }
+        ],
+        "cited_by_count": 14878,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9964,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9628,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Pruning",
+            "id": "cmw1M3Z5a3ovd3kxdXB1bg",
+            "keyword": null,
+            "score": 0.70859575
+          },
+          {
+            "display_name": "Association (psychology)",
+            "id": "cmw1M3Z5a3ovaHp6dmpwaDBwdnU",
+            "keyword": null,
+            "score": 0.45529157
+          },
+          {
+            "display_name": "Affinity analysis",
+            "id": "cmw1M3Z5a3ovaG1tcHVwMDUtaHVoczV6cHo",
+            "keyword": null,
+            "score": 0.43596882
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.8583483
+          },
+          {
+            "id": "SkVDR0JHOEE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q848010",
+            "display_name": "Database transaction",
+            "level": 2,
+            "score": 0.8094596
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.78095615
+          },
+          {
+            "id": "Sjg3Rjc4N0dFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q500094",
+            "display_name": "Pruning",
+            "level": 2,
+            "score": 0.70859575
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.64803445
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.64763933
+          },
+          {
+            "id": "SkY4QkI3QkVE",
+            "wikidata": "https://www.wikidata.org/wiki/Q513511",
+            "display_name": "Apriori algorithm",
+            "level": 3,
+            "score": 0.63107
+          },
+          {
+            "id": "Sjg5RUU5OUc5Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7833714",
+            "display_name": "Transaction data",
+            "level": 3,
+            "score": 0.5617936
+          },
+          {
+            "id": "SjhBQ0NFOUc4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q193351",
+            "display_name": "Data warehouse",
+            "level": 2,
+            "score": 0.4812036
+          },
+          {
+            "id": "SjhCOUZDQUFGRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q744778",
+            "display_name": "Association (psychology)",
+            "level": 2,
+            "score": 0.45529157
+          },
+          {
+            "id": "SjlBRzdEOEVE",
+            "wikidata": "https://www.wikidata.org/wiki/Q727515",
+            "display_name": "Affinity analysis",
+            "level": 3,
+            "score": 0.43596882
+          },
+          {
+            "id": "SkU5ODdGRkVE",
+            "wikidata": "https://www.wikidata.org/wiki/Q844565",
+            "display_name": "Transaction processing",
+            "level": 3,
+            "score": 0.43547922
+          },
+          {
+            "id": "SjlBODlBOTk3",
+            "wikidata": "https://www.wikidata.org/wiki/Q816826",
+            "display_name": "Information retrieval",
+            "level": 1,
+            "score": 0.35688233
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We are given a large database of customer transactions. Each transaction consists of items purchased by a customer in a visit. We present an efficient algorithm that generates all significant association rules between items in the database. The algorithm incorporates buffer management and novel estimation and pruning techniques. We also present results of applying this algorithm to sales data obtained from a large retailing company, which shows the effectiveness of the algorithm.",
+        "cite_info": {
+          "GB/T 7714": "Agrawal R, Imieliński T, Swami A. Mining association rules between sets of items in large databases[Z]. , 1993.",
+          "MLA": "Agrawal, R, Tomasz Imieliński, and Arun Swami. \"Mining association rules between sets of items in large databases.\"  (1993).",
+          "APA": "Agrawal, R., Imieliński, T.,  & Swami, A. (1993). Mining association rules between sets of items in large databases. .",
+          "BibTeX": "@article{10.1145/170035.170072,\n  title={Mining association rules between sets of items in large databases},\n  author={Agrawal, Rakesh and Imieliński, Tomasz and Swami, Arun},\n  journal={},\n  pages={},\n  year={1993},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 16
+      },
+      {
+        "id": "ZEE3N0FBOUE5OEI",
+        "title": "Market basket analysis with association rules",
+        "doi": "10.1080/03610926.2020.1716255",
+        "display_name": "Market basket analysis with association rules",
+        "publication_year": 2020,
+        "publication_date": "2020-01-29",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1080/03610926.2020.1716255",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg5RkFDN0U5Qw",
+            "display_name": "Communication in Statistics- Theory and Methods",
+            "issn_l": "0361-0926",
+            "issn": [
+              "0361-0926",
+              "1532-415X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdDQkU",
+            "host_organization_name": "Taylor & Francis",
+            "host_organization_lineage": [
+              "V0JBODdBOTdDQkU"
+            ],
+            "host_organization_lineage_names": [
+              "Taylor & Francis"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OERCRjhCRjg",
+              "display_name": "Yüksel Akay Ünvan",
+              "orcid": "https://orcid.org/0000-0002-0983-1455"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QzdGN0Y",
+                "display_name": "Ankara Yıldırım Beyazıt University",
+                "ror": "https://ror.org/05ryemn72",
+                "country_code": "TR",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4QzdGN0Y"
+                ]
+              }
+            ],
+            "countries": [
+              "TR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Yüksel Akay Ünvan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Management, Banking and Finance Department, Ankara Yıldırım Beyazıt University, Ankara, Turkey"
+            ]
+          }
+        ],
+        "cited_by_count": 87,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9955,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QUZC",
+            "display_name": "Customer churn and segmentation",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9617,
+            "subfield": {
+              "display_name": "Marketing",
+              "id": "ejFpbXBsc2t6LzhCN0Q"
+            },
+            "field": {
+              "display_name": "Business, Management and Accounting",
+              "id": "bXBsc2t6LzhC"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4Rkc4",
+            "display_name": "Big Data and Business Intelligence",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9112,
+            "subfield": {
+              "display_name": "Management Information Systems",
+              "id": "ejFpbXBsc2t6LzhCN0I"
+            },
+            "field": {
+              "display_name": "Business, Management and Accounting",
+              "id": "bXBsc2t6LzhC"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Affinity analysis",
+            "id": "cmw1M3Z5a3ovaG1tcHVwMDUtaHVoczV6cHo",
+            "keyword": null,
+            "score": 0.8237197
+          },
+          {
+            "display_name": "Categorical variable",
+            "id": "cmw1M3Z5a3ovamgwbG52eXBqaHMtMmh5cGhpc2w",
+            "keyword": null,
+            "score": 0.6660627
+          },
+          {
+            "display_name": "Market basket",
+            "id": "cmw1M3Z5a3ovdGh5cmwwLWloenJsMA",
+            "keyword": null,
+            "score": 0.5166102
+          },
+          {
+            "display_name": "Data set",
+            "id": "cmw1M3Z5a3ova2gwaC16bDA",
+            "keyword": null,
+            "score": 0.43133014
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.91545105
+          },
+          {
+            "id": "SkY4QkI3QkVE",
+            "wikidata": "https://www.wikidata.org/wiki/Q513511",
+            "display_name": "Apriori algorithm",
+            "level": 3,
+            "score": 0.8371549
+          },
+          {
+            "id": "SjlBRzdEOEVE",
+            "wikidata": "https://www.wikidata.org/wiki/Q727515",
+            "display_name": "Affinity analysis",
+            "level": 3,
+            "score": 0.8237197
+          },
+          {
+            "id": "SkM5RUI3REc",
+            "wikidata": "https://www.wikidata.org/wiki/Q2285707",
+            "display_name": "Categorical variable",
+            "level": 2,
+            "score": 0.6660627
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.5813328
+          },
+          {
+            "id": "SjhGOUE3REE5OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1779371",
+            "display_name": "Order (exchange)",
+            "level": 2,
+            "score": 0.5660485
+          },
+          {
+            "id": "SjhHQ0JGRUZEOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q850210",
+            "display_name": "Revenue",
+            "level": 2,
+            "score": 0.5574663
+          },
+          {
+            "id": "Skc3REVBRTlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q901718",
+            "display_name": "Product (mathematics)",
+            "level": 2,
+            "score": 0.5456612
+          },
+          {
+            "id": "SjlFRUc3N0ZBQ0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q1758955",
+            "display_name": "Market basket",
+            "level": 2,
+            "score": 0.5166102
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.48720235
+          },
+          {
+            "id": "SjlFRUU5RUY4Qkc",
+            "wikidata": "https://www.wikidata.org/wiki/Q2916183",
+            "display_name": "Conviction",
+            "level": 2,
+            "score": 0.4786821
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.46414697
+          },
+          {
+            "id": "SjhBQjg5ODlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q899301",
+            "display_name": "Yield (engineering)",
+            "level": 2,
+            "score": 0.4374874
+          },
+          {
+            "id": "SkNGQkZHOUVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172284",
+            "display_name": "Data set",
+            "level": 2,
+            "score": 0.43133014
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.33609843
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.31704104
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.23677501
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.19061998
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.18886441
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.16210368
+          },
+          {
+            "id": "Sjg3OEFGQUI5",
+            "wikidata": "https://www.wikidata.org/wiki/Q43015",
+            "display_name": "Finance",
+            "level": 1,
+            "score": 0.10373804
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.08549893
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.074706405
+          },
+          {
+            "id": "SjhHOUNEOUI3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q228736",
+            "display_name": "Materials science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBR0U4R0JFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q39680",
+            "display_name": "Macroeconomics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHOEZHRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11467",
+            "display_name": "Metallurgy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This study was conducted in order to make a Market Basket Analysis by using Association Rules. The data used in the study are the sales data of any supermarket received from the Vancouver Island University website. Data were analyzed in the Weka program using a data set containing 225 different products. Apriori and FP Growth, which are Association Rules algorithms, were tried in order. Since the data set is categorical, the Apriori algorithm did not yield any results. Therefore, the FP Growth algorithm was used and the top 10 rules were given according to the conviction value. The best rule accordingly; a customer who buys Milk, Sweet Relish and Pepperoni Pizza (Frozen) also gets eggs. Best rule with 21.06 Conviction and 1 (100%) confidence values are this rule. 24 customers who received these 3 products in the dataset received eggs. Similarly, also other rules were interpreted in this study. As a result, product placement in the supermarket can be made according to these rules. Thus, sales of these products will increase and supermarket revenue will increase directly.",
+        "cite_info": {
+          "GB/T 7714": "Ünvan Y A. Market basket analysis with association rules[J]. Communication in Statistics- Theory and Methods, 2020, 50(7): 1615-1628.",
+          "MLA": "Ünvan, Y A. \"Market basket analysis with association rules.\" Communication in Statistics- Theory and Methods 50.7 (2020): 1615-1628.",
+          "APA": "Ünvan, Y. A. (2020). Market basket analysis with association rules. Communication in Statistics- Theory and Methods, 50(7), 1615-1628.",
+          "BibTeX": "@article{10.1080/03610926.2020.1716255,\n  title={Market basket analysis with association rules},\n  author={Ünvan, Yüksel Akay},\n  journal={Communication in Statistics- Theory and Methods},\n  volume={50},\n  issue={7},\n  pages={1615--1628},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "50",
+          "issue": "7",
+          "first_page": "1615",
+          "last_page": "1628"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 21
+      },
+      {
+        "id": "ZDhCRkJCOEFEQ0Q",
+        "title": "Fast algorithms for mining association rules",
+        "doi": null,
+        "display_name": "Fast algorithms for mining association rules",
+        "publication_year": 1998,
+        "publication_date": "1998-07-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "http://pages.cs.wisc.edu/~nil/764/DADS/39_agrafa94.pdf",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCOTg4Qjk",
+            "display_name": "Very Large Data Bases",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0ZBOEM5OUM",
+              "display_name": "Rakesh Agrawal",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Rakesh Agrawal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QjlGRkVFN0E",
+              "display_name": "Ramakrishnan Srikant",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ramakrishnan Srikant",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 10959,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9959,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9742,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.8070324
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7734337
+          },
+          {
+            "id": "SkVDR0JHOEE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q848010",
+            "display_name": "Database transaction",
+            "level": 2,
+            "score": 0.6935303
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.56833744
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.49598345
+          },
+          {
+            "id": "SjlFRUZFQ0M3RUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q10858537",
+            "display_name": "Scale (ratio)",
+            "level": 2,
+            "score": 0.49243292
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.28061408
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We consider the problem of discovering association rules between items in a large database of sales transactions. We present two new algorithms for solving thii problem that are fundamentally different from the known algorithms. Empirical evaluation shows that these algorithms outperform the known algorithms by factors ranging from three for small problems to more than an order of magnitude for large problems. We also show how the best features of the two proposed algorithms can be combined into a hybrid algorithm, called AprioriHybrid. Scale-up experiments show that AprioriHybrid scales linearly with the number of transactions. AprioriHybrid also has excellent scale-up properties with respect to the transaction size and the number of items in the database.",
+        "cite_info": {
+          "GB/T 7714": "Agrawal R, Srikant R. Fast algorithms for mining association rules[C]//Very Large Data Bases. 1998: 580-592.",
+          "MLA": "Agrawal, R, and Ramakrishnan Srikant. \"Fast algorithms for mining association rules.\" Very Large Data Bases. 1998.",
+          "APA": "Agrawal, R.,  & Srikant, R. (1998). Fast algorithms for mining association rules. Very Large Data Bases (pp. 580-592).",
+          "BibTeX": "@inproceedings{None,\n  title={Fast algorithms for mining association rules},\n  author={Agrawal, Rakesh and Srikant, Ramakrishnan},\n  booktitle={Very Large Data Bases},\n  pages={580--592},\n  year={1998},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "580",
+          "last_page": "592"
+        },
+        "indexed_in": [],
+        "referenced_works_count": 25
+      },
+      {
+        "id": "ZDlHR0ZDRUJGN0Y",
+        "title": "Mining association rules between sets of items in large databases",
+        "doi": "10.1145/170036.170072",
+        "display_name": "Mining association rules between sets of items in large databases",
+        "publication_year": 1993,
+        "publication_date": "1993-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/170036.170072",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJFQzdGR0JB",
+            "display_name": "ACM SIGMOD Record",
+            "issn_l": "0163-5808",
+            "issn": [
+              "0163-5808",
+              "1943-5835"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0ZBOEM5OUM",
+              "display_name": "Rakesh Agrawal",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkNHQUM",
+                "display_name": "IBM Research - Almaden",
+                "ror": "https://ror.org/005w8dd04",
+                "country_code": "US",
+                "type": "facility",
+                "lineage": [
+                  "UDhBQjhCODk5OUU",
+                  "UEI5ODc3RkNHQUM",
+                  "UEI5ODc4OEI4OEM"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Rakesh Agrawal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Almaden Research Center, 650 Harry Road, San Jose, CA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUFCQzhHOTk",
+              "display_name": "Tomasz Imieliński",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg3OUE5OThCOQ",
+                "display_name": "Rutgers, The State University of New Jersey",
+                "ror": "https://ror.org/05vt9qd57",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg3OUE5OThCOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tomasz Imieliński",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science Department, Rutgers University, New Brunswick, NJ"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4OEFCRkI5RUU",
+              "display_name": "Arun Swami",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkNHQUM",
+                "display_name": "IBM Research - Almaden",
+                "ror": "https://ror.org/005w8dd04",
+                "country_code": "US",
+                "type": "facility",
+                "lineage": [
+                  "UDhBQjhCODk5OUU",
+                  "UEI5ODc3RkNHQUM",
+                  "UEI5ODc4OEI4OEM"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Arun Swami",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Almaden Research Center, 650 Harry Road, San Jose, CA"
+            ]
+          }
+        ],
+        "cited_by_count": 4320,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9621,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Pruning",
+            "id": "cmw1M3Z5a3ovd3kxdXB1bg",
+            "keyword": null,
+            "score": 0.6884238
+          },
+          {
+            "display_name": "Association (psychology)",
+            "id": "cmw1M3Z5a3ovaHp6dmpwaDBwdnU",
+            "keyword": null,
+            "score": 0.46042654
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.86493915
+          },
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.8475591
+          },
+          {
+            "id": "SkVDR0JHOEE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q848010",
+            "display_name": "Database transaction",
+            "level": 2,
+            "score": 0.7951275
+          },
+          {
+            "id": "Sjg3Rjc4N0dFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q500094",
+            "display_name": "Pruning",
+            "level": 2,
+            "score": 0.6884238
+          },
+          {
+            "id": "SkY4QkI3QkVE",
+            "wikidata": "https://www.wikidata.org/wiki/Q513511",
+            "display_name": "Apriori algorithm",
+            "level": 3,
+            "score": 0.6846078
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.66676784
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.61712736
+          },
+          {
+            "id": "Sjg5RUU5OUc5Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7833714",
+            "display_name": "Transaction data",
+            "level": 3,
+            "score": 0.53527206
+          },
+          {
+            "id": "SjhBQ0NFOUc4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q193351",
+            "display_name": "Data warehouse",
+            "level": 2,
+            "score": 0.48187977
+          },
+          {
+            "id": "SjhCOUZDQUFGRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q744778",
+            "display_name": "Association (psychology)",
+            "level": 2,
+            "score": 0.46042654
+          },
+          {
+            "id": "SjlBODlBOTk3",
+            "wikidata": "https://www.wikidata.org/wiki/Q816826",
+            "display_name": "Information retrieval",
+            "level": 1,
+            "score": 0.37054032
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We are given a large database of customer transactions. Each transaction consists of items purchased by a customer in a visit. We present an efficient algorithm that generates all significant association rules between items in the database. The algorithm incorporates buffer management and novel estimation and pruning techniques. We also present results of applying this algorithm to sales data obtained from a large retailing company, which shows the effectiveness of the algorithm.",
+        "cite_info": {
+          "GB/T 7714": "Agrawal R, Imieliński T, Swami A. Mining association rules between sets of items in large databases[J]. ACM SIGMOD Record, 1993, 22(2): 207-216.",
+          "MLA": "Agrawal, R, Tomasz Imieliński, and Arun Swami. \"Mining association rules between sets of items in large databases.\" ACM SIGMOD Record 22.2 (1993): 207-216.",
+          "APA": "Agrawal, R., Imieliński, T.,  & Swami, A. (1993). Mining association rules between sets of items in large databases. ACM SIGMOD Record, 22(2), 207-216.",
+          "BibTeX": "@article{10.1145/170036.170072,\n  title={Mining association rules between sets of items in large databases},\n  author={Agrawal, Rakesh and Imieliński, Tomasz and Swami, Arun},\n  journal={ACM SIGMOD Record},\n  volume={22},\n  issue={2},\n  pages={207--216},\n  year={1993},\n}"
+        },
+        "biblio": {
+          "volume": "22",
+          "issue": "2",
+          "first_page": "207",
+          "last_page": "216"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 6
+      },
+      {
+        "id": "ZDlGRkY5RDhFOUE",
+        "title": "Recommender system based on pairwise association rules",
+        "doi": "10.1016/j.eswa.2018.07.077",
+        "display_name": "Recommender system based on pairwise association rules",
+        "publication_year": 2018,
+        "publication_date": "2018-08-21",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.eswa.2018.07.077",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBOEJCOTg4",
+            "display_name": "Expert Systems with Applications",
+            "issn_l": "0957-4174",
+            "issn": [
+              "0957-4174",
+              "1873-6793"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://doi.org/10.1016/j.eswa.2018.07.077",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QTlHQUc5Q0Q",
+              "display_name": "Timur Osadchiy",
+              "orcid": "https://orcid.org/0000-0003-2174-6250"
+            },
+            "institutions": [
+              {
+                "id": "UEZCRkZCOEZE",
+                "display_name": "Newcastle University",
+                "ror": "https://ror.org/01kj2bm70",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEZCRkZCOEZE"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Timur Osadchiy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Open Lab, School of Computing, Newcastle University, Newcastle upon Tyne, United Kingdom"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUFBQTc3Qjg",
+              "display_name": "Ivan Poliakov",
+              "orcid": "https://orcid.org/0000-0003-4902-1198"
+            },
+            "institutions": [
+              {
+                "id": "UEZCRkZCOEZE",
+                "display_name": "Newcastle University",
+                "ror": "https://ror.org/01kj2bm70",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEZCRkZCOEZE"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ivan Poliakov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Open Lab, School of Computing, Newcastle University, Newcastle upon Tyne, United Kingdom"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OENGQjdER0U",
+              "display_name": "Patrick Olivier",
+              "orcid": "https://orcid.org/0000-0003-2841-7580"
+            },
+            "institutions": [
+              {
+                "id": "UEZCRkZCOEZE",
+                "display_name": "Newcastle University",
+                "ror": "https://ror.org/01kj2bm70",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEZCRkZCOEZE"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Patrick Olivier",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Open Lab, School of Computing, Newcastle University, Newcastle upon Tyne, United Kingdom"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzhCN0RFQ0Q",
+              "display_name": "Maisie Rowland",
+              "orcid": "https://orcid.org/0000-0003-4762-7540"
+            },
+            "institutions": [
+              {
+                "id": "UEZCRkZCOEZE",
+                "display_name": "Newcastle University",
+                "ror": "https://ror.org/01kj2bm70",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEZCRkZCOEZE"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Maisie Rowland",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Health and Society, Newcastle University, Newcastle upon Tyne, United Kingdom"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUVFRzlEOUY",
+              "display_name": "Emma Foster",
+              "orcid": "https://orcid.org/0000-0001-6279-588X"
+            },
+            "institutions": [
+              {
+                "id": "UEZCRkZCOEZE",
+                "display_name": "Newcastle University",
+                "ror": "https://ror.org/01kj2bm70",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEZCRkZCOEZE"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Emma Foster",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Health and Society, Newcastle University, Newcastle upon Tyne, United Kingdom"
+            ]
+          }
+        ],
+        "cited_by_count": 118,
+        "topics": [
+          {
+            "id": "YTg3OTdB",
+            "display_name": "Recommender Systems and Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4ODdE",
+            "display_name": "Data Management and Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9977,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkNDRUJFOEJHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q554950",
+            "display_name": "Recommender system",
+            "level": 2,
+            "score": 0.9106568
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8758824
+          },
+          {
+            "id": "Sjk4Q0RHREc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q94702",
+            "display_name": "Collaborative filtering",
+            "level": 3,
+            "score": 0.82540977
+          },
+          {
+            "id": "SjhGQkZHRkFGRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1435712",
+            "display_name": "Pairwise comparison",
+            "level": 2,
+            "score": 0.66514957
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.5362214
+          },
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.51680434
+          },
+          {
+            "id": "SjlBODlBOTk3",
+            "wikidata": "https://www.wikidata.org/wiki/Q816826",
+            "display_name": "Information retrieval",
+            "level": 1,
+            "score": 0.5020709
+          },
+          {
+            "id": "SkY4RERHRURG",
+            "wikidata": "https://www.wikidata.org/wiki/Q2359161",
+            "display_name": "Precision and recall",
+            "level": 2,
+            "score": 0.49910188
+          },
+          {
+            "id": "SkRGQkZHR0Q3",
+            "wikidata": "https://www.wikidata.org/wiki/Q2370659",
+            "display_name": "Transactional leadership",
+            "level": 2,
+            "score": 0.4568286
+          },
+          {
+            "id": "Sjg5RUU5OUc5Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7833714",
+            "display_name": "Transaction data",
+            "level": 3,
+            "score": 0.44618553
+          },
+          {
+            "id": "SjlFRUdBN0JEOUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q3503480",
+            "display_name": "Face (sociological concept)",
+            "level": 2,
+            "score": 0.44223163
+          },
+          {
+            "id": "Sjk3QkE5QThDOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q905424",
+            "display_name": "Range (aeronautics)",
+            "level": 2,
+            "score": 0.43506056
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.3769232
+          },
+          {
+            "id": "SkVDR0JHOEE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q848010",
+            "display_name": "Database transaction",
+            "level": 2,
+            "score": 0.36618814
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.28224257
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.1589913
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFEOUZHRkJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q34749",
+            "display_name": "Social science",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHOUNEOUI3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q228736",
+            "display_name": "Materials science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCQjc5QkI3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q21201",
+            "display_name": "Sociology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDR0dGQzc4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q181790",
+            "display_name": "Composite material",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Recommender systems based on methods such as collaborative and content-based filtering rely on extensive user profiles and item descriptors as well as on an extensive history of user preferences. Such methods face a number of challenges; including the cold-start problem in systems characterized by irregular usage, privacy concerns, and contexts where the range of indicators representing user interests is limited. We describe a recommender algorithm that builds a model of collective preferences independently of personal user interests and does not require a complex system of ratings. The performance of the algorithm is analyzed on a large transactional data set generated by a real-world dietary intake recall system.",
+        "cite_info": {
+          "GB/T 7714": "Osadchiy T, Poliakov I, Olivier P, et al. Recommender system based on pairwise association rules[J]. Expert Systems with Applications, 2018, 115: 535-542.",
+          "MLA": "Osadchiy, T, et al. \"Recommender system based on pairwise association rules.\" Expert Systems with Applications 115 (2018): 535-542.",
+          "APA": "Osadchiy, T., Poliakov, I., Olivier, P., Rowland, M.,  & Foster, E. (2018). Recommender system based on pairwise association rules. Expert Systems with Applications, 115, 535-542.",
+          "BibTeX": "@article{10.1016/j.eswa.2018.07.077,\n  title={Recommender system based on pairwise association rules},\n  author={Osadchiy, Timur and Poliakov, Ivan and Olivier, Patrick and Rowland, Maisie and Foster, Emma},\n  journal={Expert Systems with Applications},\n  volume={115},\n  pages={535--542},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "115",
+          "issue": null,
+          "first_page": "535",
+          "last_page": "542"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 34
+      },
+      {
+        "id": "ZEE4RkFFQ0RFQkQ",
+        "title": "Fatal pedestrian crashes at intersections: Trend mining using association rules",
+        "doi": "10.1016/j.aap.2021.106306",
+        "display_name": "Fatal pedestrian crashes at intersections: Trend mining using association rules",
+        "publication_year": 2021,
+        "publication_date": "2021-07-22",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.aap.2021.106306",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhGRkFBREU5Nw",
+            "display_name": "Accident Analysis & Prevention",
+            "issn_l": "0001-4575",
+            "issn": [
+              "0001-4575",
+              "1879-2057"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0FEOThFOUc",
+              "display_name": "Subasish Das",
+              "orcid": "https://orcid.org/0000-0002-1671-2753"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0NBQkFGOEU",
+                "display_name": "Texas Department of Transportation",
+                "ror": "https://ror.org/02ky21x08",
+                "country_code": "US",
+                "type": "government",
+                "lineage": [
+                  "UDhBN0NBQkFGOEU"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Subasish Das",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Texas A&M Transportation Institute, 1111 RELLIS Parkway, Bryan, TX 77807, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDhHOUNBREU",
+              "display_name": "Reuben Tamakloe",
+              "orcid": "https://orcid.org/0000-0002-9605-8439"
+            },
+            "institutions": [
+              {
+                "id": "UDg5QkRBQUNBRg",
+                "display_name": "University of Seoul",
+                "ror": "https://ror.org/05en5nh73",
+                "country_code": "KR",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkRBQUNBRg"
+                ]
+              }
+            ],
+            "countries": [
+              "KR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Reuben Tamakloe",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Transportation Engineering, University of Seoul, 163 Seoulsiripdae-ro Dongdaemun-gu, Seoul 02504, South Korea"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0FCREY4QUM",
+              "display_name": "Hamsa Zubaidi",
+              "orcid": "https://orcid.org/0000-0003-1311-2098"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OURDN0I",
+                "display_name": "University of Al-Qadisiyah",
+                "ror": "https://ror.org/02ewzwr87",
+                "country_code": "IQ",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OURDN0I"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hamsa Zubaidi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Roads and Transport Department, College of Engineering, University of Al-Qadisiyah, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REE5OEFEQkQ",
+              "display_name": "Ihsan Obaid",
+              "orcid": "https://orcid.org/0000-0001-9048-8342"
+            },
+            "institutions": [
+              {
+                "id": "UDhBODlCR0ZCRw",
+                "display_name": "Oregon State University",
+                "ror": "https://ror.org/00ysfqy60",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBODlCR0ZCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ihsan Obaid",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Oregon State University, 233 Owen Hall, Corvallis, OR 97331-3212, United States"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkQ4OTdHRUE",
+              "display_name": "Ali Alnedawi",
+              "orcid": "https://orcid.org/0000-0003-0018-6696"
+            },
+            "institutions": [
+              {
+                "id": "UDhCR0U3QkNBRw",
+                "display_name": "Deakin University",
+                "ror": "https://ror.org/02czsnj07",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhCR0U3QkNBRw"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ali Alnedawi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Engineering, Deakin University, Geelong, Victoria 3220, Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 58,
+        "topics": [
+          {
+            "id": "YTg3QUU3",
+            "display_name": "Traffic and Road Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Safety, Risk, Reliability and Quality",
+              "id": "ejFpbXBsc2t6Lzk5OEE"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUdG",
+            "display_name": "Urban Transport and Accessibility",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9888,
+            "subfield": {
+              "display_name": "Transportation",
+              "id": "ejFpbXBsc2t6L0FBOEE"
+            },
+            "field": {
+              "display_name": "Social Sciences",
+              "id": "bXBsc2t6L0FB"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4QUJC",
+            "display_name": "Traffic Prediction and Management Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.985,
+            "subfield": {
+              "display_name": "Building and Construction",
+              "id": "ejFpbXBsc2t6Lzk5OEM"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Schema crosswalk",
+            "id": "cmw1M3Z5a3ovempvbHRoLWp5dnp6M2hzcg",
+            "keyword": null,
+            "score": 0.85010964
+          },
+          {
+            "display_name": "Lift (data mining)",
+            "id": "cmw1M3Z5a3ovc3BtMA",
+            "keyword": null,
+            "score": 0.49446964
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRUU4OEE3R0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q221488",
+            "display_name": "Pedestrian",
+            "level": 2,
+            "score": 0.9053103
+          },
+          {
+            "id": "Sjg5ODhHQUZGRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7431117",
+            "display_name": "Schema crosswalk",
+            "level": 3,
+            "score": 0.85010964
+          },
+          {
+            "id": "Sjk5OTg5QUNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q775325",
+            "display_name": "Transport engineering",
+            "level": 1,
+            "score": 0.67287076
+          },
+          {
+            "id": "SjhGQUJER0VHNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q333501",
+            "display_name": "Crash",
+            "level": 2,
+            "score": 0.6358372
+          },
+          {
+            "id": "SkRCQ0JBOEJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q162942",
+            "display_name": "Intersection (aeronautics)",
+            "level": 2,
+            "score": 0.55147326
+          },
+          {
+            "id": "SjlFRUY3OUM4N0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q408004",
+            "display_name": "Toll",
+            "level": 2,
+            "score": 0.54676133
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.52751
+          },
+          {
+            "id": "SjhBRzc3OTc5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3001212",
+            "display_name": "Lift (data mining)",
+            "level": 2,
+            "score": 0.49446964
+          },
+          {
+            "id": "SkE3OEVHQkJFREY",
+            "wikidata": "https://www.wikidata.org/wiki/Q1450463",
+            "display_name": "Poison control",
+            "level": 2,
+            "score": 0.48613665
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.33927476
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.191787
+          },
+          {
+            "id": "SkdHQkNCR0M4",
+            "wikidata": "https://www.wikidata.org/wiki/Q932068",
+            "display_name": "Environmental health",
+            "level": 1,
+            "score": 0.10469523
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.08865145
+          },
+          {
+            "id": "Sjk3QTc4QjdHQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q101929",
+            "display_name": "Immunology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Das S, Tamakloe R, Zubaidi H, et al. Fatal pedestrian crashes at intersections: Trend mining using association rules[J]. Accident Analysis & Prevention, 2021, 160: 106306-106306.",
+          "MLA": "Das, S, et al. \"Fatal pedestrian crashes at intersections: Trend mining using association rules.\" Accident Analysis & Prevention 160 (2021): 106306-106306.",
+          "APA": "Das, S., Tamakloe, R., Zubaidi, H., Obaid, I.,  & Alnedawi, A. (2021). Fatal pedestrian crashes at intersections: Trend mining using association rules. Accident Analysis & Prevention, 160, 106306-106306.",
+          "BibTeX": "@article{10.1016/j.aap.2021.106306,\n  title={Fatal pedestrian crashes at intersections: Trend mining using association rules},\n  author={Das, Subasish and Tamakloe, Reuben and Zubaidi, Hamsa and Obaid, Ihsan and Alnedawi, Ali},\n  journal={Accident Analysis & Prevention},\n  volume={160},\n  pages={106306--106306},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "160",
+          "issue": null,
+          "first_page": "106306",
+          "last_page": "106306"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 36
+      },
+      {
+        "id": "ZEE5N0FCOERGRUM",
+        "title": "An optimized FP-growth algorithm for discovery of association rules",
+        "doi": "10.1007/s11227-021-04066-y",
+        "display_name": "An optimized FP-growth algorithm for discovery of association rules",
+        "publication_year": 2021,
+        "publication_date": "2021-09-24",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s11227-021-04066-y",
+          "pdf_url": null,
+          "source": {
+            "id": "WkE5QTlERjg4",
+            "display_name": "The Journal of Supercomputing",
+            "issn_l": "0920-8542",
+            "issn": [
+              "0920-8542",
+              "1573-0484"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0M4RkQ3OUI",
+              "display_name": "Mai Shawkat",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDRzlCRUQ5QQ",
+                "display_name": "Mansoura University",
+                "ror": "https://ror.org/01k8vtd75",
+                "country_code": "EG",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzlCRUQ5QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "EG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mai Shawkat",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Communications and Information Engineering Department, Faculty of Engineering, Mansoura University, Mansoura, Egypt"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REFHRUU3QTc",
+              "display_name": "Mahmoud Badawi",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDlBN0VDREQ5",
+                "display_name": "Taibah University",
+                "ror": "https://ror.org/01xv1nn60",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDlBN0VDREQ5"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mahmoud Badawi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Informatics, Taibah University, Medina, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzg3REc3RDc",
+              "display_name": "Sally M. Elghamrawy",
+              "orcid": "https://orcid.org/0000-0002-5430-390X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QUJDR0Y",
+                "display_name": "Scientific Research Group in Egypt",
+                "ror": "https://ror.org/03rahtg67",
+                "country_code": "EG",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4QUJDR0Y"
+                ]
+              }
+            ],
+            "countries": [
+              "EG"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Sally El-ghamrawy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Engineering Department, MISR Higher Institute for Engineering and Technology, Scientific Research Group in Egypt (SRGE), Mansoura, Egypt"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUM4QjdHQUI",
+              "display_name": "Reham Arnous",
+              "orcid": "https://orcid.org/0000-0001-8381-6555"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OTdBREE",
+                "display_name": "Higher Institute of Engineering",
+                "ror": "https://ror.org/02pyw9g57",
+                "country_code": "EG",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4OTdBREE"
+                ]
+              }
+            ],
+            "countries": [
+              "EG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Reham Arnous",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer and Systems Engineering Department, Delta Higher Institute for Engineering and Technology (DHIET), Mansoura, Egypt"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0dHQjlFQkQ",
+              "display_name": "Ali El-desoky",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDRzlCRUQ5QQ",
+                "display_name": "Mansoura University",
+                "ror": "https://ror.org/01k8vtd75",
+                "country_code": "EG",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzlCRUQ5QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "EG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ali El-desoky",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Engineering and Systems, Faculty of Engineering, Mansoura University, Mansoura, Egypt"
+            ]
+          }
+        ],
+        "cited_by_count": 52,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9732,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9614,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.61742836
+          },
+          {
+            "display_name": "Header",
+            "id": "cmw1M3Z5a3ovb2xoa2x5",
+            "keyword": null,
+            "score": 0.60353875
+          },
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.5719268
+          },
+          {
+            "display_name": "Table (database)",
+            "id": "cmw1M3Z5a3ovMGhpc2w",
+            "keyword": null,
+            "score": 0.485639
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8734095
+          },
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.81410205
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.64534825
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.61742836
+          },
+          {
+            "id": "SkJGODdDOURH",
+            "wikidata": "https://www.wikidata.org/wiki/Q1141160",
+            "display_name": "Header",
+            "level": 2,
+            "score": 0.60353875
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.5719268
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.51181024
+          },
+          {
+            "id": "SkJDOUFDN0RH",
+            "wikidata": "https://www.wikidata.org/wiki/Q278425",
+            "display_name": "Table (database)",
+            "level": 2,
+            "score": 0.485639
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.37701035
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3649124
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0724231
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Shawkat M, Badawi M, Elghamrawy S M, et al. An optimized FP-growth algorithm for discovery of association rules[J]. The Journal of Supercomputing, 2021, 78(4): 5479-5506.",
+          "MLA": "Shawkat, M, et al. \"An optimized FP-growth algorithm for discovery of association rules.\" The Journal of Supercomputing 78.4 (2021): 5479-5506.",
+          "APA": "Shawkat, M., Badawi, M., Elghamrawy, S. M., Arnous, R.,  & El-desoky, A. (2021). An optimized FP-growth algorithm for discovery of association rules. The Journal of Supercomputing, 78(4), 5479-5506.",
+          "BibTeX": "@article{10.1007/s11227-021-04066-y,\n  title={An optimized FP-growth algorithm for discovery of association rules},\n  author={Shawkat, Mai and Badawi, Mahmoud and Elghamrawy, Sally M. and Arnous, Reham and El-desoky, Ali},\n  journal={The Journal of Supercomputing},\n  volume={78},\n  issue={4},\n  pages={5479--5506},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "78",
+          "issue": "4",
+          "first_page": "5479",
+          "last_page": "5506"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 42
+      },
+      {
+        "id": "ZEJBOEU5OEI4RkE",
+        "title": "Exploring hazardous chemical explosion accidents with association rules and Bayesian networks",
+        "doi": "10.1016/j.ress.2023.109099",
+        "display_name": "Exploring hazardous chemical explosion accidents with association rules and Bayesian networks",
+        "publication_year": 2023,
+        "publication_date": "2023-01-18",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.ress.2023.109099",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjk3OUI3QUY4QQ",
+            "display_name": "Reliability Engineering & System Safety",
+            "issn_l": "0951-8320",
+            "issn": [
+              "0951-8320",
+              "1879-0836"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdBQ0FFRjc",
+              "display_name": "Xin Li",
+              "orcid": "https://orcid.org/0000-0002-0041-3134"
+            },
+            "institutions": [
+              {
+                "id": "UEY3R0JFQ0FH",
+                "display_name": "Fuzhou University",
+                "ror": "https://ror.org/011xvna82",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEY3R0JFQ0FH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xin Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Environment and Safety Engineering, Fuzhou University, No. 2 Xueyuan Road, University Town, Fuzhou, Fujian 350116, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFREFFQUE",
+              "display_name": "Chao Chen",
+              "orcid": "https://orcid.org/0000-0002-1443-8017"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQ0VCQ0E3RA",
+                "display_name": "Southwest Petroleum University",
+                "ror": "https://ror.org/03h17x602",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQ0VCQ0E3RA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chao Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Petroleum Engineering, Southwest Petroleum University, Chengdu 610500, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODk5OURHQUU",
+              "display_name": "Yidu Hong",
+              "orcid": "https://orcid.org/0000-0002-4229-5471"
+            },
+            "institutions": [
+              {
+                "id": "UEY3R0JFQ0FH",
+                "display_name": "Fuzhou University",
+                "ror": "https://ror.org/011xvna82",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEY3R0JFQ0FH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yi-du Hong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Environment and Safety Engineering, Fuzhou University, No. 2 Xueyuan Road, University Town, Fuzhou, Fujian 350116, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzhHRTg4ODk",
+              "display_name": "Fuqiang Yang",
+              "orcid": "https://orcid.org/0000-0002-9971-1675"
+            },
+            "institutions": [
+              {
+                "id": "UEY3R0JFQ0FH",
+                "display_name": "Fuzhou University",
+                "ror": "https://ror.org/011xvna82",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEY3R0JFQ0FH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Fu-qiang Yang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Environment and Safety Engineering, Fuzhou University, No. 2 Xueyuan Road, University Town, Fuzhou, Fujian 350116, China"
+            ]
+          }
+        ],
+        "cited_by_count": 50,
+        "topics": [
+          {
+            "id": "YTg4QUNF",
+            "display_name": "Risk and Safety Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Statistics, Probability and Uncertainty",
+              "id": "ejFpbXBsc2t6LzhGN0I"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg3RjdH",
+            "display_name": "Occupational Health and Safety Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Radiological and Ultrasound Technology",
+              "id": "ejFpbXBsc2t6L0FEOEI"
+            },
+            "field": {
+              "display_name": "Health Professions",
+              "id": "bXBsc2t6L0FE"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YThBRkc4",
+            "display_name": "Engineering Diagnostics and Reliability",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9692,
+            "subfield": {
+              "display_name": "Mechanics of Materials",
+              "id": "ejFpbXBsc2t6Lzk5ODg"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Accident (philosophy)",
+            "id": "cmw1M3Z5a3ovaGpqcGtsdTA",
+            "keyword": null,
+            "score": 0.60066104
+          },
+          {
+            "display_name": "Process Safety",
+            "id": "cmw1M3Z5a3ovd3l2amx6ei16aG1sMDU",
+            "keyword": null,
+            "score": 0.47820044
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjk5QzdFREI5",
+            "wikidata": "https://www.wikidata.org/wiki/Q1069369",
+            "display_name": "Hazardous waste",
+            "level": 2,
+            "score": 0.79091346
+          },
+          {
+            "id": "Sjg3RTdHQkJHQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q428453",
+            "display_name": "Fault tree analysis",
+            "level": 2,
+            "score": 0.6743473
+          },
+          {
+            "id": "SkFBRTlCRDdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q812540",
+            "display_name": "Bayesian network",
+            "level": 2,
+            "score": 0.67408717
+          },
+          {
+            "id": "SjlFRjc5RkdDQkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q424630",
+            "display_name": "Accident (philosophy)",
+            "level": 2,
+            "score": 0.60066104
+          },
+          {
+            "id": "SkY3N0FGRTk4",
+            "wikidata": "https://www.wikidata.org/wiki/Q4380673",
+            "display_name": "Process safety",
+            "level": 3,
+            "score": 0.47820044
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.45216548
+          },
+          {
+            "id": "Sjg4OUdBN0M4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+            "display_name": "Risk analysis (engineering)",
+            "level": 1,
+            "score": 0.44628662
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.44446588
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.42046738
+          },
+          {
+            "id": "Sjk4OTc3Q0NH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7451068",
+            "display_name": "Sensitivity (control systems)",
+            "level": 2,
+            "score": 0.41343993
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.40645307
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.38183954
+          },
+          {
+            "id": "Sjk3N0Q3OEI4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+            "display_name": "Reliability engineering",
+            "level": 1,
+            "score": 0.26470906
+          },
+          {
+            "id": "Sjk4Q0JFNzhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+            "display_name": "Operations management",
+            "level": 1,
+            "score": 0.2049394
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.1920926
+          },
+          {
+            "id": "SjhFQkdHRkc3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q357662",
+            "display_name": "Work in process",
+            "level": 2,
+            "score": 0.13654685
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.11494163
+          },
+          {
+            "id": "SkNCRjdGOEVEOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q180388",
+            "display_name": "Waste management",
+            "level": 1,
+            "score": 0.11331138
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlCQTlEOUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q126095",
+            "display_name": "Electronic engineering",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Li X, Chen C, Hong Y, et al. Exploring hazardous chemical explosion accidents with association rules and Bayesian networks[J]. Reliability Engineering & System Safety, 2023, 233: 109099-109099.",
+          "MLA": "Li, X, et al. \"Exploring hazardous chemical explosion accidents with association rules and Bayesian networks.\" Reliability Engineering & System Safety 233 (2023): 109099-109099.",
+          "APA": "Li, X., Chen, C., Hong, Y.,  & Yang, F. (2023). Exploring hazardous chemical explosion accidents with association rules and Bayesian networks. Reliability Engineering & System Safety, 233, 109099-109099.",
+          "BibTeX": "@article{10.1016/j.ress.2023.109099,\n  title={Exploring hazardous chemical explosion accidents with association rules and Bayesian networks},\n  author={Li, Xin and Chen, Chao and Hong, Yidu and Yang, Fuqiang},\n  journal={Reliability Engineering & System Safety},\n  volume={233},\n  pages={109099--109099},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": "233",
+          "issue": null,
+          "first_page": "109099",
+          "last_page": "109099"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 50
+      },
+      {
+        "id": "ZEI5N0Q5OThCREI",
+        "title": "An Improved Evaluation Methodology for Mining Association Rules",
+        "doi": "10.3390/axioms11010017",
+        "display_name": "An Improved Evaluation Methodology for Mining Association Rules",
+        "publication_year": 2021,
+        "publication_date": "2021-12-31",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/axioms11010017",
+          "pdf_url": "https://www.mdpi.com/2075-1680/11/1/17/pdf?version=1641292880",
+          "source": {
+            "id": "WkI5ODc4RUE4QTk",
+            "display_name": "Axioms",
+            "issn_l": "2075-1680",
+            "issn": [
+              "2075-1680"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2075-1680/11/1/17/pdf?version=1641292880",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUVHREJHOEU",
+              "display_name": "Fuguang Bao",
+              "orcid": "https://orcid.org/0000-0002-1477-1012"
+            },
+            "institutions": [
+              {
+                "id": "UEVDN0NHQ0M3",
+                "display_name": "Zhejiang Gongshang University",
+                "ror": "https://ror.org/0569mkk41",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVDN0NHQ0M3"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Fuguang Bao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Academy of Zhejiang Culture Industry Innovation & Development, Zhejiang Gongshang University, Hangzhou 310018, China",
+              "Contemporary Business and Trade Research Center, Zhejiang Gongshang University, Hangzhou 310018, China",
+              "School of Management and E-business, Zhejiang Gongshang University, Hangzhou 310018, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0VDRzc4N0I",
+              "display_name": "Linghao Mao",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVDN0NHQ0M3",
+                "display_name": "Zhejiang Gongshang University",
+                "ror": "https://ror.org/0569mkk41",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVDN0NHQ0M3"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Linghao Mao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Management and E-business, Zhejiang Gongshang University, Hangzhou 310018, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUFDRUFCQ0U",
+              "display_name": "Yiling Zhu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVDN0NHQ0M3",
+                "display_name": "Zhejiang Gongshang University",
+                "ror": "https://ror.org/0569mkk41",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVDN0NHQ0M3"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yiling Zhu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Foreign Languages, Zhejiang Gongshang University, Hangzhou 310018, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0dDQUNBR0Y",
+              "display_name": "Cancan Xiao",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVDN0NHQ0M3",
+                "display_name": "Zhejiang Gongshang University",
+                "ror": "https://ror.org/0569mkk41",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVDN0NHQ0M3"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Cancan Xiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Management and E-business, Zhejiang Gongshang University, Hangzhou 310018, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkQ3RUQ4OEY",
+              "display_name": "Chonghuan Xu",
+              "orcid": "https://orcid.org/0000-0001-9757-1915"
+            },
+            "institutions": [
+              {
+                "id": "UEVDN0NHQ0M3",
+                "display_name": "Zhejiang Gongshang University",
+                "ror": "https://ror.org/0569mkk41",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVDN0NHQ0M3"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chonghuan Xu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Academy of Zhejiang Culture Industry Innovation & Development, Zhejiang Gongshang University, Hangzhou 310018, China",
+              "School of Business Administration, Zhejiang Gongshang University, Hangzhou 310018, China"
+            ]
+          }
+        ],
+        "cited_by_count": 46,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9975,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9312,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Lift (data mining)",
+            "id": "cmw1M3Z5a3ovc3BtMA",
+            "keyword": null,
+            "score": 0.73123026
+          },
+          {
+            "display_name": "Association (psychology)",
+            "id": "cmw1M3Z5a3ovaHp6dmpwaDBwdnU",
+            "keyword": null,
+            "score": 0.44402418
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.8170986
+          },
+          {
+            "id": "SjhBRzc3OTc5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3001212",
+            "display_name": "Lift (data mining)",
+            "level": 2,
+            "score": 0.73123026
+          },
+          {
+            "id": "SjlFRjc3N0dFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q6804172",
+            "display_name": "Measure (data warehouse)",
+            "level": 2,
+            "score": 0.69297403
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.68973744
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.5959914
+          },
+          {
+            "id": "SjhCOUZDQUFGRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q744778",
+            "display_name": "Association (psychology)",
+            "level": 2,
+            "score": 0.44402418
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "At present, association rules have been widely used in prediction, personalized recommendation, risk analysis and other fields. However, it has been pointed out that the traditional framework to evaluate association rules, based on Support and Confidence as measures of importance and accuracy, has several drawbacks. Some papers presented several new evaluation methods; the most typical methods are Lift, Improvement, Validity, Conviction, Chi-square analysis, etc. Here, this paper first analyzes the advantages and disadvantages of common measurement indicators of association rules and then puts forward four new measure indicators (i.e., Bi-support, Bi-lift, Bi-improvement, and Bi-confidence) based on the analysis. At last, this paper proposes a novel Bi-directional interestingness measure framework to improve the traditional one. In conclusion, the bi-directional interestingness measure framework (Bi-support and Bi-confidence framework) is superior to the traditional ones in the aspects of the objective criterion, comprehensive definition, and practical application.",
+        "cite_info": {
+          "GB/T 7714": "Bao F, Mao L, Zhu Y, et al. An Improved Evaluation Methodology for Mining Association Rules[J]. Axioms, 2021, 11(1): 17-17.",
+          "MLA": "Bao, F, et al. \"An Improved Evaluation Methodology for Mining Association Rules.\" Axioms 11.1 (2021): 17-17.",
+          "APA": "Bao, F., Mao, L., Zhu, Y., Xiao, C.,  & Xu, C. (2021). An Improved Evaluation Methodology for Mining Association Rules. Axioms, 11(1), 17-17.",
+          "BibTeX": "@article{10.3390/axioms11010017,\n  title={An Improved Evaluation Methodology for Mining Association Rules},\n  author={Bao, Fuguang and Mao, Linghao and Zhu, Yiling and Xiao, Cancan and Xu, Chonghuan},\n  journal={Axioms},\n  volume={11},\n  issue={1},\n  pages={17--17},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "11",
+          "issue": "1",
+          "first_page": "17",
+          "last_page": "17"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 40
+      },
+      {
+        "id": "ZEI5RkFBOUc5Rkc",
+        "title": "Discovering association rules from big graphs",
+        "doi": "10.14778/3523210.3523224",
+        "display_name": "Discovering association rules from big graphs",
+        "publication_year": 2022,
+        "publication_date": "2022-03-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.14778/3523210.3523224",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc5OUQ4RkM",
+            "display_name": "Proceedings of the VLDB Endowment",
+            "issn_l": "2150-8097",
+            "issn": [
+              "2150-8097"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RTdDREM5RkU",
+              "display_name": "Wenfei Fan",
+              "orcid": "https://orcid.org/0000-0001-5149-2656"
+            },
+            "institutions": [
+              {
+                "id": "UEY5RkY3REU5",
+                "display_name": "Beihang University",
+                "ror": "https://ror.org/00wk2mp56",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEY5RkY3REU5"
+                ]
+              },
+              {
+                "id": "UEdGREVFOTdH",
+                "display_name": "University of Edinburgh",
+                "ror": "https://ror.org/01nrxwf90",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEdGREVFOTdH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wenfei Fan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Edinburgh and Shenzhen Institute of Computing Sciences and Beihang University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDlGRDhGRTk",
+              "display_name": "Wenzhi Fu",
+              "orcid": "https://orcid.org/0000-0003-4180-3996"
+            },
+            "institutions": [
+              {
+                "id": "UEdGREVFOTdH",
+                "display_name": "University of Edinburgh",
+                "ror": "https://ror.org/01nrxwf90",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEdGREVFOTdH"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wenzhi Fu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Edinburgh"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0E3N0c5Q0U",
+              "display_name": "Ruochun Jin",
+              "orcid": "https://orcid.org/0009-0001-2763-0577"
+            },
+            "institutions": [
+              {
+                "id": "UEdGREVFOTdH",
+                "display_name": "University of Edinburgh",
+                "ror": "https://ror.org/01nrxwf90",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEdGREVFOTdH"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ruochun Jin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Edinburgh"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEFCR0dBRkU",
+              "display_name": "Ping Lü",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEY5RkY3REU5",
+                "display_name": "Beihang University",
+                "ror": "https://ror.org/00wk2mp56",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEY5RkY3REU5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ping Lu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Beihang University"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdERUM3QkU",
+              "display_name": "Chao Tian",
+              "orcid": "https://orcid.org/0000-0002-9670-367X"
+            },
+            "institutions": [
+              {
+                "id": "UDhHRjk3QURE",
+                "display_name": "Chinese Academy of Sciences",
+                "ror": "https://ror.org/034t30j35",
+                "country_code": "CN",
+                "type": "government",
+                "lineage": [
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chao Tian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Chinese Academy of Sciences"
+            ]
+          }
+        ],
+        "cited_by_count": 21,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9962,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThH",
+            "display_name": "Data Quality and Management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9928,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Speedup",
+            "id": "cmw1M3Z5a3ovendsbGsxdw",
+            "keyword": null,
+            "score": 0.543356
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7351316
+          },
+          {
+            "id": "SjhHQUM5QkY4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q386780",
+            "display_name": "Association rule learning",
+            "level": 2,
+            "score": 0.7109461
+          },
+          {
+            "id": "SkJGN0JCQ0VG",
+            "wikidata": "https://www.wikidata.org/wiki/Q727490",
+            "display_name": "Scalability",
+            "level": 2,
+            "score": 0.7004804
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.564574
+          },
+          {
+            "id": "SkRGQUFHRDhB",
+            "wikidata": "https://www.wikidata.org/wiki/Q1549489",
+            "display_name": "Speedup",
+            "level": 2,
+            "score": 0.543356
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.48083577
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.47107235
+          },
+          {
+            "id": "SkVDREZCRUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q858810",
+            "display_name": "Big data",
+            "level": 2,
+            "score": 0.4638109
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.43821624
+          },
+          {
+            "id": "SkY4RERHRURG",
+            "wikidata": "https://www.wikidata.org/wiki/Q2359161",
+            "display_name": "Precision and recall",
+            "level": 2,
+            "score": 0.42265543
+          },
+          {
+            "id": "Sjg3N0REN0NFRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q18733",
+            "display_name": "Recall",
+            "level": 2,
+            "score": 0.41826177
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.4013271
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.33313894
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.101609886
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This paper tackles two challenges to discovery of graph rules. Existing discovery methods often (a) return an excessive number of rules, and (b) do not scale with large graphs given the intractability of the discovery problem. We propose an application-driven strategy to cut back rules and data that are irrelevant to users' interests, by training a machine learning (ML) model to identify data pertaining to a given application. Moreover, we introduce a sampling method to reduce a big graph G to a set H of small sample graphs. Given expected support and recall bounds, the method is able to deduce samples in H and mine rules from H to satisfy the bounds in the entire G . As proof of concept, we develop an algorithm to discover Graph Association Rules (GARs), which are a combination of graph patterns and attribute dependencies, and may embed ML classifiers as predicates. We show that the algorithm is parallelly scalable, i.e. , it guarantees to reduce runtime when more machines are used. We experimentally verify that the method is able to discover rules with recall above 91% when using sample ratio 10%, with speedup of 61 times.",
+        "cite_info": {
+          "GB/T 7714": "Fan W, Fu W, Jin R, et al. Discovering association rules from big graphs[J]. Proceedings of the VLDB Endowment, 2022, 15(7): 1479-1492.",
+          "MLA": "Fan, W, et al. \"Discovering association rules from big graphs.\" Proceedings of the VLDB Endowment 15.7 (2022): 1479-1492.",
+          "APA": "Fan, W., Fu, W., Jin, R., Lü, P.,  & Tian, C. (2022). Discovering association rules from big graphs. Proceedings of the VLDB Endowment, 15(7), 1479-1492.",
+          "BibTeX": "@article{10.14778/3523210.3523224,\n  title={Discovering association rules from big graphs},\n  author={Fan, Wenfei and Fu, Wenzhi and Jin, Ruochun and Lü, Ping and Tian, Chao},\n  journal={Proceedings of the VLDB Endowment},\n  volume={15},\n  issue={7},\n  pages={1479--1492},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "15",
+          "issue": "7",
+          "first_page": "1479",
+          "last_page": "1492"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 40
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

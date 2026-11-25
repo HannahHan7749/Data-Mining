@@ -1,14 +1,13 @@
-# 成员 C 工作区
+# 网页代码
 
-这里是全部前端，不需要先安装 Node、npm 或 Vue。通过仓库根目录的 `python run.py` 打开网页，不要双击 index.html。
+通过仓库根目录运行 `python3 run.py`，浏览器打开 <http://127.0.0.1:8766>；无需 Node 构建。
 
-- `index.html` / `styles.css`：页面结构与样式。
-- `app.js`：按钮、种子状态、列表和推荐联动。
-- `api.js`：只在这里调用 A 的本地 JSON 服务。
-- `components/map.js`：你负责画地图、点选与高亮；B 只负责坐标。
-- `components/papers.js`：真实论文卡片与选择，基础版已经可用。
-- `components/facets.js`：问题、方法、证据显示，后续扩成并排比较。
+- `index.html` 与 `styles.css`：页面结构和样式。
+- `api.js`：本地 JSON 请求。
+- `app.js`：领域、关键词、当前论文、地图与推荐状态联动。
+- `components/map.js`：论文散点图和选点交互。
+- `components/papers.js`：论文列表及定位。
+- `components/facets.js`：问题、方法、应用和原文证据展示。
+- `topics.json`：前端概念导航数据；服务端 `/api/topics` 也提供当前 CSO 概念树。
 
-目前是真实论文列表加功能占位，不是完成的 demo。收到坐标和推荐后在这些文件里实现交互；不需要自己调用模型或重新计算排名。
-
-后期 poster、操作脚本放 `presentation/`；录屏、导出图放 `outputs/presentation/`（默认不提交大文件）。
+页面只展示已保存或在线取得的论文。查看已有分面不会触发模型调用。接口见 [interfaces.md](../docs/interfaces.md)。

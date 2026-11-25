@@ -1,0 +1,3126 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=decision+tree&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "decision tree",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-25T13:45:34.115950+00:00",
+  "response_sha256": "2e1ed4fdd6f226fbee41a2328efdd7099f28c5f53dbda1cc7377b5a4a2e78b84",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlFREZBQkY3Rjg",
+        "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+        "doi": null,
+        "display_name": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+        "publication_year": 2017,
+        "publication_date": "2017-12-04",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://hal.science/hal-03953007",
+          "pdf_url": "https://hal.science/hal-03953007/document",
+          "source": null,
+          "license": "cc-by-nc",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://hal.science/hal-03953007/document",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDg5Nzc5RkU",
+              "display_name": "Guolin Ke",
+              "orcid": "https://orcid.org/0000-0002-1227-7221"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4REJHQUU",
+                "display_name": "Microsoft Research (United Kingdom)",
+                "ror": "https://ror.org/05k87vq12",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4REJHQUU"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Guolin Ke",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research#TAB#"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhFN0I5Rjg",
+              "display_name": "Qi Meng",
+              "orcid": "https://orcid.org/0000-0001-7082-6666"
+            },
+            "institutions": [],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Qi Meng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Connecticut"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0VCQkJGR0U",
+              "display_name": "Thomas Finley",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4REJHQUU",
+                "display_name": "Microsoft Research (United Kingdom)",
+                "ror": "https://ror.org/05k87vq12",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4REJHQUU"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Thomas Finley",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Redmond"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJERURHREY",
+              "display_name": "Taifeng Wang",
+              "orcid": "https://orcid.org/0009-0007-1116-0228"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4REJHQUU",
+                "display_name": "Microsoft Research (United Kingdom)",
+                "ror": "https://ror.org/05k87vq12",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4REJHQUU"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Taifeng Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research#TAB#"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQkJDOTk",
+              "display_name": "Wei Chen",
+              "orcid": "https://orcid.org/0000-0003-0065-3610"
+            },
+            "institutions": [
+              {
+                "id": "UDk4OEdBN0U3",
+                "display_name": "Beijing Jiaotong University",
+                "ror": "https://ror.org/01yj56c84",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDk4OEdBN0U3"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wei Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Beijing Jiaotong University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdHN0FBREY",
+              "display_name": "Weidong Ma",
+              "orcid": "https://orcid.org/0000-0002-6027-9133"
+            },
+            "institutions": [
+              {
+                "id": "UDhHRjk3QURE",
+                "display_name": "Chinese Academy of Sciences",
+                "ror": "https://ror.org/034t30j35",
+                "country_code": "CN",
+                "type": "government",
+                "lineage": [
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Weidong Ma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Chinese Academy of Sciences [Changchun Branch]"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REZEQ0RER0Y",
+              "display_name": "Qiwei Ye",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4REJHQUU",
+                "display_name": "Microsoft Research (United Kingdom)",
+                "ror": "https://ror.org/05k87vq12",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4REJHQUU"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Qiwei Ye",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research#TAB#"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzhGRkI5RkU",
+              "display_name": "Tie‐Yan Liu",
+              "orcid": "https://orcid.org/0000-0002-0476-8020"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4REJHQUU",
+                "display_name": "Microsoft Research (United Kingdom)",
+                "ror": "https://ror.org/05k87vq12",
+                "country_code": "GB",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4REJHQUU"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tie-Yan Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research#TAB#"
+            ]
+          }
+        ],
+        "cited_by_count": 6891,
+        "topics": [
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9983,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9977,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Gradient boosting",
+            "id": "cmw1M3Z5a3ovbnloa3BsdTAtaXZ2ejBwdW4",
+            "keyword": null,
+            "score": 0.7047701
+          },
+          {
+            "display_name": "Boosting",
+            "id": "cmw1M3Z5a3ovaXZ2ejBwdW4",
+            "keyword": null,
+            "score": 0.67232686
+          },
+          {
+            "display_name": "Alternating decision tree",
+            "id": "cmw1M3Z5a3ovaHMwbHl1aDBwdW4ta2xqcHpwdnUtMHlsbA",
+            "keyword": null,
+            "score": 0.509235
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.80659133
+          },
+          {
+            "id": "SkU3OENBOUdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q5591907",
+            "display_name": "Gradient boosting",
+            "level": 3,
+            "score": 0.7047701
+          },
+          {
+            "id": "SkJEREZEREVC",
+            "wikidata": "https://www.wikidata.org/wiki/Q466303",
+            "display_name": "Boosting (machine learning)",
+            "level": 2,
+            "score": 0.67232686
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6419269
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.56902933
+          },
+          {
+            "id": "Sjg5NzhBRENGQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q4736414",
+            "display_name": "Alternating decision tree",
+            "level": 5,
+            "score": 0.509235
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.49318713
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.39590874
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.36048377
+          },
+          {
+            "id": "SjhERzlDRjdFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q245748",
+            "display_name": "Random forest",
+            "level": 2,
+            "score": 0.24429044
+          }
+        ],
+        "abstract": "Gradient Boosting Decision Tree (GBDT) is a popular machine learning algorithm, and has quite a few effective implementations such as XGBoost and pGBRT. Although many engineering optimizations have been adopted in these implementations, the efficiency and scalability are still unsatisfactory when the feature dimension is high and data size is large. A major reason is that for each feature, they need to scan all the data instances to estimate the information gain of all possible split points, which is very time consuming. To tackle this problem, we propose two novel techniques: Gradient-based One-Side Sampling (GOSS) and Exclusive Feature Bundling (EFB). With GOSS, we exclude a significant proportion of data instances with small gradients, and only use the rest to estimate the information gain. We prove that, since the data instances with larger gradients play a more important role in the computation of information gain, GOSS can obtain quite accurate estimation of the information gain with a much smaller data size. With EFB, we bundle mutually exclusive features (i.e., they rarely take nonzero values simultaneously), to reduce the number of features. We prove that finding the optimal bundling of exclusive features is NP-hard, but a greedy algorithm can achieve quite good approximation ratio (and thus can effectively reduce the number of features without hurting the accuracy of split point determination by much). We call our new GBDT implementation with GOSS and EFB LightGBM. Our experiments on multiple public datasets show that, LightGBM speeds up the training process of conventional GBDT by up to over 20 times while achieving almost the same accuracy.",
+        "cite_info": {
+          "GB/T 7714": "Ke G, Meng Q, Finley T, et al. LightGBM: A Highly Efficient Gradient Boosting Decision Tree[Z]. , 2017.",
+          "MLA": "Ke, G, et al. \"LightGBM: A Highly Efficient Gradient Boosting Decision Tree.\"  (2017).",
+          "APA": "Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., ... & Liu, T. (2017). LightGBM: A Highly Efficient Gradient Boosting Decision Tree. .",
+          "BibTeX": "@article{None,\n  title={LightGBM: A Highly Efficient Gradient Boosting Decision Tree},\n  author={Ke, Guolin and Meng, Qi and Finley, Thomas and Wang, Taifeng and Chen, Wei and Ma, Weidong and Ye, Qiwei and Liu, Tie‐Yan},\n  journal={},\n  pages={},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [],
+        "referenced_works_count": 24
+      },
+      {
+        "id": "ZEE4QkY4Rjg3REc",
+        "title": "Classification Based on Decision Tree Algorithm for Machine Learning",
+        "doi": "10.38094/jastt20165",
+        "display_name": "Classification Based on Decision Tree Algorithm for Machine Learning",
+        "publication_year": 2021,
+        "publication_date": "2021-03-24",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.38094/jastt20165",
+          "pdf_url": "https://www.jastt.org/index.php/jasttpath/article/download/65/24",
+          "source": {
+            "id": "WkI5ODc5OERCRjc",
+            "display_name": "Journal of Applied Science and Technology Trends",
+            "issn_l": "2708-0757",
+            "issn": [
+              "2708-0757"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.jastt.org/index.php/jasttpath/article/download/65/24",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDlBN0JFNzc",
+              "display_name": "Bahzad Charbuty",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OUJBQTg",
+                "display_name": "Duhok Polytechnic University",
+                "ror": "https://ror.org/024kjbt21",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4OUJBQTg"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bahzad Charbuty",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IT Department, Technical College of Informatics Akre, Duhok Polytechnic University, Duhok, Kurdistan Region, Iraq"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OENFOUFDQUc",
+              "display_name": "Adnan Mohsin Abdulazeez",
+              "orcid": "https://orcid.org/0000-0001-6791-3232"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OUJBQTg",
+                "display_name": "Duhok Polytechnic University",
+                "ror": "https://ror.org/024kjbt21",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4OUJBQTg"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Adnan Abdulazeez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Duhok Polytechnic University, Duhok, Kurdistan Region, Iraq"
+            ]
+          }
+        ],
+        "cited_by_count": 1417,
+        "topics": [
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9826,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9799,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QUdE",
+            "display_name": "Artificial Intelligence in Healthcare",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.964,
+            "subfield": {
+              "display_name": "Health Information Management",
+              "id": "ejFpbXBsc2t6L0FEN0M"
+            },
+            "field": {
+              "display_name": "Health Professions",
+              "id": "bXBsc2t6L0FE"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "ID3 algorithm",
+            "id": "cmw1M3Z5a3ovcGtBLWhzbnZ5cDBvdA",
+            "keyword": null,
+            "score": 0.6421472
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.5436049
+          },
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.4988978
+          },
+          {
+            "display_name": "Statistical classification",
+            "id": "cmw1M3Z5a3ovejBoMHB6MHBqaHMtanNoenpwbXBqaDBwdnU",
+            "keyword": null,
+            "score": 0.48471856
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.87709904
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.74717104
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.72406065
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.658221
+          },
+          {
+            "id": "SjhGQUdBODdERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1653378",
+            "display_name": "ID3 algorithm",
+            "level": 5,
+            "score": 0.6421472
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.6155048
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.5753147
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.5436049
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.4988978
+          },
+          {
+            "id": "Sjg4NzdGQUI4OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1744628",
+            "display_name": "Statistical classification",
+            "level": 2,
+            "score": 0.48471856
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.4199397
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.36132625
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.15410715
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Decision tree classifiers are regarded to be a standout of the most well-known methods to data classification representation of classifiers. Different researchers from various fields and backgrounds have considered the problem of extending a decision tree from available data, such as machine study, pattern recognition, and statistics. In various fields such as medical disease analysis, text classification, user smartphone classification, images, and many more the employment of Decision tree classifiers has been proposed in many ways. This paper provides a detailed approach to the decision trees. Furthermore, paper specifics, such as algorithms/approaches used, datasets, and outcomes achieved, are evaluated and outlined comprehensively. In addition, all of the approaches analyzed were discussed to illustrate the themes of the authors and identify the most accurate classifiers. As a result, the uses of different types of datasets are discussed and their findings are analyzed.",
+        "cite_info": {
+          "GB/T 7714": "Charbuty B, Abdulazeez A M. Classification Based on Decision Tree Algorithm for Machine Learning[J]. Journal of Applied Science and Technology Trends, 2021, 2(01): 20-28.",
+          "MLA": "Charbuty, B, and Adnan Mohsin Abdulazeez. \"Classification Based on Decision Tree Algorithm for Machine Learning.\" Journal of Applied Science and Technology Trends 2.01 (2021): 20-28.",
+          "APA": "Charbuty, B.,  & Abdulazeez, A. M. (2021). Classification Based on Decision Tree Algorithm for Machine Learning. Journal of Applied Science and Technology Trends, 2(01), 20-28.",
+          "BibTeX": "@article{10.38094/jastt20165,\n  title={Classification Based on Decision Tree Algorithm for Machine Learning},\n  author={Charbuty, Bahzad and Abdulazeez, Adnan Mohsin},\n  journal={Journal of Applied Science and Technology Trends},\n  volume={2},\n  issue={01},\n  pages={20--28},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "2",
+          "issue": "01",
+          "first_page": "20",
+          "last_page": "28"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 80
+      },
+      {
+        "id": "ZDk3RjdDRDlERzg",
+        "title": "An introduction to decision tree modeling",
+        "doi": "10.1002/cem.873",
+        "display_name": "An introduction to decision tree modeling",
+        "publication_year": 2004,
+        "publication_date": "2004-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1002/cem.873",
+          "pdf_url": null,
+          "source": {
+            "id": "WkQ4RUVBN0RH",
+            "display_name": "Journal of Chemometrics",
+            "issn_l": "0886-9383",
+            "issn": [
+              "0886-9383",
+              "1099-128X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdDR0M",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "V0JBODdBOTdDR0M"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0E4QkdCR0M",
+              "display_name": "Anthony J. Myles",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZEQzc4R0JD",
+                "display_name": "University of Delaware",
+                "ror": "https://ror.org/01sbq1a82",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzc4R0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anthony J. Myles",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Delaware , Newark , DE , 19716 , USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhCOENCOEI",
+              "display_name": "Robert N. Feudale",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZEQzc4R0JD",
+                "display_name": "University of Delaware",
+                "ror": "https://ror.org/01sbq1a82",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzc4R0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Robert N. Feudale",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Delaware , Newark , DE , 19716 , USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQ0Q3Q0M",
+              "display_name": "Yang Liu",
+              "orcid": "https://orcid.org/0000-0003-0064-1919"
+            },
+            "institutions": [
+              {
+                "id": "UEZEQzc4R0JD",
+                "display_name": "University of Delaware",
+                "ror": "https://ror.org/01sbq1a82",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzc4R0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yang Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Delaware , Newark , DE , 19716 , USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NDOTdERUI",
+              "display_name": "Nathaniel A. Woody",
+              "orcid": "https://orcid.org/0000-0003-0058-4002"
+            },
+            "institutions": [
+              {
+                "id": "UEZEQzc4R0JD",
+                "display_name": "University of Delaware",
+                "ror": "https://ror.org/01sbq1a82",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzc4R0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nathaniel A. Woody",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Delaware , Newark , DE , 19716 , USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0ZFOUNGODg",
+              "display_name": "Steven D. Brown",
+              "orcid": "https://orcid.org/0000-0002-1006-4177"
+            },
+            "institutions": [
+              {
+                "id": "UEZEQzc4R0JD",
+                "display_name": "University of Delaware",
+                "ror": "https://ror.org/01sbq1a82",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzc4R0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Steven D. Brown",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Delaware , Newark , DE , 19716 , USA"
+            ]
+          }
+        ],
+        "cited_by_count": 1222,
+        "topics": [
+          {
+            "id": "YTg3REI3",
+            "display_name": "Spectroscopy and Chemometric Analyses",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9838,
+            "subfield": {
+              "display_name": "Analytical Chemistry",
+              "id": "ejFpbXBsc2t6LzhENzk"
+            },
+            "field": {
+              "display_name": "Chemistry",
+              "id": "bXBsc2t6LzhE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThCOUJH",
+            "display_name": "Water Quality Monitoring and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9624,
+            "subfield": {
+              "display_name": "Industrial and Manufacturing Engineering",
+              "id": "ejFpbXBsc2t6LzlBODg"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RkFE",
+            "display_name": "Metabolomics and Mass Spectrometry Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9511,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.5488152
+          },
+          {
+            "display_name": "Decision tree model",
+            "id": "cmw1M3Z5a3ova2xqcHpwdnUtMHlsbC10dmtscw",
+            "keyword": null,
+            "score": 0.50506574
+          },
+          {
+            "display_name": "Decision model",
+            "id": "cmw1M3Z5a3ova2xqcHpwdnUtdHZrbHM",
+            "keyword": null,
+            "score": 0.41403234
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.80899304
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.67336667
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.5488152
+          },
+          {
+            "id": "SkNEOUZHR0RD",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249246",
+            "display_name": "Decision tree model",
+            "level": 3,
+            "score": 0.50506574
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.49392086
+          },
+          {
+            "id": "SjhGRDg4RERHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249226",
+            "display_name": "Decision analysis",
+            "level": 2,
+            "score": 0.48248628
+          },
+          {
+            "id": "SkNBR0RERUJENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2414942",
+            "display_name": "Management science",
+            "level": 1,
+            "score": 0.42930812
+          },
+          {
+            "id": "SkNHQ0dCOEFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249242",
+            "display_name": "Decision model",
+            "level": 2,
+            "score": 0.41403234
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3883446
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3392769
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.1563318
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.13639927
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.06811699
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract In this tutorial, traditional decision tree construction and the current state of decision tree modeling are reviewed. Emphasis is placed on techniques that make decision trees well suited to handle the complexities of chemical and biochemical applications. Copyright © 2004 John Wiley &amp; Sons, Ltd.",
+        "cite_info": {
+          "GB/T 7714": "Myles A J, Feudale R N, Liu Y, et al. An introduction to decision tree modeling[J]. Journal of Chemometrics, 2004, 18(6): 275-285.",
+          "MLA": "Myles, A J, et al. \"An introduction to decision tree modeling.\" Journal of Chemometrics 18.6 (2004): 275-285.",
+          "APA": "Myles, A. J., Feudale, R. N., Liu, Y., Woody, N. A.,  & Brown, S. D. (2004). An introduction to decision tree modeling. Journal of Chemometrics, 18(6), 275-285.",
+          "BibTeX": "@article{10.1002/cem.873,\n  title={An introduction to decision tree modeling},\n  author={Myles, Anthony J. and Feudale, Robert N. and Liu, Yang and Woody, Nathaniel A. and Brown, Steven D.},\n  journal={Journal of Chemometrics},\n  volume={18},\n  issue={6},\n  pages={275--285},\n  year={2004},\n}"
+        },
+        "biblio": {
+          "volume": "18",
+          "issue": "6",
+          "first_page": "275",
+          "last_page": "285"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 48
+      },
+      {
+        "id": "ZEE4REc5N0FCRkQ",
+        "title": "Approximating XGBoost with an interpretable decision tree",
+        "doi": "10.1016/j.ins.2021.05.055",
+        "display_name": "Approximating XGBoost with an interpretable decision tree",
+        "publication_year": 2021,
+        "publication_date": "2021-05-27",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.ins.2021.05.055",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhHOURDNzg3OA",
+            "display_name": "Information Sciences",
+            "issn_l": "0020-0255",
+            "issn": [
+              "0020-0255",
+              "1872-6291"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0U3QjlCQUE",
+              "display_name": "Omer Sagi",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5Qjk5RUc4OA",
+                "display_name": "Ben-Gurion University of the Negev",
+                "ror": "https://ror.org/05tkyf982",
+                "country_code": "IL",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Qjk5RUc4OA"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Omer Sagi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Information Systems and Software Engineering, Ben-Gurion University of the Negev, P.O.B. 653, Beer-Sheva 8410501, Israel"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3ODlEOTk4Q0M",
+              "display_name": "Lior Rokach",
+              "orcid": "https://orcid.org/0000-0002-6956-3341"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Qjk5RUc4OA",
+                "display_name": "Ben-Gurion University of the Negev",
+                "ror": "https://ror.org/05tkyf982",
+                "country_code": "IL",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Qjk5RUc4OA"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lior Rokach",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Information Systems and Software Engineering, Ben-Gurion University of the Negev, P.O.B. 653, Beer-Sheva 8410501, Israel"
+            ]
+          }
+        ],
+        "cited_by_count": 383,
+        "topics": [
+          {
+            "id": "YTg5NzlE",
+            "display_name": "Explainable Artificial Intelligence (XAI)",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9942,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9926,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Interpretability",
+            "id": "cmw1M3Z5a3ovcHUwbHl3eWwwaGlwc3AwNQ",
+            "keyword": null,
+            "score": 0.9061414
+          },
+          {
+            "display_name": "Alternating decision tree",
+            "id": "cmw1M3Z5a3ovaHMwbHl1aDBwdW4ta2xqcHpwdnUtMHlsbA",
+            "keyword": null,
+            "score": 0.61788535
+          },
+          {
+            "display_name": "Boosting",
+            "id": "cmw1M3Z5a3ovaXZ2ejBwdW4",
+            "keyword": null,
+            "score": 0.5753296
+          },
+          {
+            "display_name": "Predictive modelling",
+            "id": "cmw1M3Z5a3ovd3lsa3BqMHAybC10dmtsc3NwdW4",
+            "keyword": null,
+            "score": 0.49491304
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjg3REVBRUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q17027399",
+            "display_name": "Interpretability",
+            "level": 2,
+            "score": 0.9061414
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8001217
+          },
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.7940382
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.69941044
+          },
+          {
+            "id": "SjhEQ0RHRERHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q11287",
+            "display_name": "Exploit",
+            "level": 2,
+            "score": 0.68060666
+          },
+          {
+            "id": "Sjg5NzhBRENGQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q4736414",
+            "display_name": "Alternating decision tree",
+            "level": 5,
+            "score": 0.61788535
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.60801417
+          },
+          {
+            "id": "SkJEREZEREVC",
+            "wikidata": "https://www.wikidata.org/wiki/Q466303",
+            "display_name": "Boosting (machine learning)",
+            "level": 2,
+            "score": 0.5753296
+          },
+          {
+            "id": "SjlFRjc5QUFERzc",
+            "wikidata": "https://www.wikidata.org/wiki/Q535347",
+            "display_name": "Transparency (behavior)",
+            "level": 2,
+            "score": 0.5388313
+          },
+          {
+            "id": "SkJDRjdCR0VF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7239673",
+            "display_name": "Predictive modelling",
+            "level": 2,
+            "score": 0.49491304
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.43191364
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.40424997
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.29519165
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Sagi O, Rokach L. Approximating XGBoost with an interpretable decision tree[J]. Information Sciences, 2021, 572: 522-542.",
+          "MLA": "Sagi, O, and Lior Rokach. \"Approximating XGBoost with an interpretable decision tree.\" Information Sciences 572 (2021): 522-542.",
+          "APA": "Sagi, O.,  & Rokach, L. (2021). Approximating XGBoost with an interpretable decision tree. Information Sciences, 572, 522-542.",
+          "BibTeX": "@article{10.1016/j.ins.2021.05.055,\n  title={Approximating XGBoost with an interpretable decision tree},\n  author={Sagi, Omer and Rokach, Lior},\n  journal={Information Sciences},\n  volume={572},\n  pages={522--542},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "572",
+          "issue": null,
+          "first_page": "522",
+          "last_page": "542"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 52
+      },
+      {
+        "id": "ZDlBRThEQUZDR0Q",
+        "title": "Decision tree methods: applications for classification and prediction",
+        "doi": null,
+        "display_name": "Decision tree methods: applications for classification and prediction",
+        "publication_year": 2015,
+        "publication_date": "2015-01-01",
+        "primary_location": null,
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkI3RTdHR0I",
+              "display_name": "VA Palo",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk3QkZERENHRw",
+                "display_name": "VA Palo Alto Health Care System",
+                "ror": "https://ror.org/00nr17z89",
+                "country_code": "US",
+                "type": "healthcare",
+                "lineage": [
+                  "UDhBOTlHOEZGRkc",
+                  "UDk3QkZERENHRw",
+                  "UDlFR0dGRkRER0M",
+                  "UEI5ODc4OUNCRUI"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "VA Palo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Alto Health Care System"
+            ]
+          }
+        ],
+        "cited_by_count": 1256,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9799,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RkU4",
+            "display_name": "Advanced Statistical Methods and Models",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9552,
+            "subfield": {
+              "display_name": "Statistics and Probability",
+              "id": "ejFpbXBsc2t6LzlEOEE"
+            },
+            "field": {
+              "display_name": "Mathematics",
+              "id": "bXBsc2t6LzlE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBQUdG",
+            "display_name": "Data Analysis with R",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9237,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "CHAID",
+            "id": "cmw1M3Z5a3ovam9ocGs",
+            "keyword": null,
+            "score": 0.6070054
+          },
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.5554703
+          },
+          {
+            "display_name": "Decision tree model",
+            "id": "cmw1M3Z5a3ova2xqcHpwdnUtMHlsbC10dmtscw",
+            "keyword": null,
+            "score": 0.48481217
+          },
+          {
+            "display_name": "ID3 algorithm",
+            "id": "cmw1M3Z5a3ovcGtBLWhzbnZ5cDBvdA",
+            "keyword": null,
+            "score": 0.44808215
+          },
+          {
+            "display_name": "Recursive partitioning",
+            "id": "cmw1M3Z5a3oveWxqMXl6cDJsLXdoeTBwMHB2dXB1bg",
+            "keyword": null,
+            "score": 0.4413706
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7598263
+          },
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.7540829
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.75027555
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.6974189
+          },
+          {
+            "id": "SjhENzlBRkVH",
+            "wikidata": "https://www.wikidata.org/wiki/Q1023599",
+            "display_name": "CHAID",
+            "level": 3,
+            "score": 0.6070054
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.55641675
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.5554703
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5438765
+          },
+          {
+            "id": "SkNEOUZHR0RD",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249246",
+            "display_name": "Decision tree model",
+            "level": 3,
+            "score": 0.48481217
+          },
+          {
+            "id": "SjhGQUdBODdERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1653378",
+            "display_name": "ID3 algorithm",
+            "level": 5,
+            "score": 0.44808215
+          },
+          {
+            "id": "SjhBRUFCQ0FBQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7303350",
+            "display_name": "Recursive partitioning",
+            "level": 2,
+            "score": 0.4413706
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.43845928
+          },
+          {
+            "id": "Sjg4RTlDOEE3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1849855",
+            "display_name": "Parametric statistics",
+            "level": 2,
+            "score": 0.42204678
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.14166287
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.12266159
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Decision tree methodology is a commonly used data mining method for establishing classification systems based on multiple covariates or for developing prediction algorithms for a target variable. This method classifies a population into branch-like segments that construct an inverted tree with a root node, internal nodes, and leaf nodes. The algorithm is non-parametric and can efficiently deal with large, complicated datasets without imposing a complicated parametric structure. When the sample size is large enough, study data can be divided into training and validation datasets. Using the training dataset to build a decision tree model and a validation dataset to decide on the appropriate tree size needed to achieve the optimal final model. This paper introduces frequently used algorithms used to develop decision trees(including CART, C4.5, CHAID, and QUEST) and describes the SPSS and SAS programs that can be used to visualize tree structure.",
+        "cite_info": {
+          "GB/T 7714": "Palo V. Decision tree methods: applications for classification and prediction[Z]. , 2015.",
+          "MLA": "Palo, V. \"Decision tree methods: applications for classification and prediction.\"  (2015).",
+          "APA": "Palo, V. (2015). Decision tree methods: applications for classification and prediction. .",
+          "BibTeX": "@article{None,\n  title={Decision tree methods: applications for classification and prediction},\n  author={Palo, VA},\n  journal={},\n  pages={},\n  year={2015},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [],
+        "referenced_works_count": 15
+      },
+      {
+        "id": "ZDk4OUM5RkFENzc",
+        "title": "A survey of decision tree classifier methodology",
+        "doi": "10.1109/21.97458",
+        "display_name": "A survey of decision tree classifier methodology",
+        "publication_year": 1991,
+        "publication_date": "1991-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/21.97458",
+          "pdf_url": null,
+          "source": {
+            "id": "WkVEOEM5ODdB",
+            "display_name": "IEEE Transactions on Systems Man and Cybernetics",
+            "issn_l": "0018-9472",
+            "issn": [
+              "0018-9472",
+              "2168-2909"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://ntrs.nasa.gov/api/citations/19910014493/downloads/19910014493.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUFHQ0FCRzc",
+              "display_name": "S.R. Safavian",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk4RzhHQTk4Rw",
+                "display_name": "Purdue University West Lafayette",
+                "ror": "https://ror.org/02dqehb95",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk4RzhHQTk4Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "S.R. Safavian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA#TAB#"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODlERThGQkY",
+              "display_name": "D. A. Landgrebe",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk4RzhHQTk4Rw",
+                "display_name": "Purdue University West Lafayette",
+                "ror": "https://ror.org/02dqehb95",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk4RzhHQTk4Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "D. Landgrebe",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA#TAB#"
+            ]
+          }
+        ],
+        "cited_by_count": 3672,
+        "topics": [
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RkVE",
+            "display_name": "Fault Detection and Control Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9773,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5REVE",
+            "display_name": "Machine Learning and ELM",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9744,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.803836
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.745341
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.62842655
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.59787047
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5530697
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.53402567
+          },
+          {
+            "id": "SjhCRkJGQUNGOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q446488",
+            "display_name": "Feature selection",
+            "level": 2,
+            "score": 0.5001373
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.48064747
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.45590183
+          }
+        ],
+        "abstract": "A survey is presented of current methods for decision tree classifier (DTC) designs and the various existing issues. After considering potential advantages of DTCs over single-state classifiers, the subjects of tree structure design, feature selection at each internal node, and decision and search strategies are discussed. The relation between decision trees and neutral networks (NN) is also discussed.< <ETX xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&gt;</ETX>",
+        "cite_info": {
+          "GB/T 7714": "Safavian S, Landgrebe D A. A survey of decision tree classifier methodology[J]. IEEE Transactions on Systems Man and Cybernetics, 1991, 21(3): 660-674.",
+          "MLA": "Safavian, S, and D. A. Landgrebe. \"A survey of decision tree classifier methodology.\" IEEE Transactions on Systems Man and Cybernetics 21.3 (1991): 660-674.",
+          "APA": "Safavian, S.,  & Landgrebe, D. A. (1991). A survey of decision tree classifier methodology. IEEE Transactions on Systems Man and Cybernetics, 21(3), 660-674.",
+          "BibTeX": "@article{10.1109/21.97458,\n  title={A survey of decision tree classifier methodology},\n  author={Safavian, S.R. and Landgrebe, D. A.},\n  journal={IEEE Transactions on Systems Man and Cybernetics},\n  volume={21},\n  issue={3},\n  pages={660--674},\n  year={1991},\n}"
+        },
+        "biblio": {
+          "volume": "21",
+          "issue": "3",
+          "first_page": "660",
+          "last_page": "674"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 89
+      },
+      {
+        "id": "ZEI5QUQ3ODk3R0c",
+        "title": "Decision tree classifier: a detailed survey",
+        "doi": "10.1504/ijids.2020.108141",
+        "display_name": "Decision tree classifier: a detailed survey",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1504/ijids.2020.108141",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg5QjhHOUJCRA",
+            "display_name": "International Journal of Information and Decision Sciences",
+            "issn_l": "1756-7017",
+            "issn": [
+              "1756-7017",
+              "1756-7025"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEVGOUM",
+            "host_organization_name": "Inderscience Publishers",
+            "host_organization_lineage": [
+              "V0JBODdBOEVGOUM"
+            ],
+            "host_organization_lineage_names": [
+              "Inderscience Publishers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkZGQzhGREQ",
+              "display_name": "N.A. Priyanka",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDRkdEQUM3",
+                "display_name": "Guru Jambheshwar University of Science and Technology",
+                "ror": "https://ror.org/02zpxgh81",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRkdEQUM3"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "N.A. Priyanka",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Guru Jambheshwar University of Science and Technology (GJU S&T), Hisar, Haryana, India"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OThERDhGRkE",
+              "display_name": "Dharmender Kumar",
+              "orcid": "https://orcid.org/0000-0003-4197-9705"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRkdEQUM3",
+                "display_name": "Guru Jambheshwar University of Science and Technology",
+                "ror": "https://ror.org/02zpxgh81",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRkdEQUM3"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dharmender Kumar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Guru Jambheshwar University of Science and Technology (GJU S&T), Hisar, Haryana, India"
+            ]
+          }
+        ],
+        "cited_by_count": 174,
+        "topics": [
+          {
+            "id": "YTg4Rkc4",
+            "display_name": "Big Data and Business Intelligence",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.6392,
+            "subfield": {
+              "display_name": "Management Information Systems",
+              "id": "ejFpbXBsc2t6LzhCN0I"
+            },
+            "field": {
+              "display_name": "Business, Management and Accounting",
+              "id": "bXBsc2t6LzhC"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.5817,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThCQUM4",
+            "display_name": "Statistical and Computational Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.5557,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Pruning",
+            "id": "cmw1M3Z5a3ovd3kxdXB1bg",
+            "keyword": null,
+            "score": 0.6455444
+          },
+          {
+            "display_name": "ID3 algorithm",
+            "id": "cmw1M3Z5a3ovcGtBLWhzbnZ5cDBvdA",
+            "keyword": null,
+            "score": 0.45581383
+          },
+          {
+            "display_name": "Decision stump",
+            "id": "cmw1M3Z5a3ova2xqcHpwdnUtejAxdHc",
+            "keyword": null,
+            "score": 0.42451543
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.8177537
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7729559
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.70276356
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.68040496
+          },
+          {
+            "id": "Sjg3Rjc4N0dFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q500094",
+            "display_name": "Pruning",
+            "level": 2,
+            "score": 0.6455444
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.6428468
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.6213558
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5624887
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.5353608
+          },
+          {
+            "id": "SkJDQUVCQ0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q12525525",
+            "display_name": "Computation",
+            "level": 2,
+            "score": 0.48744443
+          },
+          {
+            "id": "SjhGQUdBODdERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1653378",
+            "display_name": "ID3 algorithm",
+            "level": 5,
+            "score": 0.45581383
+          },
+          {
+            "id": "SjhCODlHOEE3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249244",
+            "display_name": "Decision stump",
+            "level": 5,
+            "score": 0.42451543
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.19289812
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Decision tree classifier (DTC) is one of the well-known methods for data classification. The most significant feature of DTC is its ability to change the complicated decision making problems into simple processes, thus finding a solution which is understandable and easier to interpret. This paper provides a brief review on various algorithms developed in literature for constructing and representing decision trees, splitting criteria for selecting best attribute and pruning methods. The readers will be able to understand why decision trees are more popular among all other methods of classification, what are their uses, limitations and applications in different diverse areas. They will also come to know about a decision tree induction algorithms, splitting criteria, pruning methods, concepts of ensemble methods, fuzzy decision trees, hybridisation of DTCs, etc. These enhancements are found very helpful in solving complex datasets with less computation in very short time period while achieving high accuracy.",
+        "cite_info": {
+          "GB/T 7714": "Priyanka N, Kumar D. Decision tree classifier: a detailed survey[J]. International Journal of Information and Decision Sciences, 2020, 12(3): 246-246.",
+          "MLA": "Priyanka, N, and Dharmender Kumar. \"Decision tree classifier: a detailed survey.\" International Journal of Information and Decision Sciences 12.3 (2020): 246-246.",
+          "APA": "Priyanka, N.,  & Kumar, D. (2020). Decision tree classifier: a detailed survey. International Journal of Information and Decision Sciences, 12(3), 246-246.",
+          "BibTeX": "@article{10.1504/ijids.2020.108141,\n  title={Decision tree classifier: a detailed survey},\n  author={Priyanka, N.A. and Kumar, Dharmender},\n  journal={International Journal of Information and Decision Sciences},\n  volume={12},\n  issue={3},\n  pages={246--246},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "12",
+          "issue": "3",
+          "first_page": "246",
+          "last_page": "246"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDk3N0E5QUFFOEY",
+        "title": "Learning decision tree classifiers",
+        "doi": "10.1145/234313.234346",
+        "display_name": "Learning decision tree classifiers",
+        "publication_year": 1996,
+        "publication_date": "1996-03-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/234313.234346",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/234313.234346",
+          "source": {
+            "id": "WjhDRUc5OEJERg",
+            "display_name": "ACM Computing Surveys",
+            "issn_l": "0360-0300",
+            "issn": [
+              "0360-0300",
+              "1557-7341"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/234313.234346",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4ODc5RThHQkI",
+              "display_name": "J. R. Quinlan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5R0Q3QkQ3OQ",
+                "display_name": "The University of Sydney",
+                "ror": "https://ror.org/0384j8v12",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg5R0Q3QkQ3OQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "J. R. Quinlan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Sydney; Sydney; Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 452,
+        "topics": [
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9797,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9788,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.898178
+          },
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.75059867
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5821814
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.57613164
+          }
+        ],
+        "abstract": "No abstract available.",
+        "cite_info": {
+          "GB/T 7714": "Quinlan J R. Learning decision tree classifiers[J]. ACM Computing Surveys, 1996, 28(1): 71-72.",
+          "MLA": "Quinlan, J R. \"Learning decision tree classifiers.\" ACM Computing Surveys 28.1 (1996): 71-72.",
+          "APA": "Quinlan, J. R. (1996). Learning decision tree classifiers. ACM Computing Surveys, 28(1), 71-72.",
+          "BibTeX": "@article{10.1145/234313.234346,\n  title={Learning decision tree classifiers},\n  author={Quinlan, J. R.},\n  journal={ACM Computing Surveys},\n  volume={28},\n  issue={1},\n  pages={71--72},\n  year={1996},\n}"
+        },
+        "biblio": {
+          "volume": "28",
+          "issue": "1",
+          "first_page": "71",
+          "last_page": "72"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 11
+      },
+      {
+        "id": "ZDlHRDlFRUJHRUQ",
+        "title": "Extremely Fast Decision Tree",
+        "doi": "10.1145/3219819.3220005",
+        "display_name": "Extremely Fast Decision Tree",
+        "publication_year": 2018,
+        "publication_date": "2018-07-19",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3219819.3220005",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/1802.08780",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUJHOUU4Rjc",
+              "display_name": "Chaitanya Manapragada",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UENEQ0c3RkFE",
+                "display_name": "Monash University",
+                "ror": "https://ror.org/02bfwt286",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UENEQ0c3RkFE"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chaitanya Manapragada",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Monash University, Clayton, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0Y3Q0JFRzg",
+              "display_name": "Geoffrey I. Webb",
+              "orcid": "https://orcid.org/0000-0001-9963-5169"
+            },
+            "institutions": [
+              {
+                "id": "UENEQ0c3RkFE",
+                "display_name": "Monash University",
+                "ror": "https://ror.org/02bfwt286",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UENEQ0c3RkFE"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Geoffrey I. Webb",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Monash University, Clayton, Australia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEdCQjdFRTc",
+              "display_name": "Mahsa Salehi",
+              "orcid": "https://orcid.org/0000-0002-2991-1612"
+            },
+            "institutions": [
+              {
+                "id": "UENEQ0c3RkFE",
+                "display_name": "Monash University",
+                "ror": "https://ror.org/02bfwt286",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UENEQ0c3RkFE"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mahsa Salehi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Monash University, Clayton, Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 157,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9917,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9768,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.8037617
+          },
+          {
+            "display_name": "ID3 algorithm",
+            "id": "cmw1M3Z5a3ovcGtBLWhzbnZ5cDBvdA",
+            "keyword": null,
+            "score": 0.57389647
+          },
+          {
+            "display_name": "Decision tree model",
+            "id": "cmw1M3Z5a3ova2xqcHpwdnUtMHlsbC10dmtscw",
+            "keyword": null,
+            "score": 0.4232706
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.8037617
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.71464866
+          },
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.65583473
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6490822
+          },
+          {
+            "id": "SjhGQUdBODdERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1653378",
+            "display_name": "ID3 algorithm",
+            "level": 5,
+            "score": 0.57389647
+          },
+          {
+            "id": "SkJGODdBQkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q599031",
+            "display_name": "State (computer science)",
+            "level": 2,
+            "score": 0.45287737
+          },
+          {
+            "id": "SjhDODk3OEM5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q177239",
+            "display_name": "Limit (mathematics)",
+            "level": 2,
+            "score": 0.45056337
+          },
+          {
+            "id": "Sjk3RTc5QkVFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q621673",
+            "display_name": "Search tree",
+            "level": 3,
+            "score": 0.44722098
+          },
+          {
+            "id": "SkZCRzlFN0I3",
+            "wikidata": "https://www.wikidata.org/wiki/Q6057306",
+            "display_name": "Interval tree",
+            "level": 4,
+            "score": 0.425771
+          },
+          {
+            "id": "SkNEOUZHR0RD",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249246",
+            "display_name": "Decision tree model",
+            "level": 3,
+            "score": 0.4232706
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.39423126
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.384895
+          },
+          {
+            "id": "SjhEQUVHRURCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q2067937",
+            "display_name": "Tree structure",
+            "level": 3,
+            "score": 0.37549734
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.33299023
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.33091408
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.32444334
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.31214842
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.23330218
+          },
+          {
+            "id": "SjhHRUZDQzdBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q380172",
+            "display_name": "Binary tree",
+            "level": 2,
+            "score": 0.19196457
+          },
+          {
+            "id": "Sjg5Q0NGQURFRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q755673",
+            "display_name": "Search algorithm",
+            "level": 2,
+            "score": 0.07834864
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We introduce a novel incremental decision tree learning algorithm, Hoeffding Anytime Tree, that is statistically more efficient than the current state-of-the-art, Hoeffding Tree. We demonstrate that an implementation of Hoeffding Anytime Tree---\"Extremely Fast Decision Tree'', a minor modification to the MOA implementation of Hoeffding Tree---obtains significantly superior prequential accuracy on most of the largest classification datasets from the UCI repository. Hoeffding Anytime Tree produces the asymptotic batch tree in the limit, is naturally resilient to concept drift, and can be used as a higher accuracy replacement for Hoeffding Tree in most scenarios, at a small additional computational cost.",
+        "cite_info": {
+          "GB/T 7714": "Manapragada C, Webb G I, Salehi M. Extremely Fast Decision Tree[Z]. , 2018.",
+          "MLA": "Manapragada, C, Geoffrey I. Webb, and Mahsa Salehi. \"Extremely Fast Decision Tree.\"  (2018).",
+          "APA": "Manapragada, C., Webb, G. I.,  & Salehi, M. (2018). Extremely Fast Decision Tree. .",
+          "BibTeX": "@article{10.1145/3219819.3220005,\n  title={Extremely Fast Decision Tree},\n  author={Manapragada, Chaitanya and Webb, Geoffrey I. and Salehi, Mahsa},\n  journal={},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 27
+      },
+      {
+        "id": "ZDlHN0ZCQkNFQkE",
+        "title": "Study and Analysis of Decision Tree Based Classification Algorithms",
+        "doi": "10.26438/ijcse/v6i10.7478",
+        "display_name": "Study and Analysis of Decision Tree Based Classification Algorithms",
+        "publication_year": 2018,
+        "publication_date": "2018-10-31",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.26438/ijcse/v6i10.7478",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4REdFRTc",
+            "display_name": "International Journal of Computer Sciences and Engineering",
+            "issn_l": "2347-2693",
+            "issn": [
+              "2347-2693"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBOUFGRDlEQzk",
+            "host_organization_name": "ISROSET",
+            "host_organization_lineage": [
+              "V0JBOUFGRDlEQzk"
+            ],
+            "host_organization_lineage_names": [
+              "ISROSET"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlFRzhHOUE",
+              "display_name": "Harsh Patel",
+              "orcid": "https://orcid.org/0000-0001-8840-0567"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Harsh H. Patel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUM5Q0JERTk",
+              "display_name": "Purvi Prajapati",
+              "orcid": "https://orcid.org/0000-0002-4102-9542"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Purvi Prajapati",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 389,
+        "topics": [
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.4299,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QUdE",
+            "display_name": "Artificial Intelligence in Healthcare",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.3922,
+            "subfield": {
+              "display_name": "Health Information Management",
+              "id": "ejFpbXBsc2t6L0FEN0M"
+            },
+            "field": {
+              "display_name": "Health Professions",
+              "id": "bXBsc2t6L0FE"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YThCQThH",
+            "display_name": "Currency Recognition and Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.3788,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Publication",
+            "id": "cmw1M3Z5a3ovdzFpc3BqaDBwdnU",
+            "keyword": null,
+            "score": 0.6746955
+          },
+          {
+            "display_name": "Bridge (graph theory)",
+            "id": "cmw1M3Z5a3ovaXlwa25s",
+            "keyword": null,
+            "score": 0.5760369
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4QkNGQUJC",
+            "wikidata": "https://www.wikidata.org/wiki/Q732577",
+            "display_name": "Publication",
+            "level": 2,
+            "score": 0.6746955
+          },
+          {
+            "id": "Sjg3N0VFRDlBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2532492",
+            "display_name": "Bridge (graph theory)",
+            "level": 2,
+            "score": 0.5760369
+          },
+          {
+            "id": "SjhDOEU4RzhBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q3972943",
+            "display_name": "Publishing",
+            "level": 2,
+            "score": 0.5694035
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5538581
+          },
+          {
+            "id": "Sjg3OEVGNzhGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q840576",
+            "display_name": "Dissemination",
+            "level": 2,
+            "score": 0.50091124
+          },
+          {
+            "id": "SkM4QUZFQkc5OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q212805",
+            "display_name": "Digital library",
+            "level": 3,
+            "score": 0.49849272
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.4845585
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.42284745
+          },
+          {
+            "id": "SjhEODhHOEZEQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q199655",
+            "display_name": "Library science",
+            "level": 1,
+            "score": 0.34757042
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.19417286
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.12584448
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.087284595
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5QkdDOUU4QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q8242",
+            "display_name": "Literature",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEQkc4QTdDOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q482",
+            "display_name": "Poetry",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5REE5OTc3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11180",
+            "display_name": "Internal medicine",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "International Journal of Computer Sciences and Engineering (A UGC Approved and indexed with DOI, ICI and Approved, DPI Digital Library) is one of the leading and growing open access, peer-reviewed, monthly, and scientific research journal for scientists, engineers, research scholars, and academicians, which gains a foothold in Asia and opens to the world, aims to publish original, theoretical and practical advances in Computer Science,Information Technology, Engineering (Software, Mechanical, Civil, Electronics & Electrical), and all interdisciplinary streams of Computing Sciences. It intends to disseminate original, scientific, theoretical or applied research in the field of Computer Sciences and allied fields. It provides a platform for publishing results and research with a strong empirical component. It aims to bridge the significant gap between research and practice by promoting the publication of original, novel, industry-relevant research.",
+        "cite_info": {
+          "GB/T 7714": "Patel H, Prajapati P. Study and Analysis of Decision Tree Based Classification Algorithms[J]. International Journal of Computer Sciences and Engineering, 2018, 6(10): 74-78.",
+          "MLA": "Patel, H, and Purvi Prajapati. \"Study and Analysis of Decision Tree Based Classification Algorithms.\" International Journal of Computer Sciences and Engineering 6.10 (2018): 74-78.",
+          "APA": "Patel, H.,  & Prajapati, P. (2018). Study and Analysis of Decision Tree Based Classification Algorithms. International Journal of Computer Sciences and Engineering, 6(10), 74-78.",
+          "BibTeX": "@article{10.26438/ijcse/v6i10.7478,\n  title={Study and Analysis of Decision Tree Based Classification Algorithms},\n  author={Patel, Harsh and Prajapati, Purvi},\n  journal={International Journal of Computer Sciences and Engineering},\n  volume={6},\n  issue={10},\n  pages={74--78},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "6",
+          "issue": "10",
+          "first_page": "74",
+          "last_page": "78"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

@@ -1,0 +1,2722 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=classification&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "classification",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-25T13:45:54.571169+00:00",
+  "response_sha256": "73df9b44c24a95478f0efdcb8637c4a1237e35319014a499216f09839a2620d8",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlEOEZDQTdFREQ",
+        "title": "ImageNet classification with deep convolutional neural networks",
+        "doi": "10.1145/3065386",
+        "display_name": "ImageNet classification with deep convolutional neural networks",
+        "publication_year": 2017,
+        "publication_date": "2017-05-24",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3065386",
+          "pdf_url": "http://dl.acm.org/ft_gateway.cfm?id=3065386&type=pdf",
+          "source": {
+            "id": "Wjg3QUJGOUZBRg",
+            "display_name": "Communications of the ACM",
+            "issn_l": "0001-0782",
+            "issn": [
+              "0001-0782",
+              "1557-7317"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "http://dl.acm.org/ft_gateway.cfm?id=3065386&type=pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QTg4Qzk5QkM",
+              "display_name": "Alex Krizhevsky",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alex Krizhevsky",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Inc"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0RCQkQ5R0U",
+              "display_name": "Ilya Sutskever",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ilya Sutskever",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Inc"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0Y3R0FHREE",
+              "display_name": "Geoffrey E. Hinton",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4RDhCRDc",
+                "display_name": "OpenAI (United States)",
+                "ror": "https://ror.org/05wx9n238",
+                "country_code": "US",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc4RDhCRDc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Geoffrey E. Hinton",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "OpenAI"
+            ]
+          }
+        ],
+        "cited_by_count": 35034,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9984,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDlF",
+            "display_name": "Advanced Image and Video Retrieval Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Softmax function",
+            "id": "cmw1M3Z5a3ovenZtMHRoNC1tMXVqMHB2dQ",
+            "keyword": null,
+            "score": 0.8576871
+          },
+          {
+            "display_name": "Overfitting",
+            "id": "cmw1M3Z5a3ovdjJseW1wMDBwdW4",
+            "keyword": null,
+            "score": 0.7917407
+          },
+          {
+            "display_name": "Pooling",
+            "id": "cmw1M3Z5a3ovd3Z2c3B1bg",
+            "keyword": null,
+            "score": 0.64878106
+          },
+          {
+            "display_name": "Dropout (neural networks)",
+            "id": "cmw1M3Z5a3ova3l2d3YxMA",
+            "keyword": null,
+            "score": 0.64242786
+          },
+          {
+            "display_name": "Regularization",
+            "id": "cmw1M3Z5a3oveWxuMXNoeXA2aDBwdnU",
+            "keyword": null,
+            "score": 0.55394953
+          },
+          {
+            "display_name": "Convolution (computer science)",
+            "id": "cmw1M3Z5a3ovanZ1MnZzMTBwdnU",
+            "keyword": null,
+            "score": 0.5528856
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.43396717
+          },
+          {
+            "display_name": "Word error rate",
+            "id": "cmw1M3Z5a3ovM3Z5ay1seXl2eS15aDBs",
+            "keyword": null,
+            "score": 0.43367156
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhGRkJCOEZFOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7554146",
+            "display_name": "Softmax function",
+            "level": 3,
+            "score": 0.8576871
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.82062376
+          },
+          {
+            "id": "Sjk5NzhHREM5",
+            "wikidata": "https://www.wikidata.org/wiki/Q331309",
+            "display_name": "Overfitting",
+            "level": 3,
+            "score": 0.7917407
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.75154054
+          },
+          {
+            "id": "SkU3QkFFOENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q7228652",
+            "display_name": "Pooling",
+            "level": 2,
+            "score": 0.64878106
+          },
+          {
+            "id": "SjlFRUQ4QkNDR0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q25339462",
+            "display_name": "Dropout (neural networks)",
+            "level": 2,
+            "score": 0.64242786
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6326233
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.58416
+          },
+          {
+            "id": "SjlFRUQ4QUNDOEM",
+            "wikidata": "https://www.wikidata.org/wiki/Q17143721",
+            "display_name": "Regularization (linguistics)",
+            "level": 2,
+            "score": 0.55394953
+          },
+          {
+            "id": "SkJDQUJFQTlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q5166604",
+            "display_name": "Convolution (computer science)",
+            "level": 3,
+            "score": 0.5528856
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.43396717
+          },
+          {
+            "id": "SkI3R0RHQUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3516228",
+            "display_name": "Word error rate",
+            "level": 2,
+            "score": 0.43367156
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.41003633
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.39254606
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3467344
+          }
+        ],
+        "abstract": "We trained a large, deep convolutional neural network to classify the 1.2 million high-resolution images in the ImageNet LSVRC-2010 contest into the 1000 different classes. On the test data, we achieved top-1 and top-5 error rates of 37.5% and 17.0%, respectively, which is considerably better than the previous state-of-the-art. The neural network, which has 60 million parameters and 650,000 neurons, consists of five convolutional layers, some of which are followed by max-pooling layers, and three fully connected layers with a final 1000-way softmax. To make training faster, we used non-saturating neurons and a very efficient GPU implementation of the convolution operation. To reduce overfitting in the fully connected layers we employed a recently developed regularization method called \"dropout\" that proved to be very effective. We also entered a variant of this model in the ILSVRC-2012 competition and achieved a winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry.",
+        "cite_info": {
+          "GB/T 7714": "Krizhevsky A, Sutskever I, Hinton G E. ImageNet classification with deep convolutional neural networks[J]. Communications of the ACM, 2017, 60(6): 84-90.",
+          "MLA": "Krizhevsky, A, Ilya Sutskever, and Geoffrey E. Hinton. \"ImageNet classification with deep convolutional neural networks.\" Communications of the ACM 60.6 (2017): 84-90.",
+          "APA": "Krizhevsky, A., Sutskever, I.,  & Hinton, G. E. (2017). ImageNet classification with deep convolutional neural networks. Communications of the ACM, 60(6), 84-90.",
+          "BibTeX": "@article{10.1145/3065386,\n  title={ImageNet classification with deep convolutional neural networks},\n  author={Krizhevsky, Alex and Sutskever, Ilya and Hinton, Geoffrey E.},\n  journal={Communications of the ACM},\n  volume={60},\n  issue={6},\n  pages={84--90},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "60",
+          "issue": "6",
+          "first_page": "84",
+          "last_page": "90"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 34
+      },
+      {
+        "id": "ZDk3R0RHR0ZGRjg",
+        "title": "Classification of Surgical Complications",
+        "doi": "10.1097/01.sla.0000133083.54934.ae",
+        "display_name": "Classification of Surgical Complications",
+        "publication_year": 2004,
+        "publication_date": "2004-07-22",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1097/01.sla.0000133083.54934.ae",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhDRUREQkZHQw",
+            "display_name": "Annals of Surgery",
+            "issn_l": "0003-4932",
+            "issn": [
+              "0003-4932",
+              "1528-1140"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOENERTg",
+            "host_organization_name": "Lippincott Williams & Wilkins",
+            "host_organization_lineage": [
+              "V0JBODdBOENERTg",
+              "V0JBODdBOEZDQkU"
+            ],
+            "host_organization_lineage_names": [
+              "Lippincott Williams & Wilkins",
+              "Wolters Kluwer"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1360123",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDg4RkRBQUQ",
+              "display_name": "Daniel Dindo",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzdCREY",
+                "display_name": "University Hospital of Zurich",
+                "ror": "https://ror.org/01462r250",
+                "country_code": "CH",
+                "type": "healthcare",
+                "lineage": [
+                  "UEI5ODc4NzdCREY"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Daniel Dindo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "the Department of Visceral and Transplantation Surgery, University Hospital of Zurich, Zurich, Switzerland."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REFFRUNEQUE",
+              "display_name": "Nicolas Demartines",
+              "orcid": "https://orcid.org/0000-0002-1530-3114"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzdCREY",
+                "display_name": "University Hospital of Zurich",
+                "ror": "https://ror.org/01462r250",
+                "country_code": "CH",
+                "type": "healthcare",
+                "lineage": [
+                  "UEI5ODc4NzdCREY"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicolas Demartines",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "the Department of Visceral and Transplantation Surgery, University Hospital of Zurich, Zurich, Switzerland."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODc3RjdCR0Y",
+              "display_name": "Pierre-Alain Clavien",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzdCREY",
+                "display_name": "University Hospital of Zurich",
+                "ror": "https://ror.org/01462r250",
+                "country_code": "CH",
+                "type": "healthcare",
+                "lineage": [
+                  "UEI5ODc4NzdCREY"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Pierre-Alain Clavien",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "the Department of Visceral and Transplantation Surgery, University Hospital of Zurich, Zurich, Switzerland."
+            ]
+          }
+        ],
+        "cited_by_count": 28363,
+        "topics": [
+          {
+            "id": "YTg4R0E3",
+            "display_name": "Cardiac, Anesthesia and Surgical Outcomes",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Cardiology and Cardiovascular Medicine",
+              "id": "ejFpbXBsc2t6LzlFN0M"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg4QkVB",
+            "display_name": "Appendicitis Diagnosis and Management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9874,
+            "subfield": {
+              "display_name": "Emergency Medicine",
+              "id": "ejFpbXBsc2t6LzlFODg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg3QzhG",
+            "display_name": "Gallbladder and Bile Duct Disorders",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.987,
+            "subfield": {
+              "display_name": "Pulmonary and Respiratory Medicine",
+              "id": "ejFpbXBsc2t6LzlFQjc"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Grading (engineering)",
+            "id": "cmw1M3Z5a3ovbnloa3B1bg",
+            "keyword": null,
+            "score": 0.6932329
+          },
+          {
+            "display_name": "Academic institution",
+            "id": "cmw1M3Z5a3ovaGpoa2x0cGotcHV6MHAwMTBwdnU",
+            "keyword": null,
+            "score": 0.48609567
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.9545162
+          },
+          {
+            "id": "SjlFRUU5RkQ5QkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q5591926",
+            "display_name": "Grading (engineering)",
+            "level": 2,
+            "score": 0.6932329
+          },
+          {
+            "id": "SkY4OEY5QUZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q353963",
+            "display_name": "Complication",
+            "level": 2,
+            "score": 0.57826537
+          },
+          {
+            "id": "SkU5Q0RBR0RE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1303415",
+            "display_name": "Cohort",
+            "level": 2,
+            "score": 0.55551857
+          },
+          {
+            "id": "SjlHRzlCRUZEODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q4671277",
+            "display_name": "Academic institution",
+            "level": 2,
+            "score": 0.48609567
+          },
+          {
+            "id": "SjhGR0JBN0JERQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7293293",
+            "display_name": "Ranking (information retrieval)",
+            "level": 2,
+            "score": 0.41204697
+          },
+          {
+            "id": "SjlFRUdCRUFGQTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1540899",
+            "display_name": "MEDLINE",
+            "level": 2,
+            "score": 0.4116249
+          },
+          {
+            "id": "SjhCODdFOEJENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q40821",
+            "display_name": "Surgery",
+            "level": 1,
+            "score": 0.38013157
+          },
+          {
+            "id": "SkQ4QkFCQzhG",
+            "wikidata": "https://www.wikidata.org/wiki/Q932510",
+            "display_name": "General surgery",
+            "level": 1,
+            "score": 0.37628958
+          },
+          {
+            "id": "Sjg5REE5OTc3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11180",
+            "display_name": "Internal medicine",
+            "level": 1,
+            "score": 0.15387803
+          },
+          {
+            "id": "SjhCRThFREdDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q77590",
+            "display_name": "Civil engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEODhHOEZEQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q199655",
+            "display_name": "Library science",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In Brief Objective: Although quality assessment is gaining increasing attention, there is still no consensus on how to define and grade postoperative complications. This shortcoming hampers comparison of outcome data among different centers and therapies and over time. Patients and Methods: A classification of complications published by one of the authors in 1992 was critically re-evaluated and modified to increase its accuracy and its acceptability in the surgical community. Modifications mainly focused on the manner of reporting life-threatening and permanently disabling complications. The new grading system still mostly relies on the therapy used to treat the complication. The classification was tested in a cohort of 6336 patients who underwent elective general surgery at our institution. The reproducibility and personal judgment of the classification were evaluated through an international survey with 2 questionnaires sent to 10 surgical centers worldwide. Results: The new ranking system significantly correlated with complexity of surgery (P < 0.0001) as well as with the length of the hospital stay (P < 0.0001). A total of 144 surgeons from 10 different centers around the world and at different levels of training returned the survey. Ninety percent of the case presentations were correctly graded. The classification was considered to be simple (92% of the respondents), reproducible (91%), logical (92%), useful (90%), and comprehensive (89%). The answers of both questionnaires were not dependent on the origin of the reply and the level of training of the surgeons. Conclusions: The new complication classification appears reliable and may represent a compelling tool for quality assessment in surgery in all parts of the world. The lack of a uniform way of reporting complications hampers interpretation of surgical outcome data and quality assessment. The authors revisited a previously reported classification of complications and propose a new grading system. The new classification was tested in a cohort of 6336 patients undergoing general surgery and through an international survey.",
+        "cite_info": {
+          "GB/T 7714": "Dindo D, Demartines N, Clavien P. Classification of Surgical Complications[J]. Annals of Surgery, 2004, 240(2): 205-213.",
+          "MLA": "Dindo, D, Nicolas Demartines, and Pierre-Alain Clavien. \"Classification of Surgical Complications.\" Annals of Surgery 240.2 (2004): 205-213.",
+          "APA": "Dindo, D., Demartines, N.,  & Clavien, P. (2004). Classification of Surgical Complications. Annals of Surgery, 240(2), 205-213.",
+          "BibTeX": "@article{10.1097/01.sla.0000133083.54934.ae,\n  title={Classification of Surgical Complications},\n  author={Dindo, Daniel and Demartines, Nicolas and Clavien, Pierre-Alain},\n  journal={Annals of Surgery},\n  volume={240},\n  issue={2},\n  pages={205--213},\n  year={2004},\n}"
+        },
+        "biblio": {
+          "volume": "240",
+          "issue": "2",
+          "first_page": "205",
+          "last_page": "213"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 32
+      },
+      {
+        "id": "ZEI5R0VHQ0VHRkY",
+        "title": "Classification And Regression Trees",
+        "doi": "10.1201/9781315139470",
+        "display_name": "Classification And Regression Trees",
+        "publication_year": 2017,
+        "publication_date": "2017-10-19",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1201/9781315139470",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCREFGQ0M",
+            "display_name": "Routledge eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdCQkc",
+            "host_organization_name": "Informa",
+            "host_organization_lineage": [
+              "V0JBODdBOTdCQkc"
+            ],
+            "host_organization_lineage_names": [
+              "Informa"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUc4OUNBRzc",
+              "display_name": "Leo Breiman",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Leo Breiman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTdCOUVCRkE",
+              "display_name": "Jerome H. Friedman",
+              "orcid": "https://orcid.org/0000-0001-5968-8901"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jerome H. Friedman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REZGOTc4R0Q",
+              "display_name": "Richard A. Olshen",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Richard A. Olshen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REQ3RUI5REU",
+              "display_name": "Charles J. Stone",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Charles J. Stone",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 5700,
+        "topics": [
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.2138,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkZBQ0JEQUM3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1139051",
+            "display_name": "Regression",
+            "level": 2,
+            "score": 0.48547342
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.36656696
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.29043517
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Breiman L, Friedman J H, Olshen R A, et al. Classification And Regression Trees[M]. Routledge eBooks, 2017.",
+          "MLA": "Breiman, L, et al. \"Classification And Regression Trees.\" Routledge eBooks (2017).",
+          "APA": "Breiman, L., Friedman, J. H., Olshen, R. A.,  & Stone, C. J. (2017). Classification And Regression Trees. Routledge eBooks.",
+          "BibTeX": "@article{10.1201/9781315139470,\n  title={Classification And Regression Trees},\n  author={Breiman, Leo and Friedman, Jerome H. and Olshen, Richard A. and Stone, Charles J.},\n  journal={Routledge eBooks},\n  pages={},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlGRkZFOUY4Q0U",
+        "title": "Classification assessment methods",
+        "doi": "10.1016/j.aci.2018.08.003",
+        "display_name": "Classification assessment methods",
+        "publication_year": 2018,
+        "publication_date": "2018-08-21",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.aci.2018.08.003",
+          "pdf_url": "https://www.emerald.com/insight/content/doi/10.1016/j.aci.2018.08.003/full/pdf?title=classification-assessment-methods",
+          "source": {
+            "id": "WjlFQUVEQUM4Q0I",
+            "display_name": "Applied Computing and Informatics",
+            "issn_l": "2210-8327",
+            "issn": [
+              "2210-8327",
+              "2634-1964"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://www.emerald.com/insight/content/doi/10.1016/j.aci.2018.08.003/full/pdf?title=classification-assessment-methods",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlFOThGQ0Y",
+              "display_name": "Alaa Tharwat",
+              "orcid": "https://orcid.org/0000-0003-4204-4506"
+            },
+            "institutions": [
+              {
+                "id": "UEM5QUVEOEE",
+                "display_name": "Frankfurt University of Applied Sciences",
+                "ror": "https://ror.org/02r625m11",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEM5QUVEOEE"
+                ]
+              },
+              {
+                "id": "UDg4QjdHN0JBRg",
+                "display_name": "Goethe University Frankfurt",
+                "ror": "https://ror.org/04cvxnb49",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDg4QjdHN0JBRg"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Alaa Tharwat",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Computer Science and Engineering, Frankfurt University of Applied Sciences, Frankfurt, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 2025,
+        "topics": [
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Q0M3",
+            "display_name": "Text and Document Classification Technologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9746,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9719,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Confusion matrix",
+            "id": "cmw1M3Z5a3ovanZ1bTF6cHZ1LXRoMHlwNA",
+            "keyword": null,
+            "score": 0.63034785
+          },
+          {
+            "display_name": "Binary classification",
+            "id": "cmw1M3Z5a3ovaXB1aHk1LWpzaHp6cG1wamgwcHZ1",
+            "keyword": null,
+            "score": 0.5360968
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.49714878
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.80950814
+          },
+          {
+            "id": "SkFCRUFEOEU4",
+            "wikidata": "https://www.wikidata.org/wiki/Q918333",
+            "display_name": "Preprocessor",
+            "level": 2,
+            "score": 0.67086565
+          },
+          {
+            "id": "SjhBRkQ3OUZGOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q2709591",
+            "display_name": "Confusion matrix",
+            "level": 2,
+            "score": 0.63034785
+          },
+          {
+            "id": "SjhFRDk4RUJGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860554",
+            "display_name": "Metric (unit)",
+            "level": 2,
+            "score": 0.5520983
+          },
+          {
+            "id": "SkRERzdDN0Y3",
+            "wikidata": "https://www.wikidata.org/wiki/Q17005494",
+            "display_name": "Binary classification",
+            "level": 3,
+            "score": 0.5360968
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.53563315
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.49714878
+          },
+          {
+            "id": "SkJGQUU5ODdH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3913",
+            "display_name": "Binary number",
+            "level": 2,
+            "score": 0.49558222
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.48744348
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.459281
+          },
+          {
+            "id": "SjlFRUU5ODlBRDg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5127848",
+            "display_name": "Class (philosophy)",
+            "level": 2,
+            "score": 0.42529985
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4246536
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.32725203
+          },
+          {
+            "id": "Sjg5OURFOEJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q282453",
+            "display_name": "Support vector machine",
+            "level": 2,
+            "score": 0.1634748
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.13140404
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk4Q0JFNzhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+            "display_name": "Operations management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCQUVDOEc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q11205",
+            "display_name": "Arithmetic",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract Classification techniques have been applied to many applications in various fields of sciences. There are several ways of evaluating classification algorithms. The analysis of such metrics and its significance must be interpreted correctly for evaluating different learning algorithms. Most of these measures are scalar metrics and some of them are graphical methods. This paper introduces a detailed overview of the classification assessment measures with the aim of providing the basics of these measures and to show how it works to serve as a comprehensive source for researchers who are interested in this field. This overview starts by highlighting the definition of the confusion matrix in binary and multi-class classification problems. Many classification measures are also explained in details, and the influence of balanced and imbalanced data on each metric is presented. An illustrative example is introduced to show (1) how to calculate these measures in binary and multi-class classification problems, and (2) the robustness of some measures against balanced and imbalanced data. Moreover, some graphical measures such as Receiver operating characteristics (ROC), Precision-Recall, and Detection error trade-off (DET) curves are presented with details. Additionally, in a step-by-step approach, different numerical examples are demonstrated to explain the preprocessing steps of plotting ROC, PR, and DET curves.",
+        "cite_info": {
+          "GB/T 7714": "Tharwat A. Classification assessment methods[J]. Applied Computing and Informatics, 2018, 17(1): 168-192.",
+          "MLA": "Tharwat, A. \"Classification assessment methods.\" Applied Computing and Informatics 17.1 (2018): 168-192.",
+          "APA": "Tharwat, A. (2018). Classification assessment methods. Applied Computing and Informatics, 17(1), 168-192.",
+          "BibTeX": "@article{10.1016/j.aci.2018.08.003,\n  title={Classification assessment methods},\n  author={Tharwat, Alaa},\n  journal={Applied Computing and Informatics},\n  volume={17},\n  issue={1},\n  pages={168--192},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "17",
+          "issue": "1",
+          "first_page": "168",
+          "last_page": "192"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 22
+      },
+      {
+        "id": "ZDlHREI3OENBRUY",
+        "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+        "doi": "10.48550/arxiv.1609.02907",
+        "display_name": "Semi-Supervised Classification with Graph Convolutional Networks",
+        "publication_year": 2016,
+        "publication_date": "2016-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1609.02907",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1609.02907",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUNERzg4OEE",
+              "display_name": "Thomas Kipf",
+              "orcid": "https://orcid.org/0000-0003-4486-409X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Thomas N. Kipf",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkVBREZHRzg",
+              "display_name": "Max Welling",
+              "orcid": "https://orcid.org/0000-0003-1484-2121"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Max Welling",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 15725,
+        "topics": [
+          {
+            "id": "YTg4OUVB",
+            "display_name": "Advanced Graph Neural Networks",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9992,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9867,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5REVE",
+            "display_name": "Machine Learning and ELM",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9864,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "ENCODE",
+            "id": "cmw1M3Z5a3ovbHVqdmts",
+            "keyword": null,
+            "score": 0.48016873
+          },
+          {
+            "display_name": "Margin (machine learning)",
+            "id": "cmw1M3Z5a3ovdGh5bnB1",
+            "keyword": null,
+            "score": 0.460147
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6711172
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.66083914
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.56603
+          },
+          {
+            "id": "SkJGN0JCQ0VG",
+            "wikidata": "https://www.wikidata.org/wiki/Q727490",
+            "display_name": "Scalability",
+            "level": 2,
+            "score": 0.5202385
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4918163
+          },
+          {
+            "id": "SkRERUJEQ0U4",
+            "wikidata": "https://www.wikidata.org/wiki/Q1134833",
+            "display_name": "ENCODE",
+            "level": 3,
+            "score": 0.48016873
+          },
+          {
+            "id": "SkVFQkJFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6760393",
+            "display_name": "Margin (machine learning)",
+            "level": 2,
+            "score": 0.460147
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.45507753
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.3938824
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.32120565
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We present a scalable approach for semi-supervised learning on graph-structured data that is based on an efficient variant of convolutional neural networks which operate directly on graphs. We motivate the choice of our convolutional architecture via a localized first-order approximation of spectral graph convolutions. Our model scales linearly in the number of graph edges and learns hidden layer representations that encode both local graph structure and features of nodes. In a number of experiments on citation networks and on a knowledge graph dataset we demonstrate that our approach outperforms related methods by a significant margin.",
+        "cite_info": {
+          "GB/T 7714": "Kipf T, Welling M. Semi-Supervised Classification with Graph Convolutional Networks[A]. arXiv (Cornell University), 2016.",
+          "MLA": "Kipf, T, and Max Welling. \"Semi-Supervised Classification with Graph Convolutional Networks.\" arXiv (Cornell University) (2016).",
+          "APA": "Kipf, T.,  & Welling, M. (2016). Semi-Supervised Classification with Graph Convolutional Networks. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1609.02907,\n  title={Semi-Supervised Classification with Graph Convolutional Networks},\n  author={Kipf, Thomas and Welling, Max},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlGNzg3RkNCRzc",
+        "title": "Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd edition",
+        "doi": "10.1177/0333102417738202",
+        "display_name": "Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd edition",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1177/0333102417738202",
+          "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/0333102417738202",
+          "source": {
+            "id": "WjhCOEZEREJGQg",
+            "display_name": "Cephalalgia",
+            "issn_l": "0333-1024",
+            "issn": [
+              "0333-1024",
+              "1468-2982"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3OEU",
+            "host_organization_name": "SAGE Publishing",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3OEU"
+            ],
+            "host_organization_lineage_names": [
+              "SAGE Publishing"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/0333102417738202",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [],
+        "cited_by_count": 9129,
+        "topics": [
+          {
+            "id": "YTg3QkdG",
+            "display_name": "Migraine and Headache Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9886,
+            "subfield": {
+              "display_name": "Psychiatry and Mental health",
+              "id": "ejFpbXBsc2t6LzlFQUY"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YThCOEFC",
+            "display_name": "Medical and Biological Sciences",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9402,
+            "subfield": {
+              "display_name": "Anatomy",
+              "id": "ejFpbXBsc2t6LzlFNzk"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Headache Disorders",
+            "id": "cmw1M3Z5a3ovb2xoa2hqb2wta3B6dnlrbHl6",
+            "keyword": null,
+            "score": 0.63138413
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjhBRUVCRkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q2976581",
+            "display_name": "International Classification of Headache Disorders",
+            "level": 3,
+            "score": 0.89367104
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.8460297
+          },
+          {
+            "id": "SjlHODdDRkJCRTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q86",
+            "display_name": "Headache Disorders",
+            "level": 3,
+            "score": 0.63138413
+          },
+          {
+            "id": "SkM4OUFHR0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3505712",
+            "display_name": "Family medicine",
+            "level": 1,
+            "score": 0.397585
+          },
+          {
+            "id": "Sjg4RkNDOUNGRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7867",
+            "display_name": "Psychiatry",
+            "level": 1,
+            "score": 0.27042887
+          },
+          {
+            "id": "SjlFRUZDQjhER0M",
+            "wikidata": "https://www.wikidata.org/wiki/Q133823",
+            "display_name": "Migraine",
+            "level": 2,
+            "score": 0.23020902
+          }
+        ],
+        "abstract": "Free accessAbstractFirst published online January 25, 2018Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd editionAll Articleshttps://doi.org/10.1177/0333102417738202",
+        "cite_info": {
+          "GB/T 7714": ". Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd edition[J]. Cephalalgia, 2018, 38(1): 1-211.",
+          "MLA": ". \"Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd edition.\" Cephalalgia 38.1 (2018): 1-211.",
+          "APA": "(2018). Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd edition. Cephalalgia, 38(1), 1-211.",
+          "BibTeX": "@article{10.1177/0333102417738202,\n  title={Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd edition},\n  author={},\n  journal={Cephalalgia},\n  volume={38},\n  issue={1},\n  pages={1--211},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "38",
+          "issue": "1",
+          "first_page": "1",
+          "last_page": "211"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDk4REFEN0M3N0c",
+        "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+        "doi": null,
+        "display_name": "ImageNet Classification with Deep Convolutional Neural Networks",
+        "publication_year": 2012,
+        "publication_date": "2012-12-03",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "http://books.nips.cc/papers/files/nips25/NIPS2012_0534.pdf",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCOTdEN0c",
+            "display_name": "Neural Information Processing Systems",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QTg4Qzk5QkM",
+              "display_name": "Alex Krizhevsky",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzlEOEVDNw",
+                "display_name": "University of Toronto",
+                "ror": "https://ror.org/03dbr7087",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzlEOEVDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alex Krizhevsky",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Toronto"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0RCQkQ5R0U",
+              "display_name": "Ilya Sutskever",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzlEOEVDNw",
+                "display_name": "University of Toronto",
+                "ror": "https://ror.org/03dbr7087",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzlEOEVDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ilya Sutskever",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Toronto"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0Y3R0FHREE",
+              "display_name": "Geoffrey E. Hinton",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzlEOEVDNw",
+                "display_name": "University of Toronto",
+                "ror": "https://ror.org/03dbr7087",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzlEOEVDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Geoffrey E. Hinton",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Toronto"
+            ]
+          }
+        ],
+        "cited_by_count": 69175,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4ODdD",
+            "display_name": "Advanced Image Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9967,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Softmax function",
+            "id": "cmw1M3Z5a3ovenZtMHRoNC1tMXVqMHB2dQ",
+            "keyword": null,
+            "score": 0.88170564
+          },
+          {
+            "display_name": "Pooling",
+            "id": "cmw1M3Z5a3ovd3Z2c3B1bg",
+            "keyword": null,
+            "score": 0.68981254
+          },
+          {
+            "display_name": "Dropout (neural networks)",
+            "id": "cmw1M3Z5a3ova3l2d3YxMA",
+            "keyword": null,
+            "score": 0.62921965
+          },
+          {
+            "display_name": "Convolution (computer science)",
+            "id": "cmw1M3Z5a3ovanZ1MnZzMTBwdnU",
+            "keyword": null,
+            "score": 0.6064652
+          },
+          {
+            "display_name": "Regularization",
+            "id": "cmw1M3Z5a3oveWxuMXNoeXA2aDBwdnU",
+            "keyword": null,
+            "score": 0.5937029
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.48869804
+          },
+          {
+            "display_name": "Word error rate",
+            "id": "cmw1M3Z5a3ovM3Z5ay1seXl2eS15aDBs",
+            "keyword": null,
+            "score": 0.45401564
+          },
+          {
+            "display_name": "Normalization",
+            "id": "cmw1M3Z5a3ovdXZ5dGhzcDZoMHB2dQ",
+            "keyword": null,
+            "score": 0.44189316
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhGRkJCOEZFOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7554146",
+            "display_name": "Softmax function",
+            "level": 3,
+            "score": 0.88170564
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.8117933
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.789114
+          },
+          {
+            "id": "SkU3QkFFOENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q7228652",
+            "display_name": "Pooling",
+            "level": 2,
+            "score": 0.68981254
+          },
+          {
+            "id": "SjlFRUQ4QkNDR0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q25339462",
+            "display_name": "Dropout (neural networks)",
+            "level": 2,
+            "score": 0.62921965
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.61589855
+          },
+          {
+            "id": "SkJDQUJFQTlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q5166604",
+            "display_name": "Convolution (computer science)",
+            "level": 3,
+            "score": 0.6064652
+          },
+          {
+            "id": "SjlFRUQ4QUNDOEM",
+            "wikidata": "https://www.wikidata.org/wiki/Q17143721",
+            "display_name": "Regularization (linguistics)",
+            "level": 2,
+            "score": 0.5937029
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.58283216
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.48869804
+          },
+          {
+            "id": "SkI3R0RHQUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3516228",
+            "display_name": "Word error rate",
+            "level": 2,
+            "score": 0.45401564
+          },
+          {
+            "id": "SjhBREZGREJCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q926129",
+            "display_name": "Normalization (sociology)",
+            "level": 2,
+            "score": 0.44189316
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.44072217
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3099594
+          },
+          {
+            "id": "SjhCQjc5QkI3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q21201",
+            "display_name": "Sociology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHOERDOTlC",
+            "wikidata": "https://www.wikidata.org/wiki/Q23404",
+            "display_name": "Anthropology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We trained a large, deep convolutional neural network to classify the 1.2 million high-resolution images in the ImageNet LSVRC-2010 contest into the 1000 different classes. On the test data, we achieved top-1 and top-5 error rates of 37.5% and 17.0% which is considerably better than the previous state-of-the-art. The neural network, which has 60 million parameters and 650,000 neurons, consists of five convolutional layers, some of which are followed by max-pooling layers, and three fully-connected layers with a final 1000-way softmax. To make training faster, we used non-saturating neurons and a very efficient GPU implementation of the convolution operation. To reduce overriding in the fully-connected layers we employed a recently-developed regularization method called dropout that proved to be very effective. We also entered a variant of this model in the ILSVRC-2012 competition and achieved a winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry.",
+        "cite_info": {
+          "GB/T 7714": "Krizhevsky A, Sutskever I, Hinton G E. ImageNet Classification with Deep Convolutional Neural Networks[C]//Neural Information Processing Systems. 2012, 25: 1097-1105.",
+          "MLA": "Krizhevsky, A, Ilya Sutskever, and Geoffrey E. Hinton. \"ImageNet Classification with Deep Convolutional Neural Networks.\" Neural Information Processing Systems. 2012.",
+          "APA": "Krizhevsky, A., Sutskever, I.,  & Hinton, G. E. (2012). ImageNet Classification with Deep Convolutional Neural Networks. Neural Information Processing Systems, 25 (pp. 1097-1105).",
+          "BibTeX": "@inproceedings{None,\n  title={ImageNet Classification with Deep Convolutional Neural Networks},\n  author={Krizhevsky, Alex and Sutskever, Ilya and Hinton, Geoffrey E.},\n  booktitle={Neural Information Processing Systems},\n  pages={1097--1105},\n  year={2012},\n}"
+        },
+        "biblio": {
+          "volume": "25",
+          "issue": null,
+          "first_page": "1097",
+          "last_page": "1105"
+        },
+        "indexed_in": [],
+        "referenced_works_count": 23
+      },
+      {
+        "id": "ZDk4OTk4ODg3Qjk",
+        "title": "Nearest neighbor pattern classification",
+        "doi": "10.1109/tit.1967.1053964",
+        "display_name": "Nearest neighbor pattern classification",
+        "publication_year": 1967,
+        "publication_date": "1967-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tit.1967.1053964",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJDNzlDRDk",
+            "display_name": "IEEE Transactions on Information Theory",
+            "issn_l": "0018-9448",
+            "issn": [
+              "0018-9448",
+              "1557-9654"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0M3RUFHOTg",
+              "display_name": "Thomas M. Cover",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEdFNzhGNzdC",
+                "display_name": "Stanford University",
+                "ror": "https://ror.org/00f54p054",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdFNzhGNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "T. Cover",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "[Department of Electrical Engineering, University of Stanford, Stanford, CA, USA]"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Rzg5RUNCQkM",
+              "display_name": "Peter E. Hart",
+              "orcid": "https://orcid.org/0000-0002-0128-168X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5R0ZBQ0E4Qzk",
+                "display_name": "SRI International",
+                "ror": "https://ror.org/05s570m15",
+                "country_code": "US",
+                "type": "nonprofit",
+                "lineage": [
+                  "UDg5R0ZBQ0E4Qzk"
+                ]
+              },
+              {
+                "id": "UEI5ODc3R0dBQUQ",
+                "display_name": "Menlo School",
+                "ror": "https://ror.org/01240pn49",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc3R0dBQUQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "P. Hart",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Stanford Res. Inst. Menlo Park, CA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 14446,
+        "topics": [
+          {
+            "id": "YTg3OEFE",
+            "display_name": "Statistical Methods and Inference",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9928,
+            "subfield": {
+              "display_name": "Statistics and Probability",
+              "id": "ejFpbXBsc2t6LzlEOEE"
+            },
+            "field": {
+              "display_name": "Mathematics",
+              "id": "bXBsc2t6LzlE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RkU4",
+            "display_name": "Advanced Statistical Methods and Models",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9891,
+            "subfield": {
+              "display_name": "Statistics and Probability",
+              "id": "ejFpbXBsc2t6LzlEOEE"
+            },
+            "field": {
+              "display_name": "Mathematics",
+              "id": "bXBsc2t6LzlE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0RB",
+            "display_name": "Rough Sets and Fuzzy Logic",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9883,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "Sjk3RTk3OEJEOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q182505",
+            "display_name": "Bayes' theorem",
+            "level": 3,
+            "score": 0.65932953
+          },
+          {
+            "id": "Sjg4QTlBRkM4OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071612",
+            "display_name": "k-nearest neighbors algorithm",
+            "level": 2,
+            "score": 0.6031482
+          },
+          {
+            "id": "SjhCR0JCOEVHQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q200726",
+            "display_name": "Probability distribution",
+            "level": 2,
+            "score": 0.5133683
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5126464
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.45857885
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.42262006
+          },
+          {
+            "id": "Sjg4QkQ4QkM3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q76592",
+            "display_name": "Combinatorics",
+            "level": 1,
+            "score": 0.38063282
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.3676908
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.34778237
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.33502722
+          },
+          {
+            "id": "Sjg3RURFQUY4QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q812534",
+            "display_name": "Bayesian probability",
+            "level": 2,
+            "score": 0.19719675
+          }
+        ],
+        "abstract": "The nearest neighbor decision rule assigns to an unclassified sample point the classification of the nearest of a set of previously classified points. This rule is independent of the underlying joint distribution on the sample points and their classifications, and hence the probability of error <tex xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">R</tex> of such a rule must be at least as great as the Bayes probability of error <tex xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">R^{\\ast}</tex> --the minimum probability of error over all decision rules taking underlying probability structure into account. However, in a large sample analysis, we will show in the <tex xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">M</tex> -category case that <tex xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">R^{\\ast} \\leq R \\leq R^{\\ast}(2 --MR^{\\ast}/(M-1))</tex> , where these bounds are the tightest possible, for all suitably smooth underlying distributions. Thus for any number of categories, the probability of error of the nearest neighbor rule is bounded above by twice the Bayes probability of error. In this sense, it may be said that half the classification information in an infinite sample set is contained in the nearest neighbor.",
+        "cite_info": {
+          "GB/T 7714": "Cover T M, Hart P E. Nearest neighbor pattern classification[J]. IEEE Transactions on Information Theory, 1967, 13(1): 21-27.",
+          "MLA": "Cover, T M, and Peter E. Hart. \"Nearest neighbor pattern classification.\" IEEE Transactions on Information Theory 13.1 (1967): 21-27.",
+          "APA": "Cover, T. M.,  & Hart, P. E. (1967). Nearest neighbor pattern classification. IEEE Transactions on Information Theory, 13(1), 21-27.",
+          "BibTeX": "@article{10.1109/tit.1967.1053964,\n  title={Nearest neighbor pattern classification},\n  author={Cover, Thomas M. and Hart, Peter E.},\n  journal={IEEE Transactions on Information Theory},\n  volume={13},\n  issue={1},\n  pages={21--27},\n  year={1967},\n}"
+        },
+        "biblio": {
+          "volume": "13",
+          "issue": "1",
+          "first_page": "21",
+          "last_page": "27"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 7
+      },
+      {
+        "id": "ZDhGN0ZBREZBNw",
+        "title": "Köppen's climate classification map for Brazil",
+        "doi": "10.1127/0941-2948/2013/0507",
+        "display_name": "Köppen's climate classification map for Brazil",
+        "publication_year": 2013,
+        "publication_date": "2013-12-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1127/0941-2948/2013/0507",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhHOEM4RjdENw",
+            "display_name": "Meteorologische Zeitschrift",
+            "issn_l": "0941-2948",
+            "issn": [
+              "0941-2948",
+              "1610-1227"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdBQzc",
+            "host_organization_name": "E. Schweizerbart",
+            "host_organization_lineage": [
+              "V0JBODdBOTdBQzc"
+            ],
+            "host_organization_lineage_names": [
+              "E. Schweizerbart"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RThFRkdDRUM",
+              "display_name": "Clayton Alcarde Álvares",
+              "orcid": "https://orcid.org/0000-0001-7731-6327"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Clayton Alcarde Alvares",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0NCOTlBRkE",
+              "display_name": "José Luiz Stape",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "José Luiz Stape",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEdFQzg3OEI",
+              "display_name": "Paulo César Sentelhas",
+              "orcid": "https://orcid.org/0000-0002-9277-6871"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Paulo Cesar Sentelhas",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkRBQkU5REE",
+              "display_name": "José Leonardo de Moraes Gonçalves",
+              "orcid": "https://orcid.org/0000-0003-1068-5448"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "José Leonardo de Moraes Gonçalves",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkJFRkVEN0M",
+              "display_name": "Gerd Sparovek",
+              "orcid": "https://orcid.org/0000-0001-8301-8529"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Gerd Sparovek",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 10712,
+        "topics": [
+          {
+            "id": "YThBQ0JG",
+            "display_name": "Environmental and biological studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9955,
+            "subfield": {
+              "display_name": "Ecology",
+              "id": "ejFpbXBsc2t6LzlBN0E"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0VF",
+            "display_name": "Geography and Environmental Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.994,
+            "subfield": {
+              "display_name": "Water Science and Technology",
+              "id": "ejFpbXBsc2t6LzlBODk"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3ODg4",
+            "display_name": "Remote Sensing in Agriculture",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9838,
+            "subfield": {
+              "display_name": "Ecology",
+              "id": "ejFpbXBsc2t6LzlBN0E"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Climate zones",
+            "id": "cmw1M3Z5a3ovanNwdGgwbC02dnVseg",
+            "keyword": null,
+            "score": 0.4544303
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkJHOTdCN0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q52139",
+            "display_name": "Climatology",
+            "level": 1,
+            "score": 0.53491336
+          },
+          {
+            "id": "SkFHQkE5QTdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q188847",
+            "display_name": "Environmental science",
+            "level": 0,
+            "score": 0.48767817
+          },
+          {
+            "id": "SjlHR0I3Nzg4OUU",
+            "wikidata": "https://www.wikidata.org/wiki/Q267474",
+            "display_name": "Climate zones",
+            "level": 2,
+            "score": 0.4544303
+          },
+          {
+            "id": "SjhDQTlHQjlHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q25261",
+            "display_name": "Meteorology",
+            "level": 1,
+            "score": 0.432311
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.38298982
+          },
+          {
+            "id": "SkNGREI3QkJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42515",
+            "display_name": "Cartography",
+            "level": 1,
+            "score": 0.3615402
+          },
+          {
+            "id": "Sjg5RUE4QUI4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1069",
+            "display_name": "Geology",
+            "level": 0,
+            "score": 0.2987666
+          }
+        ],
+        "abstract": "Koppen's climate classification remains the most widely used system by geographical and climatological societies across the world, with well recognized simple rules and climate symbol letters. In Brazil, climatology has been studied for more than 140 years, and among the many proposed methods Koppen 0 s system remains as the most utilized. Considering Koppen's climate classification importance for Brazil (geography, biology, ecology, meteorology, hydrology, agronomy, forestry and environmental sciences), we developed a geographical information system to identify Koppen's climate types based on monthly temperature and rainfall data from 2,950 weather stations. Temperature maps were spatially described using multivariate equations that took into account the geographical coordinates and altitude; and the map resolution (100 m) was similar to the digital elevation model derived from Shuttle Radar Topography Mission. Patterns of rainfall were interpolated using kriging, with the same resolution of temperature maps. The final climate map obtained for Brazil (851,487,700 ha) has a high spatial resolution (1 ha) which allows to observe the climatic variations at the landscape level. The results are presented as maps, graphs, diagrams and tables, allowing users to interpret the occurrence of climate types in Brazil. The zones and climate types are referenced to the most important mountains, plateaus and depressions, geographical landmarks, rivers and watersheds and major cities across the country making the information accessible to all levels of users. The climate map not only showed that the A, B and C zones represent approximately 81%, 5% and 14% of the country but also allowed the identification of Koppen's climates types never reported before in Brazil.",
+        "cite_info": {
+          "GB/T 7714": "Álvares C A, Stape J L, Sentelhas P C, et al. Köppen's climate classification map for Brazil[J]. Meteorologische Zeitschrift, 2013, 22(6): 711-728.",
+          "MLA": "Álvares, C A, et al. \"Köppen's climate classification map for Brazil.\" Meteorologische Zeitschrift 22.6 (2013): 711-728.",
+          "APA": "Álvares, C. A., Stape, J. L., Sentelhas, P. C., Gonçalves, J. L. d. M.,  & Sparovek, G. (2013). Köppen's climate classification map for Brazil. Meteorologische Zeitschrift, 22(6), 711-728.",
+          "BibTeX": "@article{10.1127/0941-2948/2013/0507,\n  title={Köppen's climate classification map for Brazil},\n  author={Álvares, Clayton Alcarde and Stape, José Luiz and Sentelhas, Paulo César and Gonçalves, José Leonardo de Moraes and Sparovek, Gerd},\n  journal={Meteorologische Zeitschrift},\n  volume={22},\n  issue={6},\n  pages={711--728},\n  year={2013},\n}"
+        },
+        "biblio": {
+          "volume": "22",
+          "issue": "6",
+          "first_page": "711",
+          "last_page": "728"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 39
+      },
+      {
+        "id": "ZDlFQUdDQ0Q4RA",
+        "title": "Classification and Regression by randomForest",
+        "doi": null,
+        "display_name": "Classification and Regression by randomForest",
+        "publication_year": 2007,
+        "publication_date": "2007-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "http://cogns.northwestern.edu/cbmg/LiawAndWiener2002.pdf",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEZFRTlHRzg",
+              "display_name": "Andy Liaw",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Andy Liaw",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0U3RUVEQUM",
+              "display_name": "Matthew C. Wiener",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Matthew Wiener",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 18384,
+        "topics": [
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9586,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Boosting",
+            "id": "cmw1M3Z5a3ovaXZ2ejBwdW4",
+            "keyword": null,
+            "score": 0.57627416
+          },
+          {
+            "display_name": "Overfitting",
+            "id": "cmw1M3Z5a3ovdjJseW1wMDBwdW4",
+            "keyword": null,
+            "score": 0.55641866
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhERzlDRjdFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q245748",
+            "display_name": "Random forest",
+            "level": 2,
+            "score": 0.73819274
+          },
+          {
+            "id": "SkJEREZEREVC",
+            "wikidata": "https://www.wikidata.org/wiki/Q466303",
+            "display_name": "Boosting (machine learning)",
+            "level": 2,
+            "score": 0.57627416
+          },
+          {
+            "id": "Sjk5NzhHREM5",
+            "wikidata": "https://www.wikidata.org/wiki/Q331309",
+            "display_name": "Overfitting",
+            "level": 3,
+            "score": 0.55641866
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5348071
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.52488273
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.45460954
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.4312424
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.42215586
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.34389862
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.3200444
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.3098407
+          }
+        ],
+        "abstract": "Recently there has been a lot of interest in “ensemble learning” — methods that generate many classifiers and aggregate their results. Two well-known methods are boosting (see, e.g., Shapire et al., 1998) and bagging Breiman (1996) of classification trees. In boosting, successive trees give extra weight to points incorrectly predicted by earlier predictors. In the end, a weighted vote is taken for prediction. In bagging, successive trees do not depend on earlier trees — each is independently constructed using a bootstrap sample of the data set. In the end, a simple majority vote is taken for prediction. Breiman (2001) proposed random forests, which add an additional layer of randomness to bagging. In addition to constructing each tree using a different bootstrap sample of the data, random forests change how the classification or regression trees are constructed. In standard trees, each node is split using the best split among all variables. In a random forest, each node is split using the best among a subset of predictors randomly chosen at that node. This somewhat counterintuitive strategy turns out to perform very well compared to many other classifiers, including discriminant analysis, support vector machines and neural networks, and is robust against overfitting (Breiman, 2001). In addition, it is very user-friendly in the sense that it has only two parameters (the number of variables in the random subset at each node and the number of trees in the forest), and is usually not very sensitive to their values. The randomForest package provides an R interface to the Fortran programs by Breiman and Cutler (available at http://www.stat.berkeley.edu/ users/breiman/). This article provides a brief introduction to the usage and features of the R functions.",
+        "cite_info": {
+          "GB/T 7714": "Liaw A, Wiener M C. Classification and Regression by randomForest[Z]. , 2007.",
+          "MLA": "Liaw, A, and Matthew C. Wiener. \"Classification and Regression by randomForest.\"  (2007).",
+          "APA": "Liaw, A.,  & Wiener, M. C. (2007). Classification and Regression by randomForest. .",
+          "BibTeX": "@article{None,\n  title={Classification and Regression by randomForest},\n  author={Liaw, Andy and Wiener, Matthew C.},\n  journal={},\n  pages={},\n  year={2007},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [],
+        "referenced_works_count": 0
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

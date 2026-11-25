@@ -10,7 +10,7 @@ import urllib.request
 import urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
-from graph import Graph, ROOT
+from backend.graph_search import Graph, ROOT
 
 ENDPOINT = "https://acemap.info/api/v1/work/search"
 
@@ -253,7 +253,7 @@ if __name__ == "__main__":
         r = search(q, client)
         outputs.append(r)
         print(q, r["status"], r["metrics"], flush=True)
-    path = args.output or ROOT / "results/reproduced" / (
+    path = args.output or ROOT / "outputs/search" / (
         "demo.json" if args.demo else "search.json"
     )
     path.parent.mkdir(parents=True, exist_ok=True)

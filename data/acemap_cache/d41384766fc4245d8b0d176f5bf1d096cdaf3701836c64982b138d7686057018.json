@@ -1,0 +1,3130 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=classifier&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "classifier",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-25T13:45:57.310648+00:00",
+  "response_sha256": "c12ee9396617aaa627db44fd2106d4012d35bdaf195bad33bc62940b32128ac3",
+  "response": {
+    "results": [
+      {
+        "id": "ZEI5RkY3R0dEREQ",
+        "title": "Classifier-Free Diffusion Guidance",
+        "doi": "10.48550/arxiv.2207.12598",
+        "display_name": "Classifier-Free Diffusion Guidance",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2207.12598",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2207.12598",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0VHRzc3QkQ",
+              "display_name": "Jonathan Ho",
+              "orcid": "https://orcid.org/0000-0001-9299-9824"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ho, Jonathan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RjlDODlBOUc",
+              "display_name": "Tim Salimans",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Salimans, Tim",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 672,
+        "topics": [
+          {
+            "id": "YTg4OTdE",
+            "display_name": "Model Reduction and Neural Networks",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9291,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9126,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Margin classifier",
+            "id": "cmw1M3Z5a3ovdGh5bnB1LWpzaHp6cG1wbHk",
+            "keyword": null,
+            "score": 0.66431105
+          },
+          {
+            "display_name": "Quadratic classifier",
+            "id": "cmw1M3Z5a3oveDFoa3loMHBqLWpzaHp6cG1wbHk",
+            "keyword": null,
+            "score": 0.5960511
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.78497005
+          },
+          {
+            "id": "SjhFQTg3OUVBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6760396",
+            "display_name": "Margin classifier",
+            "level": 3,
+            "score": 0.66431105
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6112818
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6074385
+          },
+          {
+            "id": "SkM5RDk3RDdD",
+            "wikidata": "https://www.wikidata.org/wiki/Q7268357",
+            "display_name": "Quadratic classifier",
+            "level": 3,
+            "score": 0.5960511
+          },
+          {
+            "id": "SkFHRkc3QURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q36108",
+            "display_name": "Generative grammar",
+            "level": 2,
+            "score": 0.46705425
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.4600314
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.4578087
+          }
+        ],
+        "abstract": "Classifier guidance is a recently introduced method to trade off mode coverage and sample fidelity in conditional diffusion models post training, in the same spirit as low temperature sampling or truncation in other types of generative models. Classifier guidance combines the score estimate of a diffusion model with the gradient of an image classifier and thereby requires training an image classifier separate from the diffusion model. It also raises the question of whether guidance can be performed without a classifier. We show that guidance can be indeed performed by a pure generative model without such a classifier: in what we call classifier-free guidance, we jointly train a conditional and an unconditional diffusion model, and we combine the resulting conditional and unconditional score estimates to attain a trade-off between sample quality and diversity similar to that obtained using classifier guidance.",
+        "cite_info": {
+          "GB/T 7714": "Ho J, Salimans T. Classifier-Free Diffusion Guidance[A]. arXiv (Cornell University), 2022.",
+          "MLA": "Ho, J, and Tim Salimans. \"Classifier-Free Diffusion Guidance.\" arXiv (Cornell University) (2022).",
+          "APA": "Ho, J.,  & Salimans, T. (2022). Classifier-Free Diffusion Guidance. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2207.12598,\n  title={Classifier-Free Diffusion Guidance},\n  author={Ho, Jonathan and Salimans, Tim},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlHREI4Rkc3REI",
+        "title": "iCaRL: Incremental Classifier and Representation Learning",
+        "doi": "10.1109/cvpr.2017.587",
+        "display_name": "iCaRL: Incremental Classifier and Representation Learning",
+        "publication_year": 2017,
+        "publication_date": "2017-07-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr.2017.587",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": "https://arxiv.org/pdf/1611.07725",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUdGNzhERkc",
+              "display_name": "Sylvestre-Alvise Rebuffi",
+              "orcid": "https://orcid.org/0000-0003-2448-2078"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUNDRENGQQ",
+                "display_name": "Institute of Science and Technology Austria",
+                "ror": "https://ror.org/03gnh5541",
+                "country_code": "AT",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUNDRENGQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sylvestre-Alvise Rebuffi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Oxford, IST Austria"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzc3OURDRUM",
+              "display_name": "Alexander Kolesnikov",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUNDRENGQQ",
+                "display_name": "Institute of Science and Technology Austria",
+                "ror": "https://ror.org/03gnh5541",
+                "country_code": "AT",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUNDRENGQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alexander Kolesnikov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IST Austria"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEdDREJGQUQ",
+              "display_name": "Georg Sperl",
+              "orcid": "https://orcid.org/0000-0002-6585-9487"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUNDRENGQQ",
+                "display_name": "Institute of Science and Technology Austria",
+                "ror": "https://ror.org/03gnh5541",
+                "country_code": "AT",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUNDRENGQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Georg Sperl",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IST Austria"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REY3RkNFQzg",
+              "display_name": "Christoph H. Lampert",
+              "orcid": "https://orcid.org/0000-0001-8622-7887"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUNDRENGQQ",
+                "display_name": "Institute of Science and Technology Austria",
+                "ror": "https://ror.org/03gnh5541",
+                "country_code": "AT",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUNDRENGQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Christoph H. Lampert",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IST Austria"
+            ]
+          }
+        ],
+        "cited_by_count": 2952,
+        "topics": [
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9959,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9949,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Incremental Learning",
+            "id": "cmw1M3Z5a3ovcHVqeWx0bHUwaHMtc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.72171485
+          },
+          {
+            "display_name": "Labeled data",
+            "id": "cmw1M3Z5a3ovc2hpbHNsay1raDBo",
+            "keyword": null,
+            "score": 0.5290203
+          },
+          {
+            "display_name": "Training set",
+            "id": "cmw1M3Z5a3ovMHlocHVwdW4temww",
+            "keyword": null,
+            "score": 0.5194839
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.505071
+          },
+          {
+            "display_name": "External Data Representation",
+            "id": "cmw1M3Z5a3ovbDQwbHl1aHMta2gwaC15bHd5bHpsdTBoMHB2dQ",
+            "keyword": null,
+            "score": 0.4285699
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8066976
+          },
+          {
+            "id": "SjlFRjdFQUNGOEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q28324931",
+            "display_name": "Incremental learning",
+            "level": 2,
+            "score": 0.72171485
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.7209283
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.70126
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.6700034
+          },
+          {
+            "id": "SjlFRUQ4QkNHRTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q30673951",
+            "display_name": "Labeled data",
+            "level": 2,
+            "score": 0.5290203
+          },
+          {
+            "id": "SkM4REE5N0dH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+            "display_name": "Training set",
+            "level": 2,
+            "score": 0.5194839
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.505071
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.4964388
+          },
+          {
+            "id": "SjlFRUU5ODlBRDg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5127848",
+            "display_name": "Class (philosophy)",
+            "level": 2,
+            "score": 0.4670298
+          },
+          {
+            "id": "Sjg4REI3R0JFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1385056",
+            "display_name": "External Data Representation",
+            "level": 2,
+            "score": 0.4285699
+          },
+          {
+            "id": "SkNGR0VBRkZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1041418",
+            "display_name": "Semi-supervised learning",
+            "level": 2,
+            "score": 0.4211849
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "A major open problem on the road to artificial intelligence is the development of incrementally learning systems that learn about more and more concepts over time from a stream of data. In this work, we introduce a new training strategy, iCaRL, that allows learning in such a class-incremental way: only the training data for a small number of classes has to be present at the same time and new classes can be added progressively. iCaRL learns strong classifiers and a data representation simultaneously. This distinguishes it from earlier works that were fundamentally limited to fixed data representations and therefore incompatible with deep learning architectures. We show by experiments on CIFAR-100 and ImageNet ILSVRC 2012 data that iCaRL can learn many classes incrementally over a long period of time where other strategies quickly fail.",
+        "cite_info": {
+          "GB/T 7714": "Rebuffi S, Kolesnikov A, Sperl G, et al. iCaRL: Incremental Classifier and Representation Learning[Z]. , 2017: 5533-5542.",
+          "MLA": "Rebuffi, S, et al. \"iCaRL: Incremental Classifier and Representation Learning.\"  (2017): 5533-5542.",
+          "APA": "Rebuffi, S., Kolesnikov, A., Sperl, G.,  & Lampert, C. H. (2017). iCaRL: Incremental Classifier and Representation Learning. , 5533-5542.",
+          "BibTeX": "@article{10.1109/cvpr.2017.587,\n  title={iCaRL: Incremental Classifier and Representation Learning},\n  author={Rebuffi, Sylvestre-Alvise and Kolesnikov, Alexander and Sperl, Georg and Lampert, Christoph H.},\n  journal={},\n  pages={5533--5542},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "5533",
+          "last_page": "5542"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 44
+      },
+      {
+        "id": "ZDlHRENEQ0ZGREU",
+        "title": "Regularized Evolution for Image Classifier Architecture Search",
+        "doi": "10.1609/aaai.v33i01.33014780",
+        "display_name": "Regularized Evolution for Image Classifier Architecture Search",
+        "publication_year": 2019,
+        "publication_date": "2019-07-17",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/aaai.v33i01.33014780",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4RzhCQ0Y",
+            "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+            "issn_l": "2159-5399",
+            "issn": [
+              "2159-5399",
+              "2374-3468"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3Q0Y",
+            "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3Q0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for the Advancement of Artificial Intelligence"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://doi.org/10.1609/aaai.v33i01.33014780",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkdDRjhFQkI",
+              "display_name": "Esteban Real",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Esteban Real",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Brain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUI5QUZDR0Y",
+              "display_name": "Alok Aggarwal",
+              "orcid": "https://orcid.org/0000-0002-4394-4488"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alok Aggarwal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Brain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUFGN0c4N0c",
+              "display_name": "Yanping Huang",
+              "orcid": "https://orcid.org/0000-0002-4430-3965"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yanping Huang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Brain"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkZDQzg3R0E",
+              "display_name": "Quoc V. Le",
+              "orcid": "https://orcid.org/0000-0002-1087-2844"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Quoc V. Le",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Brain"
+            ]
+          }
+        ],
+        "cited_by_count": 2546,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9939,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Qzc5",
+            "display_name": "Advanced Memory and Neural Computing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9884,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9833,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Tournament selection",
+            "id": "cmw1M3Z5a3ovMHYxeXVodGx1MC16bHNsajBwdnU",
+            "keyword": null,
+            "score": 0.5916923
+          },
+          {
+            "display_name": "Contextual image classification",
+            "id": "cmw1M3Z5a3ovanZ1MGw0MDFocy1wdGhubC1qc2h6enBtcGpoMHB2dQ",
+            "keyword": null,
+            "score": 0.44322315
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.70881665
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.6896899
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.671144
+          },
+          {
+            "id": "SjhEQ0REOENBRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7829327",
+            "display_name": "Tournament selection",
+            "level": 3,
+            "score": 0.5916923
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.55692816
+          },
+          {
+            "id": "SjhDRzhCRzhFRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q14489129",
+            "display_name": "Evolutionary algorithm",
+            "level": 2,
+            "score": 0.55489445
+          },
+          {
+            "id": "Sjg5QURDRUdHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12271",
+            "display_name": "Architecture",
+            "level": 2,
+            "score": 0.52129936
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.50622624
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.46666688
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.46012115
+          },
+          {
+            "id": "SkVDOUdCQ0VE",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165192",
+            "display_name": "Contextual image classification",
+            "level": 3,
+            "score": 0.44322315
+          },
+          {
+            "id": "SjhHQUI4Qzc3Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q639681",
+            "display_name": "Network architecture",
+            "level": 2,
+            "score": 0.41558868
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.40813714
+          },
+          {
+            "id": "SkY4RzhFOEdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q628760",
+            "display_name": "Selection (genetic algorithm)",
+            "level": 2,
+            "score": 0.29544926
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The effort devoted to hand-crafting neural network image classifiers has motivated the use of architecture search to discover them automatically. Although evolutionary algorithms have been repeatedly applied to neural network topologies, the image classifiers thus discovered have remained inferior to human-crafted ones. Here, we evolve an image classifier— AmoebaNet-A—that surpasses hand-designs for the first time. To do this, we modify the tournament selection evolutionary algorithm by introducing an age property to favor the younger genotypes. Matching size, AmoebaNet-A has comparable accuracy to current state-of-the-art ImageNet models discovered with more complex architecture-search methods. Scaled to larger size, AmoebaNet-A sets a new state-of-theart 83.9% top-1 / 96.6% top-5 ImageNet accuracy. In a controlled comparison against a well known reinforcement learning algorithm, we give evidence that evolution can obtain results faster with the same hardware, especially at the earlier stages of the search. This is relevant when fewer compute resources are available. Evolution is, thus, a simple method to effectively discover high-quality architectures.",
+        "cite_info": {
+          "GB/T 7714": "Real E, Aggarwal A, Huang Y, et al. Regularized Evolution for Image Classifier Architecture Search[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2019, 33(01): 4780-4789.",
+          "MLA": "Real, E, et al. \"Regularized Evolution for Image Classifier Architecture Search.\" Proceedings of the AAAI Conference on Artificial Intelligence. 2019.",
+          "APA": "Real, E., Aggarwal, A., Huang, Y.,  & Le, Q. V. (2019). Regularized Evolution for Image Classifier Architecture Search. Proceedings of the AAAI Conference on Artificial Intelligence, 33(01) (pp. 4780-4789).",
+          "BibTeX": "@inproceedings{10.1609/aaai.v33i01.33014780,\n  title={Regularized Evolution for Image Classifier Architecture Search},\n  author={Real, Esteban and Aggarwal, Alok and Huang, Yanping and Le, Quoc V.},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  pages={4780--4789},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "33",
+          "issue": "01",
+          "first_page": "4780",
+          "last_page": "4789"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 49
+      },
+      {
+        "id": "ZDlHRDlERkU5RUM",
+        "title": "Maximum Classifier Discrepancy for Unsupervised Domain Adaptation",
+        "doi": "10.1109/cvpr.2018.00392",
+        "display_name": "Maximum Classifier Discrepancy for Unsupervised Domain Adaptation",
+        "publication_year": 2018,
+        "publication_date": "2018-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr.2018.00392",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/1712.02560",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhCREFCQkQ",
+              "display_name": "Kuniaki Saito",
+              "orcid": "https://orcid.org/0000-0001-9446-5068"
+            },
+            "institutions": [
+              {
+                "id": "UEVCRjc4R0VC",
+                "display_name": "The University of Tokyo",
+                "ror": "https://ror.org/057zh3y96",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UEVCRjc4R0VC"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kuniaki Saito",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The University of Tokyo"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QThFQ0M4OUc",
+              "display_name": "Kohei Watanabe",
+              "orcid": "https://orcid.org/0000-0002-3146-5439"
+            },
+            "institutions": [
+              {
+                "id": "UEVCRjc4R0VC",
+                "display_name": "The University of Tokyo",
+                "ror": "https://ror.org/057zh3y96",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UEVCRjc4R0VC"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kohei Watanabe",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The University of Tokyo"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUVFN0VDNzc",
+              "display_name": "Yoshitaka Ushiku",
+              "orcid": "https://orcid.org/0000-0002-9014-1389"
+            },
+            "institutions": [
+              {
+                "id": "UEVCRjc4R0VC",
+                "display_name": "The University of Tokyo",
+                "ror": "https://ror.org/057zh3y96",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UEVCRjc4R0VC"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yoshitaka Ushiku",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The University of Tokyo"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QjlFODhCRTc",
+              "display_name": "Tatsuya Harada",
+              "orcid": "https://orcid.org/0000-0002-3712-3691"
+            },
+            "institutions": [
+              {
+                "id": "UEVCRjc4R0VC",
+                "display_name": "The University of Tokyo",
+                "ror": "https://ror.org/057zh3y96",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UEVCRjc4R0VC"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tatsuya Harada",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The University of Tokyo"
+            ]
+          }
+        ],
+        "cited_by_count": 2016,
+        "topics": [
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RUVD",
+            "display_name": "COVID-19 diagnosis using AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9774,
+            "subfield": {
+              "display_name": "Radiology, Nuclear Medicine and Imaging",
+              "id": "ejFpbXBsc2t6LzlFQjg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg4REFE",
+            "display_name": "Artificial Intelligence in Healthcare and Education",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9265,
+            "subfield": {
+              "display_name": "Health Informatics",
+              "id": "ejFpbXBsc2t6LzlFOEY"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Discriminator",
+            "id": "cmw1M3Z5a3ova3B6anlwdHB1aDB2eQ",
+            "keyword": null,
+            "score": 0.8419785
+          },
+          {
+            "display_name": "Decision boundary",
+            "id": "cmw1M3Z5a3ova2xqcHpwdnUtaXYxdWtoeTU",
+            "keyword": null,
+            "score": 0.60544324
+          },
+          {
+            "display_name": "Domain Adaptation",
+            "id": "cmw1M3Z5a3ova3Z0aHB1LWhraHcwaDBwdnU",
+            "keyword": null,
+            "score": 0.5924023
+          },
+          {
+            "display_name": "Contextual image classification",
+            "id": "cmw1M3Z5a3ovanZ1MGw0MDFocy1wdGhubC1qc2h6enBtcGpoMHB2dQ",
+            "keyword": null,
+            "score": 0.4116478
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRUdGN0FEQzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5282088",
+            "display_name": "Discriminator",
+            "level": 3,
+            "score": 0.8419785
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8264518
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.79204845
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.69624156
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.6110976
+          },
+          {
+            "id": "SkI5NzlBN0ZC",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249231",
+            "display_name": "Decision boundary",
+            "level": 3,
+            "score": 0.60544324
+          },
+          {
+            "id": "SjlFRURCQUJFRUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q19246213",
+            "display_name": "Domain adaptation",
+            "level": 3,
+            "score": 0.5924023
+          },
+          {
+            "id": "SjlFRjdHRzk3Nzc",
+            "wikidata": "https://www.wikidata.org/wiki/Q17016113",
+            "display_name": "Generator (circuit theory)",
+            "level": 3,
+            "score": 0.5250756
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.4948539
+          },
+          {
+            "id": "SkJBODlEOURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q128751",
+            "display_name": "Source code",
+            "level": 2,
+            "score": 0.48002353
+          },
+          {
+            "id": "SkM5RDk5Qkc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+            "display_name": "Feature extraction",
+            "level": 2,
+            "score": 0.47731337
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.42205748
+          },
+          {
+            "id": "SkVDOUdCQ0VE",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165192",
+            "display_name": "Contextual image classification",
+            "level": 3,
+            "score": 0.4116478
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.1898719
+          },
+          {
+            "id": "SjhEQTlDRjlCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25342",
+            "display_name": "Power (physics)",
+            "level": 2,
+            "score": 0.089297324
+          },
+          {
+            "id": "SkdCRzhDOURH",
+            "wikidata": "https://www.wikidata.org/wiki/Q1834857",
+            "display_name": "Detector",
+            "level": 2,
+            "score": 0.08637488
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In this work, we present a method for unsupervised domain adaptation. Many adversarial learning methods train domain classifier networks to distinguish the features as either a source or target and train a feature generator network to mimic the discriminator. Two problems exist with these methods. First, the domain classifier only tries to distinguish the features as a source or target and thus does not consider task-specific decision boundaries between classes. Therefore, a trained generator can generate ambiguous features near class boundaries. Second, these methods aim to completely match the feature distributions between different domains, which is difficult because of each domain's characteristics. To solve these problems, we introduce a new approach that attempts to align distributions of source and target by utilizing the task-specific decision boundaries. We propose to maximize the discrepancy between two classifiers' outputs to detect target samples that are far from the support of the source. A feature generator learns to generate target features near the support to minimize the discrepancy. Our method outperforms other methods on several datasets of image classification and semantic segmentation. The codes are available at https://github.com/mil-tokyo/MCD_DA.",
+        "cite_info": {
+          "GB/T 7714": "Saito K, Watanabe K, Ushiku Y, et al. Maximum Classifier Discrepancy for Unsupervised Domain Adaptation[Z]. , 2018: 3723-3732.",
+          "MLA": "Saito, K, et al. \"Maximum Classifier Discrepancy for Unsupervised Domain Adaptation.\"  (2018): 3723-3732.",
+          "APA": "Saito, K., Watanabe, K., Ushiku, Y.,  & Harada, T. (2018). Maximum Classifier Discrepancy for Unsupervised Domain Adaptation. , 3723-3732.",
+          "BibTeX": "@article{10.1109/cvpr.2018.00392,\n  title={Maximum Classifier Discrepancy for Unsupervised Domain Adaptation},\n  author={Saito, Kuniaki and Watanabe, Kohei and Ushiku, Yoshitaka and Harada, Tatsuya},\n  journal={},\n  pages={3723--3732},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "3723",
+          "last_page": "3732"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 46
+      },
+      {
+        "id": "ZDlHQkZFQUI3REI",
+        "title": "Learning a Unified Classifier Incrementally via Rebalancing",
+        "doi": "10.1109/cvpr.2019.00092",
+        "display_name": "Learning a Unified Classifier Incrementally via Rebalancing",
+        "publication_year": 2019,
+        "publication_date": "2019-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr.2019.00092",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFNzg",
+            "display_name": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0Y4QUM4QUE",
+              "display_name": "Saihui Hou",
+              "orcid": "https://orcid.org/0000-0003-4689-2860"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Saihui Hou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Science and Technology of China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhGN0c4Rjg",
+              "display_name": "Xinyu Pan",
+              "orcid": "https://orcid.org/0000-0001-9951-4842"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xinyu Pan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The Chinese University of Hong Kong"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NEOURGQ0I",
+              "display_name": "Chen Change Loy",
+              "orcid": "https://orcid.org/0000-0001-5345-1591"
+            },
+            "institutions": [
+              {
+                "id": "UDhFOURFQzc3Qw",
+                "display_name": "Nanyang Technological University",
+                "ror": "https://ror.org/02e7b5302",
+                "country_code": "SG",
+                "type": "funder",
+                "lineage": [
+                  "UDhFOURFQzc3Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "SG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chen Change Loy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Nanyang Technological University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBRURDRTk",
+              "display_name": "Zilei Wang",
+              "orcid": "https://orcid.org/0000-0003-1822-3731"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zilei Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Science and Technology of China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3ODc3RkU3QTc",
+              "display_name": "Dahua Lin",
+              "orcid": "https://orcid.org/0000-0002-8865-7896"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dahua Lin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The Chinese University of Hong Kong"
+            ]
+          }
+        ],
+        "cited_by_count": 913,
+        "topics": [
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RUVD",
+            "display_name": "COVID-19 diagnosis using AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9962,
+            "subfield": {
+              "display_name": "Radiology, Nuclear Medicine and Imaging",
+              "id": "ejFpbXBsc2t6LzlFQjg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9962,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Normalization",
+            "id": "cmw1M3Z5a3ovdXZ5dGhzcDZoMHB2dQ",
+            "keyword": null,
+            "score": 0.56703216
+          },
+          {
+            "display_name": "Incremental Learning",
+            "id": "cmw1M3Z5a3ovcHVqeWx0bHUwaHMtc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.50263166
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.48358148
+          },
+          {
+            "display_name": "Labeled data",
+            "id": "cmw1M3Z5a3ovc2hpbHNsay1raDBo",
+            "keyword": null,
+            "score": 0.41935906
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.81236136
+          },
+          {
+            "id": "SkU4Qkc4QTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q1377840",
+            "display_name": "Forgetting",
+            "level": 2,
+            "score": 0.7300103
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.68211424
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6655819
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.62953377
+          },
+          {
+            "id": "SjhBREZGREJCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q926129",
+            "display_name": "Normalization (sociology)",
+            "level": 2,
+            "score": 0.56703216
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.5458846
+          },
+          {
+            "id": "SjlFRjdFQUNGOEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q28324931",
+            "display_name": "Incremental learning",
+            "level": 2,
+            "score": 0.50263166
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.48358148
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.4294684
+          },
+          {
+            "id": "SjlFRUQ4QkNHRTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q30673951",
+            "display_name": "Labeled data",
+            "level": 2,
+            "score": 0.41935906
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCQjc5QkI3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q21201",
+            "display_name": "Sociology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHOERDOTlC",
+            "wikidata": "https://www.wikidata.org/wiki/Q23404",
+            "display_name": "Anthropology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Conventionally, deep neural networks are trained offline, relying on a large dataset prepared in advance. This paradigm is often challenged in real-world applications, e.g. online services that involve continuous streams of incoming data. Recently, incremental learning receives increasing attention, and is considered as a promising solution to the practical challenges mentioned above. However, it has been observed that incremental learning is subject to a fundamental difficulty -- catastrophic forgetting, namely adapting a model to new data often results in severe performance degradation on previous tasks or classes. Our study reveals that the imbalance between previous and new data is a crucial cause to this problem. In this work, we develop a new framework for incrementally learning a unified classifier, e.g. a classifier that treats both old and new classes uniformly. Specifically, we incorporate three components, cosine normalization, less-forget constraint, and inter-class separation, to mitigate the adverse effects of the imbalance. Experiments show that the proposed method can effectively rebalance the training process, thus obtaining superior performance compared to the existing methods. On CIFAR-100 and ImageNet, our method can reduce the classification errors by more than 6% and 13% respectively, under the incremental setting of 10 phases.",
+        "cite_info": {
+          "GB/T 7714": "Hou S, Pan X, Loy C C, et al. Learning a Unified Classifier Incrementally via Rebalancing[C]//2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2019.",
+          "MLA": "Hou, S, et al. \"Learning a Unified Classifier Incrementally via Rebalancing.\" 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2019.",
+          "APA": "Hou, S., Pan, X., Loy, C. C., Wang, Z.,  & Lin, D. (2019). Learning a Unified Classifier Incrementally via Rebalancing. 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR).",
+          "BibTeX": "@inproceedings{10.1109/cvpr.2019.00092,\n  title={Learning a Unified Classifier Incrementally via Rebalancing},\n  author={Hou, Saihui and Pan, Xinyu and Loy, Chen Change and Wang, Zilei and Lin, Dahua},\n  booktitle={2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages={},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 39
+      },
+      {
+        "id": "ZDlHOEI5QUVGQ0I",
+        "title": "ICLabel: An automated electroencephalographic independent component classifier, dataset, and website",
+        "doi": "10.1016/j.neuroimage.2019.05.026",
+        "display_name": "ICLabel: An automated electroencephalographic independent component classifier, dataset, and website",
+        "publication_year": 2019,
+        "publication_date": "2019-05-16",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.neuroimage.2019.05.026",
+          "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S1053811919304185",
+          "source": {
+            "id": "Wjg3QTk5QzlGOA",
+            "display_name": "NeuroImage",
+            "issn_l": "1053-8119",
+            "issn": [
+              "1053-8119",
+              "1095-9572"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "publisher-specific-oa",
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1053811919304185",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QjlBOThHQkM",
+              "display_name": "Luca Pion-Tonachini",
+              "orcid": "https://orcid.org/0000-0002-4018-7776"
+            },
+            "institutions": [
+              {
+                "id": "UEFEOUNGR0NH",
+                "display_name": "University of California San Diego",
+                "ror": "https://ror.org/0168r3w48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEFEOUNGR0NH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Luca Pion-Tonachini",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, University of California San Diego, 9500 Gilman Drive, La Jolla, CA, 92093, USA",
+              "Swartz Center for Computational Neuroscience, University of California San Diego, 9500 Gilman Drive, La Jolla, CA, 92093, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0ZER0M5OUQ",
+              "display_name": "Ken Kreutz-Delgado",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEFEOUNGR0NH",
+                "display_name": "University of California San Diego",
+                "ror": "https://ror.org/0168r3w48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEFEOUNGR0NH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ken Kreutz-Delgado",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, University of California San Diego, 9500 Gilman Drive, La Jolla, CA, 92093, USA",
+              "Pattern Recognition Laboratory, University of California San Diego, 9500 Gilman Drive, La Jolla, CA, 92093, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0FBQkNBQUc",
+              "display_name": "Scott Makeig",
+              "orcid": "https://orcid.org/0000-0002-9048-8438"
+            },
+            "institutions": [
+              {
+                "id": "UEFEOUNGR0NH",
+                "display_name": "University of California San Diego",
+                "ror": "https://ror.org/0168r3w48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEFEOUNGR0NH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Scott Makeig",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Swartz Center for Computational Neuroscience, University of California San Diego, 9500 Gilman Drive, La Jolla, CA, 92093, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 1709,
+        "topics": [
+          {
+            "id": "YTg4QkJF",
+            "display_name": "Blind Source Separation Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QjlH",
+            "display_name": "EEG and Brain-Computer Interfaces",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3Q0Y4",
+            "display_name": "Neural dynamics and brain function",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.787238
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7569202
+          },
+          {
+            "id": "SkM4QkE5RUVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1259145",
+            "display_name": "Independent component analysis",
+            "level": 2,
+            "score": 0.74501395
+          },
+          {
+            "id": "SkM5OUY3Q0E4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q179965",
+            "display_name": "Electroencephalography",
+            "level": 2,
+            "score": 0.6990125
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6586956
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.64473665
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.38295758
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.3316664
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.33157402
+          },
+          {
+            "id": "Sjg4RkNDOUNGRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7867",
+            "display_name": "Psychiatry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Pion-Tonachini L, Kreutz-Delgado K, Makeig S. ICLabel: An automated electroencephalographic independent component classifier, dataset, and website[J]. NeuroImage, 2019, 198: 181-197.",
+          "MLA": "Pion-Tonachini, L, Ken Kreutz-Delgado, and Scott Makeig. \"ICLabel: An automated electroencephalographic independent component classifier, dataset, and website.\" NeuroImage 198 (2019): 181-197.",
+          "APA": "Pion-Tonachini, L., Kreutz-Delgado, K.,  & Makeig, S. (2019). ICLabel: An automated electroencephalographic independent component classifier, dataset, and website. NeuroImage, 198, 181-197.",
+          "BibTeX": "@article{10.1016/j.neuroimage.2019.05.026,\n  title={ICLabel: An automated electroencephalographic independent component classifier, dataset, and website},\n  author={Pion-Tonachini, Luca and Kreutz-Delgado, Ken and Makeig, Scott},\n  journal={NeuroImage},\n  volume={198},\n  pages={181--197},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "198",
+          "issue": null,
+          "first_page": "181",
+          "last_page": "197"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite",
+          "pubmed"
+        ],
+        "referenced_works_count": 58
+      },
+      {
+        "id": "ZDlDOERGN0dFN0M",
+        "title": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+        "doi": "10.18653/v1/n16-3020",
+        "display_name": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+        "publication_year": 2016,
+        "publication_date": "2016-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.18653/v1/n16-3020",
+          "pdf_url": "https://www.aclweb.org/anthology/N16-3020.pdf",
+          "source": null,
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://www.aclweb.org/anthology/N16-3020.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RzhBREY3RkY",
+              "display_name": "Marco Ribeiro",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marco Ribeiro",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Washington Seattle, WA 98105, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NFRUc4OUY",
+              "display_name": "Sameer Singh",
+              "orcid": "https://orcid.org/0000-0003-0621-6323"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sameer Singh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Washington Seattle, WA 98105, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzdFQUdGRzk",
+              "display_name": "Carlos Guestrin",
+              "orcid": "https://orcid.org/0000-0001-6348-5939"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Carlos Guestrin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Washington Seattle, WA 98105, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 3798,
+        "topics": [
+          {
+            "id": "YTg5NzlE",
+            "display_name": "Explainable Artificial Intelligence (XAI)",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9871,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6502955
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.55967695
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4498283
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.34505957
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.32146105
+          }
+        ],
+        "abstract": "Despite widespread adoption in NLP, machine learning models remain mostly black boxes.Understanding the reasons behind predictions is, however, quite important in assessing trust in a model.Trust is fundamental if one plans to take action based on a prediction, or when choosing whether or not to deploy a new model.In this work, we describe LIME, a novel explanation technique that explains the predictions of any classifier in an interpretable and faithful manner.We further present a method to explain models by presenting representative individual predictions and their explanations in a non-redundant manner.We propose a demonstration of these ideas on different NLP tasks such as document classification, politeness detection, and sentiment analysis, with classifiers like neural networks and SVMs.The user interactions include explanations of free-form text, challenging users to identify the better classifier from a pair, and perform basic feature engineering to improve the classifiers.",
+        "cite_info": {
+          "GB/T 7714": "Ribeiro M, Singh S, Guestrin C. “Why Should I Trust You?”: Explaining the Predictions of Any Classifier[Z]. , 2016.",
+          "MLA": "Ribeiro, M, Sameer Singh, and Carlos Guestrin. \"“Why Should I Trust You?”: Explaining the Predictions of Any Classifier.\"  (2016).",
+          "APA": "Ribeiro, M., Singh, S.,  & Guestrin, C. (2016). “Why Should I Trust You?”: Explaining the Predictions of Any Classifier. .",
+          "BibTeX": "@article{10.18653/v1/n16-3020,\n  title={“Why Should I Trust You?”: Explaining the Predictions of Any Classifier},\n  author={Ribeiro, Marco and Singh, Sameer and Guestrin, Carlos},\n  journal={},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 13
+      },
+      {
+        "id": "ZEE3R0ZDOUY3Qjc",
+        "title": "Learning from Failure: De-biasing Classifier from Biased Classifier",
+        "doi": null,
+        "display_name": "Learning from Failure: De-biasing Classifier from Biased Classifier",
+        "publication_year": 2020,
+        "publication_date": "2020-12-07",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://papers.nips.cc/paper/2020/file/eddc3427c5d77843c2253f1e799fe933-Paper.pdf",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCOTdEN0c",
+            "display_name": "Neural Information Processing Systems",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODdERkVDOUU",
+              "display_name": "Jun Hyun Nam",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jun Hyun Nam",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkRFOUM5REY",
+              "display_name": "Hyuntak Cha",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hyuntak Cha",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0VGR0VDR0Q",
+              "display_name": "Sungsoo Ahn",
+              "orcid": "https://orcid.org/0000-0002-1227-4573"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUJGQ0I5Qg",
+                "display_name": "Korea Advanced Institute of Science and Technology",
+                "ror": "https://ror.org/05apxxy63",
+                "country_code": "KR",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUJGQ0I5Qg"
+                ]
+              }
+            ],
+            "countries": [
+              "KR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sungsoo Ahn",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Korea Advanced Institute of Science and Technology, Daejeon, South Korea"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQTg4R0Q",
+              "display_name": "Jaeho Lee",
+              "orcid": "https://orcid.org/0000-0002-2735-0647"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUJGQ0I5Qg",
+                "display_name": "Korea Advanced Institute of Science and Technology",
+                "ror": "https://ror.org/05apxxy63",
+                "country_code": "KR",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUJGQ0I5Qg"
+                ]
+              }
+            ],
+            "countries": [
+              "KR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jaeho Lee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Korea Advanced Institute of Science and Technology, Daejeon, South Korea"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzlHOUZERUU",
+              "display_name": "Jinwoo Shin",
+              "orcid": "https://orcid.org/0000-0003-4313-4669"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUJGQ0I5Qg",
+                "display_name": "Korea Advanced Institute of Science and Technology",
+                "ror": "https://ror.org/05apxxy63",
+                "country_code": "KR",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUJGQ0I5Qg"
+                ]
+              }
+            ],
+            "countries": [
+              "KR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jinwoo Shin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Korea Advanced Institute of Science and Technology, Daejeon, South Korea"
+            ]
+          }
+        ],
+        "cited_by_count": 93,
+        "topics": [
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.8078,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.7843,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Margin classifier",
+            "id": "cmw1M3Z5a3ovdGh5bnB1LWpzaHp6cG1wbHk",
+            "keyword": null,
+            "score": 0.4360854
+          },
+          {
+            "display_name": "Biasing",
+            "id": "cmw1M3Z5a3ovaXBoenB1bg",
+            "keyword": null,
+            "score": 0.42478922
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.6869515
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.59350824
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.57605624
+          },
+          {
+            "id": "SjhFQTg3OUVBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6760396",
+            "display_name": "Margin classifier",
+            "level": 3,
+            "score": 0.4360854
+          },
+          {
+            "id": "Sjk3OUNCQkc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q719550",
+            "display_name": "Biasing",
+            "level": 3,
+            "score": 0.42478922
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.40868235
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.38695732
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.18032968
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.094703555
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.07191408
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Nam J H, Cha H, Ahn S, et al. Learning from Failure: De-biasing Classifier from Biased Classifier[C]//Neural Information Processing Systems. 2020, 33: 20673-20684.",
+          "MLA": "Nam, J H, et al. \"Learning from Failure: De-biasing Classifier from Biased Classifier.\" Neural Information Processing Systems. 2020.",
+          "APA": "Nam, J. H., Cha, H., Ahn, S., Lee, J.,  & Shin, J. (2020). Learning from Failure: De-biasing Classifier from Biased Classifier. Neural Information Processing Systems, 33 (pp. 20673-20684).",
+          "BibTeX": "@inproceedings{None,\n  title={Learning from Failure: De-biasing Classifier from Biased Classifier},\n  author={Nam, Jun Hyun and Cha, Hyuntak and Ahn, Sungsoo and Lee, Jaeho and Shin, Jinwoo},\n  booktitle={Neural Information Processing Systems},\n  pages={20673--20684},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "33",
+          "issue": null,
+          "first_page": "20673",
+          "last_page": "20684"
+        },
+        "indexed_in": [],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDk4Q0NEQTk5REQ",
+        "title": "Random forest classifier for remote sensing classification",
+        "doi": "10.1080/01431160412331269698",
+        "display_name": "Random forest classifier for remote sensing classification",
+        "publication_year": 2005,
+        "publication_date": "2005-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1080/01431160412331269698",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg4RUI4OEFDOQ",
+            "display_name": "International Journal of Remote Sensing",
+            "issn_l": "0143-1161",
+            "issn": [
+              "0143-1161",
+              "1366-5901"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdDQkU",
+            "host_organization_name": "Taylor & Francis",
+            "host_organization_lineage": [
+              "V0JBODdBOTdDQkU"
+            ],
+            "host_organization_lineage_names": [
+              "Taylor & Francis"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkNFNzlER0M",
+              "display_name": "Mahesh Pal",
+              "orcid": "https://orcid.org/0000-0003-1805-2952"
+            },
+            "institutions": [
+              {
+                "id": "UDg3QzdHQkU4Qw",
+                "display_name": "National Institute of Technology Kurukshetra",
+                "ror": "https://ror.org/04909p852",
+                "country_code": "IN",
+                "type": "education",
+                "lineage": [
+                  "UDg3QzdHQkU4Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "M. Pal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "a  National Institute of Technology,  Department of Civil Engineering  , Kurukshetra, 136119, Haryana,  India  E-mail:"
+            ]
+          }
+        ],
+        "cited_by_count": 3007,
+        "topics": [
+          {
+            "id": "YTg3RUU3",
+            "display_name": "Soil Geostatistics and Mapping",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9948,
+            "subfield": {
+              "display_name": "Environmental Engineering",
+              "id": "ejFpbXBsc2t6LzlBN0M"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3ODg4",
+            "display_name": "Remote Sensing in Agriculture",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9923,
+            "subfield": {
+              "display_name": "Ecology",
+              "id": "ejFpbXBsc2t6LzlBN0E"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBN0NG",
+            "display_name": "Soil and Land Suitability Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.99,
+            "subfield": {
+              "display_name": "Management, Monitoring, Policy and Law",
+              "id": "ejFpbXBsc2t6LzlBN0Y"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Thematic Mapper",
+            "id": "cmw1M3Z5a3ovMG9sdGgwcGotdGh3d2x5",
+            "keyword": null,
+            "score": 0.77545226
+          },
+          {
+            "display_name": "Land Cover",
+            "id": "cmw1M3Z5a3ovc2h1ay1qdjJseQ",
+            "keyword": null,
+            "score": 0.5655047
+          },
+          {
+            "display_name": "Majority Rule",
+            "id": "cmw1M3Z5a3ovdGhxdnlwMDUteTFzbA",
+            "keyword": null,
+            "score": 0.45935228
+          },
+          {
+            "display_name": "Contextual image classification",
+            "id": "cmw1M3Z5a3ovanZ1MGw0MDFocy1wdGhubC1qc2h6enBtcGpoMHB2dQ",
+            "keyword": null,
+            "score": 0.42177927
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhERzlDRjdFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q245748",
+            "display_name": "Random forest",
+            "level": 2,
+            "score": 0.8655629
+          },
+          {
+            "id": "Sjg5OURFOEJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q282453",
+            "display_name": "Support vector machine",
+            "level": 2,
+            "score": 0.799685
+          },
+          {
+            "id": "SjlFRUNHQUZDQkY",
+            "wikidata": "https://www.wikidata.org/wiki/Q1565182",
+            "display_name": "Thematic Mapper",
+            "level": 3,
+            "score": 0.77545226
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.69663954
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.68638974
+          },
+          {
+            "id": "SjlFRjdEQkY5N0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q3001793",
+            "display_name": "Land cover",
+            "level": 3,
+            "score": 0.5655047
+          },
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.5362159
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5281727
+          },
+          {
+            "id": "SjhDQURERkdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q27636",
+            "display_name": "Majority rule",
+            "level": 2,
+            "score": 0.45935228
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.45457125
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.44451392
+          },
+          {
+            "id": "SkVDOUdCQ0VE",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165192",
+            "display_name": "Contextual image classification",
+            "level": 3,
+            "score": 0.42177927
+          },
+          {
+            "id": "SkQ5REJHRkNB",
+            "wikidata": "https://www.wikidata.org/wiki/Q199687",
+            "display_name": "Remote sensing",
+            "level": 1,
+            "score": 0.41767573
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.39472035
+          },
+          {
+            "id": "SkJFRzk4R0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q1165944",
+            "display_name": "Land use",
+            "level": 2,
+            "score": 0.2118657
+          },
+          {
+            "id": "SjlFRUY4NzlEOUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q725252",
+            "display_name": "Satellite imagery",
+            "level": 2,
+            "score": 0.18636996
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.16413718
+          },
+          {
+            "id": "SjhCRThFREdDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q77590",
+            "display_name": "Civil engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract Growing an ensemble of decision trees and allowing them to vote for the most popular class produced a significant increase in classification accuracy for land cover classification. The objective of this study is to present results obtained with the random forest classifier and to compare its performance with the support vector machines (SVMs) in terms of classification accuracy, training time and user defined parameters. Landsat Enhanced Thematic Mapper Plus (ETM+) data of an area in the UK with seven different land covers were used. Results from this study suggest that the random forest classifier performs equally well to SVMs in terms of classification accuracy and training time. This study also concludes that the number of user‐defined parameters required by random forest classifiers is less than the number required for SVMs and easier to define. Acknowledgment The author is grateful for the critical comments of two anonymous referees, whose advice has led to an improvement in the presentation of this paper.",
+        "cite_info": {
+          "GB/T 7714": "Pal M. Random forest classifier for remote sensing classification[J]. International Journal of Remote Sensing, 2005, 26(1): 217-222.",
+          "MLA": "Pal, M. \"Random forest classifier for remote sensing classification.\" International Journal of Remote Sensing 26.1 (2005): 217-222.",
+          "APA": "Pal, M. (2005). Random forest classifier for remote sensing classification. International Journal of Remote Sensing, 26(1), 217-222.",
+          "BibTeX": "@article{10.1080/01431160412331269698,\n  title={Random forest classifier for remote sensing classification},\n  author={Pal, Mahesh},\n  journal={International Journal of Remote Sensing},\n  volume={26},\n  issue={1},\n  pages={217--222},\n  year={2005},\n}"
+        },
+        "biblio": {
+          "volume": "26",
+          "issue": "1",
+          "first_page": "217",
+          "last_page": "222"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 22
+      },
+      {
+        "id": "ZDk4OUM5RkFENzc",
+        "title": "A survey of decision tree classifier methodology",
+        "doi": "10.1109/21.97458",
+        "display_name": "A survey of decision tree classifier methodology",
+        "publication_year": 1991,
+        "publication_date": "1991-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/21.97458",
+          "pdf_url": null,
+          "source": {
+            "id": "WkVEOEM5ODdB",
+            "display_name": "IEEE Transactions on Systems Man and Cybernetics",
+            "issn_l": "0018-9472",
+            "issn": [
+              "0018-9472",
+              "2168-2909"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://ntrs.nasa.gov/api/citations/19910014493/downloads/19910014493.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUFHQ0FCRzc",
+              "display_name": "S.R. Safavian",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk4RzhHQTk4Rw",
+                "display_name": "Purdue University West Lafayette",
+                "ror": "https://ror.org/02dqehb95",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk4RzhHQTk4Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "S.R. Safavian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA#TAB#"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODlERThGQkY",
+              "display_name": "D. A. Landgrebe",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk4RzhHQTk4Rw",
+                "display_name": "Purdue University West Lafayette",
+                "ror": "https://ror.org/02dqehb95",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk4RzhHQTk4Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "D. Landgrebe",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA#TAB#"
+            ]
+          }
+        ],
+        "cited_by_count": 3672,
+        "topics": [
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RkVE",
+            "display_name": "Fault Detection and Control Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9773,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5REVE",
+            "display_name": "Machine Learning and ELM",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9744,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkZCQzlDRUFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q831366",
+            "display_name": "Decision tree",
+            "level": 2,
+            "score": 0.803836
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.745341
+          },
+          {
+            "id": "SkNCRjg4R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q16766476",
+            "display_name": "Decision tree learning",
+            "level": 3,
+            "score": 0.62842655
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.59787047
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5530697
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.53402567
+          },
+          {
+            "id": "SjhCRkJGQUNGOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q446488",
+            "display_name": "Feature selection",
+            "level": 2,
+            "score": 0.5001373
+          },
+          {
+            "id": "Sjg3OTlHR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q17083028",
+            "display_name": "Incremental decision tree",
+            "level": 4,
+            "score": 0.48064747
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.45590183
+          }
+        ],
+        "abstract": "A survey is presented of current methods for decision tree classifier (DTC) designs and the various existing issues. After considering potential advantages of DTCs over single-state classifiers, the subjects of tree structure design, feature selection at each internal node, and decision and search strategies are discussed. The relation between decision trees and neutral networks (NN) is also discussed.< <ETX xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&gt;</ETX>",
+        "cite_info": {
+          "GB/T 7714": "Safavian S, Landgrebe D A. A survey of decision tree classifier methodology[J]. IEEE Transactions on Systems Man and Cybernetics, 1991, 21(3): 660-674.",
+          "MLA": "Safavian, S, and D. A. Landgrebe. \"A survey of decision tree classifier methodology.\" IEEE Transactions on Systems Man and Cybernetics 21.3 (1991): 660-674.",
+          "APA": "Safavian, S.,  & Landgrebe, D. A. (1991). A survey of decision tree classifier methodology. IEEE Transactions on Systems Man and Cybernetics, 21(3), 660-674.",
+          "BibTeX": "@article{10.1109/21.97458,\n  title={A survey of decision tree classifier methodology},\n  author={Safavian, S.R. and Landgrebe, D. A.},\n  journal={IEEE Transactions on Systems Man and Cybernetics},\n  volume={21},\n  issue={3},\n  pages={660--674},\n  year={1991},\n}"
+        },
+        "biblio": {
+          "volume": "21",
+          "issue": "3",
+          "first_page": "660",
+          "last_page": "674"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 89
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

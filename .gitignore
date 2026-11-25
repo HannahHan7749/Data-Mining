@@ -5,10 +5,6 @@ node_modules/
 .DS_Store
 .env
 .env.*
-!.env.example
-backend/.env
-algorithms/.env
-outputs/algorithms/*
-!outputs/algorithms/.gitkeep
-outputs/presentation/*
-!outputs/presentation/.gitkeep
+data/open_project/*.lock
+data/open_project/*.tmp
+outputs/

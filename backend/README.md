@@ -1,14 +1,13 @@
-# 成员 A 工作区
+# 后端代码
 
-主要修改 `backend/` 和 `data/open_project/`。**A 负责分面检索整条功能线：抽取、整体相似对照、问题—方法排序、证据数据和后端接入。** B 只提供共享表示、坐标和覆盖清单，C 做网页。
+- `server.py`：本地 HTTP 服务，提供论文、图谱、地图、推荐及在线收集接口。
+- `domains.py`：读取 CSO 3.5，生成领域子图、概念树、查询扩展与论文概念映射。
+- `prepare_domain.py`：从 Acemap 获取论文，写入原始缓存和领域快照。
+- `acemap_search.py`、`graph_search.py`：Acemap 缓存、检索融合及可追溯的强化学习扩词逻辑，由原先导项目迁入，当前检索对照仍使用。
+- `repository.py`：读取和保存领域论文、分面记录。
+- `extract_facets.py`：用规则、DeepSeek 兼容 API 或可选 Ollama 从标题摘要抽取问题、方法、应用和证据；浏览网页不会自动调用模型。
+- `facet_search.py`：整体相似、同问题不同方法、同方法不同应用。
+- `author_hops.py`：已保存论文内的一跳和两跳作者关系。
+- `search_enhancements.py`：Pilot 检索对照、CSO 概念重排与简单近期意图规则。
 
-- `pilot_adapter.py`：已复用 pilot，读取真实缓存、沿用 DOI/ID 去重规则。
-- `repository.py`：给页面和算法提供论文、概念与缓存分面。
-- `extract_facets.py`：留给你实现模型抽取或结果导入，不限定供应商。
-- `facet_search.py`：你负责实现整体相似、同问题其他解法、同方法其他应用；可调用 B 的共享表示，不等 B 写分面排序。
-- `server.py`：本地服务已搭好，种子检索转给你的 `recommend_facets`，覆盖清单转给 B，C 的前端调用方式不变。
-- `data/open_project/facets.json`：你的分面输出，按 `paper_id` 索引。
-
-现有论文已经能读，不需要先挑人工样例。模型主要用于一次性抽取问题、方法和原文证据；这里不部署本地生成模型。API 密钥放环境变量或本地 `.env`，不要提交。
-
-运行入口在仓库根目录：`python run.py`。完整衔接说明见 `docs/interfaces.md`。
+后续职责建议见 [分工文档](../docs/TEAM.md)，接口字段见 [接口约定](../docs/interfaces.md)。密钥只通过环境变量提供，不写入仓库。

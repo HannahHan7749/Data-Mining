@@ -1,146 +1,98 @@
-# Open Project 开发入口
+# 论文研究地图
 
-三人并行框架已放在独立目录：**A `backend/`、B `algorithms/`、C `frontend/`**。姓名和实际人选待确定。
+基于真实 Acemap 论文、CSO 3.5 概念图谱的本地研究探索系统。当前支持强化学习和数据挖掘两个领域：可以查看概念分支、浏览论文地图、以论文为种子探索相似工作与问题／方法分面，并在强化学习领域回放先导项目的图谱增强检索对照。具体功能、限制和下一步见 [当前方案](docs/PROJECT.md)。
 
-A 负责分面抽取、分面检索和整体相似对照整条功能线；B 负责共享表示、地图坐标与覆盖清单；C 负责页面交互和后期 poster。
+## 项目文档
 
-在本目录执行 `python run.py`，浏览器访问 `http://127.0.0.1:8766`。
-当前已接入 pilot 真实论文；地图、模型抽取及推荐算法保留占位，尚未实现。
+- [当前方案](docs/PROJECT.md)：目标、数据流、已实现功能、边界、后续实验。
+- [分工与协作](docs/TEAM.md)：三人待认领职责、代码归属、交接与验证。
+- [接口约定](docs/interfaces.md)：页面与后端的数据格式和入口。
 
-**项目目标与任务以 [课题方案](./docs/课题方案(afterreference).md) 为准。** 三人认领目录并行开发，通过 GitHub 推拉共享代码和必要数据，微信群提醒功能交接与衔接变化。
+## 运行与在线获取
 
-具体认领目录、开工、提交推送及群内提醒流程见 [WORKSPACES.md](./WORKSPACES.md)，数据衔接见 [docs/interfaces.md](./docs/interfaces.md)。
-
-以下为原 pilot 文档，原代码、数据及运行命令保留。
-
----
-
-# 基于 CSO 知识图谱的 Acemap 强化学习论文搜索增强
-
-韩采奕 524030910161 · Pilot Project · 选题三
-
-本项目以强化学习为领域，利用 CSO 图谱扩展查询，通过 Acemap 获取论文并去重、融合排序。页面对比原关键词多页检索与图谱增强结果，两者采用相同的计划请求次数。
-
-## 环境
-
-Python 3.10 或以上。运行与测试仅使用 Python 标准库，无需安装第三方依赖、配置 API Key 或下载大模型。以下命令均在完整解压后的项目根目录执行。
-
-## 查看与复现
-
-直接打开 `results/index.html` 可查看随包提供的参考结果，无需先运行代码。
-
-重新计算五个示例并生成独立的复现页面：
+Python 3.10+，无需安装第三方 Python 包：
 
 ```sh
-python3 src/search.py --demo
-python3 src/render.py
+python3 run.py
 ```
 
-随后打开 `results/reproduced/index.html`。默认读取保存的真实 Acemap 响应，重新执行扩词、去重和排序，不依赖联网，也不会覆盖参考结果。
+浏览器手动打开 `http://127.0.0.1:8766`。终端持续显示运行状态是正常的，`Ctrl+C` 停止。端口占用时用 `python3 run.py --port 8767` 并打开相应地址。初次加载 CSO 和地图可能稍慢。
 
-| 文件 | 用途 |
-|---|---|
-| `results/demo.json`、`results/index.html` | 随包提供的参考数据和展示 |
-| `results/reproduced/demo.json`、`results/reproduced/index.html` | 复现命令生成的数据和展示，再次运行会更新 |
-
-运行自动检查：
+强化学习可以直接选论文、生成阅读清单、看地图和整体相似推荐。页面中的“筛选当前论文”只筛本地列表；“在线获取新论文”调用 Acemap、保存缓存并加入当前领域。更新或补充论文需要网络；如需本机代理：
 
 ```sh
-python3 -m unittest discover -s tests -v
+python3 run.py --proxy http://127.0.0.1:7897
 ```
 
-预期五项测试通过并显示 `OK`。测试覆盖图谱依据、扩展预算、RL 缩写、单一下位关系、去重、融合计分及输入回退；不用于证明检索相关性提升。
-
-## 交互检索
+也可在命令行准备数据：
 
 ```sh
-python3 src/app.py
+python3 -m backend.prepare_domain --domain data_mining --query "data mining" --online
 ```
 
-手动在浏览器访问 `http://127.0.0.1:8765`。程序不会自动打开浏览器；保持终端运行，按 Ctrl+C 停止。下拉框用于查看保存示例，输入框用于自定义关键词。
+可增加 `--proxy http://127.0.0.1:7897`。在线获取使用已有 Acemap 接口；接口不可达、空结果或访问受限时会显示错误。成功获取的数据保存在 `data/acemap_cache/` 与对应的 `data/open_project/<domain_id>.json`。重复获取按稳定论文 ID 去重。需围绕更多子方向重复执行获取，才能形成适合分析的领域论文池。
 
-- **离线复现**：只读取本地响应；缺少所需缓存时明确提示。
-- **在线获取（优先缓存）**：复用已有响应，缺失时请求 Acemap 并保存，不保证每次取得最新数据。
+## 分面抽取
 
-命令行检索自定义关键词：
+整体相似推荐、清单和地图可直接运行。分面记录目前以规则抽取基线为主，明确显示 `heuristic` 来源；少量记录已使用 DeepSeek API。两类记录都需人工核验，不能仅凭证据字符串宣称正确识别问题或方法。模型无需下载到本机。
+
+在终端设置 DeepSeek API Key（不要写入项目文件或提交到仓库），先处理少量论文：
 
 ```sh
-python3 src/search.py 'action spaces' --mode online
+export MODEL_API_KEY='你的密钥'
+python3 -m backend.extract_facets --provider api --model deepseek-flash --limit 5
 ```
 
-默认保存到 `results/reproduced/search.json`。也可指定输出路径：
+先试强化学习领域的 5 篇，检查 `data/open_project/facets.json` 中的标签与原文证据；满意后去掉 `--limit 5` 处理其余摘要。数据挖掘领域用 `--domain data_mining` 运行相同命令。每篇有摘要的论文调用一次付费 API；再次运行同一模型会跳过已处理记录。分面结果保存后，正常打开网页不再调用模型。如果当前终端使用代理，可通过标准环境变量 `HTTPS_PROXY` 配置。
+
+单引号只用于保护密钥中的特殊字符；不加引号也可能正常设置。若出现“模型返回空内容”，程序会显示 DeepSeek 的 `finish_reason`，并继续处理其他论文；可再次运行同一命令重试失败项。末行的“文件现有记录”包含此前的规则或 API 结果，判断本次是否成功应看“本次成功”计数。
+
+若只想重新抽取一篇已处理论文，可在已有 API Key 的终端运行：
+
+```bash
+python3 -m backend.extract_facets --provider api --model deepseek-flash --paper-id 'doi:10.1109/tase.2020.3017481' --force
+```
+
+`--paper-id` 限定论文，`--force` 覆盖它原来的分面记录。重新抽取会产生一次 API 调用；完成后刷新网页查看结果。
+
+默认请求地址是 `https://api.deepseek.com/chat/completions`。如果以后换成兼容 OpenAI Chat Completions 的其他服务，可通过 `MODEL_API_URL` 覆盖地址，并指定相应模型名：
 
 ```sh
-python3 src/search.py 'action spaces' --mode online --output results/reproduced/action_spaces.json
-python3 src/render.py --input results/reproduced/action_spaces.json --output results/reproduced/action_spaces.html
+export MODEL_API_URL='https://你的服务商地址/chat/completions'
+python3 -m backend.extract_facets --provider api --model YOUR_MODEL_NAME --limit 5
 ```
 
-网络需要 HTTP 代理时，可为 `src/app.py` 或 `src/search.py` 添加 `--proxy http://127.0.0.1:7897`，端口按实际环境填写。代理不是离线复现的必要条件。
+其他服务的模型名、URL 和 JSON 输出支持以其官方文档为准。已预装 `--provider heuristic` 的基线数据；模型抽取会覆盖对应论文的规则结果。项目也保留本地 Ollama 接口，但当前使用 DeepSeek API，不需要安装或下载本地模型。
 
-## 代码结构
+## 方法和边界
 
-| 文件 | 职责 |
-|---|---|
-| `src/graph.py` | 读取 CSO、归并等价标签、抽取子图；匹配输入并生成有来源依据的扩展计划 |
-| `src/search.py` | 调用 Acemap、保存及校验响应缓存；论文去重、加权排名融合、生成等请求预算对照及统计；提供命令行入口 |
-| `src/render.py` | 将结果 JSON、模板、样式和交互脚本合成为可独立打开的 HTML |
-| `src/app.py` | 提供本地页面与搜索接口，将浏览器请求交给检索程序 |
-| `src/web/template.html` | 页面结构、输入控件和提示文字 |
-| `src/web/style.css` | 页面布局、颜色、控件高度及窄屏适配 |
-| `src/web/app.js` | 示例切换、搜索请求、结果卡片、图谱依据和错误提示的显示 |
-| `tests/test_pipeline.py` | 使用隔离的小型测试数据检查关键逻辑，测试数据不参与实验统计 |
-| `config.json` | 扩展上限、过滤词、融合权重、每次请求条数和示例查询 |
-| `data/rl_subgraph.json` | 子图节点、原始关系、CSV 行号、版本与来源信息 |
-| `data/acemap_cache/` | 实际获取的 Acemap 请求信息、原始响应与校验哈希 |
-| `MANIFEST.json` | 提交文件的 SHA-256 校验清单 |
+- 概念与扩词：CSO 3.5 公开 CSV。领域按 CSO 根概念抽子图；论文概念采用保守短语匹配，结果需抽查。源文件 `data/CSO.3.5.csv.zip` 保留来源：`https://cso.kmi.open.ac.uk/download/version-3.5/CSO.3.5.csv.zip`。
+- 文本表示：标准库 TF-IDF；当前单次推荐在同一候选池内拟合共享词表。地图使用确定性随机投影，只作为浏览坐标。
+- 清单：相关性、论文间去重复、CSO 概念新增覆盖的贪心选择。当前覆盖按命中概念计数，尚未实现层级去重；不能直接用覆盖数宣称推荐更优。
+- 分面：模型离线抽取问题、方法、应用及原文证据。代码只接受证据确实出现在标题摘要中的字段；语义正确性仍需人工判断。
+- 即时获取会把新论文加入领域快照；新论文还没有分面时需再次运行抽取程序。地图坐标会因论文池更新而变化。
+- 无摘要论文仍能显示，但不参与需要摘要的排序。
 
-执行流程：输入关键词 → `graph.py` 制定扩展计划 → `search.py` 获取数据并计算结果 → `render.py` 或 `app.py` 展示。
+现阶段这是可运行的系统开发版，尚未完成独立人工评价和正式对照实验。不要将推荐差异当作效果提升结论。项目网页入口是 `run.py`；先导项目中仍需使用的检索逻辑已经整理进 `backend/`。
 
-## 方法与数据
+### Pilot 图谱增强检索对照
 
-1. 使用 CSO 3.5，按 `relatedEquivalent` 和 `preferentialEquivalent` 归并等价标签，从强化学习根节点向下抽取子图。原 CSV 共 166,519 条记录；子图含 39 个归并概念和 137 条原始关系（含别名及自关系，不是 137 条独立层级边）。
-2. 优先选择等价标签，再选择直接下位主题；下位候选按直接子节点数降序、名称字母序选择，最多三个扩展。宽泛词过滤用于根主题或多个下位候选；单一下位关系不因该词表被排除。未映射或无扩展时保留原词检索。不使用父主题或 contributesTo 扩词。
-3. `RL` 从真实标签 `reinforcement learning (rl)` 提取为应用层输入别名，两侧均转为完整名称检索，不新增虚构图谱关系。`action spaces → continuous state` 来自 CSO CSV 第 15548 行。
-4. 原词与扩展词分别请求 Acemap，每次最多十条。按 DOI、其次 ID、最后标题与年份去重；同标题不同 DOI 保留。
-5. 融合分数为 `sum(weight / (60 + rank))`，原词权重 1、等价词 0.8、下位主题 0.45。同分按记录键排序。原词多页对照使用相同计划请求次数，沿原词结果连续翻页。
+在强化学习领域，页面可点击“对当前关键词运行对照”，离线重放已保存的 Acemap 响应。三列依次显示原词连续多页、CSO 扩词后的加权倒数排名融合，以及基于查询概念和直接下位概念命中的概念近邻重排；原词与扩词检索计划请求次数相同。每条增强结果显示命中的查询词和原排名，概念近邻重排显示图谱命中依据。默认可试 `reinforcement learning`、`q-learning` 等已缓存示例。也支持 `recent research results on q-learning`，其中 recent 明确按近五年过滤；这是一条可核验的意图识别规则，不是通用自然语言理解。其他关键词若没有对应缓存，会显示缺失提示；先用 `python3 -m backend.acemap_search '关键词' --mode online` 获取并保存，再刷新页面。该命令的结果文件默认写入 `outputs/search/`，运行缓存则保存在 `data/acemap_cache/`。该对照目前仅适用于强化学习子图，图谱加权规则也尚未经独立相关性评估。
 
-**数据来源与许可：**
+选择论文后可点击“同作者及合作者的工作”。一跳结果与种子论文共享作者；两跳结果通过种子作者的合作者关联。只在当前领域已保存论文中查找，并显示作者路径。当前快照没有可靠的机构字段，因此尚未实现同机构关联。
 
-- CSO 固定版本：[CSO 3.5 CSV](https://cso.kmi.open.ac.uk/download/version-3.5/CSO.3.5.csv.zip)。[关系定义](https://cso.kmi.open.ac.uk/schema/cso)、[许可说明](https://cso.kmi.open.ac.uk/faq)：CC BY 4.0，Computer Science Ontology, Knowledge Media Institute, The Open University; Salatino et al. 本项目进行了子图抽取及别名归并。
-- 若需从完整 CSO 重建，将上述压缩包保存为 `data/CSO.3.5.csv.zip`，运行 `python3 src/graph.py`。常规复现不需要下载完整图谱。
-- Acemap：[论文搜索接口](https://acemap.info/api/v1/work/search)，参数为 `keyword`、`order=desc`、`page`、`size=10`，User-Agent 为 `AI3602-PilotProject/1.0`。
-- 缓存保存完整 URL、参数、UTC 获取时间、原始响应与哈希。结果中的 `sources` 对应缓存文件，DOI/论文 ID 用于记录核验。接口元数据不保证无误，未把 `meta.count` 当成全库真实规模。
+## 目录
 
-## 结果与解释
+| 路径 | 内容 |
+| --- | --- |
+| `run.py`、`backend/` | 本地服务、领域图谱、Acemap 数据收集、分面抽取和推荐接口 |
+| `algorithms/` | 文本表示、二维地图坐标、覆盖式阅读清单 |
+| `frontend/` | 网页、概念树、地图、论文列表和交互 |
+| `data/open_project/` | 两个领域的论文快照与分面记录 |
+| `data/acemap_cache/` | 自行取得的 Acemap 原始响应缓存 |
+| `data/CSO.3.5.csv.zip` | CSO 3.5 原始数据；[来源](https://cso.kmi.open.ac.uk/download/version-3.5/CSO.3.5.csv.zip) |
+| `tests/` | 自动检查 |
+| `presentation/` | 三人共同制作的展示材料 |
+| `config.json`、`data/rl_subgraph.json` | 当前强化学习检索对照使用的规则参数与可追溯子图 |
 
-| 查询 | 增强去重数 | 等预算原词去重数 | 相对对照新增数 |
-|---|---:|---:|---:|
-| reinforcement learning | 39 | 40 | 28 |
-| q-learning | 20 | 20 | 10 |
-| hierarchical reinforcement learning | 20 | 20 | 10 |
-| partially observable markov decision process | 30 | 30 | 17 |
-| reinforcement learning with human feedback | 20 | 20 | 10 |
-
-五个示例均完整成功，离线重算结果与参考 JSON 一致。`ok` 表示完整成功，`partial` 表示部分请求失败；`equal_budget_complete: True` 表示对照请求完整。`enhanced_unique`、`equal_budget_unique`、`new_vs_equal_budget` 对应表中三列。输出中的首页字段是内部统计，页面仍采用多页对照。
-
-新增数仅表示集合差异，不等于相关性或召回率提升。尚无独立人工相关性标注，不宣称排序优于原始检索。图谱与接口元数据可能有噪声；当前结论限于功能完成和可复现。代码与报告使用 AI 辅助完成，并通过实际数据获取、测试和离线重算验证。
-
-## 常见问题
-
-| 情况 | 处理方式 |
-|---|---|
-| `Address already in use` | 停止之前启动的本项目服务，或运行 `python3 src/app.py --port 8767`，再访问 `http://127.0.0.1:8767` |
-| 显示 `Open ...` 后不动 | 正常等待浏览器请求；手动打开显示的地址，保持终端运行 |
-| `KeyboardInterrupt` | 按 Ctrl+C 停止服务的提示，需要时重新启动 |
-| 页面打不开 | 核对服务是否启动及端口是否一致；使用 `http://`。代理端口不是页面端口 |
-| 显示旧页面或旧样式 | 确认使用最新文件；停止并重启服务后刷新。静态展示打开 `results/index.html`，新生成页面打开 `results/reproduced/index.html` |
-| 找不到脚本或数据文件 | 完整解压，并从包含 `src`、`data`、`results` 的项目根目录执行 |
-| 在线请求超时、403、502 | 检查网络、接口或实际代理配置；可先离线复现已有示例。失败不代表没有论文 |
-| 离线缺少缓存 | 选择在线模式获取完整查询及对照响应，或恢复提交包中的缓存目录 |
-| 缓存校验失败 | 从原始提交包恢复对应文件，不修改哈希绕过验证 |
-| 双击 HTML 无法搜索新词 | 静态文件仅提供已嵌入示例；自定义搜索需启动 `app.py` 并访问本地服务 |
-| 在线与离线结果相同 | 在线优先缓存，这是正常行为；重新采集前应备份缓存，结果可能变化 |
-| 有论文但无扩展 | 当前仅含强化学习子图；可能未收录、没有可用关系或候选被过滤。在线不会自动扩充图谱；machine learning 上位节点尚未加入 |
-| 前十名没有变化 | 原词权重更高，扩展论文可能排在后面；查看结果来源，而非只看前十名 |
-
-复制命令时只保留代码本身；网址应是纯文本，不使用 `[网址](网址)` 的 Markdown 链接形式。自定义输出参数可能覆盖指定文件，保留默认路径即可区分参考结果与复现结果。
+原先导项目中仍被当前功能调用的检索和图谱逻辑已迁入 `backend/acemap_search.py` 与 `backend/graph_search.py`；旧报告、静态页面和未使用的文件已删除。项目唯一网页入口为 `run.py`。

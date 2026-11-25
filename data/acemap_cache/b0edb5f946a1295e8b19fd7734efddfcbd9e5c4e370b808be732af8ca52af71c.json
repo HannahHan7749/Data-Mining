@@ -1,0 +1,3394 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=q&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "q",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-25T14:28:10.846423+00:00",
+  "response_sha256": "bdce23f5e1f2bd1dcfc4604a36ac93355bb94da9073df29d0dcea4ddedace26d",
+  "response": {
+    "results": [
+      {
+        "id": "ZEE5QjdBODg5",
+        "title": "Q-learning",
+        "doi": "10.1007/bf00992698",
+        "display_name": "Q-learning",
+        "publication_year": 1992,
+        "publication_date": "1992-05-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/bf00992698",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/BF00992698.pdf",
+          "source": {
+            "id": "WkQ5OEJGREM3",
+            "display_name": "Machine Learning",
+            "issn_l": "0885-6125",
+            "issn": [
+              "0885-6125",
+              "1573-0565"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00992698.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0c3QkNGREQ",
+              "display_name": "Christopher J. Watkins",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Christopher J. C. H. Watkins",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "25b Framfield Road, Highbury, London N5 1UU, England#TAB#"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUM3REE3QTc",
+              "display_name": "Peter Dayan",
+              "orcid": "https://orcid.org/0000-0003-3476-1839"
+            },
+            "institutions": [
+              {
+                "id": "UEdGREVFOTdH",
+                "display_name": "University of Edinburgh",
+                "ror": "https://ror.org/01nrxwf90",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEdGREVFOTdH"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Peter Dayan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Centre for Cognitive Science, University of Edinburgh, 2 Buccleuch Place, Edinburgh EH8 9EH, Scotland#TAB#"
+            ]
+          }
+        ],
+        "cited_by_count": 8363,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9044,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Sketch",
+            "id": "cmw1M3Z5a3ovenJsMGpv",
+            "keyword": null,
+            "score": 0.68070847
+          },
+          {
+            "display_name": "Q-learning",
+            "id": "cmw1M3Z5a3oveC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.551773
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRUc5QThBQUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7534724",
+            "display_name": "Sketch",
+            "level": 2,
+            "score": 0.68070847
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.5771202
+          },
+          {
+            "id": "SjhDR0ZGRDhCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov process",
+            "level": 2,
+            "score": 0.573304
+          },
+          {
+            "id": "Sjg3RDhGR0FHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q176789",
+            "display_name": "Markov decision process",
+            "level": 3,
+            "score": 0.5706814
+          },
+          {
+            "id": "SjlFRUVBN0FCN0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q759757",
+            "display_name": "Convergence (economics)",
+            "level": 2,
+            "score": 0.5679722
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5647444
+          },
+          {
+            "id": "SjhGRjg4RDdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2664563",
+            "display_name": "Q-learning",
+            "level": 3,
+            "score": 0.551773
+          },
+          {
+            "id": "SjlFRjdDRkRGRjk",
+            "wikidata": "https://www.wikidata.org/wiki/Q7520643",
+            "display_name": "Simple (philosophy)",
+            "level": 2,
+            "score": 0.5334587
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.4668615
+          },
+          {
+            "id": "SkFFQjdCRThD",
+            "wikidata": "https://www.wikidata.org/wiki/Q380679",
+            "display_name": "Dynamic programming",
+            "level": 2,
+            "score": 0.4481338
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.41840798
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.392597
+          },
+          {
+            "id": "SjlGRjlENzdE",
+            "wikidata": "https://www.wikidata.org/wiki/Q33521",
+            "display_name": "Applied mathematics",
+            "level": 1,
+            "score": 0.3393759
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.30892456
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.30259573
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.08328122
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Watkins C J, Dayan P. Q-learning[J]. Machine Learning, 1992, 8(3-4): 279-292.",
+          "MLA": "Watkins, C J, and Peter Dayan. \"Q-learning.\" Machine Learning 8.3-4 (1992): 279-292.",
+          "APA": "Watkins, C. J.,  & Dayan, P. (1992). Q-learning. Machine Learning, 8(3-4), 279-292.",
+          "BibTeX": "@article{10.1007/bf00992698,\n  title={Q-learning},\n  author={Watkins, Christopher J. and Dayan, Peter},\n  journal={Machine Learning},\n  volume={8},\n  issue={3-4},\n  pages={279--292},\n  year={1992},\n}"
+        },
+        "biblio": {
+          "volume": "8",
+          "issue": "3-4",
+          "first_page": "279",
+          "last_page": "292"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 9
+      },
+      {
+        "id": "ZDlFQkRDQ0FCREQ",
+        "title": "Deep Reinforcement Learning with Double Q-Learning",
+        "doi": "10.1609/aaai.v30i1.10295",
+        "display_name": "Deep Reinforcement Learning with Double Q-Learning",
+        "publication_year": 2016,
+        "publication_date": "2016-03-02",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/aaai.v30i1.10295",
+          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/10295/10154",
+          "source": {
+            "id": "WkI5ODc4RzhCQ0Y",
+            "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+            "issn_l": "2159-5399",
+            "issn": [
+              "2159-5399",
+              "2374-3468"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3Q0Y",
+            "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3Q0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for the Advancement of Artificial Intelligence"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/10295/10154",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUE4QUNDR0Q",
+              "display_name": "Hado van Hasselt",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hado Van Hasselt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0dBN0NGQUU",
+              "display_name": "Arthur Guez",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Arthur Guez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Silver",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          }
+        ],
+        "cited_by_count": 5341,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.944,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Q-learning",
+            "id": "cmw1M3Z5a3oveC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.63696307
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8319107
+          },
+          {
+            "id": "SjhGRjg4RDdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2664563",
+            "display_name": "Q-learning",
+            "level": 3,
+            "score": 0.63696307
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.60598254
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5513192
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.50744957
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.5072024
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.47359923
+          },
+          {
+            "id": "SjlFRUVBREFDRjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q15098235",
+            "display_name": "Harm",
+            "level": 2,
+            "score": 0.45515957
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.44587258
+          },
+          {
+            "id": "SjhBR0Y3RTdDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q352374",
+            "display_name": "Adaptation (eye)",
+            "level": 2,
+            "score": 0.4439945
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.41267717
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.39071214
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.35926074
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.32013348
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.07697722
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhER0VEN0NCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q207011",
+            "display_name": "Neuroscience",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The popular Q-learning algorithm is known to overestimate action values under certain conditions. It was not previously known whether, in practice, such overestimations are common, whether they harm performance, and whether they can generally be prevented. In this paper, we answer all these questions affirmatively. In particular, we first show that the recent DQN algorithm, which combines Q-learning with a deep neural network, suffers from substantial overestimations in some games in the Atari 2600 domain. We then show that the idea behind the Double Q-learning algorithm, which was introduced in a tabular setting, can be generalized to work with large-scale function approximation. We propose a specific adaptation to the DQN algorithm and show that the resulting algorithm not only reduces the observed overestimations, as hypothesized, but that this also leads to much better performance on several games.",
+        "cite_info": {
+          "GB/T 7714": "Hasselt H v, Guez A, Silver D. Deep Reinforcement Learning with Double Q-Learning[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2016, 30(1).",
+          "MLA": "Hasselt, H v, Arthur Guez, and David Silver. \"Deep Reinforcement Learning with Double Q-Learning.\" Proceedings of the AAAI Conference on Artificial Intelligence. 2016.",
+          "APA": "Hasselt, H. v., Guez, A.,  & Silver, D. (2016). Deep Reinforcement Learning with Double Q-Learning. Proceedings of the AAAI Conference on Artificial Intelligence, 30(1).",
+          "BibTeX": "@inproceedings{10.1609/aaai.v30i1.10295,\n  title={Deep Reinforcement Learning with Double Q-Learning},\n  author={Hasselt, Hado van and Guez, Arthur and Silver, David},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": "30",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 22
+      },
+      {
+        "id": "ZDlHQ0E4Q0c4Q0E",
+        "title": "qqman: an R package for visualizing GWAS results using Q-Q and manhattan plots",
+        "doi": "10.21105/joss.00731",
+        "display_name": "qqman: an R package for visualizing GWAS results using Q-Q and manhattan plots",
+        "publication_year": 2018,
+        "publication_date": "2018-05-19",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.21105/joss.00731",
+          "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.00731.pdf",
+          "source": {
+            "id": "WkI5ODc5OEI5RUE",
+            "display_name": "The Journal of Open Source Software",
+            "issn_l": "2475-9066",
+            "issn": [
+              "2475-9066"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOENGQ0E",
+            "host_organization_name": "Open Journals",
+            "host_organization_lineage": [
+              "V0JBODdBOENGQ0E"
+            ],
+            "host_organization_lineage_names": [
+              "Open Journals"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://joss.theoj.org/papers/10.21105/joss.00731.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REY5OUZCR0c",
+              "display_name": "Stephen Turner",
+              "orcid": "https://orcid.org/0000-0001-9140-9028"
+            },
+            "institutions": [
+              {
+                "id": "UEM4Q0NEQUY4",
+                "display_name": "University of Virginia",
+                "ror": "https://ror.org/0153tk833",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEM4Q0NEQUY4"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Stephen D. Turner",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Bioinformatics Core, University of Virginia School of Medicine, Charlottesville Virginia 22908",
+              "Department of Public Health Sciences, University of Virginia School of Medicine, Charlottesville Virginia 22908"
+            ]
+          }
+        ],
+        "cited_by_count": 901,
+        "topics": [
+          {
+            "id": "YTg3OUQ4",
+            "display_name": "Genetic Associations and Epidemiology",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Genetics",
+              "id": "ejFpbXBsc2t6LzhBODg"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg4QkRG",
+            "display_name": "Genetic Mapping and Diversity in Plants and Animals",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9974,
+            "subfield": {
+              "display_name": "Genetics",
+              "id": "ejFpbXBsc2t6LzhBODg"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3Q0dC",
+            "display_name": "Genetic and phenotypic traits in livestock",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9942,
+            "subfield": {
+              "display_name": "Genetics",
+              "id": "ejFpbXBsc2t6LzhBODg"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "R package",
+            "id": "cmw1M3Z5a3oveS13aGpyaG5s",
+            "keyword": null,
+            "score": 0.506482
+          },
+          {
+            "display_name": "Plot (graphics)",
+            "id": "cmw1M3Z5a3ovd3N2MA",
+            "keyword": null,
+            "score": 0.4557367
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlHRkI3RUI4QTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q73539779",
+            "display_name": "R package",
+            "level": 2,
+            "score": 0.506482
+          },
+          {
+            "id": "SjhERURDODc5QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1474611",
+            "display_name": "Plot (graphics)",
+            "level": 2,
+            "score": 0.4557367
+          },
+          {
+            "id": "Sjg5OERGQkM4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7600677",
+            "display_name": "Computer graphics (images)",
+            "level": 1,
+            "score": 0.44379792
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.42665702
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.35780066
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.26200637
+          }
+        ],
+        "abstract": "Summary: Genome-wide association studies (GWAS) have identified thousands of human trait-associated single nucleotide polymorphisms. Here, I describe a freely available R package for visualizing GWAS results using Q-Q and manhattan plots. The qqman package enables the flexible creation of manhattan plots, both genome-wide and for single chromosomes, with optional highlighting of SNPs of interest. Availability: qqman is released under the GNU General Public License, and is freely available on the Comprehensive R Archive Network (http://cran.r-project.org/package=qqman). The source code is available on GitHub (https://github.com/stephenturner/qqman).",
+        "cite_info": {
+          "GB/T 7714": "Turner S. qqman: an R package for visualizing GWAS results using Q-Q and manhattan plots[J]. The Journal of Open Source Software, 2018, 3(25): 731-731.",
+          "MLA": "Turner, S. \"qqman: an R package for visualizing GWAS results using Q-Q and manhattan plots.\" The Journal of Open Source Software 3.25 (2018): 731-731.",
+          "APA": "Turner, S. (2018). qqman: an R package for visualizing GWAS results using Q-Q and manhattan plots. The Journal of Open Source Software, 3(25), 731-731.",
+          "BibTeX": "@article{10.21105/joss.00731,\n  title={qqman: an R package for visualizing GWAS results using Q-Q and manhattan plots},\n  author={Turner, Stephen},\n  journal={The Journal of Open Source Software},\n  volume={3},\n  issue={25},\n  pages={731--731},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "3",
+          "issue": "25",
+          "first_page": "731",
+          "last_page": "731"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 3
+      },
+      {
+        "id": "ZEE4N0JHQ0NGOEc",
+        "title": "f(Q, T) gravity",
+        "doi": "10.1140/epjc/s10052-019-7207-4",
+        "display_name": "f(Q, T) gravity",
+        "publication_year": 2019,
+        "publication_date": "2019-08-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1140/epjc/s10052-019-7207-4",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7207-4.pdf",
+          "source": {
+            "id": "WkdCN0M5OUVG",
+            "display_name": "The European Physical Journal C",
+            "issn_l": "1434-6044",
+            "issn": [
+              "1434-6044",
+              "1434-6052"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-019-7207-4.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDdEN0VDOTk",
+              "display_name": "Yixin Xu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUVFQUFDRg",
+                "display_name": "Sun Yat-sen University",
+                "ror": "https://ror.org/0064kty71",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUVFQUFDRg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yixin Xu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Physics, Sun Yat-Sen University, Xingang Road, Guangzhou, 510275, People’s Republic of China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzlHQjlGN0Y",
+              "display_name": "Guangjie Li",
+              "orcid": "https://orcid.org/0000-0002-6512-4237"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUVFQUFDRg",
+                "display_name": "Sun Yat-sen University",
+                "ror": "https://ror.org/0064kty71",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUVFQUFDRg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Guangjie Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Physics, Sun Yat-Sen University, Xingang Road, Guangzhou, 510275, People’s Republic of China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkZGOThFN0Y",
+              "display_name": "Tiberiu Harko",
+              "orcid": "https://orcid.org/0000-0002-1990-9172"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUVFQUFDRg",
+                "display_name": "Sun Yat-sen University",
+                "ror": "https://ror.org/0064kty71",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUVFQUFDRg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tiberiu Harko",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Physics, Sun Yat-Sen University, Xingang Road, Guangzhou, 510275, People’s Republic of China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkZEN0Y4Nzg",
+              "display_name": "Shi‐Dong Liang",
+              "orcid": "https://orcid.org/0000-0001-7753-0024"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRUVFQUFDRg",
+                "display_name": "Sun Yat-sen University",
+                "ror": "https://ror.org/0064kty71",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRUVFQUFDRg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shi-Dong Liang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Physics, Sun Yat-Sen University, Xingang Road, Guangzhou, 510275, People’s Republic of China"
+            ]
+          }
+        ],
+        "cited_by_count": 321,
+        "topics": [
+          {
+            "id": "YTg3N0dD",
+            "display_name": "Cosmology and Gravitation Theories",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Astronomy and Astrophysics",
+              "id": "ejFpbXBsc2t6L0E4N0E"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3NzlD",
+            "display_name": "Black Holes and Theoretical Physics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Nuclear and High Energy Physics",
+              "id": "ejFpbXBsc2t6L0E4N0Q"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3NzlE",
+            "display_name": "Galaxies: Formation, Evolution, Phenomena",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9929,
+            "subfield": {
+              "display_name": "Astronomy and Astrophysics",
+              "id": "ejFpbXBsc2t6L0E4N0E"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Friedmann equations",
+            "id": "cmw1M3Z5a3ovbXlwbGt0aHV1LWx4MWgwcHZ1eg",
+            "keyword": null,
+            "score": 0.5233773
+          },
+          {
+            "display_name": "Deceleration parameter",
+            "id": "cmw1M3Z5a3ova2xqbHNseWgwcHZ1LXdoeWh0bDBseQ",
+            "keyword": null,
+            "score": 0.46332902
+          },
+          {
+            "display_name": "Stress–energy tensor",
+            "id": "cmw1M3Z5a3ovejB5bHp64oCTbHVseW41LTBsdXp2eQ",
+            "keyword": null,
+            "score": 0.46300888
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.8675359
+          },
+          {
+            "id": "SkFFRzhCQzdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q156495",
+            "display_name": "Mathematical physics",
+            "level": 1,
+            "score": 0.71083045
+          },
+          {
+            "id": "SjhCRUJDOUVERw",
+            "wikidata": "https://www.wikidata.org/wiki/Q11452",
+            "display_name": "General relativity",
+            "level": 2,
+            "score": 0.59296817
+          },
+          {
+            "id": "Sjg5Qjc4RUdFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11412",
+            "display_name": "Gravitation",
+            "level": 2,
+            "score": 0.5561541
+          },
+          {
+            "id": "SjhFOUVHN0dBRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q18343",
+            "display_name": "Dark energy",
+            "level": 3,
+            "score": 0.52861494
+          },
+          {
+            "id": "SkZDQjdDOEdE",
+            "wikidata": "https://www.wikidata.org/wiki/Q467736",
+            "display_name": "Friedmann equations",
+            "level": 4,
+            "score": 0.5233773
+          },
+          {
+            "id": "SjhDQzlGODhGRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3518150",
+            "display_name": "Tensor (intrinsic definition)",
+            "level": 2,
+            "score": 0.5224822
+          },
+          {
+            "id": "SjlFRUY3RkRDRkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q3363554",
+            "display_name": "Deceleration parameter",
+            "level": 4,
+            "score": 0.46332902
+          },
+          {
+            "id": "SjhHOERHRDg3Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q876346",
+            "display_name": "Stress–energy tensor",
+            "level": 3,
+            "score": 0.46300888
+          },
+          {
+            "id": "Sjg3QUZFQkFDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q179916",
+            "display_name": "Hubble's law",
+            "level": 4,
+            "score": 0.46296218
+          },
+          {
+            "id": "SjhHOUQ5N0dB",
+            "wikidata": "https://www.wikidata.org/wiki/Q3036474",
+            "display_name": "De Sitter universe",
+            "level": 3,
+            "score": 0.42727488
+          },
+          {
+            "id": "Sjk3OENCQkJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q1129469",
+            "display_name": "Metric expansion of space",
+            "level": 4,
+            "score": 0.4156378
+          },
+          {
+            "id": "SjlEQjdDQkNE",
+            "wikidata": "https://www.wikidata.org/wiki/Q338",
+            "display_name": "Cosmology",
+            "level": 2,
+            "score": 0.35269457
+          },
+          {
+            "id": "SkZCR0dHOEdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1",
+            "display_name": "Universe",
+            "level": 2,
+            "score": 0.32307804
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.28447664
+          },
+          {
+            "id": "SkM5N0I4REVGRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5419229",
+            "display_name": "Exact solutions in general relativity",
+            "level": 2,
+            "score": 0.21083468
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.20699751
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.16533723
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We propose an extension of the symmetric teleparallel gravity, in which the gravitational action $L$ is given by an arbitrary function $f$ of the nonmetricity $Q$ and of the trace of the matter energy-momentum tensor $T$, so that $L=f(Q,T)$. The field equations of the theory are obtained by varying the gravitational action with respect to both metric and connection. The covariant divergence of the field equations is obtained, with the geometry-matter coupling leading to the nonconservation of the energy-momentum tensor. We investigate the cosmological implications of the theory, and we obtain the cosmological evolution equations for a flat, homogeneous and isotropic geometry, which generalize the Friedmann equations of general relativity. We consider several cosmological models by imposing some simple functional forms of the function $f(Q,T)$, corresponding to additive expressions of $f(Q,T)$ of the form $f(Q,T)=\\alpha Q+\\beta T$, $f(Q,T)=\\alpha Q^{n+1}+\\beta T$, and $f(Q,T)=-\\alpha Q-\\beta T^2$. The Hubble function, the deceleration parameter, and the matter energy density are obtained as a function of the redshift by using analytical and numerical techniques. For all considered cases the Universe experiences an accelerating expansion, ending with a de Sitter type evolution. The theoretical predictions are also compared with the results of the standard $\\Lambda$CDM model.",
+        "cite_info": {
+          "GB/T 7714": "Xu Y, Li G, Harko T, et al. f(Q, T) gravity[J]. The European Physical Journal C, 2019, 79(8).",
+          "MLA": "Xu, Y, et al. \"f(Q, T) gravity.\" The European Physical Journal C 79.8 (2019).",
+          "APA": "Xu, Y., Li, G., Harko, T.,  & Liang, S. (2019). f(Q, T) gravity. The European Physical Journal C, 79(8).",
+          "BibTeX": "@article{10.1140/epjc/s10052-019-7207-4,\n  title={f(Q, T) gravity},\n  author={Xu, Yixin and Li, Guangjie and Harko, Tiberiu and Liang, Shi‐Dong},\n  journal={The European Physical Journal C},\n  volume={79},\n  issue={8},\n  pages={},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "79",
+          "issue": "8",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite",
+          "doaj"
+        ],
+        "referenced_works_count": 163
+      },
+      {
+        "id": "ZDlFRkZGRDk5OTc",
+        "title": "Deep Q-learning From Demonstrations",
+        "doi": "10.1609/aaai.v32i1.11757",
+        "display_name": "Deep Q-learning From Demonstrations",
+        "publication_year": 2018,
+        "publication_date": "2018-04-29",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/aaai.v32i1.11757",
+          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/11757/11616",
+          "source": {
+            "id": "WkI5ODc4RzhCQ0Y",
+            "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+            "issn_l": "2159-5399",
+            "issn": [
+              "2159-5399",
+              "2374-3468"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3Q0Y",
+            "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3Q0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for the Advancement of Artificial Intelligence"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/11757/11616",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkY5OUc4RTg",
+              "display_name": "Todd Hester",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Todd Hester",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUc4Q0NCQzc",
+              "display_name": "Matej Vecerík",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Matej Vecerik",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REM4NzdDREc",
+              "display_name": "Olivier Pietquin",
+              "orcid": "https://orcid.org/0000-0002-5386-465X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Olivier Pietquin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdEQ0dDRkQ",
+              "display_name": "Marc Lanctot",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marc Lanctot",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhBOTk3OEY",
+              "display_name": "Tom Schaul",
+              "orcid": "https://orcid.org/0000-0002-2961-8782"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tom Schaul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0E3QUE5OEM",
+              "display_name": "Bilal Piot",
+              "orcid": "https://orcid.org/0000-0003-3906-950X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bilal Piot",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdBQUZGR0I",
+              "display_name": "Dan Horgan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dan Horgan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEY4RzhCOUU",
+              "display_name": "John Quan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "John Quan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUZHOUdCQkM",
+              "display_name": "Andrew Sendonaris",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andrew Sendonaris",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OENGR0c4OTc",
+              "display_name": "Ian Osband",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ian Osband",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZGRjdCOUc",
+              "display_name": "Gabriel Dulac-Arnold",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gabriel Dulac-Arnold",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEU3Q0Q3R0M",
+              "display_name": "John Agapiou",
+              "orcid": "https://orcid.org/0000-0003-2642-2845"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "John Agapiou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0JGN0ZERUM",
+              "display_name": "Joel Z. Leibo",
+              "orcid": "https://orcid.org/0000-0002-3153-916X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Joel Leibo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Qjc4RUc3RUI",
+              "display_name": "Audrūnas Gruslys",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RzdCODg",
+                "display_name": "DeepMind (United Kingdom)",
+                "ror": "https://ror.org/00971b260",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RzdCODg",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Audrunas Gruslys",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind"
+            ]
+          }
+        ],
+        "cited_by_count": 719,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9902,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REVC",
+            "display_name": "Sports Analytics and Performance",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9869,
+            "subfield": {
+              "display_name": "Economics and Econometrics",
+              "id": "ejFpbXBsc2t6Lzk3Nzk"
+            },
+            "field": {
+              "display_name": "Economics, Econometrics and Finance",
+              "id": "bXBsc2t6Lzk3"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8663511
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8146409
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.64556473
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6373509
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.5887935
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5210866
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.43587244
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Deep reinforcement learning (RL) has achieved several high profile successes in difficult decision-making problems. However, these algorithms typically require a huge amount of data before they reach reasonable performance. In fact, their performance during learning can be extremely poor. This may be acceptable for a simulator, but it severely limits the applicability of deep RL to many real-world tasks, where the agent must learn in the real environment. In this paper we study a setting where the agent may access data from previous control of the system. We present an algorithm, Deep Q-learning from Demonstrations (DQfD), that leverages small sets of demonstration data to massively accelerate the learning process even from relatively small amounts of demonstration data and is able to automatically assess the necessary ratio of demonstration data while learning thanks to a prioritized replay mechanism. DQfD works by combining temporal difference updates with supervised classification of the demonstrator’s actions. We show that DQfD has better initial performance than Prioritized Dueling Double Deep Q-Networks (PDD DQN) as it starts with better scores on the first million steps on 41 of 42 games and on average it takes PDD DQN 83 million steps to catch up to DQfD’s performance. DQfD learns to out-perform the best demonstration given in 14 of 42 games. In addition, DQfD leverages human demonstrations to achieve state-of-the-art results for 11 games. Finally, we show that DQfD performs better than three related algorithms for incorporating demonstration data into DQN.",
+        "cite_info": {
+          "GB/T 7714": "Hester T, Vecerík M, Pietquin O, et al. Deep Q-learning From Demonstrations[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2018, 32(1).",
+          "MLA": "Hester, T, et al. \"Deep Q-learning From Demonstrations.\" Proceedings of the AAAI Conference on Artificial Intelligence. 2018.",
+          "APA": "Hester, T., Vecerík, M., Pietquin, O., Lanctot, M., Schaul, T., Piot, B., ... & Gruslys, A. (2018). Deep Q-learning From Demonstrations. Proceedings of the AAAI Conference on Artificial Intelligence, 32(1).",
+          "BibTeX": "@inproceedings{10.1609/aaai.v32i1.11757,\n  title={Deep Q-learning From Demonstrations},\n  author={Hester, Todd and Vecerík, Matej and Pietquin, Olivier and Lanctot, Marc and Schaul, Tom and Piot, Bilal and Horgan, Dan and Quan, John and Sendonaris, Andrew and Osband, Ian and Dulac-Arnold, Gabriel and Agapiou, John and Leibo, Joel Z. and Gruslys, Audrūnas},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "32",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 51
+      },
+      {
+        "id": "ZEI5N0NDQkM5Q0U",
+        "title": "Q Methodology",
+        "doi": "10.4135/9781483384412",
+        "display_name": "Q Methodology",
+        "publication_year": 2013,
+        "publication_date": "2013-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.4135/9781483384412",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCREFGREc",
+            "display_name": "SAGE Publications, Inc. eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3OEU",
+            "host_organization_name": "SAGE Publishing",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3OEU"
+            ],
+            "host_organization_lineage_names": [
+              "SAGE Publishing"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0U4RkNERUE",
+              "display_name": "Bruce McKeown",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Bruce McKeown",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RTlEQUE5OUM",
+              "display_name": "Dan B. Thomas",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dan Thomas",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 426,
+        "topics": [
+          {
+            "id": "YThBQ0ZF",
+            "display_name": "Q Methodology Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9769,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.34488243
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "McKeown B, Thomas D B. Q Methodology[M]. SAGE Publications, Inc. eBooks, 2013.",
+          "MLA": "McKeown, B, and Dan B. Thomas. \"Q Methodology.\" SAGE Publications, Inc. eBooks (2013).",
+          "APA": "McKeown, B.,  & Thomas, D. B. (2013). Q Methodology. SAGE Publications, Inc. eBooks.",
+          "BibTeX": "@article{10.4135/9781483384412,\n  title={Q Methodology},\n  author={McKeown, Bruce and Thomas, Dan B.},\n  journal={SAGE Publications, Inc. eBooks},\n  pages={},\n  year={2013},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEE3ODk3RERCNzk",
+        "title": "Q-Learning: Theory and Applications",
+        "doi": "10.1146/annurev-statistics-031219-041220",
+        "display_name": "Q-Learning: Theory and Applications",
+        "publication_year": 2020,
+        "publication_date": "2020-03-09",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1146/annurev-statistics-031219-041220",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc5OEVBRUM",
+            "display_name": "Annual Review of Statistics and Its Application",
+            "issn_l": "2326-8298",
+            "issn": [
+              "2326-8298",
+              "2326-831X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdBRUE",
+            "host_organization_name": "Annual Reviews",
+            "host_organization_lineage": [
+              "V0JBODdBOTdBRUE"
+            ],
+            "host_organization_lineage_names": [
+              "Annual Reviews"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODdHRkc5RkU",
+              "display_name": "Jesse Clifton",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBRUc3OUNBQw",
+                "display_name": "North Carolina State University",
+                "ror": "https://ror.org/04tj63d06",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRUc3OUNBQw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jesse Clifton",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Statistics, North Carolina State University, Raleigh, North Carolina 27695, USA;"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OTlGQkRCRUU",
+              "display_name": "Eric B. Laber",
+              "orcid": "https://orcid.org/0000-0003-2640-7696"
+            },
+            "institutions": [
+              {
+                "id": "UDhBRUc3OUNBQw",
+                "display_name": "North Carolina State University",
+                "ror": "https://ror.org/04tj63d06",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRUc3OUNBQw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Eric Laber",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Statistics, North Carolina State University, Raleigh, North Carolina 27695, USA;"
+            ]
+          }
+        ],
+        "cited_by_count": 321,
+        "topics": [
+          {
+            "id": "YTg3RkJD",
+            "display_name": "Advanced Causal Inference Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9989,
+            "subfield": {
+              "display_name": "Statistics and Probability",
+              "id": "ejFpbXBsc2t6LzlEOEE"
+            },
+            "field": {
+              "display_name": "Mathematics",
+              "id": "bXBsc2t6LzlE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OUFD",
+            "display_name": "Statistical Methods in Clinical Trials",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Statistics and Probability",
+              "id": "ejFpbXBsc2t6LzlEOEE"
+            },
+            "field": {
+              "display_name": "Mathematics",
+              "id": "bXBsc2t6LzlE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5ODc4",
+            "display_name": "Advanced Bandit Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9956,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Time horizon",
+            "id": "cmw1M3Z5a3ovMHB0bC1vdnlwNnZ1",
+            "keyword": null,
+            "score": 0.49463627
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.79674196
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.69344556
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.5905147
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.57656807
+          },
+          {
+            "id": "SjhDRzhFRERDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43261",
+            "display_name": "Horizon",
+            "level": 2,
+            "score": 0.56770396
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5279414
+          },
+          {
+            "id": "SjlGRUQ4OUFF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7805321",
+            "display_name": "Time horizon",
+            "level": 2,
+            "score": 0.49463627
+          },
+          {
+            "id": "SjlFRUU5ODlBRDg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5127848",
+            "display_name": "Class (philosophy)",
+            "level": 2,
+            "score": 0.46211106
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.27381858
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.21029156
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.080028534
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEREdDRURCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q23498",
+            "display_name": "Archaeology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Q-learning, originally an incremental algorithm for estimating an optimal decision strategy in an infinite-horizon decision problem, now refers to a general class of reinforcement learning methods widely used in statistics and artificial intelligence. In the context of personalized medicine, finite-horizon Q-learning is the workhorse for estimating optimal treatment strategies, known as treatment regimes. Infinite-horizon Q-learning is also increasingly relevant in the growing field of mobile health. In computer science, Q-learning methods have achieved remarkable performance in domains such as game-playing and robotics. In this article, we ( a) review the history of Q-learning in computer science and statistics, ( b) formalize finite-horizon Q-learning within the potential outcomes framework and discuss the inferential difficulties for which it is infamous, and ( c) review variants of infinite-horizon Q-learning and the exploration-exploitation problem, which arises in decision problems with a long time horizon. We close by discussing issues arising with the use of Q-learning in practice, including arguments for combining Q-learning with direct-search methods; sample size considerations for sequential, multiple assignment randomized trials; and possibilities for combining Q-learning with model-based methods.",
+        "cite_info": {
+          "GB/T 7714": "Clifton J, Laber E B. Q-Learning: Theory and Applications[J]. Annual Review of Statistics and Its Application, 2020, 7(1): 279-301.",
+          "MLA": "Clifton, J, and Eric B. Laber. \"Q-Learning: Theory and Applications.\" Annual Review of Statistics and Its Application 7.1 (2020): 279-301.",
+          "APA": "Clifton, J.,  & Laber, E. B. (2020). Q-Learning: Theory and Applications. Annual Review of Statistics and Its Application, 7(1), 279-301.",
+          "BibTeX": "@article{10.1146/annurev-statistics-031219-041220,\n  title={Q-Learning: Theory and Applications},\n  author={Clifton, Jesse and Laber, Eric B.},\n  journal={Annual Review of Statistics and Its Application},\n  volume={7},\n  issue={1},\n  pages={279--301},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "7",
+          "issue": "1",
+          "first_page": "279",
+          "last_page": "301"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 58
+      },
+      {
+        "id": "ZEE4NzlFRUFFQkI",
+        "title": "Q#",
+        "doi": "10.1145/3183895.3183901",
+        "display_name": "Q#",
+        "publication_year": 2018,
+        "publication_date": "2018-02-24",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3183895.3183901",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1803.00652",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEdFOEQ5R0Q",
+              "display_name": "Krysta M. Svore",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Krysta Svore",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkJCOEM4Qkc",
+              "display_name": "Alan Geller",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alan Geller",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUZCQjdER0c",
+              "display_name": "Matthias Troyer",
+              "orcid": "https://orcid.org/0000-0002-1469-9444"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Matthias Troyer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZBRkFFQ0U",
+              "display_name": "John Azariah",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "John Azariah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkNCODhHRDg",
+              "display_name": "Christopher Granade",
+              "orcid": "https://orcid.org/0000-0001-6233-3132"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Christopher Granade",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUNGREFFOUM",
+              "display_name": "Bettina Heim",
+              "orcid": "https://orcid.org/0000-0002-5406-5155"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bettina Heim",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0Y3RkdCOUM",
+              "display_name": "Vadym Kliuchnikov",
+              "orcid": "https://orcid.org/0000-0002-7076-5864"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Vadym Kliuchnikov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDk3QUJBOUI",
+              "display_name": "Mariia Mykhailova",
+              "orcid": "https://orcid.org/0009-0004-0321-2620"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mariia Mykhailova",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkVCREZDNzk",
+              "display_name": "Andres Paz",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andres Paz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Qjc4R0FBRzk",
+              "display_name": "Martin Roetteler",
+              "orcid": "https://orcid.org/0000-0003-0234-2496"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Martin Roetteler",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Quantum Architectures and Computation Group, Microsoft Research, Redmond, WA, United States"
+            ]
+          }
+        ],
+        "cited_by_count": 262,
+        "topics": [
+          {
+            "id": "YTg3REY5",
+            "display_name": "Quantum Computing Algorithms and Architecture",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9981,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Nzk3",
+            "display_name": "Quantum Information and Cryptography",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9426,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.51146877
+          }
+        ],
+        "abstract": "Quantum computing exploits quantum phenomena such as superposition and entanglement to realize a form of parallelism that is not available to traditional computing. It offers the potential of significant computational speed-ups in quantum chemistry, materials science, cryptography, and machine learning. The dominant approach to programming quantum computers is to provide an existing high-level language with libraries that allow for the expression of quantum programs. This approach can permit computations that are meaningless in a quantum context; prohibits succinct expression of interaction between classical and quantum logic; and does not provide important constructs that are required for quantum programming. We present Q#, a quantum-focused domain-specific language explicitly designed to correctly, clearly and completely express quantum algorithms. Q# provides a type system, a tightly constrained environment to safely interleave classical and quantum computations; specialized syntax, symbolic code manipulation to automatically generate correct transformations of quantum operations, and powerful functional constructs which aid composition.",
+        "cite_info": {
+          "GB/T 7714": "Svore K M, Geller A, Troyer M, et al. Q#[Z]. , 2018: 1-10.",
+          "MLA": "Svore, K M, et al. \"Q#.\"  (2018): 1-10.",
+          "APA": "Svore, K. M., Geller, A., Troyer, M., Azariah, J., Granade, C., Heim, B., ... & Roetteler, M. (2018). Q#. , 1-10.",
+          "BibTeX": "@article{10.1145/3183895.3183901,\n  title={Q#},\n  author={Svore, Krysta M. and Geller, Alan and Troyer, Matthias and Azariah, John and Granade, Christopher and Heim, Bettina and Kliuchnikov, Vadym and Mykhailova, Mariia and Paz, Andres and Roetteler, Martin},\n  journal={},\n  pages={1--10},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1",
+          "last_page": "10"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 30
+      },
+      {
+        "id": "ZDhHRUU5QjdCRkE",
+        "title": "Tobin's Marginal q and Average q: A Neoclassical Interpretation",
+        "doi": "10.2307/1912538",
+        "display_name": "Tobin's Marginal q and Average q: A Neoclassical Interpretation",
+        "publication_year": 1982,
+        "publication_date": "1982-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.2307/1912538",
+          "pdf_url": null,
+          "source": {
+            "id": "WkdDQkRCRkNG",
+            "display_name": "Econometrica",
+            "issn_l": "0012-9682",
+            "issn": [
+              "0012-9682",
+              "1468-0262"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdDR0M",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "V0JBODdBOTdDR0M"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RzdHQUNCQUM",
+              "display_name": "Fumio Hayashi",
+              "orcid": "https://orcid.org/0000-0003-4435-8111"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": true,
+            "raw_author_name": "Fumio Hayashi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 2752,
+        "topics": [
+          {
+            "id": "YTg4QURD",
+            "display_name": "Islamic Finance and Banking Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9925,
+            "subfield": {
+              "display_name": "Accounting",
+              "id": "ejFpbXBsc2t6LzhCNzk"
+            },
+            "field": {
+              "display_name": "Business, Management and Accounting",
+              "id": "bXBsc2t6LzhC"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg5R0dG",
+            "display_name": "Education and Islamic Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9432,
+            "subfield": {
+              "display_name": "Education",
+              "id": "ejFpbXBsc2t6L0FBN0I"
+            },
+            "field": {
+              "display_name": "Social Sciences",
+              "id": "bXBsc2t6L0FB"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YThBQUU5",
+            "display_name": "Archaeology and Historical Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9296,
+            "subfield": {
+              "display_name": "Archeology",
+              "id": "ejFpbXBsc2t6Lzg5N0I"
+            },
+            "field": {
+              "display_name": "Arts and Humanities",
+              "id": "bXBsc2t6Lzg5"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.73491824
+          },
+          {
+            "id": "SkM5RUI4OUU4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q855395",
+            "display_name": "Interpretation (philosophy)",
+            "level": 2,
+            "score": 0.6925297
+          },
+          {
+            "id": "SjhCQjlBRUVFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q747534",
+            "display_name": "Mathematical economics",
+            "level": 1,
+            "score": 0.48795503
+          },
+          {
+            "id": "SjhCR0VGOTg5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q160039",
+            "display_name": "Econometrics",
+            "level": 1,
+            "score": 0.47092003
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.43833178
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.15885174
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Hayashi F. Tobin's Marginal q and Average q: A Neoclassical Interpretation[J]. Econometrica, 1982, 50(1): 213-213.",
+          "MLA": "Hayashi, F. \"Tobin's Marginal q and Average q: A Neoclassical Interpretation.\" Econometrica 50.1 (1982): 213-213.",
+          "APA": "Hayashi, F. (1982). Tobin's Marginal q and Average q: A Neoclassical Interpretation. Econometrica, 50(1), 213-213.",
+          "BibTeX": "@article{10.2307/1912538,\n  title={Tobin's Marginal q and Average q: A Neoclassical Interpretation},\n  author={Hayashi, Fumio},\n  journal={Econometrica},\n  volume={50},\n  issue={1},\n  pages={213--213},\n  year={1982},\n}"
+        },
+        "biblio": {
+          "volume": "50",
+          "issue": "1",
+          "first_page": "213",
+          "last_page": "213"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 11
+      },
+      {
+        "id": "ZEE3QUFBOUJHRzk",
+        "title": "Conservative Q-Learning for Offline Reinforcement Learning",
+        "doi": "10.48550/arxiv.2006.04779",
+        "display_name": "Conservative Q-Learning for Offline Reinforcement Learning",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2006.04779",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2006.04779",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlCR0E5R0E",
+              "display_name": "Aviral Kumar",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEdDQkNFQkZE",
+                "display_name": "University of California, Berkeley",
+                "ror": "https://ror.org/01an7q238",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdDQkNFQkZE"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Aviral Kumar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of California–Berkeley."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTdBR0dDRkU",
+              "display_name": "Aurick Zhou",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Aurick Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkY3QTk5RTk",
+              "display_name": "George Tucker",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "George Tucker",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OURBOTk5Nzc",
+              "display_name": "Sergey Levine",
+              "orcid": "https://orcid.org/0000-0001-6764-2743"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sergey Levine",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 497,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9925,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5ODc4",
+            "display_name": "Advanced Bandit Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9835,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Value (mathematics)",
+            "id": "cmw1M3Z5a3ovMmhzMWw",
+            "keyword": null,
+            "score": 0.48772177
+          },
+          {
+            "display_name": "Q-learning",
+            "id": "cmw1M3Z5a3oveC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.4455498
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8946275
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.742373
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.57902014
+          },
+          {
+            "id": "SkU4OEFHR0FH",
+            "wikidata": "https://www.wikidata.org/wiki/Q910194",
+            "display_name": "Modal",
+            "level": 2,
+            "score": 0.53363526
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.50955653
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5083527
+          },
+          {
+            "id": "SjlEQzhFRkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q228039",
+            "display_name": "Key (lock)",
+            "level": 2,
+            "score": 0.49363315
+          },
+          {
+            "id": "SjlFRUQ5RzhEQjc",
+            "wikidata": "https://www.wikidata.org/wiki/Q2912517",
+            "display_name": "Value (mathematics)",
+            "level": 2,
+            "score": 0.48772177
+          },
+          {
+            "id": "SjhCREJEQjdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1430750",
+            "display_name": "Bellman equation",
+            "level": 2,
+            "score": 0.47314036
+          },
+          {
+            "id": "SjhGRjg4RDdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2664563",
+            "display_name": "Q-learning",
+            "level": 3,
+            "score": 0.4455498
+          },
+          {
+            "id": "SjlFRUZFQ0M3RUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q10858537",
+            "display_name": "Scale (ratio)",
+            "level": 2,
+            "score": 0.43700635
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.29020667
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.13614753
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRjc5RTlCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q750446",
+            "display_name": "Polymer chemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Effectively leveraging large, previously collected datasets in reinforcement learning (RL) is a key challenge for large-scale real-world applications. Offline RL algorithms promise to learn effective policies from previously-collected, static datasets without further interaction. However, in practice, offline RL presents a major challenge, and standard off-policy RL methods can fail due to overestimation of values induced by the distributional shift between the dataset and the learned policy, especially when training on complex and multi-modal data distributions. In this paper, we propose conservative Q-learning (CQL), which aims to address these limitations by learning a conservative Q-function such that the expected value of a policy under this Q-function lower-bounds its true value. We theoretically show that CQL produces a lower bound on the value of the current policy and that it can be incorporated into a policy learning procedure with theoretical improvement guarantees. In practice, CQL augments the standard Bellman error objective with a simple Q-value regularizer which is straightforward to implement on top of existing deep Q-learning and actor-critic implementations. On both discrete and continuous control domains, we show that CQL substantially outperforms existing offline RL methods, often learning policies that attain 2-5 times higher final return, especially when learning from complex and multi-modal data distributions.",
+        "cite_info": {
+          "GB/T 7714": "Kumar A, Zhou A, Tucker G, et al. Conservative Q-Learning for Offline Reinforcement Learning[A]. arXiv (Cornell University), 2020.",
+          "MLA": "Kumar, A, et al. \"Conservative Q-Learning for Offline Reinforcement Learning.\" arXiv (Cornell University) (2020).",
+          "APA": "Kumar, A., Zhou, A., Tucker, G.,  & Levine, S. (2020). Conservative Q-Learning for Offline Reinforcement Learning. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2006.04779,\n  title={Conservative Q-Learning for Offline Reinforcement Learning},\n  author={Kumar, Aviral and Zhou, Aurick and Tucker, George and Levine, Sergey},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 60
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

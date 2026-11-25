@@ -1,0 +1,3849 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=anomaly+detection&order=desc&page=2&size=10",
+  "params": {
+    "keyword": "anomaly detection",
+    "order": "desc",
+    "page": 2,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-25T13:45:57.211630+00:00",
+  "response_sha256": "6eb9caaf42cd3697e3444ebfad3227b58e9991ef43c5068cf043c190c43406bd",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlFQkE4QUY5REY",
+        "title": "Anomaly Detection with Robust Deep Autoencoders",
+        "doi": "10.1145/3097983.3098052",
+        "display_name": "Anomaly Detection with Robust Deep Autoencoders",
+        "publication_year": 2017,
+        "publication_date": "2017-08-04",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3097983.3098052",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlGODdGQ0E",
+              "display_name": "Chong Zhou",
+              "orcid": "https://orcid.org/0000-0003-3638-4125"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RTdFRUE5QQ",
+                "display_name": "Worcester Polytechnic Institute",
+                "ror": "https://ror.org/05ejpqr48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RTdFRUE5QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chong Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Worcester Polytechnic Institute, Worcester, MA, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUVEQ0NHRkY",
+              "display_name": "Randy Paffenroth",
+              "orcid": "https://orcid.org/0000-0002-4823-1348"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RTdFRUE5QQ",
+                "display_name": "Worcester Polytechnic Institute",
+                "ror": "https://ror.org/05ejpqr48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RTdFRUE5QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Randy C. Paffenroth",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Worcester Polytechnic Institute, Worcester, MA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 1290,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9987,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OTk3",
+            "display_name": "Water Systems and Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9937,
+            "subfield": {
+              "display_name": "Civil and Structural Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0M"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.8602612
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.76858634
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.44918168
+          },
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.4131037
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.8602612
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.78639555
+          },
+          {
+            "id": "SkVHQUFFREJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q779824",
+            "display_name": "Outlier",
+            "level": 2,
+            "score": 0.7732725
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.76858634
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.7680205
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.73749673
+          },
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.72098774
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.62121576
+          },
+          {
+            "id": "SkdHQkdGR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+            "display_name": "Noise (video)",
+            "level": 3,
+            "score": 0.49562538
+          },
+          {
+            "id": "SjlFRUVFQkc4OUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q17148469",
+            "display_name": "Robust principal component analysis",
+            "level": 3,
+            "score": 0.47296447
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.44918168
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.41510397
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.4131037
+          },
+          {
+            "id": "SjlFQkFGQUE5",
+            "wikidata": "https://www.wikidata.org/wiki/Q2873",
+            "display_name": "Principal component analysis",
+            "level": 2,
+            "score": 0.4004432
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.07714179
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Deep autoencoders, and other deep neural networks, have demonstrated their effectiveness in discovering non-linear features across many problem domains. However, in many real-world problems, large outliers and pervasive noise are commonplace, and one may not have access to clean training data as required by standard deep denoising autoencoders. Herein, we demonstrate novel extensions to deep autoencoders which not only maintain a deep autoencoders' ability to discover high quality, non-linear features but can also eliminate outliers and noise without access to any clean training data. Our model is inspired by Robust Principal Component Analysis, and we split the input data X into two parts, $X = L_{D} + S$, where $L_{D}$ can be effectively reconstructed by a deep autoencoder and $S$ contains the outliers and noise in the original data X. Since such splitting increases the robustness of standard deep autoencoders, we name our model a \"Robust Deep Autoencoder (RDA)\". Further, we present generalizations of our results to grouped sparsity norms which allow one to distinguish random anomalies from other types of structured corruptions, such as a collection of features being corrupted across many instances or a collection of instances having more corruptions than their fellows. Such \"Group Robust Deep Autoencoders (GRDA)\" give rise to novel anomaly detection approaches whose superior performance we demonstrate on a selection of benchmark problems.",
+        "cite_info": {
+          "GB/T 7714": "Zhou C, Paffenroth R. Anomaly Detection with Robust Deep Autoencoders[Z]. , 2017: 665-674.",
+          "MLA": "Zhou, C, and Randy Paffenroth. \"Anomaly Detection with Robust Deep Autoencoders.\"  (2017): 665-674.",
+          "APA": "Zhou, C.,  & Paffenroth, R. (2017). Anomaly Detection with Robust Deep Autoencoders. , 665-674.",
+          "BibTeX": "@article{10.1145/3097983.3098052,\n  title={Anomaly Detection with Robust Deep Autoencoders},\n  author={Zhou, Chong and Paffenroth, Randy},\n  journal={},\n  pages={665--674},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "665",
+          "last_page": "674"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 22
+      },
+      {
+        "id": "ZEE4OEZENzc5R0Q",
+        "title": "The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection",
+        "doi": "10.1007/s11263-020-01400-4",
+        "display_name": "The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection",
+        "publication_year": 2021,
+        "publication_date": "2021-01-06",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s11263-020-01400-4",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-020-01400-4.pdf",
+          "source": {
+            "id": "WjlDQ0FGNzg5",
+            "display_name": "International Journal of Computer Vision",
+            "issn_l": "0920-5691",
+            "issn": [
+              "0920-5691",
+              "1573-1405"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/s11263-020-01400-4.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0VGREY4R0I",
+              "display_name": "Paul Bergmann",
+              "orcid": "https://orcid.org/0000-0002-4458-3573"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkVGOEU",
+                "display_name": "Software (Germany)",
+                "ror": "https://ror.org/004g36n56",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc3RkVGOEU"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Paul Bergmann",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MVTec Software GmbH, Arnulfstr. 205, 80634, Munich, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdFOEdCQkI",
+              "display_name": "Kilian Batzner",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkVGOEU",
+                "display_name": "Software (Germany)",
+                "ror": "https://ror.org/004g36n56",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc3RkVGOEU"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kilian Batzner",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MVTec Software GmbH, Arnulfstr. 205, 80634, Munich, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REJGOThCN0I",
+              "display_name": "Michael Fauser",
+              "orcid": "https://orcid.org/0000-0003-0162-3392"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkVGOEU",
+                "display_name": "Software (Germany)",
+                "ror": "https://ror.org/004g36n56",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc3RkVGOEU"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michael Fauser",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MVTec Software GmbH, Arnulfstr. 205, 80634, Munich, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0dBRkJFQjg",
+              "display_name": "David Sattlegger",
+              "orcid": "https://orcid.org/0000-0002-8336-4672"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkVGOEU",
+                "display_name": "Software (Germany)",
+                "ror": "https://ror.org/004g36n56",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc3RkVGOEU"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Sattlegger",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MVTec Software GmbH, Arnulfstr. 205, 80634, Munich, Germany"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDhCRURFN0c",
+              "display_name": "Carsten Steger",
+              "orcid": "https://orcid.org/0000-0003-3426-1703"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkVGOEU",
+                "display_name": "Software (Germany)",
+                "ror": "https://ror.org/004g36n56",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc3RkVGOEU"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Carsten Steger",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MVTec Software GmbH, Arnulfstr. 205, 80634, Munich, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 326,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QUNF",
+            "display_name": "Digital Media Forensic Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9676,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QzhD",
+            "display_name": "Bacillus and Francisella bacterial research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9632,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Leverage (statistics)",
+            "id": "cmw1M3Z5a3ovc2wybHlobmw",
+            "keyword": null,
+            "score": 0.5614865
+          },
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.54183286
+          },
+          {
+            "display_name": "Feature (linguistics)",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bA",
+            "keyword": null,
+            "score": 0.47235283
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.8748693
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7698668
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.75897
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.6398411
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.5936359
+          },
+          {
+            "id": "SjhDQTdGQUU4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6535263",
+            "display_name": "Leverage (statistics)",
+            "level": 2,
+            "score": 0.5614865
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.54183286
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.4860378
+          },
+          {
+            "id": "SjlFRURCNzg4RUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+            "display_name": "Feature (linguistics)",
+            "level": 2,
+            "score": 0.47235283
+          },
+          {
+            "id": "SkFHRkc3QURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q36108",
+            "display_name": "Generative grammar",
+            "level": 2,
+            "score": 0.46850044
+          },
+          {
+            "id": "SkY3QUZHR0M",
+            "wikidata": "https://www.wikidata.org/wiki/Q1152135",
+            "display_name": "Unsupervised learning",
+            "level": 2,
+            "score": 0.4508998
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.34515768
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract The detection of anomalous structures in natural image data is of utmost importance for numerous tasks in the field of computer vision. The development of methods for unsupervised anomaly detection requires data on which to train and evaluate new approaches and ideas. We introduce the MVTec anomaly detection dataset containing 5354 high-resolution color images of different object and texture categories. It contains normal, i.e., defect-free images intended for training and images with anomalies intended for testing. The anomalies manifest themselves in the form of over 70 different types of defects such as scratches, dents, contaminations, and various structural changes. In addition, we provide pixel-precise ground truth annotations for all anomalies. We conduct a thorough evaluation of current state-of-the-art unsupervised anomaly detection methods based on deep architectures such as convolutional autoencoders, generative adversarial networks, and feature descriptors using pretrained convolutional neural networks, as well as classical computer vision methods. We highlight the advantages and disadvantages of multiple performance metrics as well as threshold estimation techniques. This benchmark indicates that methods that leverage descriptors of pretrained networks outperform all other approaches and deep-learning-based generative models show considerable room for improvement.",
+        "cite_info": {
+          "GB/T 7714": "Bergmann P, Batzner K, Fauser M, et al. The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection[J]. International Journal of Computer Vision, 2021, 129(4): 1038-1059.",
+          "MLA": "Bergmann, P, et al. \"The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection.\" International Journal of Computer Vision 129.4 (2021): 1038-1059.",
+          "APA": "Bergmann, P., Batzner, K., Fauser, M., Sattlegger, D.,  & Steger, C. (2021). The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection. International Journal of Computer Vision, 129(4), 1038-1059.",
+          "BibTeX": "@article{10.1007/s11263-020-01400-4,\n  title={The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection},\n  author={Bergmann, Paul and Batzner, Kilian and Fauser, Michael and Sattlegger, David and Steger, Carsten},\n  journal={International Journal of Computer Vision},\n  volume={129},\n  issue={4},\n  pages={1038--1059},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "129",
+          "issue": "4",
+          "first_page": "1038",
+          "last_page": "1059"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 43
+      },
+      {
+        "id": "ZDlHREE3QkNERjg",
+        "title": "GANomaly: Semi-supervised Anomaly Detection via Adversarial Training",
+        "doi": "10.1007/978-3-030-20893-6_39",
+        "display_name": "GANomaly: Semi-supervised Anomaly Detection via Adversarial Training",
+        "publication_year": 2019,
+        "publication_date": "2019-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-030-20893-6_39",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg3RDlHREU4Qg",
+            "display_name": "Lecture notes in computer science",
+            "issn_l": "0302-9743",
+            "issn": [
+              "0302-9743",
+              "1611-3349"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": "https://durham-repository.worktribe.com/preview/1143857/26799.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUZDOEZGOEE",
+              "display_name": "Samet Akçay",
+              "orcid": "https://orcid.org/0000-0003-3334-7118"
+            },
+            "institutions": [
+              {
+                "id": "UDhHNzdGOURHRA",
+                "display_name": "Durham University",
+                "ror": "https://ror.org/01v29qb04",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDhHNzdGOURHRA"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Samet Akcay",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Durham University, Durham, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEE3QTdBQ0Y",
+              "display_name": "Amir Atapour–Abarghouei",
+              "orcid": "https://orcid.org/0000-0002-4242-4579"
+            },
+            "institutions": [
+              {
+                "id": "UDhHNzdGOURHRA",
+                "display_name": "Durham University",
+                "ror": "https://ror.org/01v29qb04",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDhHNzdGOURHRA"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Amir Atapour-Abarghouei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Durham University, Durham, UK"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkM4OENDR0E",
+              "display_name": "Toby P. Breckon",
+              "orcid": "https://orcid.org/0000-0003-1666-7590"
+            },
+            "institutions": [
+              {
+                "id": "UDhHNzdGOURHRA",
+                "display_name": "Durham University",
+                "ror": "https://ror.org/01v29qb04",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDhHNzdGOURHRA"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Toby P. Breckon",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Engineering, Durham University, Durham, UK"
+            ]
+          }
+        ],
+        "cited_by_count": 1242,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QUNF",
+            "display_name": "Digital Media Forensic Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9881,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9782,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.5873947
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.7513917
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.742536
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.65104747
+          },
+          {
+            "id": "SjlFRUQ5OEI4RkY",
+            "wikidata": "https://www.wikidata.org/wiki/Q408386",
+            "display_name": "Inference",
+            "level": 2,
+            "score": 0.5954172
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.5873947
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.5447763
+          },
+          {
+            "id": "SkVHQUFFREJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q779824",
+            "display_name": "Outlier",
+            "level": 2,
+            "score": 0.5243702
+          },
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.5099093
+          },
+          {
+            "id": "SjhFRDk4RUJGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860554",
+            "display_name": "Metric (unit)",
+            "level": 2,
+            "score": 0.5065459
+          },
+          {
+            "id": "SjlFRjdHRzk3Nzc",
+            "wikidata": "https://www.wikidata.org/wiki/Q17016113",
+            "display_name": "Generator (circuit theory)",
+            "level": 3,
+            "score": 0.41213363
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.41056126
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.35020065
+          },
+          {
+            "id": "SjhEQTlDRjlCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25342",
+            "display_name": "Power (physics)",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk4Q0JFNzhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+            "display_name": "Operations management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Akçay S, Atapour–Abarghouei A, Breckon T P. GANomaly: Semi-supervised Anomaly Detection via Adversarial Training[M]. Lecture notes in computer science, 2019: 622-637.",
+          "MLA": "Akçay, S, Amir Atapour–Abarghouei, and Toby P. Breckon. \"GANomaly: Semi-supervised Anomaly Detection via Adversarial Training.\" Lecture notes in computer science (2019): 622-637.",
+          "APA": "Akçay, S., Atapour–Abarghouei, A.,  & Breckon, T. P. (2019). GANomaly: Semi-supervised Anomaly Detection via Adversarial Training. Lecture notes in computer science, 622-637.",
+          "BibTeX": "@article{10.1007/978-3-030-20893-6_39,\n  title={GANomaly: Semi-supervised Anomaly Detection via Adversarial Training},\n  author={Akçay, Samet and Atapour–Abarghouei, Amir and Breckon, Toby P.},\n  journal={Lecture notes in computer science},\n  pages={622--637},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "622",
+          "last_page": "637"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 39
+      },
+      {
+        "id": "ZEI5N0NBRkZGQkE",
+        "title": "GAN-based anomaly detection: A review",
+        "doi": "10.1016/j.neucom.2021.12.093",
+        "display_name": "GAN-based anomaly detection: A review",
+        "publication_year": 2022,
+        "publication_date": "2022-01-03",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.neucom.2021.12.093",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJDREdBRjc5",
+            "display_name": "Neurocomputing",
+            "issn_l": "0925-2312",
+            "issn": [
+              "0925-2312",
+              "1872-8286"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3NzdFQ0ZGNzc",
+              "display_name": "Xuan Xia",
+              "orcid": "https://orcid.org/0000-0002-0118-7482"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4N0I3REI",
+                "display_name": "Shenzhen Academy of Robotics",
+                "ror": "https://ror.org/01h027j09",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4N0I3REI"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xuan Xia",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen 518129, PR China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTlERURGOUY",
+              "display_name": "Xizhou Pan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4N0I3REI",
+                "display_name": "Shenzhen Academy of Robotics",
+                "ror": "https://ror.org/01h027j09",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4N0I3REI"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xizhou Pan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen 518129, PR China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQjg3N0Y",
+              "display_name": "Nan Li",
+              "orcid": "https://orcid.org/0000-0001-6800-7389"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4N0I3REI",
+                "display_name": "Shenzhen Academy of Robotics",
+                "ror": "https://ror.org/01h027j09",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4N0I3REI"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nan Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen 518129, PR China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUc5OThDRkM",
+              "display_name": "Xing He",
+              "orcid": "https://orcid.org/0000-0003-0290-8058"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4N0I3REI",
+                "display_name": "Shenzhen Academy of Robotics",
+                "ror": "https://ror.org/01h027j09",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4N0I3REI"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xing He",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen 518129, PR China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FGN0E4OEY",
+              "display_name": "Lin Ma",
+              "orcid": "https://orcid.org/0000-0002-7009-8213"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4N0I3REI",
+                "display_name": "Shenzhen Academy of Robotics",
+                "ror": "https://ror.org/01h027j09",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4N0I3REI"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Lin Ma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen 518129, PR China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCN0ZDOEE",
+              "display_name": "Xiaoguang Zhang",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4N0I3REI",
+                "display_name": "Shenzhen Academy of Robotics",
+                "ror": "https://ror.org/01h027j09",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4N0I3REI"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaoguang Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen 518129, PR China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QThFRzlFR0I",
+              "display_name": "Ning Ding",
+              "orcid": "https://orcid.org/0000-0001-5618-6359"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OERHOUI",
+                "display_name": "Chinese University of Hong Kong, Shenzhen",
+                "ror": "https://ror.org/02d5ks197",
+                "country_code": "CN",
+                "type": "education",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ",
+                  "UDhGN0U5REdEOA",
+                  "UEI5ODc4OERHOUI"
+                ]
+              },
+              {
+                "id": "UEI5ODc4N0I3REI",
+                "display_name": "Shenzhen Academy of Robotics",
+                "ror": "https://ror.org/01h027j09",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4N0I3REI"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Ning Ding",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Robotics and Intelligent Manufacturing, The Chinese University of Hong Kong, Shenzhen, Shenzhen 518172, PR China",
+              "Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen 518129, PR China"
+            ]
+          }
+        ],
+        "cited_by_count": 290,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Qjc3",
+            "display_name": "Network Security and Intrusion Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9921,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QUNF",
+            "display_name": "Digital Media Forensic Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9848,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Anomaly (physics)",
+            "id": "cmw1M3Z5a3ovaHV2dGhzNQ",
+            "keyword": null,
+            "score": 0.673461
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.47565123
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.9018805
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.72419894
+          },
+          {
+            "id": "Sjg5R0dFOUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q567560",
+            "display_name": "Anomaly (physics)",
+            "level": 2,
+            "score": 0.673461
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4940098
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.47565123
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.46549496
+          },
+          {
+            "id": "SkFHRkc3QURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q36108",
+            "display_name": "Generative grammar",
+            "level": 2,
+            "score": 0.43569285
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.41724065
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.4095044
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.37572864
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.36006218
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.08902651
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.07076341
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.058054
+          },
+          {
+            "id": "Sjk3OEdHQ0FCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q682496",
+            "display_name": "Systems engineering",
+            "level": 1,
+            "score": 0.05801344
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlERkVBNzg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q214781",
+            "display_name": "Condensed matter physics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Xia X, Pan X, Li N, et al. GAN-based anomaly detection: A review[J]. Neurocomputing, 2022, 493: 497-535.",
+          "MLA": "Xia, X, et al. \"GAN-based anomaly detection: A review.\" Neurocomputing 493 (2022): 497-535.",
+          "APA": "Xia, X., Pan, X., Li, N., He, X., Ma, L., Zhang, X.,  & Ding, N. (2022). GAN-based anomaly detection: A review. Neurocomputing, 493, 497-535.",
+          "BibTeX": "@article{10.1016/j.neucom.2021.12.093,\n  title={GAN-based anomaly detection: A review},\n  author={Xia, Xuan and Pan, Xizhou and Li, Nan and He, Xing and Ma, Lin and Zhang, Xiaoguang and Ding, Ning},\n  journal={Neurocomputing},\n  volume={493},\n  pages={497--535},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "493",
+          "issue": null,
+          "first_page": "497",
+          "last_page": "535"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 173
+      },
+      {
+        "id": "ZDlHODc3REZBQkM",
+        "title": "Deep Learning for Anomaly Detection: A Survey",
+        "doi": "10.48550/arxiv.1901.03407",
+        "display_name": "Deep Learning for Anomaly Detection: A Survey",
+        "publication_year": 2019,
+        "publication_date": "2019-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1901.03407",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1901.03407",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlFRjk3REc",
+              "display_name": "Raghavendra Chalapathy",
+              "orcid": "https://orcid.org/0000-0002-3511-8864"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEVBREc",
+                "display_name": "RoZetta Institute",
+                "ror": "https://ror.org/02ex29a12",
+                "country_code": "AU",
+                "type": "nonprofit",
+                "lineage": [
+                  "UEI5ODc4OEVBREc"
+                ]
+              },
+              {
+                "id": "UDg5R0Q3QkQ3OQ",
+                "display_name": "The University of Sydney",
+                "ror": "https://ror.org/0384j8v12",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg5R0Q3QkQ3OQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Raghavendra Chalapathy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Sydney,Capital Markets Cooperative Research Centre"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUVHQkVGRUQ",
+              "display_name": "Sanjay Chawla",
+              "orcid": "https://orcid.org/0000-0002-8102-2572"
+            },
+            "institutions": [],
+            "countries": [
+              "QA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sanjay Chawla",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Qatar Computing Research Institute"
+            ]
+          }
+        ],
+        "cited_by_count": 1206,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Qjc3",
+            "display_name": "Network Security and Intrusion Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OUI4",
+            "display_name": "Advanced Malware Detection Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9972,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Anomaly (physics)",
+            "id": "cmw1M3Z5a3ovaHV2dGhzNQ",
+            "keyword": null,
+            "score": 0.55034894
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.6700713
+          },
+          {
+            "id": "Sjg5R0dFOUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q567560",
+            "display_name": "Anomaly (physics)",
+            "level": 2,
+            "score": 0.55034894
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.4209229
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3926336
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.29331672
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.084151775
+          },
+          {
+            "id": "SjlERkVBNzg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q214781",
+            "display_name": "Condensed matter physics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Anomaly detection is an important problem that has been well-studied within diverse research areas and application domains. The aim of this survey is two-fold, firstly we present a structured and comprehensive overview of research methods in deep learning-based anomaly detection. Furthermore, we review the adoption of these methods for anomaly across various application domains and assess their effectiveness. We have grouped state-of-the-art research techniques into different categories based on the underlying assumptions and approach adopted. Within each category we outline the basic anomaly detection technique, along with its variants and present key assumptions, to differentiate between normal and anomalous behavior. For each category, we present we also present the advantages and limitations and discuss the computational complexity of the techniques in real application domains. Finally, we outline open issues in research and challenges faced while adopting these techniques.",
+        "cite_info": {
+          "GB/T 7714": "Chalapathy R, Chawla S. Deep Learning for Anomaly Detection: A Survey[A]. arXiv (Cornell University), 2019.",
+          "MLA": "Chalapathy, R, and Sanjay Chawla. \"Deep Learning for Anomaly Detection: A Survey.\" arXiv (Cornell University) (2019).",
+          "APA": "Chalapathy, R.,  & Chawla, S. (2019). Deep Learning for Anomaly Detection: A Survey. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1901.03407,\n  title={Deep Learning for Anomaly Detection: A Survey},\n  author={Chalapathy, Raghavendra and Chawla, Sanjay},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 419
+      },
+      {
+        "id": "ZEE3RzlFN0JGRkE",
+        "title": "Reconstruction by inpainting for visual anomaly detection",
+        "doi": "10.1016/j.patcog.2020.107706",
+        "display_name": "Reconstruction by inpainting for visual anomaly detection",
+        "publication_year": 2020,
+        "publication_date": "2020-10-17",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.patcog.2020.107706",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI4QkNERA",
+            "display_name": "Pattern Recognition",
+            "issn_l": "0031-3203",
+            "issn": [
+              "0031-3203",
+              "1873-5142"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUZBREJFREM",
+              "display_name": "Vitjan Zavrtanik",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDQUdFRDc4Qw",
+                "display_name": "University of Ljubljana",
+                "ror": "https://ror.org/05njb9z20",
+                "country_code": "SI",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQUdFRDc4Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "SI"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Vitjan Zavrtanik",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Computer and Information Science, University of Ljubljana, Večna pot 113, Ljubljana 1000, Slovenia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzhEQTlHQ0M",
+              "display_name": "Matej Kristan",
+              "orcid": "https://orcid.org/0000-0002-4252-4342"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQUdFRDc4Qw",
+                "display_name": "University of Ljubljana",
+                "ror": "https://ror.org/05njb9z20",
+                "country_code": "SI",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQUdFRDc4Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "SI"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Matej Kristan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Computer and Information Science, University of Ljubljana, Večna pot 113, Ljubljana 1000, Slovenia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUJER0c4RkM",
+              "display_name": "Danijel Skočaj",
+              "orcid": "https://orcid.org/0000-0002-5290-4736"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQUdFRDc4Qw",
+                "display_name": "University of Ljubljana",
+                "ror": "https://ror.org/05njb9z20",
+                "country_code": "SI",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQUdFRDc4Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "SI"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Danijel Skočaj",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Computer and Information Science, University of Ljubljana, Večna pot 113, Ljubljana 1000, Slovenia"
+            ]
+          }
+        ],
+        "cited_by_count": 479,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QUNF",
+            "display_name": "Digital Media Forensic Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9855,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9776,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Inpainting",
+            "id": "cmw1M3Z5a3ovcHV3aHB1MHB1bg",
+            "keyword": null,
+            "score": 0.81006813
+          },
+          {
+            "display_name": "Anomaly (physics)",
+            "id": "cmw1M3Z5a3ovaHV2dGhzNQ",
+            "keyword": null,
+            "score": 0.7156447
+          },
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.59939307
+          },
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.44664934
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.81320393
+          },
+          {
+            "id": "Sjg4RTlFQkRE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1628157",
+            "display_name": "Inpainting",
+            "level": 3,
+            "score": 0.81006813
+          },
+          {
+            "id": "Sjg5R0dFOUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q567560",
+            "display_name": "Anomaly (physics)",
+            "level": 2,
+            "score": 0.7156447
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.68336976
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6304872
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.59939307
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.53371954
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.5181335
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.51306355
+          },
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.5007372
+          },
+          {
+            "id": "SjhEN0RBQURFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q355198",
+            "display_name": "Pixel",
+            "level": 2,
+            "score": 0.4661295
+          },
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.44664934
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.27824244
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.11653316
+          },
+          {
+            "id": "SkNGREI3QkJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42515",
+            "display_name": "Cartography",
+            "level": 1,
+            "score": 0.077787936
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlERkVBNzg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q214781",
+            "display_name": "Condensed matter physics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Zavrtanik V, Kristan M, Skočaj D. Reconstruction by inpainting for visual anomaly detection[J]. Pattern Recognition, 2020, 112: 107706-107706.",
+          "MLA": "Zavrtanik, V, Matej Kristan, and Danijel Skočaj. \"Reconstruction by inpainting for visual anomaly detection.\" Pattern Recognition 112 (2020): 107706-107706.",
+          "APA": "Zavrtanik, V., Kristan, M.,  & Skočaj, D. (2020). Reconstruction by inpainting for visual anomaly detection. Pattern Recognition, 112, 107706-107706.",
+          "BibTeX": "@article{10.1016/j.patcog.2020.107706,\n  title={Reconstruction by inpainting for visual anomaly detection},\n  author={Zavrtanik, Vitjan and Kristan, Matej and Skočaj, Danijel},\n  journal={Pattern Recognition},\n  volume={112},\n  pages={107706--107706},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "112",
+          "issue": null,
+          "first_page": "107706",
+          "last_page": "107706"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 45
+      },
+      {
+        "id": "ZDlHRkU5OUZGQTk",
+        "title": "Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection",
+        "doi": "10.1109/iccv.2019.00179",
+        "display_name": "Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection",
+        "publication_year": 2019,
+        "publication_date": "2019-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iccv.2019.00179",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFREI",
+            "display_name": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/1904.02639",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhFREY3R0M",
+              "display_name": "Dong Gong",
+              "orcid": "https://orcid.org/0000-0002-2668-9630"
+            },
+            "institutions": [
+              {
+                "id": "UENERjhFRjg",
+                "display_name": "The University of Adelaide",
+                "ror": "https://ror.org/00892tw58",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UENERjhFRjg"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dong Gong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The University of Adelaide, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTdHRURCRjc",
+              "display_name": "Lingqiao Liu",
+              "orcid": "https://orcid.org/0000-0003-3584-795X"
+            },
+            "institutions": [
+              {
+                "id": "UENERjhFRjg",
+                "display_name": "The University of Adelaide",
+                "ror": "https://ror.org/00892tw58",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UENERjhFRjg"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lingqiao Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The University of Adelaide, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUc4Q0VHN0I",
+              "display_name": "Vuong Le",
+              "orcid": "https://orcid.org/0000-0003-1582-1269"
+            },
+            "institutions": [
+              {
+                "id": "UDhCR0U3QkNBRw",
+                "display_name": "Deakin University",
+                "ror": "https://ror.org/02czsnj07",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhCR0U3QkNBRw"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Vuong Le",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "A2I2 Deakin University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUVHR0VCR0Y",
+              "display_name": "Budhaditya Saha",
+              "orcid": "https://orcid.org/0000-0001-8011-6801"
+            },
+            "institutions": [
+              {
+                "id": "UDhCR0U3QkNBRw",
+                "display_name": "Deakin University",
+                "ror": "https://ror.org/02czsnj07",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhCR0U3QkNBRw"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Budhaditya Saha",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "A2I2 Deakin University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUFCOEU4OEQ",
+              "display_name": "Moussa Reda Mansour",
+              "orcid": "https://orcid.org/0000-0002-6328-5192"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUZFRTg5RQ",
+                "display_name": "The University of Western Australia",
+                "ror": "https://ror.org/047272k79",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUZFRTg5RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Moussa Reda Mansour",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Western Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkNDQjdGQ0I",
+              "display_name": "Svetha Venkatesh",
+              "orcid": "https://orcid.org/0000-0001-8675-6631"
+            },
+            "institutions": [
+              {
+                "id": "UDhCR0U3QkNBRw",
+                "display_name": "Deakin University",
+                "ror": "https://ror.org/02czsnj07",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhCR0U3QkNBRw"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Svetha Venkatesh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "A2I2 Deakin University"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUY3OUI5RkU",
+              "display_name": "Anton van den Hengel",
+              "orcid": "https://orcid.org/0000-0003-3027-8364"
+            },
+            "institutions": [
+              {
+                "id": "UENERjhFRjg",
+                "display_name": "The University of Adelaide",
+                "ror": "https://ror.org/00892tw58",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UENERjhFRjg"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anton Van Den Hengel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Adelaide, Adelaide, SA, Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 1344,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Qjc3",
+            "display_name": "Network Security and Intrusion Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.994,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9535,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.98217416
+          },
+          {
+            "display_name": "Anomaly (physics)",
+            "id": "cmw1M3Z5a3ovaHV2dGhzNQ",
+            "keyword": null,
+            "score": 0.5569136
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.98217416
+          },
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.785638
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6894065
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.68353665
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.62148255
+          },
+          {
+            "id": "SjlFRUQ4Q0VCQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q1375683",
+            "display_name": "Normality",
+            "level": 2,
+            "score": 0.61600506
+          },
+          {
+            "id": "Sjg5Q0I4ODlFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q18653",
+            "display_name": "Encoding (memory)",
+            "level": 2,
+            "score": 0.58085036
+          },
+          {
+            "id": "Sjg5R0dFOUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q567560",
+            "display_name": "Anomaly (physics)",
+            "level": 2,
+            "score": 0.5569136
+          },
+          {
+            "id": "SjhFRThCRkE4Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q170084",
+            "display_name": "Generalization",
+            "level": 2,
+            "score": 0.49761584
+          },
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.49509302
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.29522377
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.2035037
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.08628273
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlERkVBNzg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q214781",
+            "display_name": "Condensed matter physics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Deep autoencoder has been extensively used for anomaly detection. Training on the normal data, the autoencoder is expected to produce higher reconstruction error for the abnormal inputs than the normal ones, which is adopted as a criterion for identifying anomalies. However, this assumption does not always hold in practice. It has been observed that sometimes the autoencoder \"generalizes\" so well that it can also reconstruct anomalies well, leading to the miss detection of anomalies. To mitigate this drawback for autoencoder based anomaly detector, we propose to augment the autoencoder with a memory module and develop an improved autoencoder called memory-augmented autoencoder, i.e. MemAE. Given an input, MemAE firstly obtains the encoding from the encoder and then uses it as a query to retrieve the most relevant memory items for reconstruction. At the training stage, the memory contents are updated and are encouraged to represent the prototypical elements of the normal data. At the test stage, the learned memory will be fixed, and the reconstruction is obtained from a few selected memory records of the normal data. The reconstruction will thus tend to be close to a normal sample. Thus the reconstructed errors on anomalies will be strengthened for anomaly detection. MemAE is free of assumptions on the data type and thus general to be applied to different tasks. Experiments on various datasets prove the excellent generalization and high effectiveness of the proposed MemAE.",
+        "cite_info": {
+          "GB/T 7714": "Gong D, Liu L, Le V, et al. Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection[C]//2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2019: 1705-1714.",
+          "MLA": "Gong, D, et al. \"Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection.\" 2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2019.",
+          "APA": "Gong, D., Liu, L., Le, V., Saha, B., Mansour, M. R., Venkatesh, S.,  & Hengel, A. v. d. (2019). Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection. 2021 IEEE/CVF International Conference on Computer Vision (ICCV) (pp. 1705-1714).",
+          "BibTeX": "@inproceedings{10.1109/iccv.2019.00179,\n  title={Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection},\n  author={Gong, Dong and Liu, Lingqiao and Le, Vuong and Saha, Budhaditya and Mansour, Moussa Reda and Venkatesh, Svetha and Hengel, Anton van den},\n  booktitle={2021 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages={1705--1714},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1705",
+          "last_page": "1714"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 59
+      },
+      {
+        "id": "ZDlHNzlFQ0Y5R0c",
+        "title": "Adversarially Learned Anomaly Detection",
+        "doi": "10.1109/icdm.2018.00088",
+        "display_name": "Adversarially Learned Anomaly Detection",
+        "publication_year": 2018,
+        "publication_date": "2018-11-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/icdm.2018.00088",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0Y3RDg",
+            "display_name": "2021 IEEE International Conference on Data Mining (ICDM)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/1812.02288",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUU3N0Y5REE",
+              "display_name": "Houssam Zenati",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhCOUJFREJGQw",
+                "display_name": "École Polytechnique",
+                "ror": "https://ror.org/05hy3tk52",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOUJFREJGQw",
+                  "UEI5ODc4QkM4Nzk"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Houssam Zenati",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "École Polytechnique"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RENFQ0VDN0Q",
+              "display_name": "Manon Romain",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhCOUJFREJGQw",
+                "display_name": "École Polytechnique",
+                "ror": "https://ror.org/05hy3tk52",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOUJFREJGQw",
+                  "UEI5ODc4QkM4Nzk"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Manon Romain",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "École Polytechnique"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzg4N0FHQkc",
+              "display_name": "Chuan-Sheng Foo",
+              "orcid": "https://orcid.org/0000-0002-4748-5792"
+            },
+            "institutions": [
+              {
+                "id": "UEE3N0NBOUU3Nzc",
+                "display_name": "Institute for Infocomm Research",
+                "ror": "https://ror.org/053rfa017",
+                "country_code": "SG",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Qzk5RkRDOA",
+                  "UEE3N0NBOUU3Nzc",
+                  "UEc4OUVDREQ5"
+                ]
+              },
+              {
+                "id": "UDg4Qzk5RkRDOA",
+                "display_name": "Agency for Science, Technology and Research",
+                "ror": "https://ror.org/036wvzt09",
+                "country_code": "SG",
+                "type": "government",
+                "lineage": [
+                  "UDg4Qzk5RkRDOA"
+                ]
+              }
+            ],
+            "countries": [
+              "SG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chuan-Sheng Foo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "A*STAR, Institute for Infocomm Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUFEODlEOTk",
+              "display_name": "Bruno Lecouat",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5QUNERkU4",
+                "display_name": "Télécom Paris",
+                "ror": "https://ror.org/01naq7912",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QUNERkU4",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4QkM4Nzk"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bruno Lecouat",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Télécom ParisTech"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0FDNzk5OUY",
+              "display_name": "Vijay Chandrasekhar",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEE3N0NBOUU3Nzc",
+                "display_name": "Institute for Infocomm Research",
+                "ror": "https://ror.org/053rfa017",
+                "country_code": "SG",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Qzk5RkRDOA",
+                  "UEE3N0NBOUU3Nzc",
+                  "UEc4OUVDREQ5"
+                ]
+              },
+              {
+                "id": "UDg4Qzk5RkRDOA",
+                "display_name": "Agency for Science, Technology and Research",
+                "ror": "https://ror.org/036wvzt09",
+                "country_code": "SG",
+                "type": "government",
+                "lineage": [
+                  "UDg4Qzk5RkRDOA"
+                ]
+              }
+            ],
+            "countries": [
+              "SG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Vijay Chandrasekhar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "A*STAR, Institute for Infocomm Research"
+            ]
+          }
+        ],
+        "cited_by_count": 356,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QzhD",
+            "display_name": "Bacillus and Francisella bacterial research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9796,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Anomaly (physics)",
+            "id": "cmw1M3Z5a3ovaHV2dGhzNQ",
+            "keyword": null,
+            "score": 0.6652659
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.90290123
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7107726
+          },
+          {
+            "id": "Sjg5R0dFOUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q567560",
+            "display_name": "Anomaly (physics)",
+            "level": 2,
+            "score": 0.6652659
+          },
+          {
+            "id": "SkFHRkc3QURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q36108",
+            "display_name": "Generative grammar",
+            "level": 2,
+            "score": 0.5514022
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.47773263
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.4691039
+          },
+          {
+            "id": "Sjk3QkE5QThDOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q905424",
+            "display_name": "Range (aeronautics)",
+            "level": 2,
+            "score": 0.46419513
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.38533062
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.36049962
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.34105828
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHOUNEOUI3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q228736",
+            "display_name": "Materials science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRUVBRDdFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+            "display_name": "Management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDR0dGQzc4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q181790",
+            "display_name": "Composite material",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlERkVBNzg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q214781",
+            "display_name": "Condensed matter physics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Anomaly detection is a significant and hence well-studied problem. However, developing effective anomaly detection methods for complex and high-dimensional data remains a challenge. As Generative Adversarial Networks (GANs) are able to model the complex high-dimensional distributions of real-world data, they offer a promising approach to address this challenge. In this work, we propose an anomaly detection method, Adversarially Learned Anomaly Detection (ALAD) based on bi-directional GANs, that derives adversarially learned features for the anomaly detection task. ALAD then uses reconstruction errors based on these adversarially learned features to determine if a data sample is anomalous. ALAD builds on recent advances to ensure data-space and latent-space cycle-consistencies and stabilize GAN training, which results in significantly improved anomaly detection performance. ALAD achieves state-of-the-art performance on a range of image and tabular datasets while being several hundred-fold faster at test time than the only published GAN-based method.",
+        "cite_info": {
+          "GB/T 7714": "Zenati H, Romain M, Foo C, et al. Adversarially Learned Anomaly Detection[C]//2021 IEEE International Conference on Data Mining (ICDM). 2018: 727-736.",
+          "MLA": "Zenati, H, et al. \"Adversarially Learned Anomaly Detection.\" 2021 IEEE International Conference on Data Mining (ICDM). 2018.",
+          "APA": "Zenati, H., Romain, M., Foo, C., Lecouat, B.,  & Chandrasekhar, V. (2018). Adversarially Learned Anomaly Detection. 2021 IEEE International Conference on Data Mining (ICDM) (pp. 727-736).",
+          "BibTeX": "@inproceedings{10.1109/icdm.2018.00088,\n  title={Adversarially Learned Anomaly Detection},\n  author={Zenati, Houssam and Romain, Manon and Foo, Chuan-Sheng and Lecouat, Bruno and Chandrasekhar, Vijay},\n  booktitle={2021 IEEE International Conference on Data Mining (ICDM)},\n  pages={727--736},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "727",
+          "last_page": "736"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 45
+      },
+      {
+        "id": "ZEE4OUc4RERBRUQ",
+        "title": "A Unifying Review of Deep and Shallow Anomaly Detection",
+        "doi": "10.1109/jproc.2021.3052449",
+        "display_name": "A Unifying Review of Deep and Shallow Anomaly Detection",
+        "publication_year": 2021,
+        "publication_date": "2021-02-05",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/jproc.2021.3052449",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/5/9420072/09347460.pdf",
+          "source": {
+            "id": "WkRGREZEOTk3",
+            "display_name": "Proceedings of the IEEE",
+            "issn_l": "0018-9219",
+            "issn": [
+              "0018-9219",
+              "1558-2256"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/5/9420072/09347460.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OERHRUdERDg",
+              "display_name": "Lukas Ruff",
+              "orcid": "https://orcid.org/0000-0002-9707-297X"
+            },
+            "institutions": [
+              {
+                "id": "UEJDRUVFRjk",
+                "display_name": "Technische Universität Berlin",
+                "ror": "https://ror.org/03v4gjf40",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEJDRUVFRjk"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lukas Ruff",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "ML Group, Technische Universität Berlin, Berlin, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkFFOUM3N0Y",
+              "display_name": "Jacob Kauffmann",
+              "orcid": "https://orcid.org/0000-0003-2667-513X"
+            },
+            "institutions": [
+              {
+                "id": "UEJDRUVFRjk",
+                "display_name": "Technische Universität Berlin",
+                "ror": "https://ror.org/03v4gjf40",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEJDRUVFRjk"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jacob R. Kauffmann",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "ML Group, Technische Universität Berlin, Berlin, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUI4Qkc4Qjk",
+              "display_name": "Robert A. Vandermeulen",
+              "orcid": "https://orcid.org/0000-0001-6863-7006"
+            },
+            "institutions": [
+              {
+                "id": "UEJDRUVFRjk",
+                "display_name": "Technische Universität Berlin",
+                "ror": "https://ror.org/03v4gjf40",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEJDRUVFRjk"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Robert A. Vandermeulen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "ML Group, Technische Universität Berlin, Berlin, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUQ5QjdEQkM",
+              "display_name": "Grégoire Montavon",
+              "orcid": "https://orcid.org/0000-0001-7243-6186"
+            },
+            "institutions": [
+              {
+                "id": "UEJDRUVFRjk",
+                "display_name": "Technische Universität Berlin",
+                "ror": "https://ror.org/03v4gjf40",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEJDRUVFRjk"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gregoire Montavon",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "ML Group, Technische Universität Berlin, Berlin, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OURCQzhCR0M",
+              "display_name": "Wojciech Samek",
+              "orcid": "https://orcid.org/0000-0002-6283-3265"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzc5RUJFRkU",
+                "display_name": "Fraunhofer Institute for Telecommunications, Heinrich Hertz Institute",
+                "ror": "https://ror.org/02tbr6331",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDlGNzc5RUJFRkU",
+                  "UEJHOUFBOUI"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wojciech Samek",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Fraunhofer Heinrich Hertz Institute, Berlin, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzhGQjhDN0I",
+              "display_name": "Marius Kloft",
+              "orcid": "https://orcid.org/0000-0001-6829-3725"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQTlERTdCRA",
+                "display_name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQTlERTdCRA"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marius Kloft",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Technische Universität Kaiserslautern, Kaiserslautern, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJDQUU3RUE",
+              "display_name": "Thomas G. Dietterich",
+              "orcid": "https://orcid.org/0000-0002-8223-8586"
+            },
+            "institutions": [
+              {
+                "id": "UDhBODlCR0ZCRw",
+                "display_name": "Oregon State University",
+                "ror": "https://ror.org/00ysfqy60",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBODlCR0ZCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Thomas G. Dietterich",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Electrical Engineering and Computer Science, Oregon State University, Corvallis, OR, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0VGQUZFOEc",
+              "display_name": "Klaus‐Robert Müller",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhHRUFCRUQ4OA",
+                "display_name": "Korea University",
+                "ror": "https://ror.org/047dqcg40",
+                "country_code": "KR",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRUFCRUQ4OA"
+                ]
+              },
+              {
+                "id": "UEJDRUVFRjk",
+                "display_name": "Technische Universität Berlin",
+                "ror": "https://ror.org/03v4gjf40",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEJDRUVFRjk"
+                ]
+              },
+              {
+                "id": "UEI5ODc4N0dFODk",
+                "display_name": "Max Planck Institute for Informatics",
+                "ror": "https://ror.org/01w19ak89",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhCR0ZHRzg4RQ",
+                  "UEI5ODc4N0dFODk"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OEFDOTc",
+                "display_name": "Brain (Germany)",
+                "ror": "https://ror.org/01gamcy45",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc4OEFDOTc"
+                ]
+              }
+            ],
+            "countries": [
+              "DE",
+              "KR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Klaus-Robert Muller",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Brain Team, Google Research, Berlin, Germany",
+              "Korea University, Seoul, South Korea",
+              "ML Group, Technische Universität Berlin, Berlin, Germany",
+              "Max Planck Institute for Informatics, Saarbrücken, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 758,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Qjc3",
+            "display_name": "Network Security and Intrusion Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OUI4",
+            "display_name": "Advanced Malware Detection Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9953,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Anomaly (physics)",
+            "id": "cmw1M3Z5a3ovaHV2dGhzNQ",
+            "keyword": null,
+            "score": 0.5318059
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.622434
+          },
+          {
+            "id": "Sjg5R0dFOUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q567560",
+            "display_name": "Anomaly (physics)",
+            "level": 2,
+            "score": 0.5318059
+          },
+          {
+            "id": "Sjg5RUE4QUI4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1069",
+            "display_name": "Geology",
+            "level": 0,
+            "score": 0.44952998
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.40557566
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.40399688
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.09409925
+          },
+          {
+            "id": "SjlERkVBNzg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q214781",
+            "display_name": "Condensed matter physics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Deep learning approaches to anomaly detection (AD) have recently improved the state of the art in detection performance on complex data sets, such as large collections of images or text. These results have sparked a renewed interest in the AD problem and led to the introduction of a great variety of new methods. With the emergence of numerous such methods, including approaches based on generative models, one-class classification, and reconstruction, there is a growing need to bring methods of this field into a systematic and unified perspective. In this review, we aim to identify the common underlying principles and the assumptions that are often made implicitly by various methods. In particular, we draw connections between classic \"shallow\" and novel deep approaches and show how this relation might cross-fertilize or extend both directions. We further provide an empirical assessment of major existing methods that are enriched by the use of recent explainability techniques and present specific worked-through examples together with practical advice. Finally, we outline critical open challenges and identify specific paths for future research in AD.",
+        "cite_info": {
+          "GB/T 7714": "Ruff L, Kauffmann J, Vandermeulen R A, et al. A Unifying Review of Deep and Shallow Anomaly Detection[J]. Proceedings of the IEEE, 2021, 109(5): 756-795.",
+          "MLA": "Ruff, L, et al. \"A Unifying Review of Deep and Shallow Anomaly Detection.\" Proceedings of the IEEE 109.5 (2021): 756-795.",
+          "APA": "Ruff, L., Kauffmann, J., Vandermeulen, R. A., Montavon, G., Samek, W., Kloft, M., ... & Müller, K. (2021). A Unifying Review of Deep and Shallow Anomaly Detection. Proceedings of the IEEE, 109(5), 756-795.",
+          "BibTeX": "@article{10.1109/jproc.2021.3052449,\n  title={A Unifying Review of Deep and Shallow Anomaly Detection},\n  author={Ruff, Lukas and Kauffmann, Jacob and Vandermeulen, Robert A. and Montavon, Grégoire and Samek, Wojciech and Kloft, Marius and Dietterich, Thomas G. and Müller, Klaus‐Robert},\n  journal={Proceedings of the IEEE},\n  volume={109},\n  issue={5},\n  pages={756--795},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "109",
+          "issue": "5",
+          "first_page": "756",
+          "last_page": "795"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 686
+      },
+      {
+        "id": "ZEE4R0dBQzhCQ0U",
+        "title": "Hyperspectral Anomaly Detection: A survey",
+        "doi": "10.1109/mgrs.2021.3105440",
+        "display_name": "Hyperspectral Anomaly Detection: A survey",
+        "publication_year": 2021,
+        "publication_date": "2021-09-09",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/mgrs.2021.3105440",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlCRzhHQkY5QkI",
+            "display_name": "IEEE Geoscience and Remote Sensing Magazine",
+            "issn_l": "2168-6831",
+            "issn": [
+              "2168-6831",
+              "2373-7468",
+              "2473-2397"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEc3OEI3RDk",
+              "display_name": "Hongjun Su",
+              "orcid": "https://orcid.org/0000-0002-8991-8568"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQUFCN0I4OA",
+                "display_name": "Hohai University",
+                "ror": "https://ror.org/01wd4xt90",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQUFCN0I4OA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hongjun Su",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Earth Sciences and Engineering, Hohai University, Nanjing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlHQUc4Qjc",
+              "display_name": "Zhaoyue Wu",
+              "orcid": "https://orcid.org/0000-0002-6797-2440"
+            },
+            "institutions": [
+              {
+                "id": "UEY3RDdERURG",
+                "display_name": "Universidad de Extremadura",
+                "ror": "https://ror.org/0174shg90",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEY3RDdERURG"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhaoyue Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Technology of Computers and Communications, University of Extremadura, Caceres, Spain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdEQzhDOEI",
+              "display_name": "Huihui Zhang",
+              "orcid": "https://orcid.org/0000-0002-9781-6086"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQUFCN0I4OA",
+                "display_name": "Hohai University",
+                "ror": "https://ror.org/01wd4xt90",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQUFCN0I4OA"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Huihui Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Earth Sciences and Engineering, Hohai University, Nanjing, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUE3OEU4RUc",
+              "display_name": "Qian Du",
+              "orcid": "https://orcid.org/0000-0001-8354-7500"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0I4QkJB",
+                "display_name": "Mississippi State University",
+                "ror": "https://ror.org/0432jq872",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4Qjg3QUc",
+                  "UEdHN0I4QkJB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Qian Du",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, Mississippi State University, Starkville, Mississippi, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 208,
+        "topics": [
+          {
+            "id": "YTg3REZH",
+            "display_name": "Remote-Sensing Image Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Media Technology",
+              "id": "ejFpbXBsc2t6Lzk5OEI"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5OENF",
+            "display_name": "Geochemistry and Geologic Mapping",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9599,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3REI3",
+            "display_name": "Spectroscopy and Chemometric Analyses",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9389,
+            "subfield": {
+              "display_name": "Analytical Chemistry",
+              "id": "ejFpbXBsc2t6LzhENzk"
+            },
+            "field": {
+              "display_name": "Chemistry",
+              "id": "bXBsc2t6LzhE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Anomaly (physics)",
+            "id": "cmw1M3Z5a3ovaHV2dGhzNQ",
+            "keyword": null,
+            "score": 0.67567515
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhDRzdFRkFBRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q959005",
+            "display_name": "Hyperspectral imaging",
+            "level": 2,
+            "score": 0.97316206
+          },
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.8418876
+          },
+          {
+            "id": "Sjg5R0dFOUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q567560",
+            "display_name": "Anomaly (physics)",
+            "level": 2,
+            "score": 0.67567515
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.55022365
+          },
+          {
+            "id": "SkQ5REJHRkNB",
+            "wikidata": "https://www.wikidata.org/wiki/Q199687",
+            "display_name": "Remote sensing",
+            "level": 1,
+            "score": 0.54540676
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.5340798
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5050202
+          },
+          {
+            "id": "SkE5RkFCQ0Q4",
+            "wikidata": "https://www.wikidata.org/wiki/Q660730",
+            "display_name": "Subspace topology",
+            "level": 2,
+            "score": 0.4819112
+          },
+          {
+            "id": "Sjg5RUE4QUI4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1069",
+            "display_name": "Geology",
+            "level": 0,
+            "score": 0.222384
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.07065025
+          },
+          {
+            "id": "SjlERkVBNzg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q214781",
+            "display_name": "Condensed matter physics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Hyperspectral imagery can obtain hundreds of narrow spectral bands of ground objects. The abundant and detailed spectral information offers a unique diagnostic identification ability for targets of interest. Hyperspectral anomaly detection aims to find targets without prior knowledge, which has attracted attention as a branch of target location. In this article, current hyperspectral anomaly detection methods, anomaly detection performance evaluation techniques, and hyperspectral anomaly detection data sets are widely investigated. Among them, hyperspectral anomaly detection methods can be classified into seven categories: statistic-based, distance-based, reconstruction-based, subspace-based, spatial–spectral-based, deep learning-based, and real-time anomaly detection. The performance of different types of detection methods is also verified with three real hyperspectral data sets. Finally, conclusions about hyperspectral anomaly detection are summarized, and challenges for future research are discussed.",
+        "cite_info": {
+          "GB/T 7714": "Su H, Wu Z, Zhang H, et al. Hyperspectral Anomaly Detection: A survey[J]. IEEE Geoscience and Remote Sensing Magazine, 2021, 10(1): 64-90.",
+          "MLA": "Su, H, et al. \"Hyperspectral Anomaly Detection: A survey.\" IEEE Geoscience and Remote Sensing Magazine 10.1 (2021): 64-90.",
+          "APA": "Su, H., Wu, Z., Zhang, H.,  & Du, Q. (2021). Hyperspectral Anomaly Detection: A survey. IEEE Geoscience and Remote Sensing Magazine, 10(1), 64-90.",
+          "BibTeX": "@article{10.1109/mgrs.2021.3105440,\n  title={Hyperspectral Anomaly Detection: A survey},\n  author={Su, Hongjun and Wu, Zhaoyue and Zhang, Huihui and Du, Qian},\n  journal={IEEE Geoscience and Remote Sensing Magazine},\n  volume={10},\n  issue={1},\n  pages={64--90},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "10",
+          "issue": "1",
+          "first_page": "64",
+          "last_page": "90"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 130
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 2,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 3,
+      "prev_page": 1
+    }
+  }
+}

@@ -1,4 +1,4 @@
-"""Open project entry point: python run.py. Pilot remains at src/app.py."""
+"""Start the local research-map service: python3 run.py."""
 
 from backend.server import main
 

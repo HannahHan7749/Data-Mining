@@ -4,45 +4,61 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>论文研究地图 · Open Project</title>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/styles.css?v=6" />
   </head>
   <body>
     <header>
-      <p class="eyebrow">AI3602 · OPEN PROJECT · 开发框架</p>
+      <p class="eyebrow">AI3602 · FINAL PROJECT</p>
       <h1>论文研究地图</h1>
       <p>交互地图 · 问题—方法探索 · 覆盖式阅读清单</p>
-      <p id="summary" role="status">正在读取 pilot 真实论文……</p>
+      <p id="summary" role="status">正在读取真实论文……</p>
     </header>
     <main>
       <section class="toolbar">
+        <label for="domain">研究领域</label>
+        <select id="domain"></select>
         <label for="query">主题／标题关键词</label>
-        <input id="query" placeholder="当前可筛选已保存的论文" />
-        <button id="filter">筛选列表</button>
+        <input id="query" placeholder="例如 q-learning 或 data mining" />
+        <button id="filter">筛选当前论文</button>
+        <button id="collect">在线获取新论文</button>
         <button id="coverage">生成覆盖式清单</button>
       </section>
-      <p id="notice" role="status">具体模型、排序与地图功能留待成员实现。</p>
+      <p id="expansion"></p>
+      <p id="notice" role="status">正在加载……</p>
+      <section id="pilot-panel" class="panel pilot-panel">
+        <h2>Pilot 图谱增强检索对照</h2>
+        <p class="help">复用强化学习 Pilot 的 CSO 扩词与加权倒数排名融合，并按 CSO 近邻命中做可解释的重排。支持“recent research results on q-learning”等意图表达，recent 按近五年解释。读取已保存的 Acemap 响应，不发起在线请求。原词与扩词检索采用相同的计划请求次数；新增论文数不代表相关性提升。</p>
+        <button id="pilot-run">对当前关键词运行对照</button>
+        <p id="pilot-status" role="status">可输入 reinforcement learning 或 q-learning 后运行。</p>
+        <div id="pilot-result"></div>
+      </section>
       <div class="columns">
         <section class="panel">
+          <h2>CSO 研究话题</h2>
+          <p class="help">从领域概念逐层选择子话题。筛选依据是论文标题、摘要中的概念短语命中；一篇论文可属于多个话题。</p>
+          <div id="topic-path"></div>
+          <div id="topic-children" class="topic-children"></div>
           <h2>研究地图</h2>
-          <div id="map" class="placeholder">B 提供坐标，C 在此绘图。</div>
+          <div id="map" class="placeholder">正在生成地图……</div>
           <h2>当前种子</h2>
           <p id="seed">先在右侧选择一篇论文。</p>
           <div class="actions">
             <button data-mode="overall" disabled>整体相近</button>
             <button data-mode="other_methods" disabled>同问题的其他解法</button>
             <button data-mode="other_applications" disabled>同方法的其他应用</button>
+            <button data-mode="author_hops" disabled>同作者及合作者的工作</button>
           </div>
           <h2>问题、方法与证据</h2>
-          <div id="facets" class="placeholder">A 的模型结果到位后在这里显示。</div>
+          <div id="facets" class="placeholder">选择一篇论文查看分面。</div>
           <h2>推荐结果</h2>
-          <div id="recommendations" class="placeholder">算法尚未实现，无推荐结果。</div>
+          <div id="recommendations" class="placeholder">选择种子或生成阅读清单。</div>
         </section>
         <section class="panel">
-          <h2>已保存论文 <span id="list-count"></span></h2>
+          <h2>领域论文 <span id="list-count"></span></h2>
           <div id="papers"></div>
         </section>
       </div>
     </main>
-    <script type="module" src="/app.js"></script>
+    <script type="module" src="/app.js?v=4"></script>
   </body>
 </html>

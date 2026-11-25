@@ -1,28 +1,47 @@
-"""A owns the shared paper/facet data read by both algorithms and frontend."""
-
+"""Shared paper storage with per-domain snapshots."""
 import json
+import fcntl
+from functools import lru_cache
+from backend.domains import ROOT, DOMAINS, concepts, map_paper
 
-from backend.pilot_adapter import ROOT, load_concepts, load_papers
-
-FACETS_PATH = ROOT / "data" / "open_project" / "facets.json"
-
-
-def get_papers():
-    return load_papers()
+DATA = ROOT / "data/open_project"
 
 
-def get_concepts():
-    return load_concepts()
+def domain_path(domain_id):
+    if domain_id not in DOMAINS:
+        raise ValueError("未知研究领域")
+    return DATA / (domain_id + ".json")
+
+
+@lru_cache(maxsize=4)
+def get_papers(domain_id="reinforcement_learning"):
+    path = domain_path(domain_id)
+    papers = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    for paper in papers:
+        paper["concept_ids"] = map_paper(paper, domain_id)
+        paper["has_abstract"] = bool((paper.get("abstract") or "").strip())
+    return papers
+
+
+def save_papers(domain_id, papers):
+    path = domain_path(domain_id)
+    lock_path = path.with_suffix(".lock")
+    with lock_path.open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        current = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+        by_id = {p["paper_id"]: p for p in current}
+        by_id.update({p["paper_id"]: p for p in papers})
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(list(by_id.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(path)
+    get_papers.cache_clear()
 
 
 def get_facets(paper_id):
-    """Read A's cached output. No model is invoked by a browser click."""
-    records = json.loads(FACETS_PATH.read_text(encoding="utf-8")) if FACETS_PATH.exists() else {}
-    if paper_id in records:
-        return {**records[paper_id], "paper_id": paper_id}
-    return {
-        "paper_id": paper_id,
-        "status": "not_processed",
-        "problems": [],
-        "methods": [],
-    }
+    path = DATA / "facets.json"
+    records = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    return {"paper_id": paper_id, "status": "not_processed", "problems": [], "methods": [], "applications": []} | records.get(paper_id, {})
+
+
+def get_concepts(domain_id="reinforcement_learning"):
+    return concepts(domain_id)

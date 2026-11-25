@@ -1,10 +1,6 @@
-import sys
 import unittest
-from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from graph import Graph
-from search import identity, fuse, search
+from backend.graph_search import Graph
+from backend.acemap_search import identity, fuse, search
 
 
 class FixtureClient:
