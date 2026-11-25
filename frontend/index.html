@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>论文研究地图 · Open Project</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">AI3602 · OPEN PROJECT · 开发框架</p>
+      <h1>论文研究地图</h1>
+      <p>交互地图 · 问题—方法探索 · 覆盖式阅读清单</p>
+      <p id="summary" role="status">正在读取 pilot 真实论文……</p>
+    </header>
+    <main>
+      <section class="toolbar">
+        <label for="query">主题／标题关键词</label>
+        <input id="query" placeholder="当前可筛选已保存的论文" />
+        <button id="filter">筛选列表</button>
+        <button id="coverage">生成覆盖式清单</button>
+      </section>
+      <p id="notice" role="status">具体模型、排序与地图功能留待成员实现。</p>
+      <div class="columns">
+        <section class="panel">
+          <h2>研究地图</h2>
+          <div id="map" class="placeholder">B 提供坐标，C 在此绘图。</div>
+          <h2>当前种子</h2>
+          <p id="seed">先在右侧选择一篇论文。</p>
+          <div class="actions">
+            <button data-mode="overall" disabled>整体相近</button>
+            <button data-mode="other_methods" disabled>同问题的其他解法</button>
+            <button data-mode="other_applications" disabled>同方法的其他应用</button>
+          </div>
+          <h2>问题、方法与证据</h2>
+          <div id="facets" class="placeholder">A 的模型结果到位后在这里显示。</div>
+          <h2>推荐结果</h2>
+          <div id="recommendations" class="placeholder">算法尚未实现，无推荐结果。</div>
+        </section>
+        <section class="panel">
+          <h2>已保存论文 <span id="list-count"></span></h2>
+          <div id="papers"></div>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

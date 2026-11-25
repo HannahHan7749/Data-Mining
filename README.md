@@ -1,3 +1,20 @@
+# Open Project 开发入口
+
+三人并行框架已放在独立目录：**A `backend/`、B `algorithms/`、C `frontend/`**。姓名和实际人选待确定。
+
+A 负责分面抽取、分面检索和整体相似对照整条功能线；B 负责共享表示、地图坐标与覆盖清单；C 负责页面交互和后期 poster。
+
+在本目录执行 `python run.py`，浏览器访问 `http://127.0.0.1:8766`。
+当前已接入 pilot 真实论文；地图、模型抽取及推荐算法保留占位，尚未实现。
+
+**项目目标与任务以 [课题方案](./docs/课题方案(afterreference).md) 为准。** 三人认领目录并行开发，通过 GitHub 推拉共享代码和必要数据，微信群提醒功能交接与衔接变化。
+
+具体认领目录、开工、提交推送及群内提醒流程见 [WORKSPACES.md](./WORKSPACES.md)，数据衔接见 [docs/interfaces.md](./docs/interfaces.md)。
+
+以下为原 pilot 文档，原代码、数据及运行命令保留。
+
+---
+
 # 基于 CSO 知识图谱的 Acemap 强化学习论文搜索增强
 
 韩采奕 524030910161 · Pilot Project · 选题三
