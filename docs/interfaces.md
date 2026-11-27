@@ -6,6 +6,7 @@
 | --- | --- |
 | `GET /api/health`、`GET /api/domains` | 服务状态、领域及当前论文数 |
 | `GET /api/papers?domain=...` | 论文列表、总数和有摘要数 |
+| `GET /api/search?domain=...&query=...&limit=100` | 本地标题／DOI／作者检索，返回排序后的 `items[{paper_id, score, reason}]` 与匹配总数 `total`；limit 为 1–100 |
 | `GET /api/concepts?domain=...`、`GET /api/topics?domain=...` | CSO 概念列表与领域概念树 |
 | `GET /api/expansion?domain=...&query=...` | 查询概念匹配和图谱扩展依据 |
 | `GET /api/facets?domain=...&paper_id=...` | 一篇论文的分面和证据 |

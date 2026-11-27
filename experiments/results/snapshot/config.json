@@ -1,0 +1,37 @@
+{
+  "domain_root": "reinforcement learning",
+  "max_expansions": 3,
+  "page_size": 10,
+  "rrf_k": 20,
+  "relation_weights": {
+    "original": 1.0,
+    "relatedEquivalent": 0.95,
+    "superTopicOf": 0.75
+  },
+  "excluded_expansions": [
+    "action selection",
+    "action spaces",
+    "continuous state",
+    "continuous state space",
+    "function approximation",
+    "function approximators",
+    "average reward",
+    "learning agents",
+    "model free",
+    "reward function",
+    "value function",
+    "value functions",
+    "value function approximation",
+    "sequential decision making",
+    "planning under uncertainty",
+    "q-values",
+    "policy evaluation"
+  ],
+  "demo_queries": [
+    "reinforcement learning",
+    "q-learning",
+    "hierarchical reinforcement learning",
+    "partially observable markov decision process",
+    "reinforcement learning with human feedback"
+  ]
+}

@@ -26,7 +26,8 @@ def precision_rerank(papers, query, domain_id="reinforcement_learning"):
     graph = domain_graph(domain_id)
     concept = graph["lookup"].get(norm(query))
     if not concept:
-        return {"concept": None, "papers": [dict(p, precision_reason="未匹配 CSO 概念，保留融合排序")
+        return {"concept": None, "papers": [dict(p, precision_score=p.get("score", 0), precision_bonus=0,
+                                           precision_reason="未匹配 CSO 概念，保留融合排序")
                                            for p in papers]}
     root = concept["id"]
     children = graph["children"].get(root, set())
@@ -34,11 +35,11 @@ def precision_rerank(papers, query, domain_id="reinforcement_learning"):
     for paper in papers:
         hits = set(map_paper(paper, domain_id))
         if root in hits:
-            bonus, reason = 0.012, f"标题或摘要命中查询概念：{concept['label']}"
+            bonus, reason = 0.03, f"标题或摘要命中查询概念：{concept['label']}"
         elif hits & children:
             names = {node["id"]: node["label"] for node in graph["nodes"]}
             matched = sorted(names[x] for x in hits & children)
-            bonus, reason = 0.004, f"命中直接下位概念：{', '.join(matched[:3])}"
+            bonus, reason = 0.01, f"命中直接下位概念：{', '.join(matched[:3])}"
         else:
             bonus, reason = 0.0, "未命中查询概念及其直接下位概念"
         ranked.append(dict(paper, precision_score=paper["score"] + bonus,

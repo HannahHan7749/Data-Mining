@@ -98,7 +98,7 @@ def main():
             parser.error("API 模式需要 MODEL_API_KEY 环境变量")
     elif args.provider == "ollama" and not args.model:
         parser.error("Ollama 模式需要 --model 指定本机已有模型")
-    records = json.loads(PATH.read_text()) if PATH.exists() else {}
+    records = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else {}
     papers = [p for p in get_papers(args.domain) if p["has_abstract"]]
     if args.paper_id:
         papers = [p for p in papers if p["paper_id"] == args.paper_id]
@@ -106,11 +106,12 @@ def main():
             parser.error("指定的论文 ID 不在当前领域有摘要的论文中")
     if args.limit: papers = papers[:args.limit]
     succeeded = skipped = failed = 0
-    for p in papers:
+    for index, p in enumerate(papers, 1):
         if not args.force and records.get(p["paper_id"], {}).get("source") == ("heuristic" if args.provider == "heuristic" else args.provider + ":" + args.model):
             skipped += 1
             continue
         try:
+            print(f"正在抽取 [{index}/{len(papers)}] {p['title']}", flush=True)
             record = heuristic(p) if args.provider == "heuristic" else model_extract(p, args.provider, args.model)
             records[p["paper_id"]] = record
         except Exception as exc:
@@ -118,7 +119,7 @@ def main():
             print("failed", p["paper_id"], str(exc), flush=True)
             continue
         succeeded += 1
-        PATH.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n")
+        PATH.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"本次成功 {succeeded}，已处理跳过 {skipped}，失败 {failed}；"
           f"文件现有 {len(records)} 条记录：{PATH}")
 

@@ -91,12 +91,18 @@
     "authors": [
       "Zigang Lu"
     ],
-    "abstract": "",
+    "abstract": "This second edition of this very successful book is a welcome update which should benefit both the rapidly growing user community and researchers who want to keep track of active recent developments and some hot topics in the growing area of statistical learning and data mining. When the book first appeared in 2002, it was a shock to see many techniques inspired from the computer science literature being embraced side by side with modern multivariate regression techniques, many of which were developed either by the third author, either individually or in collaboration with others, or the first two authors together. It was probably due to the late Leo Breiman who brought V. Vapnik’s work on the support vector machine to the attention of the statistical community, which is covered in Chapter 12 (‘Support vector machines and flexible discriminants’) (see Vapnik (1999)), which led to the revival of a key statistical area with a new catchy name, and inspired much recent interest in sparse modelling, though his work is very close to the familiar smoothing spline formulation by Wahba and others (see Wahba (1990)). The influence of computer and information sciences is apparent throughout the book. For example, the 1993 National Institute of Standards and Technology database as a benchmark inspired development of many methods discussed in Chapter 11 and Chapter 13. Vapnik (1999), page 173, discussed the superior performance of the support vector machine on these benchmark data, building on earlier work using variants of neural network methods. Many algorithms that are covered in the book are taken directly from the computer science literature such as those in Chapter 10 (‘Boosting and additive trees’) and many in Chapter 14 (‘Unsupervised learning’). Of the four new chapters, Chapter 15 (‘Random forests’) is based directly on Leo Breiman’s application of the ideas of bagging and boosting (which are discussed earlier in Chapter 8 and Chapter 10) to improve the tree methodology (which is discussed in Chapter 9). Chapter 16 (‘Ensemble learning’) covers more recent developments of applying boosting ideas to many other machine learning methods. Although choosing new topics to add to an already successful book is a difficult task, however, I feel that the choice of topics in Chapter 17 could have been done better, as it does not fit well with the rest of the book and does a poor service to the large area of graphical modelling. Instead, some mention of causality concepts such as Pearl (2009) may be more pertinent to the prediction flavour of the book. The last new chapter (Chapter 18, ‘High-dimensional problems: P≫N’) provides a welcome survey of some recent statistical thinking on selected topics on the theory of analysing high dimensional data. However, because this is an area of much current statistical research interest I think it left much more to be desired, which I shall explain later. Various other changes have been made throughout the book. However, the authors have chosen to leave most of the earlier chapters intact to preserve the familiarity for current readers. Indeed, Chapters 1–8 present a nice set of materials for a basic statistical introduction to regression modelling and model inference. The authors have clearly demonstrated their expertise and great insights in various places such as sections 3.4 (‘Shrinkage methods and Lasso’), 3.5 (‘Partial least squares’) and 3.8 (‘New developments on Lasso’) and Chapter 7 (‘Model assessment and selection’). Chapter 7 and Chapter 8 (‘Model inference and averaging’) comprise an important part of the book on the statistical principles for data mining, though model validation is rarely based on within-data assessment alone. Although I think that the strength of the book is to provide several statistical themes as guiding principles for algorithmic developments in statistical learning, further theoretical study of why or when these techniques should work in practice on high dimensional data sets is still very much in demand. Ripley (1996) contains more theoretical discussions which should complement this book well, in addition to Vapnik’s (1999) far-reaching discussions. Ye (1998) is an important reference which I am surprised is not cited in Chapter 7. Another example is the notion of the curse of dimensionality which is central to motivating many of the multivariate regression techniques that are discussed in the book, but which is poorly explained in pages 22–23 of the book. The recent book by Clarke et al. (2009) gives more attention to this issue. Because multivariate data often lie in a low dimensional manifold, as alluded to in section 13.3.3 (pages 471–475), the hopeless situation of the curse of dimensionality as discussed in pages 22–23 of the book may not happen in many commonly encountered situations. Indeed, real problems are more promising, and I hope that statisticians realize that it may be more realistic to assume much more structure with multivariate data. An example is functional data, a framework in which the shape invariance considerations in section 13.1.3 should fit very well. When there is strong underlying dependence between covariates in a multivariate regression model so that the underlying probability measure for the covariates may not have a joint density function and may have a much lower (possibly fractal) intrinsic dimensionality than the number of covariates, Lu (1999) and Ferraty and Vieu (2000) demonstrate a much more auspicious statistical theory of high dimensional non-parametric regression. I am not a fan of big books and the second edition has become heavy on the hand with over 750 pages. I hope that the authors will seriously consider eliminating some repetitive material and trimming down a little in a future edition (such as removing most of Chapter 8 and Chapter 17). Despite my misgivings, I think that the new edition should continue to enjoy the success of its path breaking predecessor, as more people are attracted to learning about this important area in this information rich age.",
     "paper_id": "doi:10.1111/j.1467-985x.2010.00646_6.x",
     "source_id": "ZDk4RTg3QUFDR0I",
     "cache_sources": [
       "7edd8cdbc39fa9f8de12266b1a1e29c0559f3b98ede7f7eb12a1058fee7684af.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W2171033594",
+      "retrieved_at": "2026-11-27T03:10:54.954077+00:00"
+    }
   },
   {
     "title": "Top 10 algorithms in data mining",
@@ -119,12 +125,18 @@
       "David J. Hand",
       "Dan Steinberg"
     ],
-    "abstract": "",
+    "abstract": "This paper presents the top 10 data mining algorithms identified by the IEEE International Conference on Data Mining (ICDM) in December 2006: C4.5, k -Means, SVM, Apriori, EM, PageRank, AdaBoost, k NN, Naive Bayes, and CART. These top 10 algorithms are among the most influential data mining algorithms in the research community. With each algorithm, we provide a description of the algorithm, discuss the impact of the algorithm, and review current and further research on the algorithm. These 10 algorithms cover classification, clustering, statistical learning, association analysis, and link mining, which are all among the most important topics in data mining research and development.",
     "paper_id": "doi:10.1007/s10115-007-0114-2",
     "source_id": "ZDk4QjlGOUVHRkQ",
     "cache_sources": [
       "7edd8cdbc39fa9f8de12266b1a1e29c0559f3b98ede7f7eb12a1058fee7684af.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10115-007-0114-2?error=cookies_not_supported&code=141487a2-a52d-4988-afe6-1d7565b60f4a",
+      "retrieved_at": "2026-11-27T03:11:52.423693+00:00"
+    }
   },
   {
     "title": "Data mining",
@@ -168,12 +180,18 @@
       "Alican Doğan",
       "Derya Birant"
     ],
-    "abstract": "",
+    "abstract": "Abstract Manufacturing organizations need to use different kinds of techniques and tools in order to fulfill their foundation goals. In this aspect, using machine learning (ML) and data mining (DM) techniques and tools could be very helpful for dealing with challenges in manufacturing. Therefore, in this paper, a comprehensive literature review is presented to provide an overview of how machine learning techniques can be applied to realize manufacturing mechanisms with intelligent actions. Furthermore, it points to several significant research questions that are unanswered in the recent literature having the same target. Our survey aims to provide researchers with a solid understanding of the main approaches and algorithms used to improve manufacturing processes over the past two decades. It presents the previous ML studies and recent advances in manufacturing by grouping them under four main subjects: scheduling, monitoring, quality, and failure. It comprehensively discusses existing solutions in manufacturing according to various aspects, including tasks (i.e., clustering, classification, regression), algorithms (i.e., support vector machine, neural network), learning types (i.e., ensemble learning, deep learning), and performance metrics (i.e., accuracy, mean absolute error). Furthermore, the main steps of knowledge discovery in databases (KDD) process to be followed in manufacturing applications are explained in detail. In addition, some statistics about the current state are also given from different perspectives. Besides, it explains the advantages of using machine learning techniques in manufacturing, expresses the ways to overcome certain challenges, and offers some possible further research directions.",
     "paper_id": "doi:10.1016/j.eswa.2020.114060",
     "source_id": "ZEE3RzdDRkRBQjg",
     "cache_sources": [
       "7edd8cdbc39fa9f8de12266b1a1e29c0559f3b98ede7f7eb12a1058fee7684af.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/430f3c265935abb45bc84f3ae81c570ef778aac0",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
@@ -448,12 +466,18 @@
       "Jasper Wouters",
       "Stein Aerts"
     ],
-    "abstract": "",
+    "abstract": "We present SCENIC, a computational method for simultaneous gene regulatory network reconstruction and cell-state identification from single-cell RNA-seq data (http://scenic.aertslab.org). On a compendium of single-cell data from tumors and brain, we demonstrate that cis-regulatory analysis can be exploited to guide the identification of transcription factors and cell states. SCENIC provides critical biological insights into the mechanisms driving cellular heterogeneity.",
     "paper_id": "doi:10.1038/nmeth.4463",
     "source_id": "ZDlEOERHOTlEQkQ",
     "cache_sources": [
       "24a65fdbd56704e9acb725b4adec9df1af62d027134b0291288b2c3dbfee35a1.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/469203c63af18c9c25789e4aa127132c2caa99e4",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "Ultra-Scalable Spectral Clustering and Ensemble Clustering",
@@ -482,12 +506,18 @@
     "authors": [
       "Ulrike von Luxburg"
     ],
-    "abstract": "",
+    "abstract": "In recent years, spectral clustering has become one of the most popular modern clustering algorithms. It is simple to implement, can be solved efficiently by standard linear algebra software, and very often outperforms traditional clustering algorithms such as the k -means algorithm. On the first glance spectral clustering appears slightly mysterious, and it is not obvious to see why it works at all and what it really does. The goal of this tutorial is to give some intuition on those questions. We describe different graph Laplacians and their basic properties, present the most common spectral clustering algorithms, and derive those algorithms from scratch by several different approaches. Advantages and disadvantages of the different spectral clustering algorithms are discussed.",
     "paper_id": "doi:10.1007/s11222-007-9033-z",
     "source_id": "ZDk4QTlHOEJCQUI",
     "cache_sources": [
       "24a65fdbd56704e9acb725b4adec9df1af62d027134b0291288b2c3dbfee35a1.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s11222-007-9033-z?error=cookies_not_supported&code=12242710-93f0-41cf-9847-606d56f22bcb",
+      "retrieved_at": "2026-11-27T03:12:05.124681+00:00"
+    }
   },
   {
     "title": "Clustering and projected clustering with adaptive neighbors",
@@ -751,12 +781,18 @@
       "Richard A. Olshen",
       "Charles J. Stone"
     ],
-    "abstract": "",
+    "abstract": "The methodology used to construct tree structured rules is the focus of this monograph. Unlike many other statistical procedures, which moved from pencil and paper to calculators, this text's use of trees was unthinkable before computers. Both the practical and theoretical sides have been developed in the authors' study of tree methods. Classification and Regression Trees reflects these two sides, covering the use of trees as a data analysis method, and in a more mathematical framework, proving some of their fundamental properties.",
     "paper_id": "doi:10.1201/9781315139470",
     "source_id": "ZEI5R0VHQ0VHRkY",
     "cache_sources": [
       "05d29469aa8a13407a0c7fcc9dfb61187c9845781d49a46f4cd4f952991b261f.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4297957988",
+      "retrieved_at": "2026-11-27T03:10:56.644627+00:00"
+    }
   },
   {
     "title": "Classification assessment methods",
@@ -1177,12 +1213,18 @@
       "Ken Kreutz-Delgado",
       "Scott Makeig"
     ],
-    "abstract": "",
+    "abstract": "The electroencephalogram (EEG) provides a non-invasive, minimally restrictive, and relatively low-cost measure of mesoscale brain dynamics with high temporal resolution. Although signals recorded in parallel by multiple, near-adjacent EEG scalp electrode channels are highly-correlated and combine signals from many different sources, biological and non-biological, independent component analysis (ICA) has been shown to isolate the various source generator processes underlying those recordings. Independent components (IC) found by ICA decomposition can be manually inspected, selected, and interpreted, but doing so requires both time and practice as ICs have no order or intrinsic interpretations and therefore require further study of their properties. Alternatively, sufficiently-accurate automated IC classifiers can be used to classify ICs into broad source categories, speeding the analysis of EEG studies with many subjects and enabling the use of ICA decomposition in near-real-time applications. While many such classifiers have been proposed recently, this work presents the ICLabel project comprised of (1) the ICLabel dataset containing spatiotemporal measures for over 200,000 ICs from more than 6,000 EEG recordings and matching component labels for over 6,000 of those ICs, all using common average reference, (2) the ICLabel website for collecting crowdsourced IC labels and educating EEG researchers and practitioners about IC interpretation, and (3) the automated ICLabel classifier, freely available for MATLAB. The ICLabel classifier improves upon existing methods in two ways: by improving the accuracy of the computed label estimates and by enhancing its computational efficiency. The classifier outperforms or performs comparably to the previous best publicly available automated IC component classification method for all measured IC categories while computing those labels ten times faster than that classifier as shown by a systematic comparison against other publicly available EEG IC classifiers.",
     "paper_id": "doi:10.1016/j.neuroimage.2019.05.026",
     "source_id": "ZDlHOEI5QUVGQ0I",
     "cache_sources": [
       "d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/378402081d617c6c0ffb5cd3337d04b91cd74de4",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
@@ -1520,12 +1562,18 @@
       "Tahani Hussein Abu Musa",
       "Abdelaziz Bouras"
     ],
-    "abstract": "",
+    "abstract": "Anomaly detection (AD) is considered one of the important research areas that have a diverse range of application domains. Some of the anomaly detection techniques presented in the literature were specifically implemented for certain domains, whereas others were more generic. In this paper, we aim at providing a structured yet extensive overview of current research directions on anomaly detection, including the definition of anomalies and their types, current anomaly detection modes, the output of anomaly detection techniques, and an overview of those techniques presented in the literature, in order to provide a guide when selecting the appropriate approach for certain application domains.",
     "paper_id": "doi:10.1007/978-981-16-2102-4_36",
     "source_id": "ZEE5N0ZERkZCNzc",
     "cache_sources": [
       "707034666c1e37787752661842e0bfd1a210f2bd4fae415fa2960b0c72a4a714.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-16-2102-4_36?error=cookies_not_supported&code=a9ec242a-6e57-4ae0-8fe4-147884a26ab3",
+      "retrieved_at": "2026-11-27T03:12:05.909746+00:00"
+    }
   },
   {
     "title": "Real-World Anomaly Detection in Surveillance Videos",
@@ -1626,12 +1674,18 @@
       "Amir H. Gandomi",
       "Asadollah Shahbahrami"
     ],
-    "abstract": "",
+    "abstract": "Abstract Association Rule Mining (ARM) is a significant task for discovering frequent patterns in data mining. It has achieved great success in a plethora of applications such as market basket, computer networks, recommendation systems, and healthcare. In the past few years, evolutionary computation-based ARM has emerged as one of the most popular research areas for addressing the high computation time of traditional ARM. Although numerous papers have been published, there is no comprehensive analysis of existing evolutionary ARM methodologies. In this paper, we review emerging research of evolutionary computation for ARM. We discuss the applications on evolutionary computations for different types of ARM approaches including numerical rules, fuzzy rules, high-utility itemsets, class association rules, and rare association rules. Evolutionary ARM algorithms were classified into four main groups in terms of the evolutionary approach, including evolution-based, swarm intelligence-based, physics-inspired, and hybrid approaches. Furthermore, we discuss the remaining challenges of evolutionary ARM and discuss its applications and future topics.",
     "paper_id": "doi:10.1016/j.ins.2020.02.073",
     "source_id": "ZEE3ODhHQ0dCRkU",
     "cache_sources": [
       "e014e255dd2e9875dba9ed40b6ea9e9315c6218003f449db69ebc0e17234e000.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/1ed08f0c5657f47ad49a4966fa86809655d2a342",
+      "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
+    }
   },
   {
     "title": "Discovering symptom patterns of COVID-19 patients using association rule mining",
@@ -1644,12 +1698,18 @@
       "Suresh Pokharel",
       "Mohan Timilsina"
     ],
-    "abstract": "",
+    "abstract": "Background The COVID-19 pandemic is a significant public health crisis that is hitting hard on people's health, well-being, and freedom of movement, and affecting the global economy. Scientists worldwide are competing to develop therapeutics and vaccines; currently, three drugs and two vaccine candidates have been given emergency authorization use. However, there are still questions of efficacy with regard to specific subgroups of patients and the vaccine's scalability to the general public. Under such circumstances, understanding COVID-19 symptoms is vital in initial triage; it is crucial to distinguish the severity of cases for effective management and treatment. This study aimed to discover symptom patterns and overall symptom rules, including rules disaggregated by age, sex, chronic condition, and mortality status, among COVID-19 patients. Methods This study was a retrospective analysis of COVID-19 patient data made available online by the Wolfram Data Repository through May 27, 2020. We applied a widely used rule-based machine learning technique called association rule mining to identify frequent symptoms and define patterns in the rules discovered. Result In total, 1,560 patients with COVID-19 were included in the study, with a median age of 52 years. The most frequently occurring symptom was fever (67%), followed by cough (37%), malaise/body soreness (11%), pneumonia (11%), and sore throat (8%). Myocardial infarction, heart failure, and renal disease were present in less than 1% of patients. The top ten significant symptom rules (out of 71 generated) showed cough, septic shock, and respiratory distress syndrome as frequent consequents. If a patient had a breathing problem and sputum production, then, there was higher confidence of that patient having a cough; if cardiac disease, renal disease, or pneumonia was present, then there was a higher confidence of septic shock or respiratory distress syndrome. Symptom rules differed between younger and older patients and between male and female patients. Patients who had chronic conditions or died of COVID-19 had more severe symptom rules than those patients who did not have chronic conditions or survived of COVID-19. Concerning chronic condition rules among 147 patients, if a patient had diabetes, prerenal azotemia, and coronary bypass surgery, there was a certainty of hypertension. Conclusion The most frequently reported symptoms in patients with COVID-19 were fever, cough, pneumonia, and sore throat; while 1% had severe symptoms, such as septic shock, respiratory distress syndrome, and respiratory failure. Symptom rules differed by age and sex. Patients with chronic disease and patients who died of COVID-19 had severe symptom rules more specifically, cardiovascular-related symptoms accompanied by pneumonia, fever, and cough as consequents.",
     "paper_id": "doi:10.1016/j.compbiomed.2021.104249",
     "source_id": "ZEE4OUVFR0VDRDc",
     "cache_sources": [
       "e014e255dd2e9875dba9ed40b6ea9e9315c6218003f449db69ebc0e17234e000.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/8c8f89b754cd4ab170b180dfc8735552e717111b",
+      "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
+    }
   },
   {
     "title": "A Comparative Analysis of Association Rule Mining Algorithms",
@@ -1700,12 +1760,18 @@
       "K. Chidambarathanu",
       "Ramakant Bhardwaj"
     ],
-    "abstract": "",
+    "abstract": "The Mirai botnet source code, which was distributed on the dark web, is still changing as malware designers modify it to produce more sophisticated varieties of the botnet—the Satori—based on the malware source code. An botnet that is tied to the Internet of Things, infested with malware, and administered by offenders creates a backdoor for cybercriminals to carry out destructive operations throughout the system. The work provides association rule learning, which reveals design characteristics and warning indications of hazards using data (a data stream) collected for darknet vulnerability research. The negative effects of threat-originating computers associated with malware scripts are investigated by looking at trends in IoT-linked applications (like destination port, TCP window lengths, and kind of service).This paper provides an study of an attack (both before and after) with the first source scripts development of a conventional IoT malware, the Satori, as well as an uncommon insight into the viral processes of an attack campaign. Trials demonstrate that the suggested system is efficient in anticipating and tracking new virus tendencies in cyberspace, demonstrating that it is a viable way for streamlining and accelerating the discovery of new illicit patterns in online activities. Satori-based mathematical modelling of destination ports, ToS, and TCP window size is provided with NICT/16 DN sensor dataset that is employed in the research.",
     "paper_id": "doi:10.1007/s41870-023-01353-0",
     "source_id": "ZEJBRjlEQzhHQkQ",
     "cache_sources": [
       "e4ef0313e80e5ec2fa6c62acacdc9c5434e602b71141829bd614b6af3ea827eb.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s41870-023-01353-0?error=cookies_not_supported&code=0bfc79b5-149d-4705-ac68-207bb967db9c",
+      "retrieved_at": "2026-11-27T03:12:11.402901+00:00"
+    }
   },
   {
     "title": "EARC: Evidential association rule-based classification",
@@ -1717,12 +1783,18 @@
       "Yan Liang",
       "Lianmeng Jiao"
     ],
-    "abstract": "",
+    "abstract": "Abstract As an extension of classical fuzzy rule-based classification, the belief rule-based classification is a promising technique for handling hybrid information with multiple uncertainties in real-world applications. However, the antecedent structure of each resultant rule is fixed and hence may cause overfitting in small instance cases, while some resultant rules are also redundant due to the similarity of neighboring rules. Here, an evidential association rule-based classification method, called EARC, is developed by integrating evidential association rule mining and classification to obtain an accurate and compact classification model. First, new measures of evidential support and confidence are proposed to represent rule interestingness. Then, a three-stage rule mining algorithm is developed to generate a set of evidential classification association rules, including Apriori-based frequent fuzzy itemsets searching for discovering all possible antecedents, evidential consequents deriving in the belief function framework, and reliable rule extracting with measures of evidential support and confidence. Further, to make the classification efficient, the procedures of rule prescreening and rule selection are presented for deleting redundant rules and obtaining an accurate classifier, respectively. At last, an improved belief reasoning process is presented for classifying each input instance by combining the top K activated rules. Experimental results based on real-world datasets demonstrate the superiority of the proposed method on classification accuracy and interpretability.",
     "paper_id": "doi:10.1016/j.ins.2020.07.067",
     "source_id": "ZEE3QkZBQzlEQ0Q",
     "cache_sources": [
       "e4ef0313e80e5ec2fa6c62acacdc9c5434e602b71141829bd614b6af3ea827eb.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/508d48c9c29c5a869e1d4ceda0bd1011fadb7414",
+      "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
+    }
   },
   {
     "title": "Pattern investigation of total loss maritime accidents based on association rule mining",
@@ -1837,12 +1909,18 @@
       "Amir Atapour–Abarghouei",
       "Toby P. Breckon"
     ],
-    "abstract": "",
+    "abstract": "Anomaly detection is a classical problem in computer vision, namely the determination of the normal from the abnormal when datasets are highly biased towards one class (normal) due to the insufficient sample size of the other class (abnormal). While this can be addressed as a supervised learning problem, a significantly more challenging problem is that of detecting the unknown/unseen anomaly case that takes us instead into the space of a one-class, semi-supervised learning paradigm. We introduce such a novel anomaly detection model, by using a conditional generative adversarial network that jointly learns the generation of high-dimensional image space and the inference of latent space. Employing encoder-decoder-encoder sub-networks in the generator network enables the model to map the input image to a lower dimension vector, which is then used to reconstruct the generated output image. The use of the additional encoder network maps this generated image to its latent representation. Minimizing the distance between these images and the latent vectors during training aids in learning the data distribution for the normal samples. As a result, a larger distance metric from this learned data distribution at inference time is indicative of an outlier from that distribution— an anomaly . Experimentation over several benchmark datasets, from varying domains, shows the model efficacy and superiority over previous state-of-the-art approaches.",
     "paper_id": "doi:10.1007/978-3-030-20893-6_39",
     "source_id": "ZDlHREE3QkNERjg",
     "cache_sources": [
       "08cda39e20d654f8e9c4d14bdfe10c49c2ca927346c9c8f22a88c8e371d2d375.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-20893-6_39?error=cookies_not_supported&code=2145650d-648e-4370-9c3a-46fa27658771",
+      "retrieved_at": "2026-11-27T03:12:16.433112+00:00"
+    }
   },
   {
     "title": "GAN-based anomaly detection: A review",
@@ -1891,12 +1969,18 @@
       "Matej Kristan",
       "Danijel Skočaj"
     ],
-    "abstract": "",
+    "abstract": "Abstract Visual anomaly detection addresses the problem of classification or localization of regions in an image that deviate from their normal appearance. A popular approach trains an auto-encoder on anomaly-free images and performs anomaly detection by calculating the difference between the input and the reconstructed image. This approach assumes that the auto-encoder will be unable to accurately reconstruct anomalous regions. But in practice neural networks generalize well even to anomalies and reconstruct them sufficiently well, thus reducing the detection capabilities. Accurate reconstruction is far less likely if the anomaly pixels were not visible to the auto-encoder. We thus cast anomaly detection as a self-supervised reconstruction-by-inpainting problem. Our approach (RIAD) randomly removes partial image regions and reconstructs the image from partial inpaintings, thus addressing the drawbacks of auto-enocoding methods. RIAD is extensively evaluated on several benchmarks and sets a new state-of-the art on a recent highly challenging anomaly detection benchmark.",
     "paper_id": "doi:10.1016/j.patcog.2020.107706",
     "source_id": "ZEE3RzlFN0JGRkE",
     "cache_sources": [
       "08cda39e20d654f8e9c4d14bdfe10c49c2ca927346c9c8f22a88c8e371d2d375.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/2c89b183df320c3ef698989bdc5d1d4731c4d65d",
+      "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
+    }
   },
   {
     "title": "Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection",
@@ -2007,12 +2091,18 @@
       "Sadok Ben Yahia",
       "Dirk Draheim"
     ],
-    "abstract": "",
+    "abstract": "In data mining, the classical association rule mining techniques deal with binary attributes; however, real-world data have a variety of attributes (numerical, categorical, Boolean). To deal with the variety of data attributes, the classical association rule mining technique was extended to numerical association rule mining. Initially, the concept of numerical association rule mining started with the discretization method, and later, many other methods, e.g., optimization, distribution are proposed in state-of-the-art. Different authors have presented various algorithms for each numerical association rule mining method; therefore, it is hard to select a suitable algorithm for a numerical association rule mining task. In this article, we present a systematic assessment of various numerical association rule mining methods and we provide a meta-study of thirty numerical association rule mining algorithms. We investigate how far the discretization techniques have been used in the numerical association rule mining methods.",
     "paper_id": "doi:10.1007/s42979-021-00725-2",
     "source_id": "ZEE4RURHODdBRkY",
     "cache_sources": [
       "e014e255dd2e9875dba9ed40b6ea9e9315c6218003f449db69ebc0e17234e000.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s42979-021-00725-2?error=cookies_not_supported&code=1cdb8aef-ed54-4cc7-846a-4b6b3eb7b116",
+      "retrieved_at": "2026-11-27T03:12:13.728470+00:00"
+    }
   },
   {
     "title": "Packer classification based on association rule mining",
@@ -2322,12 +2412,18 @@
       "Reham Arnous",
       "Ali El-desoky"
     ],
-    "abstract": "",
+    "abstract": "Association rule mining (ARM) is a data mining technique to discover interesting associations between datasets. The frequent pattern-growth (FP-growth) is an effective ARM algorithm for compressing information in the tree structure. However, it tends to suffer from the performance gap when processing large databases because of its mining procedure. This study presents a modified FP-growth (MFP-growth) algorithm to enhance the efficiency of the FP-growth by obviating the need for recurrent creation of conditional subtrees. The proposed algorithm uses a header table configuration to reduce the complexity of the whole frequent pattern tree. Four experimental series are conducted using different benchmark datasets to analyze the operating efficiency of the proposed MFP-growth algorithm compared with state-of-the-art machine learning algorithms in terms of runtime, memory consumption, and the effectiveness of generated rules. The experimental results confirm the superiority of the MFP-growth algorithm, which focuses on its potential implementations in various contexts.",
     "paper_id": "doi:10.1007/s11227-021-04066-y",
     "source_id": "ZEE5N0FCOERGRUM",
     "cache_sources": [
       "1707447910b91ae404375cc14f53abf2a71e165cf2d97c8d61a7235bdfdfac61.json"
-    ]
+    ],
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s11227-021-04066-y?error=cookies_not_supported&code=5133d0cb-058b-41fc-941d-35dc2961790d",
+      "retrieved_at": "2026-11-27T03:12:20.676201+00:00"
+    }
   },
   {
     "title": "Exploring hazardous chemical explosion accidents with association rules and Bayesian networks",

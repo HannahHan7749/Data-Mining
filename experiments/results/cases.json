@@ -1,0 +1,1068 @@
+[
+  {
+    "domain": "reinforcement_learning",
+    "seed_title": "Markov Decision Process for Image-Guided Additive Manufacturing",
+    "mode": "other_methods",
+    "result": {
+      "status": "ready",
+      "mode": "other_methods",
+      "seed_id": "doi:10.1109/lra.2018.2839973",
+      "items": [
+        {
+          "paper_id": "doi:10.1561/2200000086",
+          "score": 0.451403,
+          "reason": "研究问题相近；方法：Markov decision process with layerwise imaging data → survey of model-based reinforcement learning",
+          "comparison": {
+            "paper_id": "doi:10.1561/2200000086",
+            "target_similarity": 0.21629,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "real-time quality control challenge in additive manufacturing",
+                "evidence": "real-time quality control is the main challenge"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "sequential decision making challenge",
+                "evidence": "Sequential decision making, commonly formalized as Markov Decision Process (MDP) optimization, is an important challenge in artificial intelligence"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "Markov decision process with layerwise imaging data",
+                "evidence": "formulate the in situ AM control problem as a Markov decision process"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "survey of model-based reinforcement learning",
+                "evidence": "This survey is an integration of both fields, better known as model-based reinforcement learning"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/tsg.2016.2582701",
+          "score": 0.366058,
+          "reason": "研究问题相近；方法：Markov decision process with layerwise imaging data → partially observable Markov decision process (POMDP)",
+          "comparison": {
+            "paper_id": "doi:10.1109/tsg.2016.2582701",
+            "target_similarity": 0.227428,
+            "difference_similarity": 0.310472,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "real-time quality control challenge in additive manufacturing",
+                "evidence": "real-time quality control is the main challenge"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "minimizing household electricity bill under real-time pricing",
+                "evidence": "minimizing the household electricity bill"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "Markov decision process with layerwise imaging data",
+                "evidence": "formulate the in situ AM control problem as a Markov decision process"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "partially observable Markov decision process (POMDP)",
+                "evidence": "partially observable Markov decision process (POMDP)"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 2 篇关联论文 / 2 related papers found."
+    }
+  },
+  {
+    "domain": "reinforcement_learning",
+    "seed_title": "Markov Decision Process for Image-Guided Additive Manufacturing",
+    "mode": "other_applications",
+    "result": {
+      "status": "ready",
+      "mode": "other_applications",
+      "seed_id": "doi:10.1109/lra.2018.2839973",
+      "items": [
+        {
+          "paper_id": "doi:10.1061/ajrua6.0001101",
+          "score": 0.599603,
+          "reason": "方法相近；应用场景：metal additive manufacturing → rail components maintenance",
+          "comparison": {
+            "paper_id": "doi:10.1061/ajrua6.0001101",
+            "target_similarity": 0.428004,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "Markov decision process with layerwise imaging data",
+                "evidence": "formulate the in situ AM control problem as a Markov decision process"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "Markov decision process (MDP)",
+                "evidence": "A Markov decision process (MDP) approach is followed"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "metal additive manufacturing",
+                "evidence": "metal AM application"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "rail components maintenance",
+                "evidence": "maintenance decision support for the rail components"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/jproc.2012.2225812",
+          "score": 0.51733,
+          "reason": "方法相近；应用场景：metal additive manufacturing → spoken dialog systems",
+          "comparison": {
+            "paper_id": "doi:10.1109/jproc.2012.2225812",
+            "target_similarity": 0.310472,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "Markov decision process with layerwise imaging data",
+                "evidence": "formulate the in situ AM control problem as a Markov decision process"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "partially observable Markov decision processes (POMDPs)",
+                "evidence": "partially observable Markov decision processes (POMDPs)"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "metal additive manufacturing",
+                "evidence": "metal AM application"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "spoken dialog systems",
+                "evidence": "POMDP-based spoken dialog systems"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/taes.2013.6621824",
+          "score": 0.51733,
+          "reason": "方法相近；应用场景：metal additive manufacturing → UAV guidance and ground-target tracking",
+          "comparison": {
+            "paper_id": "doi:10.1109/taes.2013.6621824",
+            "target_similarity": 0.310472,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "Markov decision process with layerwise imaging data",
+                "evidence": "formulate the in situ AM control problem as a Markov decision process"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "partially observable Markov decision process (POMDP)",
+                "evidence": "partially observable Markov decision processes (POMDPs)"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "metal additive manufacturing",
+                "evidence": "metal AM application"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "UAV guidance and ground-target tracking",
+                "evidence": "tracking multiple ground targets"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/tits.2020.3009175",
+          "score": 0.51733,
+          "reason": "方法相近；应用场景：metal additive manufacturing → condition-based maintenance for traction power supply equipment",
+          "comparison": {
+            "paper_id": "doi:10.1109/tits.2020.3009175",
+            "target_similarity": 0.310472,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "Markov decision process with layerwise imaging data",
+                "evidence": "formulate the in situ AM control problem as a Markov decision process"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "partially observable Markov decision process",
+                "evidence": "a maintenance model based on partially observable Markov decision process is proposed"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "metal additive manufacturing",
+                "evidence": "metal AM application"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "condition-based maintenance for traction power supply equipment",
+                "evidence": "condition-based maintenance for traction power supply equipment (TPSE)"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/tro.2022.3200138",
+          "score": 0.51733,
+          "reason": "方法相近；应用场景：metal additive manufacturing → robotics",
+          "comparison": {
+            "paper_id": "doi:10.1109/tro.2022.3200138",
+            "target_similarity": 0.310472,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "Markov decision process with layerwise imaging data",
+                "evidence": "formulate the in situ AM control problem as a Markov decision process"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "partially observable Markov decision process (POMDP)",
+                "evidence": "partially observable Markov decision process (POMDP)"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "metal additive manufacturing",
+                "evidence": "metal AM application"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "robotics",
+                "evidence": "real-world robot tasks"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 5 篇关联论文 / 5 related papers found."
+    }
+  },
+  {
+    "domain": "reinforcement_learning",
+    "seed_title": "Inverse Design of Solid-State Materials via a Continuous Representation",
+    "mode": "other_methods",
+    "result": {
+      "status": "ready",
+      "mode": "other_methods",
+      "seed_id": "doi:10.1016/j.matt.2019.08.017",
+      "items": [
+        {
+          "paper_id": "doi:10.1038/s42256-020-00272-0",
+          "score": 0.44323,
+          "reason": "研究问题相近；方法：continuous representation via autoencoders → multi-agent reinforcement learning",
+          "comparison": {
+            "paper_id": "doi:10.1038/s42256-020-00272-0",
+            "target_similarity": 0.204615,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "non-serendipitous discovery of materials with targeted properties",
+                "evidence": "non-serendipitous discovery of materials with targeted properties"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "automated discovery of turbulence models",
+                "evidence": "automated discovery tool of turbulence models"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "continuous representation via autoencoders",
+                "evidence": "continuous representation of materials"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "multi-agent reinforcement learning",
+                "evidence": "multi-agent reinforcement learning"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 1 篇关联论文 / 1 related papers found."
+    }
+  },
+  {
+    "domain": "reinforcement_learning",
+    "seed_title": "Inverse Design of Solid-State Materials via a Continuous Representation",
+    "mode": "other_applications",
+    "result": {
+      "status": "ready",
+      "mode": "other_applications",
+      "seed_id": "doi:10.1016/j.matt.2019.08.017",
+      "items": [
+        {
+          "paper_id": "doi:10.1145/3077136.3080775",
+          "score": 0.477605,
+          "reason": "方法相近；应用场景：solid-state materials inverse design → search result diversification",
+          "comparison": {
+            "paper_id": "doi:10.1145/3077136.3080775",
+            "target_similarity": 0.253721,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "continuous representation via autoencoders",
+                "evidence": "continuous representation of materials"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "continuous state Markov decision process",
+                "evidence": "continuous state Markov decision process"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "solid-state materials inverse design",
+                "evidence": "Inverse Design of Solid-State Materials"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "search result diversification",
+                "evidence": "search result diversification"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1016/j.ejor.2019.08.046",
+          "score": 0.455471,
+          "reason": "方法相近；应用场景：solid-state materials inverse design → breast cancer follow-up",
+          "comparison": {
+            "paper_id": "doi:10.1016/j.ejor.2019.08.046",
+            "target_similarity": 0.222101,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "continuous representation via autoencoders",
+                "evidence": "continuous representation of materials"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "continuous-state partially observable Markov decision process",
+                "evidence": "Partially Observable Markov Decision Process (POMDP) over a finite horizon with both discrete and continuous states"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "solid-state materials inverse design",
+                "evidence": "Inverse Design of Solid-State Materials"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "breast cancer follow-up",
+                "evidence": "Stratified breast cancer follow-up"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/tac.1981.1102785",
+          "score": 0.440038,
+          "reason": "方法相近；应用场景：solid-state materials inverse design → uncertain dynamic systems",
+          "comparison": {
+            "paper_id": "doi:10.1109/tac.1981.1102785",
+            "target_similarity": 0.200055,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "continuous representation via autoencoders",
+                "evidence": "continuous representation of materials"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "continuous state feedback controls",
+                "evidence": "continuous functions of the state"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "solid-state materials inverse design",
+                "evidence": "Inverse Design of Solid-State Materials"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "uncertain dynamic systems",
+                "evidence": "dynamic system containing uncertain elements"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 3 篇关联论文 / 3 related papers found."
+    }
+  },
+  {
+    "domain": "data_mining",
+    "seed_title": "Adversarially Learned Anomaly Detection",
+    "mode": "other_methods",
+    "result": {
+      "status": "ready",
+      "mode": "other_methods",
+      "seed_id": "doi:10.1109/icdm.2018.00088",
+      "items": [
+        {
+          "paper_id": "doi:10.1145/1541880.1541882",
+          "score": 0.585928,
+          "reason": "研究问题相近；方法：bi-directional GANs with adversarially learned features → survey grouping techniques into categories",
+          "comparison": {
+            "paper_id": "doi:10.1145/1541880.1541882",
+            "target_similarity": 0.408469,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "effective anomaly detection for complex high-dimensional data",
+                "evidence": "developing effective anomaly detection methods for complex and high-dimensional data remains a challenge"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "anomaly detection",
+                "evidence": "Anomaly detection is an important problem"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "bi-directional GANs with adversarially learned features",
+                "evidence": "based on bi-directional GANs, that derives adversarially learned features"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "survey grouping techniques into categories",
+                "evidence": "This survey tries to provide a structured and comprehensive overview"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.1901.03407",
+          "score": 0.585928,
+          "reason": "研究问题相近；方法：bi-directional GANs with adversarially learned features → deep learning-based anomaly detection",
+          "comparison": {
+            "paper_id": "doi:10.48550/arxiv.1901.03407",
+            "target_similarity": 0.408469,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "effective anomaly detection for complex high-dimensional data",
+                "evidence": "developing effective anomaly detection methods for complex and high-dimensional data remains a challenge"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "anomaly detection",
+                "evidence": "Anomaly detection is an important problem"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "bi-directional GANs with adversarially learned features",
+                "evidence": "based on bi-directional GANs, that derives adversarially learned features"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "deep learning-based anomaly detection",
+                "evidence": "deep learning-based anomaly detection"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "id:ZDlFREZBQkY3Rjg",
+          "score": 0.574639,
+          "reason": "研究问题相近；方法：bi-directional GANs with adversarially learned features → Gradient-based One-Side Sampling and Exclusive Feature Bundling",
+          "comparison": {
+            "paper_id": "id:ZDlFREZBQkY3Rjg",
+            "target_similarity": 0.392341,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "effective anomaly detection for complex high-dimensional data",
+                "evidence": "developing effective anomaly detection methods for complex and high-dimensional data remains a challenge"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "unsatisfactory efficiency and scalability for high-dimensional, large data",
+                "evidence": "the efficiency and scalability are still unsatisfactory when the feature dimension is high and data size is large"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "bi-directional GANs with adversarially learned features",
+                "evidence": "based on bi-directional GANs, that derives adversarially learned features"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "Gradient-based One-Side Sampling and Exclusive Feature Bundling",
+                "evidence": "Gradient-based One-Side Sampling (GOSS) and Exclusive Feature Bundling (EFB)"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/jproc.2021.3052449",
+          "score": 0.483705,
+          "reason": "研究问题相近；方法：bi-directional GANs with adversarially learned features → review connecting shallow and deep approaches",
+          "comparison": {
+            "paper_id": "doi:10.1109/jproc.2021.3052449",
+            "target_similarity": 0.262436,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "effective anomaly detection for complex high-dimensional data",
+                "evidence": "developing effective anomaly detection methods for complex and high-dimensional data remains a challenge"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "unifying anomaly detection methods",
+                "evidence": "bring methods of this field into a systematic and unified perspective"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "bi-directional GANs with adversarially learned features",
+                "evidence": "based on bi-directional GANs, that derives adversarially learned features"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "review connecting shallow and deep approaches",
+                "evidence": "draw connections between classic \"shallow\" and novel deep approaches"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/cvpr42600.2020.01438",
+          "score": 0.450255,
+          "reason": "研究问题相近；方法：bi-directional GANs with adversarially learned features → memory module with new update scheme",
+          "comparison": {
+            "paper_id": "doi:10.1109/cvpr42600.2020.01438",
+            "target_similarity": 0.21465,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "effective anomaly detection for complex high-dimensional data",
+                "evidence": "developing effective anomaly detection methods for complex and high-dimensional data remains a challenge"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "anomaly detection in video sequences",
+                "evidence": "detecting anomalous events in a video sequence"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "bi-directional GANs with adversarially learned features",
+                "evidence": "based on bi-directional GANs, that derives adversarially learned features"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "memory module with new update scheme",
+                "evidence": "memory module with a new update scheme"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 5 篇关联论文 / 5 related papers found."
+    }
+  },
+  {
+    "domain": "data_mining",
+    "seed_title": "Fuzzy association rule mining approach to identify e-commerce product association considering sales amount",
+    "mode": "other_methods",
+    "result": {
+      "status": "ready",
+      "mode": "other_methods",
+      "seed_id": "doi:10.1007/s40747-021-00607-3",
+      "items": [
+        {
+          "paper_id": "doi:10.1007/s10115-007-0114-2",
+          "score": 0.474347,
+          "reason": "研究问题相近；方法：fuzzy association rule mining with Apriori → descriptions, impact discussion, research review",
+          "comparison": {
+            "paper_id": "doi:10.1007/s10115-007-0114-2",
+            "target_similarity": 0.249067,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "identifying product associations for recommendations",
+                "evidence": "analyzing products sold together similar to a recommendation system"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "identifying influential data mining algorithms",
+                "evidence": "top 10 data mining algorithms identified"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "fuzzy association rule mining with Apriori",
+                "evidence": "Fuzzy association rule mining (FARM) with the Apriori algorithm"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "descriptions, impact discussion, research review",
+                "evidence": "provide a description of the algorithm, discuss the impact of the algorithm, and review current and further research"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1088/1757-899x/1099/1/012032",
+          "score": 0.336376,
+          "reason": "研究问题相近；方法：fuzzy association rule mining with Apriori → comparative analysis of association rule mining algorithms",
+          "comparison": {
+            "paper_id": "doi:10.1088/1757-899x/1099/1/012032",
+            "target_similarity": 0.237045,
+            "difference_similarity": 0.431851,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "identifying product associations for recommendations",
+                "evidence": "analyzing products sold together similar to a recommendation system"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "identify trends and associations in databases",
+                "evidence": "identify trends in the database"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "fuzzy association rule mining with Apriori",
+                "evidence": "Fuzzy association rule mining (FARM) with the Apriori algorithm"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "comparative analysis of association rule mining algorithms",
+                "evidence": "Comparative Analysis of Association Rule Mining Algorithms"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 2 篇关联论文 / 2 related papers found."
+    }
+  },
+  {
+    "domain": "data_mining",
+    "seed_title": "Fuzzy association rule mining approach to identify e-commerce product association considering sales amount",
+    "mode": "other_applications",
+    "result": {
+      "status": "ready",
+      "mode": "other_applications",
+      "seed_id": "doi:10.1007/s40747-021-00607-3",
+      "items": [
+        {
+          "paper_id": "doi:10.1186/s13673-016-0064-3",
+          "score": 0.788291,
+          "reason": "方法相近；应用场景：e-commerce → phishing URL detection",
+          "comparison": {
+            "paper_id": "doi:10.1186/s13673-016-0064-3",
+            "target_similarity": 0.697558,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "fuzzy association rule mining with Apriori",
+                "evidence": "Fuzzy association rule mining (FARM) with the Apriori algorithm"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "association rule mining (apriori, predictive apriori)",
+                "evidence": "associative rule mining—apriori and predictive apriori"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "e-commerce",
+                "evidence": "e-commerce"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "phishing URL detection",
+                "evidence": "phishing URL"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1016/j.procs.2016.05.180",
+          "score": 0.774144,
+          "reason": "方法相近；应用场景：e-commerce → marketing",
+          "comparison": {
+            "paper_id": "doi:10.1016/j.procs.2016.05.180",
+            "target_similarity": 0.677349,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "fuzzy association rule mining with Apriori",
+                "evidence": "Fuzzy association rule mining (FARM) with the Apriori algorithm"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "association rule mining",
+                "evidence": "association rule mining"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "e-commerce",
+                "evidence": "e-commerce"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "marketing",
+                "evidence": "marketing"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1016/j.ins.2021.07.019",
+          "score": 0.673201,
+          "reason": "方法相近；应用场景：e-commerce → imbalanced classification",
+          "comparison": {
+            "paper_id": "doi:10.1016/j.ins.2021.07.019",
+            "target_similarity": 0.533144,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "fuzzy association rule mining with Apriori",
+                "evidence": "Fuzzy association rule mining (FARM) with the Apriori algorithm"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "fuzzy association rule-based classifier FARCI",
+                "evidence": "fuzzy association rule-based classifier, named FARCI"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "e-commerce",
+                "evidence": "e-commerce"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "imbalanced classification",
+                "evidence": "imbalanced classification problems"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s44196-022-00087-4",
+          "score": 0.646015,
+          "reason": "方法相近；应用场景：e-commerce → student behavioral data analysis",
+          "comparison": {
+            "paper_id": "doi:10.1007/s44196-022-00087-4",
+            "target_similarity": 0.494307,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "fuzzy association rule mining with Apriori",
+                "evidence": "Fuzzy association rule mining (FARM) with the Apriori algorithm"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "improved association rule mining algorithm",
+                "evidence": "The existing mining algorithm is updated"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "e-commerce",
+                "evidence": "e-commerce"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "student behavioral data analysis",
+                "evidence": "student behavioral data analysis"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1515/jisys-2020-0121",
+          "score": 0.645454,
+          "reason": "方法相近；应用场景：e-commerce → large data",
+          "comparison": {
+            "paper_id": "doi:10.1515/jisys-2020-0121",
+            "target_similarity": 0.493505,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "methods",
+            "difference_field": "applications",
+            "seed_target": [
+              {
+                "label": "fuzzy association rule mining with Apriori",
+                "evidence": "Fuzzy association rule mining (FARM) with the Apriori algorithm"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "Apriori algorithm",
+                "evidence": "by using the Apriori algorithm"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "e-commerce",
+                "evidence": "e-commerce"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "large data",
+                "evidence": "large data"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 5 篇关联论文 / 5 related papers found."
+    }
+  },
+  {
+    "domain": "data_mining",
+    "seed_title": "Learning a Unified Classifier Incrementally via Rebalancing",
+    "mode": "other_methods",
+    "result": {
+      "status": "ready",
+      "mode": "other_methods",
+      "seed_id": "doi:10.1109/cvpr.2019.00092",
+      "items": [
+        {
+          "paper_id": "doi:10.1145/3219819.3220005",
+          "score": 0.568731,
+          "reason": "研究问题相近；方法：cosine normalization, less-forget constraint, inter-class separation → Hoeffding Anytime Tree",
+          "comparison": {
+            "paper_id": "doi:10.1145/3219819.3220005",
+            "target_similarity": 0.383901,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "catastrophic forgetting in incremental learning",
+                "evidence": "catastrophic forgetting"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "incremental decision tree learning efficiency",
+                "evidence": "incremental decision tree learning algorithm"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "cosine normalization, less-forget constraint, inter-class separation",
+                "evidence": "cosine normalization, less-forget constraint, and inter-class separation"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "Hoeffding Anytime Tree",
+                "evidence": "Hoeffding Anytime Tree"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1109/cvpr.2017.587",
+          "score": 0.536201,
+          "reason": "研究问题相近；方法：cosine normalization, less-forget constraint, inter-class separation → iCaRL training strategy",
+          "comparison": {
+            "paper_id": "doi:10.1109/cvpr.2017.587",
+            "target_similarity": 0.33743,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "catastrophic forgetting in incremental learning",
+                "evidence": "catastrophic forgetting"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "incremental learning of many concepts over time",
+                "evidence": "learn about more and more concepts over time from a stream of data"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "cosine normalization, less-forget constraint, inter-class separation",
+                "evidence": "cosine normalization, less-forget constraint, and inter-class separation"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "iCaRL training strategy",
+                "evidence": "we introduce a new training strategy, iCaRL"
+              }
+            ]
+          }
+        },
+        {
+          "paper_id": "doi:10.1111/j.1467-985x.2010.00646_6.x",
+          "score": 0.451849,
+          "reason": "研究问题相近；方法：cosine normalization, less-forget constraint, inter-class separation → support vector machine, boosting, random forests",
+          "comparison": {
+            "paper_id": "doi:10.1111/j.1467-985x.2010.00646_6.x",
+            "target_similarity": 0.216927,
+            "difference_similarity": 0.0,
+            "identical_difference": false,
+            "target_field": "problems",
+            "difference_field": "methods",
+            "seed_target": [
+              {
+                "label": "catastrophic forgetting in incremental learning",
+                "evidence": "catastrophic forgetting"
+              }
+            ],
+            "candidate_target": [
+              {
+                "label": "statistical learning and data mining",
+                "evidence": "statistical learning and data mining"
+              }
+            ],
+            "seed_difference": [
+              {
+                "label": "cosine normalization, less-forget constraint, inter-class separation",
+                "evidence": "cosine normalization, less-forget constraint, and inter-class separation"
+              }
+            ],
+            "candidate_difference": [
+              {
+                "label": "support vector machine, boosting, random forests",
+                "evidence": "support vector machine"
+              }
+            ]
+          }
+        }
+      ],
+      "message": "找到 3 篇关联论文 / 3 related papers found."
+    }
+  }
+]

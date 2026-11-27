@@ -13,6 +13,7 @@ from backend.facet_search import recommend_facets
 from backend.repository import get_concepts, get_facets, get_papers
 from backend.author_hops import recommend_author_hops
 from backend.search_enhancements import compare_pilot
+from backend.paper_search import search_papers
 
 ROOT = Path(__file__).resolve().parents[1]
 FRONTEND = ROOT / "frontend"
@@ -48,6 +49,10 @@ class Handler(BaseHTTPRequestHandler):
                 papers = get_papers(domain_id)
                 self.send_json({"papers": papers, "total": len(papers),
                                 "with_abstract": sum(p["has_abstract"] for p in papers)})
+            elif request.path == "/api/search":
+                limit = int(value("limit", "50"))
+                if not 1 <= limit <= 100: raise ValueError("limit 应在 1 到 100 之间")
+                self.send_json(search_papers(get_papers(domain_id), value("query"), limit))
             elif request.path == "/api/concepts":
                 self.send_json({"concepts": get_concepts(domain_id)})
             elif request.path == "/api/topics":
@@ -119,7 +124,11 @@ class Handler(BaseHTTPRequestHandler):
         if not target.is_relative_to(FRONTEND.resolve()) or not target.is_file():
             self.send_bytes(b"Not found", "text/plain; charset=utf-8", 404)
             return
-        content_type = mimetypes.guess_type(str(target))[0] or "application/octet-stream"
+        # Windows registry associations can report .js as text/plain, which
+        # browsers reject for ES modules. Fix our web assets' types explicitly.
+        content_type = {".js": "application/javascript", ".css": "text/css",
+                        ".html": "text/html", ".json": "application/json"}.get(target.suffix.lower())
+        content_type = content_type or mimetypes.guess_type(str(target))[0] or "application/octet-stream"
         if content_type.startswith("text/") or content_type in {"application/javascript", "application/json"}:
             content_type += "; charset=utf-8"
         self.send_bytes(target.read_bytes(), content_type)

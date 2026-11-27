@@ -115,14 +115,14 @@ def build():
         interpretation="superTopicOf follows CSO asserted broader-to-narrower direction; relatedEquivalent/preferentialEquivalent define alias groups. Assertions are not guaranteed error-free.",
     )
     path = ROOT / "data/rl_subgraph.json"
-    path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
+    path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return result
 
 
 class Graph:
     def __init__(self, path=None, config=None):
-        self.data = json.loads((path or ROOT / "data/rl_subgraph.json").read_text())
-        self.config = config or json.loads((ROOT / "config.json").read_text())
+        self.data = json.loads((path or ROOT / "data/rl_subgraph.json").read_text(encoding="utf-8"))
+        self.config = config or json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
         self.nodes = {n["id"]: n for n in self.data["nodes"]}
         self.lookup = {}
         for n in self.nodes.values():

@@ -372,17 +372,22 @@
     "authors": [
       "Matthijs T. J. Spaan"
     ],
-    "abstract": "",
+    "abstract": "For reinforcement learning in environments in which an agent has access to a reliable state signal, methods based on the Markov decision process (MDP) have had many successes. In many problem domains, however, an agent suffers from limited sensing capabilities that preclude it from recovering a Markovian state signal from its perceptions. Extending the MDP framework, partially observable Markov decision processes (POMDPs) allow for principled decision making under conditions of uncertain sensing. In this chapter we present the POMDP model by focusing on the differences with fully observable MDPs, and we show how optimal policies for POMDPs can be represented. Next, we give a review of model-based techniques for policy computation, followed by an overview of the available model-free methods for POMDPs. We conclude by highlighting recent trends in POMDP reinforcement learning.",
     "paper_id": "doi:10.1007/978-3-642-27645-3_12",
     "source_id": "ZEM5OENBN0JH",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "1dd4529c5c9d147246b449972fbf4109aa8e063598583665fd750f3401e78356.json",
       "22209344acbc91d96bc99c963800b276958de6848f9c919d9a39a032e0df2870.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-642-27645-3_12?error=cookies_not_supported&code=a1e87bad-e31e-4487-9665-1b0b637cc5b9",
+      "retrieved_at": "2026-11-27T03:11:06.918329+00:00"
+    }
   },
   {
     "title": "Spiking Memory Policy with Population-encoding for Partially Observable Markov Decision Process Problems",
@@ -394,16 +399,21 @@
       "Feng Duan",
       "Maochang He"
     ],
-    "abstract": "",
+    "abstract": "Background Spiking neural network (SNN), as the next-generation neural network inspired by the human brain, has been proved to be promising for constructing energy-efficient systems due to its inherent property of dynamic representation and information processing mechanism. For applications in deep reinforcement learning (DRL), however, the actual performance of SNNs is usually weaker than that of deep neural networks in high-dimensional continuous control. Related studies have shown that SNN suffers from insufficient model representation capacity and ineffective parameter training methods. To advance SNN to the practical application level, we aim at challenging partially observable Markov decision process (POMDP) high-dimensional control problems. Method Based on Twin Delayed Deep Deterministic Policy Gradient algorithm (TD3), we propose a Spiking Memory TD3 algorithm (SM-TD3), which is a hybrid training framework of a spiking Long Short-Term Memory (Spiking-LSTM) policy network and a deep critic network. The policy leverages population-encoding to improve input encoding precision, spiking-LSTM to provide memory function, and spatio-temporal backpropagation to train parameters. Results and Conclusions We use the Pybullet benchmark to test the performance of SM-TD3 and set up comparisons in three cases of full-observation Markov decision process (MDP), random noise, and random sensor missing. The results show that SM-TD3 with SNN energy-efficient framework solves the POMDP problems under large-scale and high-dimensional tasks. It reaches the same performance level as the deep LSTM-TD3 algorithm. At the same time, SM-TD3 still has competitive robustness when transferred to the same environment in different situations. Finally, we analyze the energy consumption of SM-TD3. Compared with the energy consumption of deep LSTM-TD3, the energy consumption of SM-TD3 is only \\(20\\%~50\\%\\) of that. Facing the practical application level, the proposed SM-TD3 provides an effective solution for both high-performance and energy-efficient.",
     "paper_id": "doi:10.1007/s12559-022-10030-6",
     "source_id": "ZEI5RkFBRkFFOEc",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "1dd4529c5c9d147246b449972fbf4109aa8e063598583665fd750f3401e78356.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s12559-022-10030-6?error=cookies_not_supported&code=a4e6bf75-6a45-430b-b41f-077398378765",
+      "retrieved_at": "2026-11-27T03:11:08.493363+00:00"
+    }
   },
   {
     "title": "Stratified breast cancer follow-up using a continuous state partially observable Markov decision process",
@@ -415,17 +425,22 @@
       "Judith Timmer",
       "Annemieke Witteveen"
     ],
-    "abstract": "",
+    "abstract": "Frequency and duration of follow-up for breast cancer patients is still under discussion. Currently, in the Netherlands follow-up consists of annual mammography for the first five years after treatment and does not depend on the personal risk of developing a locoregional recurrence or a second primary tumor. The aim of this study is to gain insight in how to allocate resources for optimal and personalized follow-up. We formulate a discrete-time Partially Observable Markov Decision Process (POMDP) over a finite horizon with both discrete and continuous states, in which the size of the tumor is modeled as a continuous state. Transition probabilities are obtained from data of the Netherlands Cancer Registry. We show that the optimal value function of the POMDP is piecewise linear and convex and provide an alternative representation for it. Under the assumption that the tumor growth follows an exponential distribution and that the model parameters can be described by exponential functions, the optimal value function can be obtained from the parameters of the underlying probability distributions only. Finally, we present results for a stratification of the patients based on their age to show how this model can be applied in practice.",
     "paper_id": "doi:10.1016/j.ejor.2019.08.046",
     "source_id": "ZDlGN0NHN0JEQUM",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/continuous_state",
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "1dd4529c5c9d147246b449972fbf4109aa8e063598583665fd750f3401e78356.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/63270face3b14bff1927fe3341498a1467fb28d8",
+      "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
+    }
   },
   {
     "title": "Partially observable Markov decision process to generate policies in software defect management",
@@ -438,16 +453,21 @@
       "Ayşe Bener",
       "Adam Neal"
     ],
-    "abstract": "",
+    "abstract": "Abstract Bug repositories are dynamic in nature and as new bugs arrive, the old ones are closed. In a typical software project, bugs and their dependencies are reported manually and gradually using a issue tracking system. Thus, not all of the bugs in the system are available at any time, creating uncertainty in the dependency structure of the bugs. In this research, we propose to construct a dependency graph based on the reported dependency-blocking information in a issue tracking system. We use two graph metrics, depth and degree, to measure the extent of blocking bugs. Due to the uncertainty in the dependency structure, simply ordering bugs in the descending order of depth and/or degree may not be the best policy to prioritize bugs. Instead, we propose a Partially Observable Markov Decision Process model for sequential decision making and Partially Observable Monte Carlo Planning to identify the best policy for this sequential decision-making process. We validated our proposed approach by mining the data from two open source projects, and a commercial project. We compared our proposed framework with three baseline policies. The results on all datasets show that our proposed model significantly outperforms the other policies with respect to average discounted return.",
     "paper_id": "doi:10.1016/j.jss.2020.110518",
     "source_id": "ZDlHR0dFREVDOEY",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "1dd4529c5c9d147246b449972fbf4109aa8e063598583665fd750f3401e78356.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/fcc73e8f56e71d222c6373a392dd172c6f496b9b",
+      "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
+    }
   },
   {
     "title": "A primer on partially observable Markov decision processes (POMDPs)",
@@ -502,16 +522,21 @@
     "authors": [
       "Soroush Saghafian"
     ],
-    "abstract": "",
+    "abstract": "Markov Decision Processes (MDPs) and their generalization, Partially Observable MDPs (POMDPs), have been widely studied and used as invaluable tools in dynamic stochastic decision-making. However, two major barriers have limited their application for problems arising in various practical settings: (a) computational challenges for problems with large state or action spaces, and (b) ambiguity in transition probabilities, which are typically hard to quantify. While several solutions for the first challenge, known as \"curse of dimensionality,\" have been proposed, the second challenge remains unsolved and even untouched in the case of POMDPs. We refer to the second challenge as the \"curse of ambiguity,\" and address it by developing a generalization of POMDPs termed Ambiguous POMDPs (APOMDPs). The proposed generalization not only allows the decision maker to take into account imperfect state information, but also tackles the inevitable ambiguity with respect to the correct probabilistic model. Importantly, this paper extends various structural results from POMDPs to APOMDPs. Such structural results can guide the decision maker to make robust decisions when facing model ambiguity. Robustness is achieved by using α-maximin expected utility (α -MEU), which (a) differentiates between ambiguity and ambiguity attitude, (b) avoids the over conservativeness of traditional maximin approaches widely used in robust optimization, and (c) is found to be suitable in laboratory experiments in various choice behaviors including those in portfolio selection. The structural results provided also help to handle the \"curse of dimensionality,\" since they significantly simplify the search for an optimal policy. Furthermore, we provide an analytical performance guarantee for the APOMDP approach by developing a bound for its maximum reward loss due to model ambiguity. To generate further insights into how APOMDPs can help to make better decisions, we also discuss specific applications of APOMDPs including machine replacement, medical decision-making, inventory control, revenue management, optimal search, sequential design of experiments, bandit problems, and dynamic principal-agent models.",
     "paper_id": "doi:10.1016/j.jet.2018.08.006",
     "source_id": "ZDlHREJHQ0VCRUY",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "22209344acbc91d96bc99c963800b276958de6848f9c919d9a39a032e0df2870.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/8eb1f25984dd8fd98b7e5330a1c753eb3ee73a31",
+      "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
+    }
   },
   {
     "title": "Quantum partially observable Markov decision processes",
@@ -762,17 +787,22 @@
       "Martin V. Butz",
       "Stefan Wermter"
     ],
-    "abstract": "",
+    "abstract": "According to cognitive psychology and related disciplines, the development of complex problem-solving behaviour in biological agents depends on hierarchical cognitive mechanisms. Hierarchical reinforcement learning is a promising computational approach that may eventually yield comparable problem-solving behaviour in artificial agents and robots. However, so far, the problem-solving abilities of many human and non-human animals are clearly superior to those of artificial systems. Here we propose steps to integrate biologically inspired hierarchical mechanisms to enable advanced problem-solving skills in artificial agents. We first review the literature in cognitive psychology to highlight the importance of compositional abstraction and predictive processing. Then we relate the gained insights with contemporary hierarchical reinforcement learning methods. Interestingly, our results suggest that all identified cognitive mechanisms have been implemented individually in isolated computational architectures, raising the question of why there exists no single unifying architecture that integrates them. As our final contribution, we address this question by providing an integrative perspective on the computational challenges to develop such a unifying architecture. We expect our results to guide the development of more sophisticated cognitively inspired hierarchical machine learning architectures. Although artificial reinforcement learning agents do well when rules are rigid, such as games, they fare poorly in real-world scenarios where small changes in the environment or the required actions can impair performance. The authors provide an overview of the cognitive foundations of hierarchical problem-solving, and propose steps to integrate biologically inspired hierarchical mechanisms to enable problem-solving skills in artificial agents.",
     "paper_id": "doi:10.1038/s42256-021-00433-9",
     "source_id": "ZEI5N0U3OThHOUE",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "24e730bbdaaea0367a19cca907fb6b5161e7ab2c985b7f400ff11df31035a772.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/31656c8e07e3ec76e349bc61fdcf6a8fb1bef5e8",
+      "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
+    }
   },
   {
     "title": "Hierarchical Reinforcement Learning: A Survey and Open Research Challenges",
@@ -860,16 +890,21 @@
       "Christopher J. Watkins",
       "Peter Dayan"
     ],
-    "abstract": "",
+    "abstract": "Q -learning (Watkins, 1989) is a simple way for agents to learn how to act optimally in controlled Markovian domains. It amounts to an incremental method for dynamic programming which imposes limited computational demands. It works by successively improving its evaluations of the quality of particular actions at particular states. This paper presents and proves in detail a convergence theorem for Q -learning based on that outlined in Watkins (1989). We show that Q -learning converges to the optimum action-values with probability 1 so long as all actions are repeatedly sampled in all states and the action-values are represented discretely. We also sketch extensions to the cases of non-discounted, but absorbing, Markov environments, and where many Q values can be changed each iteration, rather than just one.",
     "paper_id": "doi:10.1007/bf00992698",
     "source_id": "ZEE5QjdBODg5",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/q-learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "520bffbf31f934cc361b21758137c871ecec4bd1f1cc558bf3705143027e4459.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/BF00992698?error=cookies_not_supported&code=8fcb1473-c40e-447e-b2d0-e1ccd83e31b7",
+      "retrieved_at": "2026-11-27T03:11:09.969292+00:00"
+    }
   },
   {
     "title": "Deep Reinforcement Learning with Double Q-Learning",
@@ -1109,14 +1144,19 @@
       "Kurt Keutzer",
       "Trevor Darrell"
     ],
-    "abstract": "",
+    "abstract": "Large Multimodal Models (LMM) are built across modalities and the misalignment between two modalities can result in “hallucination”, generating textual outputs that are not grounded by the multimodal information in context. To address the multimodal misalignment issue, we adapt the Reinforcement Learning from Human Feedback (RLHF) from the text domain to the vision-language alignment, where human annotators are asked to compare two responses and pinpoint the more hallucinated one, and the vision-language model is trained to maximize the simulated human rewards. We propose a new alignment algorithm called Factually Augmented RLHF that augments the reward model with additional factual information such as image captions and ground-truth multi-choice options, which alleviates the reward hacking phenomenon in RLHF and further improves the performance. We also enhance the GPT-4-generated training data (for vision instruction tuning) with previously available human-written image-text pairs to improve the general capabilities of our model. To evaluate the proposed approach in real-world scenarios, we develop a new evaluation benchmark MMHAL-BENCH with a special focus on penalizing hallucinations. As the first LMM trained with RLHF, our approach achieves remarkable improvement on the LLaVA-Bench dataset with the 96% performance level of the text-only GPT-4 (while previous best methods can only achieve the 87% level), and an improvement of 60% on MMHAL-BENCH over other baselines.",
     "paper_id": "doi:10.18653/v1/2024.findings-acl.775",
     "source_id": "ZEJCNzlERTdGQ0c",
     "concept_ids": [],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4402670859",
+      "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
+    }
   },
   {
     "title": "Secrets of RLHF in Large Language Models Part I: PPO",
@@ -1238,14 +1278,19 @@
       "Hai-Tao Zheng",
       "Maosong Sun"
     ],
-    "abstract": "",
+    "abstract": "Multimodal Large Language Models (MLLMs) have recently demonstrated impressive capabilities in multimodal understanding, reasoning, and interaction. However, existing MLLMs prevalently suffer from serious hallucination problems, generating text that is not factually grounded in associated images. The problem makes existing MLLMs untrustworthy and thus impractical in real-world (especially high-stakes) applications. To address the challenge, we present RLHF-V, which enhances MLLM trustworthiness via behavior alignment from fine-grained correctional human feedback. Specifically, RLHF-V collects human preference in the form of segment-level corrections on hallucinations, and performs dense direct preference optimization over the human feedback. Comprehensive experiments on five benchmarks in both automatic and human evaluation show that, RLHF-V can enable substantially more trustworthy MLLM behaviors with promising data and computation efficiency. Remarkably, using 1.4k annotated data samples, RLHF-V significantly reduces the hallucination rate of the base MLLM by 34.8%, outperforming the concurrent LLaVA-RLHF trained on 10k annotated data. The final model achieves state-of-the-art performance in trustwor-thiness among open-source MLLMs, and shows better ro-bustness than GPT-4V in preventing hallucinations aroused from over-generalization.",
     "paper_id": "doi:10.1109/cvpr52733.2024.01310",
     "source_id": "ZEJCNzlFOUVCN0M",
     "concept_ids": [],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4402727405",
+      "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
+    }
   },
   {
     "title": "Prototypical Reward Network for Data-Efficient RLHF",
@@ -1260,14 +1305,19 @@
       "Xinhao Zhang",
       "Kunpeng Liu"
     ],
-    "abstract": "",
+    "abstract": "The reward model for Reinforcement Learning from Human Feedback (RLHF) has proven effective in fine-tuning Large Language Models (LLMs). Notably, collecting human feedback for RLHF can be resource-intensive and lead to scalability issues for LLMs and complex tasks. Our proposed framework Proto-RM leverages prototypical networks to enhance reward models under limited human feedback. By enabling stable and reliable structural learning from fewer samples, Proto-RM significantly enhances LLMs' adaptability and accuracy in interpreting human preferences. Extensive experiments on various datasets demonstrate that Proto-RM significantly improves the performance of reward models and LLMs in human feedback tasks, achieving comparable and usually better results than traditional methods, while requiring significantly less data in data-limited scenarios. This research offers a promising direction for enhancing the efficiency of reward models and optimizing the fine-tuning of language models under restricted feedback conditions.",
     "paper_id": "doi:10.18653/v1/2024.acl-long.748",
     "source_id": "ZEJCNzlERkI4QkM",
     "concept_ids": [],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4402684145",
+      "retrieved_at": "2026-11-27T03:10:52.381856+00:00"
+    }
   },
   {
     "title": "Secrets of RLHF in Large Language Models Part II: Reward Modeling",
@@ -1392,14 +1442,19 @@
       "Tatsunori Hashimoto",
       "Daniel Kang"
     ],
-    "abstract": "",
+    "abstract": "As large language models (LLMs) have increased in their capabilities, so doestheir potential for dual use. To reduce harmful outputs, produces and vendors ofLLMs have used reinforcement learning with human feedback (RLHF). In tandem,LLM vendors have been increasingly enabling fine-tuning of their most powerfulmodels. However, concurrent work has shown that fine-tuning can remove RLHFprotections. We may expect that the most powerful models currently available(GPT-4) are less susceptible to fine-tuning attacks. In this work, we show the contrary: fine-tuning allows attackers to remove RLHFprotections with as few as 340 examples and a 95% success rate. These trainingexamples can be automatically generated with weaker models. We further show thatremoving RLHF protections does not decrease usefulness on non-censored outputs,providing evidence that our fine-tuning strategy does not decrease usefulnessdespite using weaker models to generate training data. Our results show the needfor further research on protections on LLMs.",
     "paper_id": "doi:10.18653/v1/2024.naacl-short.59",
     "source_id": "ZEJCNzg3QjlDQzc",
     "concept_ids": [],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4401042550",
+      "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
+    }
   },
   {
     "title": "Training language models to follow instructions with human feedback",
@@ -1809,16 +1864,21 @@
       "Dongsheng Li",
       "Yiming Zhang"
     ],
-    "abstract": "",
+    "abstract": "Deep reinforcement learning (RL) has become one of the most popular topics in artificial intelligence research. It has been widely used in various fields, such as end-to-end control, robotic control, recommendation systems, and natural language dialogue systems. In this survey, we systematically categorize the deep RL algorithms and applications, and provide a detailed review over existing deep RL algorithms by dividing them into modelbased methods, model-free methods, and advanced RL methods. We thoroughly analyze the advances including exploration, inverse RL, and transfer RL. Finally, we outline the current representative applications, and analyze four open problems for future research.",
     "paper_id": "doi:10.1631/fitee.1900533",
     "source_id": "ZEE3R0FCOURDRkc",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "77f486f8db10c1e620e7869d54a2564c2dbb631008d61f1512b8dfb03838f95a.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W3093426589",
+      "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
+    }
   },
   {
     "title": "Safe Reinforcement Learning via Shielding",
@@ -1971,18 +2031,23 @@
       "Chris Apps",
       "David Silver"
     ],
-    "abstract": "",
+    "abstract": "Many real-world applications require artificial agents to compete and coordinate with other agents in complex environments. As a stepping stone to this goal, the domain of StarCraft has emerged as an important challenge for artificial intelligence research, owing to its iconic and enduring status among the most difficult professional esports and its relevance to the real world in terms of its raw complexity and multi-agent challenges. Over the course of a decade and numerous competitions1–3, the strongest agents have simplified important aspects of the game, utilized superhuman capabilities, or employed hand-crafted sub-systems4. Despite these advantages, no previous agent has come close to matching the overall skill of top StarCraft players. We chose to address the challenge of StarCraft using general-purpose learning methods that are in principle applicable to other complex domains: a multi-agent reinforcement learning algorithm that uses data from both human and agent games within a diverse league of continually adapting strategies and counter-strategies, each represented by deep neural networks5,6. We evaluated our agent, AlphaStar, in the full game of StarCraft II, through a series of online games against human players. AlphaStar was rated at Grandmaster level for all three StarCraft races and above 99.8% of officially ranked human players. AlphaStar uses a multi-agent reinforcement learning algorithm and has reached Grandmaster level, ranking among the top 0.2% of human players for the real-time strategy game StarCraft II.",
     "paper_id": "doi:10.1038/s41586-019-1724-z",
     "source_id": "ZDlHRjlBOERGQ0U",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "7ba40cdcfc0c4e9a9f389723c02ecdd19dc4476ec74c831ebc7ed48a54768334.json",
       "de0ea9e0ee79ac21c56b942c455ddee28717245d0c361345e06eb3537e44525a.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/s41586-019-1724-z?error=cookies_not_supported&code=73cd7087-566d-45d2-ab1e-3e36f578fbd5",
+      "retrieved_at": "2026-11-27T03:11:13.079756+00:00"
+    }
   },
   {
     "title": "Multi-agent deep reinforcement learning: a survey",
@@ -2016,17 +2081,22 @@
       "Zhuoran Yang",
       "Tamer Başar"
     ],
-    "abstract": "",
+    "abstract": "Recent years have witnessed significant advances in reinforcement learning (RL), which has registered tremendous success in solving various sequential decision-making problems in machine learning. Most of the successful RL applications, e.g., the games of Go and Poker, robotics, and autonomous driving, involve the participation of more than one single agent, which naturally fall into the realm of multi-agent RL (MARL), a domain with a relatively long history, and has recently re-emerged due to advances in single-agent RL techniques. Though empirically successful, theoretical foundations for MARL are relatively lacking in the literature. In this chapter, we provide a selective overview of MARL, with focus on algorithms backed by theoretical analysis. More specifically, we review the theoretical results of MARL algorithms mainly within two representative frameworks, Markov/stochastic games and extensive-form games, in accordance with the types of tasks they address, i.e., fully cooperative, fully competitive, and a mix of the two. We also introduce several significant but challenging applications of these algorithms. Orthogonal to the existing reviews on MARL, we highlight several new angles and taxonomies of MARL theory, including learning in extensive-form games, decentralized MARL with networked agents, MARL in the mean-field regime, (non-)convergence of policy-based methods for learning in games, etc. Some of the new angles extrapolate from our own research endeavors and interests. Our overall goal with this chapter is, beyond providing an assessment of the current state of the field on the mark, to identify fruitful future research directions on theoretical studies of MARL. We expect this chapter to serve as continuing stimulus for researchers interested in working on this exciting while challenging topic.",
     "paper_id": "doi:10.1007/978-3-030-60990-0_12",
     "source_id": "ZDlHRzg3QkRDOUE",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "7ba40cdcfc0c4e9a9f389723c02ecdd19dc4476ec74c831ebc7ed48a54768334.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-60990-0_12?error=cookies_not_supported&code=f77435ff-46e0-4728-898a-ffc90ebf0c11",
+      "retrieved_at": "2026-11-27T03:11:17.548145+00:00"
+    }
   },
   {
     "title": "Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning",
@@ -2111,17 +2181,22 @@
       "Robert Babuška",
       "Bart De Schutter"
     ],
-    "abstract": "",
+    "abstract": "Multi-agent systems can be used to address problems in a variety of domains, including robotics, distributed control, telecommunications, and economics. The complexity of many tasks arising in these domains makes them difficult to solve with preprogrammed agent behaviors. The agents must instead discover a solution on their own, using learning. A significant part of the research on multi-agent learning concerns reinforcement learning techniques. This chapter reviews a representative selection of multi-agent reinforcement learning algorithms for fully cooperative, fully competitive, and more general (neither cooperative nor competitive) tasks. The benefits and challenges of multi-agent reinforcement learning are described. A central challenge in the field is the formal statement of a multi-agent learning goal; this chapter reviews the learning goals proposed in the literature. The problem domains where multi-agent reinforcement learning techniques have been applied are briefly discussed. Several multi-agent reinforcement learning algorithms are applied to an illustrative example involving the coordinated transportation of an object by two cooperative robots. In an outlook for the multi-agent reinforcement learning field, a set of important open issues are identified, and promising research directions to address these issues are outlined.",
     "paper_id": "doi:10.1007/978-3-642-14435-6_7",
     "source_id": "ZDk3RERFR0Q3Qw",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "7ba40cdcfc0c4e9a9f389723c02ecdd19dc4476ec74c831ebc7ed48a54768334.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-642-14435-6_7?error=cookies_not_supported&code=3d6dc668-b8b9-4e11-966c-327b35d2bc47",
+      "retrieved_at": "2026-11-27T03:11:17.335798+00:00"
+    }
   },
   {
     "title": "Automating turbulence modelling by multi-agent reinforcement learning",
@@ -2133,17 +2208,22 @@
       "Hugues Lascombes de Laroussilhe",
       "Petros Koumoutsakos"
     ],
-    "abstract": "",
+    "abstract": "Turbulent flow models are critical for applications such as aircraft design, weather forecasting and climate prediction. Existing models are largely based on physical insight and engineering intuition. More recently, machine learning has been contributing to this endeavour with promising results. However, all efforts have focused on supervised learning, which is difficult to generalize beyond training data. Here we introduce multi-agent reinforcement learning as an automated discovery tool of turbulence models. We demonstrate the potential of this approach on large-eddy simulations of isotropic turbulence, using the recovery of statistical properties of direct numerical simulations as a reward. The closure model is a control policy enacted by cooperating agents, which detect critical spatio-temporal patterns in the flow field to estimate the unresolved subgrid-scale physics. Results obtained with multi-agent reinforcement learning algorithms based on experience replay compare favourably with established modelling approaches. Moreover, we show that the learned turbulence models generalize across grid sizes and flow conditions. Turbulence modelling is an essential flow simulation tool, but is typically dependent on physical insight and engineering intuition. Novati et al. develop a multi-agent reinforcement learning approach for learning turbulence models that can generalize across grid sizes and flow conditions.",
     "paper_id": "doi:10.1038/s42256-020-00272-0",
     "source_id": "ZEE4OEZBRzhDQjk",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "7ba40cdcfc0c4e9a9f389723c02ecdd19dc4476ec74c831ebc7ed48a54768334.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/s42256-020-00272-0?error=cookies_not_supported&code=0598b617-92a8-4e88-8e66-00d67557c028",
+      "retrieved_at": "2026-11-27T03:11:20.232450+00:00"
+    }
   },
   {
     "title": "Multi-Agent Reinforcement Learning: A Review of Challenges and Applications",
@@ -3084,16 +3164,21 @@
       "Joëlle Pineau",
       "Robert Kaplow"
     ],
-    "abstract": "",
+    "abstract": "The past decade has seen a significant breakthrough in research on solving partially observable Markov decision processes (POMDPs). Where past solvers could not scale beyond perhaps a dozen states, modern solvers can handle complex domains with many thousands of states. This breakthrough was mainly due to the idea of restricting value function computations to a finite subset of the belief space, permitting only local value updates for this subset. This approach, known as point-based value iteration, avoids the exponential growth of the value function, and is thus applicable for domains with longer horizons, even with relatively large state spaces. Many extensions were suggested to this basic idea, focusing on various aspects of the algorithm—mainly the selection of the belief space subset, and the order of value function updates. In this survey, we walk the reader through the fundamentals of point-based value iteration, explaining the main concepts and ideas. Then, we survey the major extensions to the basic algorithm, discussing their merits. Finally, we include an extensive empirical analysis using well known benchmarks, in order to shed light on the strengths and limitations of the various approaches.",
     "paper_id": "doi:10.1007/s10458-012-9200-2",
     "source_id": "ZDk3Q0NHOTg4REI",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/pomdp"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "c76d10791f849dc5fd7c3704e87f436fbfb2291d8983e877624da1a5838733d8.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10458-012-9200-2?error=cookies_not_supported&code=0d659257-520c-43fe-b32a-e82c2b79afbc",
+      "retrieved_at": "2026-11-27T03:11:30.083635+00:00"
+    }
   },
   {
     "title": "Personalized Robot Tutoring Using the Assistive Tutor POMDP (AT-POMDP)",
@@ -3381,17 +3466,22 @@
       "Shane Legg",
       "Demis Hassabis"
     ],
-    "abstract": "",
+    "abstract": "An artificial agent is developed that learns to play a diverse range of classic Atari 2600 computer games directly from sensory experience, achieving a performance comparable to that of an expert human player; this work paves the way to building general-purpose learning algorithms that bridge the divide between perception and action. For an artificial agent to be considered truly intelligent it needs to excel at a variety of tasks considered challenging for humans. To date, it has only been possible to create individual algorithms able to master a single discipline — for example, IBM's Deep Blue beat the human world champion at chess but was not able to do anything else. Now a team working at Google's DeepMind subsidiary has developed an artificial agent — dubbed a deep Q-network — that learns to play 49 classic Atari 2600 'arcade' games directly from sensory experience, achieving performance on a par with that of an expert human player. By combining reinforcement learning (selecting actions that maximize reward — in this case the game score) with deep learning (multilayered feature extraction from high-dimensional data — in this case the pixels), the game-playing agent takes artificial intelligence a step nearer the goal of systems capable of learning a diversity of challenging tasks from scratch. The theory of reinforcement learning provides a normative account1, deeply rooted in psychological2 and neuroscientific3 perspectives on animal behaviour, of how agents may optimize their control of an environment. To use reinforcement learning successfully in situations approaching real-world complexity, however, agents are confronted with a difficult task: they must derive efficient representations of the environment from high-dimensional sensory inputs, and use these to generalize past experience to new situations. Remarkably, humans and other animals seem to solve this problem through a harmonious combination of reinforcement learning and hierarchical sensory processing systems4,5, the former evidenced by a wealth of neural data revealing notable parallels between the phasic signals emitted by dopaminergic neurons and temporal difference reinforcement learning algorithms3. While reinforcement learning agents have achieved some successes in a variety of domains6,7,8, their applicability has previously been limited to domains in which useful features can be handcrafted, or to domains with fully observed, low-dimensional state spaces. Here we use recent advances in training deep neural networks9,10,11 to develop a novel artificial agent, termed a deep Q-network, that can learn successful policies directly from high-dimensional sensory inputs using end-to-end reinforcement learning. We tested this agent on the challenging domain of classic Atari 2600 games12. We demonstrate that the deep Q-network agent, receiving only the pixels and the game score as inputs, was able to surpass the performance of all previous algorithms and achieve a level comparable to that of a professional human games tester across a set of 49 games, using the same algorithm, network architecture and hyperparameters. This work bridges the divide between high-dimensional sensory inputs and actions, resulting in the first artificial agent that is capable of learning to excel at a diverse array of challenging tasks.",
     "paper_id": "doi:10.1038/nature14236",
     "source_id": "ZDk4QkNBQUc5N0U",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "cbc9e6ae3af7f384ae17365fabc2ce34e7b799858451e0ea8062d4141ef16701.json",
       "e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/nature14236?error=cookies_not_supported&code=2e24425d-0725-40f3-bf2c-7bf29e28ed51",
+      "retrieved_at": "2026-11-27T03:11:27.052960+00:00"
+    }
   },
   {
     "title": "Reinforcement Learning with Human Feedback: Learning Dynamic Choices via Pessimism",
@@ -3502,17 +3592,22 @@
       "Chaowei Xiao",
       "Marco Pavone"
     ],
-    "abstract": "",
+    "abstract": "In light of the challenges and costs of real-world testing, autonomous vehicle developers often rely on testing in simulation for the creation of reliable systems. A key element of effective simulation is the incorporation of realistic traffic models that align with human knowledge, an aspect that has proven challenging due to the need to balance realism and diversity. Towards this end, in this work we develop a framework that employs reinforcement learning from human feedback (RLHF) to enhance the realism of existing traffic models. This work also identifies two main challenges: capturing the nuances of human preferences on realism and unifying diverse traffic simulation models. To tackle these issues, we propose using human feedback for alignment and employ RLHF due to its sample efficiency. We also introduce the first dataset for realism alignment in traffic modeling to support such research. Our framework, named TrafficRLHF, demonstrates its proficiency in generating realistic traffic scenarios that are well-aligned with human preferences through comprehensive evaluations on the nuScenes dataset.",
     "paper_id": "doi:10.1109/icra57147.2024.10610878",
     "source_id": "ZEJCNzhCOERCOUM",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
       "https://cso.kmi.open.ac.uk/topics/rlhf"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "cbc9e6ae3af7f384ae17365fabc2ce34e7b799858451e0ea8062d4141ef16701.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4401416425",
+      "retrieved_at": "2026-11-27T03:10:53.993352+00:00"
+    }
   },
   {
     "title": "Playing Atari with Deep Reinforcement Learning",
@@ -3573,16 +3668,21 @@
       "Duy Tran",
       "Sang-Hoon Bae"
     ],
-    "abstract": "",
+    "abstract": "Self-driving safety is one of the major concerns raised with regard to pushing the use of automated vehicles on roads. Fully automated vehicles are forced to make appropriate decisions in an uncertain environment where driverless and human-driven vehicles share the road together. This study proposes a new model that can be used to enhance the autonomous driving behavior at a non-signalized intersection considering the traffic safety guarantee, delay time, and smooth driving. The proposed model is called the responsibility-sensitive safety-based partially observable Markov decision process model for the decision-making mechanism of automated vehicles. The model not only increases traffic safety guarantee and smooth driving, but also reduces the delay time. First, we generate some specific driving scenarios using the automated driving toolbox in MATLAB. Second, the driving strategy of automated vehicles is optimized by the partially observable Markov decision process framework using the adaptive cruise control system. Finally, the responsibility-sensitive safety algorithm is implemented under adaptive model predictive control. The proposed model performs better than the classical adaptive model predictive control. In the best case, the proposed model took a 31.60 % reduction in braking time and a 51.20 % improvement in smoothing speed control.",
     "paper_id": "doi:10.1007/s12239-021-0029-z",
     "source_id": "ZEE4QUNDODdGQUc",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "d5170e109ccc0ee76aa7a0df88600806d2561dd4e24ddf928b63ecc4824dfcbf.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s12239-021-0029-z?error=cookies_not_supported&code=3e50286f-c27e-46f1-9c9e-1c55f630e868",
+      "retrieved_at": "2026-11-27T03:11:32.838509+00:00"
+    }
   },
   {
     "title": "Motion Planning of Mobile Robots in Indoor Topological Environments using Partially Observable Markov Decision Process",
@@ -3636,16 +3736,21 @@
       "Chris Kreucher",
       "Alfred O. Hero"
     ],
-    "abstract": "",
+    "abstract": "Adaptive sensing involves actively managing sensor resources to achieve a sensing task, such as object detection, classification, and tracking, and represents a promising direction for new applications of discrete event system methods. We describe an approach to adaptive sensing based on approximately solving a partially observable Markov decision process (POMDP) formulation of the problem. Such approximations are necessary because of the very large state space involved in practical adaptive sensing problems, precluding exact computation of optimal solutions. We review the theory of POMDPs and show how the theory applies to adaptive sensing problems. We then describe a variety of approximation methods, with examples to illustrate their application in adaptive sensing. The examples also demonstrate the gains that are possible from nonmyopic methods relative to myopic methods, and highlight some insights into the dependence of such gains on the sensing resources and environment.",
     "paper_id": "doi:10.1007/s10626-009-0071-x",
     "source_id": "ZDk4REI4QjlCOUM",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "d5170e109ccc0ee76aa7a0df88600806d2561dd4e24ddf928b63ecc4824dfcbf.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10626-009-0071-x?error=cookies_not_supported&code=7705f8a4-80d2-4fed-ad3e-dc39c5122a20",
+      "retrieved_at": "2026-11-27T03:11:31.307151+00:00"
+    }
   },
   {
     "title": "Acquisition Function Choice in Bayesian Optimization via Partially Observable Markov Decision Process",
@@ -3679,16 +3784,21 @@
       "Viet-Hung Dang",
       "TaeChoong Chung"
     ],
-    "abstract": "",
+    "abstract": "Meta-learning has recently received much attention in a wide variety of deep reinforcement learning (DRL). In non-meta-learning, we have to train a deep neural network as a controller to learn a specific control task from scratch using a large amount of data. This way of training has shown many limitations in handling different related tasks. Therefore, meta-learning on control domains becomes a powerful tool for transfer learning on related tasks. However, it is widely known that meta-learning requires massive computation and training time. This paper will propose a novel DRL framework, which is called HCGF-R2-DDPG (Hybrid CPU/GPU Framework for Reptile+ and Recurrent Deep Deterministic Policy Gradient). HCGF-R2-DDPG will integrate meta-learning into a general asynchronous training architecture. The proposed framework will allow utilising both CPU and GPU to boost the training speed for the meta network initialisation. We will evaluate HCGF-R2-DDPG on various Partially Observable Markov Decision Process (POMDP) domains.",
     "paper_id": "doi:10.1007/s10489-020-01748-7",
     "source_id": "ZEE3QjhDODdCOTg",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "d5170e109ccc0ee76aa7a0df88600806d2561dd4e24ddf928b63ecc4824dfcbf.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10489-020-01748-7?error=cookies_not_supported&code=b711e190-9912-4981-9c39-525439b3b61d",
+      "retrieved_at": "2026-11-27T03:11:35.057133+00:00"
+    }
   },
   {
     "title": "Research on Distributed Multi-Sensor Cooperative Scheduling Model Based on Partially Observable Markov Decision Process",
@@ -4032,16 +4142,21 @@
       "Michael Schukat",
       "Enda Howley"
     ],
-    "abstract": "",
+    "abstract": "In recent years, a specific machine learning method called deep learning has gained huge attraction, as it has obtained astonishing results in broad applications such as pattern recognition, speech recognition, computer vision, and natural language processing. Recent research has also been shown that deep learning techniques can be combined with reinforcement learning methods to learn useful representations for the problems with high dimensional raw data input. This article reviews the recent advances in deep reinforcement learning with focus on the most used deep architectures such as autoencoders, convolutional neural networks and recurrent neural networks which have successfully been come together with the reinforcement learning framework.",
     "paper_id": "doi:10.1007/978-3-319-56991-8_32",
     "source_id": "ZEE4N0FDQ0dFRTc",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "de0ea9e0ee79ac21c56b942c455ddee28717245d0c361345e06eb3537e44525a.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/b4740fed87386751606ba684e298f5b4be86d92c",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "Rainbow: Combining Improvements in Deep Reinforcement Learning",
@@ -4590,17 +4705,22 @@
       "Zhuxi Jiang",
       "Yuankai Wu"
     ],
-    "abstract": "",
+    "abstract": "Abstract Energy management is a fundamental task in hybrid electric vehicle community. Efficient energy management of hybrid electric vehicle is challenging owning to its enormous search space, multitudinous control variables and complicated driving conditions. Most existing methods apply discretization to approximate the continuous optimum in real driving conditions, which results in relatively low performance with the discretization error and curse of dimensionality. We introduce a novel energy management strategy with a deep reinforcement learning framework Actor-Critic to address these challenges. Actor-Critic uses a deep neural network, named as actor network, to directly output continuous control signals. Another deep neural network, named as critic network, evaluates the control signals generated by the actor network.The actor and critic neural network are trained by reinforcement learning from self-play in a continuous action space. Several comprehensive experiments are conducted in this paper, the proposed method surpasses discretization-based strategies by directly optimizing in the continuous space, which improves energy management performance while blackucing computation load. The simulation results indicate that the AC achieve the optimal energy distribution in comparison with the discretization-based strategies, especially surpassing the existing baseline DP by 5.5 % , 2.9 % , 9.5 % in CTUDC, WVUCITY and WVUSUB in one-tenth of the computational cost.",
     "paper_id": "doi:10.1016/j.enconman.2019.05.038",
     "source_id": "ZDlHQkNCR0FHQUE",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/continuous_state",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "f870ee91427bfb3748ee1790d3f01e4cbbb4fbeae0d7cad216544165055b5eca.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/5ef040c290977b498813dad539f286bf1fb03d65",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "Continuous-State Branching Processes with Immigration",
@@ -4610,16 +4730,21 @@
     "authors": [
       "Zenghu Li"
     ],
-    "abstract": "",
+    "abstract": "This work provides a brief introduction to continuous-state branching processes with or without immigration. The processes are constructed by taking rescaling limits of classical discrete-state branching models. We give quick developments of the martingale problems and stochastic equations of the continuous-state processes. The proofs here are more elementary than those appearing in the literature before. We have made them readable without requiring too much preliminary knowledge on branching processes and stochastic analysis. Using the stochastic equations, we give characterizations of the local and global maximal jumps of the processes. Under suitable conditions, their strong Feller property and exponential ergodicity are studied by a coupling method based on one of the stochastic equations.",
     "paper_id": "doi:10.1007/978-981-15-1576-7_1",
     "source_id": "ZDlHN0ZFRkdHRjc",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/continuous_state"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "f870ee91427bfb3748ee1790d3f01e4cbbb4fbeae0d7cad216544165055b5eca.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/f8b7a548a0918e20c696d990d34a3d809dff93eb",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "Actor-critic continuous state reinforcement learning for wind-turbine control robust optimization",
@@ -4659,14 +4784,19 @@
       "Alán Aspuru‐Guzik",
       "Yousung Jung"
     ],
-    "abstract": "",
+    "abstract": "Summary The non-serendipitous discovery of materials with targeted properties is the ultimate goal of materials research, but to date, materials design lacks the incorporation of all available knowledge to plan the synthesis of the next material. This work presents a framework for learning a continuous representation of materials and building a model for new discovery using latent space representation. The ability of autoencoders to generate experimental materials is demonstrated with vanadium oxides via rediscovery of experimentally known structures when the model was trained without them. Approximately 20,000 hypothetical materials are generated, leading to several completely new metastable VxOy materials that may be synthesizable. Comparison with genetic algorithms suggests computational efficiency of generative models that can explore chemical compositional space effectively by learning the distributions of known materials for crystal structure prediction. These results are an important step toward machine-learned inverse design of inorganic functional materials using generative models.",
     "paper_id": "doi:10.1016/j.matt.2019.08.017",
     "source_id": "ZDlHRUc5RkNDOEc",
     "concept_ids": [],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "f870ee91427bfb3748ee1790d3f01e4cbbb4fbeae0d7cad216544165055b5eca.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/0a7528b6dccd40830b5980f5e02862727af0f81d",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "The migraineur’s brain networks: Continuous resting state fMRI over 30 days",
@@ -4698,16 +4828,21 @@
       "Kun An",
       "Gonçalo Homem de Almeida Correia"
     ],
-    "abstract": "",
+    "abstract": "Abstract This paper presents a method for determining the deployment of one-way electric carsharing services within a designated region that maximizes the total profit of the operator. A mixed integer non-linear program model is built, with a strategic planning level that decides the fleet size and the station capacity and an operational level that decides on the required relocation operations. The state of charge (SOC) of the vehicles parked in one station is assumed to follow a continuous distribution. A rolling horizon method is used to optimize the operational decisions over the course of a day, considering demand fluctuations and the limited battery capacity of the vehicles. A golden section line search method and a shadow price algorithm are developed to optimize the fleet size and station capacity, with the results feeding back to the carsharing operations. To demonstrate the applicability of the formulated models and solution algorithms, a large-scale case study is conducted for Suzhou Industrial Park, China as the region of operation. A two-step verification method that combines an optimization model via tracking of individual vehicle SOC and a discrete event simulation, demonstrates the accuracy of the SOC distribution model. Managerial insights from the application are also presented.",
     "paper_id": "doi:10.1016/j.ejor.2020.05.001",
     "source_id": "ZEE3OUJHOUY3REM",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/continuous_state"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "f870ee91427bfb3748ee1790d3f01e4cbbb4fbeae0d7cad216544165055b5eca.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/d52a2668a5b6d5f1c1c73ef3e56236e495b5f327",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "A Theoretical Analysis of Deep Q-Learning",
@@ -4719,16 +4854,21 @@
       "Yuchen Xie",
       "Zhaoran Wang"
     ],
-    "abstract": "",
+    "abstract": "Despite the great empirical success of deep reinforcement learning, its theoretical foundation is less well understood. In this work, we make the first attempt to theoretically understand the deep Q-network (DQN) algorithm (Mnih et al., 2015) from both algorithmic and statistical perspectives. In specific, we focus on the fitted Q iteration (FQI) algorithm with deep neural networks, which is a slight simplification of DQN that captures the tricks of experience replay and target network used in DQN. Under mild assumptions, we establish the algorithmic and statistical rates of convergence for the action-value functions of the iterative policy sequence obtained by FQI. In particular, the statistical error characterizes the bias and variance that arise from approximating the action-value function using deep neural network, while the algorithmic error converges to zero at a geometric rate. As a byproduct, our analysis provides justifications for the techniques of experience replay and target network, which are crucial to the empirical success of DQN. Furthermore, as a simple extension of DQN, we propose the Minimax-DQN algorithm for zero-sum Markov game with two players, which is deferred to the appendix due to space limitations.",
     "paper_id": "id:ZEE4NzhHQjc3Q0U",
     "source_id": "ZEE4NzhHQjc3Q0U",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/q-learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "fb1a6f41ca8081f0e1ae33a499fd13ded3d473201204d17fea91fb6b922d321a.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://proceedings.mlr.press/v120/yang20a.html",
+      "retrieved_at": "2026-11-27T03:11:38.917917+00:00"
+    }
   },
   {
     "title": "Maxmin Q-learning: Controlling the Estimation Bias of Q-learning",
@@ -4861,16 +5001,21 @@
       "Wojciech Paszke",
       "Vladimir Stojanović"
     ],
-    "abstract": "",
+    "abstract": "This paper proposes a Q-learning based fault estimation (FE) and fault tolerant control (FTC) scheme under iterative learning control (ILC) framework. Due to the repetitive demands on control actuators for repetitive tasks, ILC is sensitive to actuator faults. Moreover, unknown faults varying with both time and trial axes pose a challenge to the control performance of ILC. This paper introduces Q-learning algorithm for FE to continuously adjust the estimator and adapt the changing faults. Then, FTC is designed by adopting the norm-optimal iterative learning control (NOILC) framework, where the controller is adjusted based on the FE results from Q-learning to counteract the influence of faults. Finally, the simulation on the plant of a mobile robot verifies the effectiveness of the proposed algorithm.",
     "paper_id": "doi:10.1016/j.isatra.2023.07.043",
     "source_id": "ZEJBRkNCQzg3OEQ",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/q-learning"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "fb1a6f41ca8081f0e1ae33a499fd13ded3d473201204d17fea91fb6b922d321a.json"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/6076c1d6add8ef5f9990f61c81245cfec3633b0d",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "Q-FANET: Improved Q-learning based routing protocol for FANETs",
@@ -5025,14 +5170,19 @@
     "authors": [
       "Iqbal H. Sarker"
     ],
-    "abstract": "",
+    "abstract": "In the current age of the Fourth Industrial Revolution (4IR or Industry 4.0), the digital world has a wealth of data, such as Internet of Things (IoT) data, cybersecurity data, mobile data, business data, social media data, health data, etc. To intelligently analyze these data and develop the corresponding smart and automated applications, the knowledge of artificial intelligence (AI), particularly, machine learning (ML) is the key. Various types of machine learning algorithms such as supervised, unsupervised, semi-supervised, and reinforcement learning exist in the area. Besides, the deep learning, which is part of a broader family of machine learning methods, can intelligently analyze the data on a large scale. In this paper, we present a comprehensive view on these machine learning algorithms that can be applied to enhance the intelligence and the capabilities of an application. Thus, this study’s key contribution is explaining the principles of different machine learning techniques and their applicability in various real-world application domains, such as cybersecurity systems, smart cities, healthcare, e-commerce, agriculture, and many more. We also highlight the challenges and potential research directions based on our study. Overall, this paper aims to serve as a reference point for both academia and industry professionals as well as for decision-makers in various real-world situations and application areas, particularly from the technical point of view.",
     "paper_id": "doi:10.1007/s42979-021-00592-x",
     "source_id": "ZEE4QUM3OUZFN0E",
     "cache_sources": [
       "data/acemap_cache/160f3df33ec2f20d4d8d36f51e11ef5f0e1e844b3b2e7c52f941e800ab931aa6.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/7872f34e2a164c5cf3c34a7a7433dc3342b6c7ea",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "On hyperparameter optimization of machine learning algorithms: Theory and practice",
@@ -5043,14 +5193,19 @@
       "Li Yang",
       "Abdallah Shami"
     ],
-    "abstract": "",
+    "abstract": "Abstract Machine learning algorithms have been used widely in various applications and areas. To fit a machine learning model into different problems, its hyper-parameters must be tuned. Selecting the best hyper-parameter configuration for machine learning models has a direct impact on the model’s performance. It often requires deep knowledge of machine learning algorithms and appropriate hyper-parameter optimization techniques. Although several automatic optimization techniques exist, they have different strengths and drawbacks when applied to different types of problems. In this paper, optimizing the hyper-parameters of common machine learning models is studied. We introduce several state-of-the-art optimization techniques and discuss how to apply them to machine learning algorithms. Many available libraries and frameworks developed for hyper-parameter optimization problems are provided, and some open challenges of hyper-parameter optimization research are also discussed in this paper. Moreover, experiments are conducted on benchmark datasets to compare the performance of different optimization methods and provide practical examples of hyper-parameter optimization. This survey paper will help industrial users, data analysts, and researchers to better develop machine learning models by identifying the proper hyper-parameter configurations effectively.",
     "paper_id": "doi:10.1016/j.neucom.2020.07.061",
     "source_id": "ZEE3QkM3N0JDQTk",
     "cache_sources": [
       "data/acemap_cache/160f3df33ec2f20d4d8d36f51e11ef5f0e1e844b3b2e7c52f941e800ab931aa6.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/2e5d2f2dc01b150dffc163a9f457848e9b5b5c38",
+      "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
+    }
   },
   {
     "title": "Food in the Anthropocene: the EAT–Lancet Commission on healthy diets from sustainable food systems",
@@ -5343,14 +5498,19 @@
       "Houda Berrada",
       "Emilia Ferrer"
     ],
-    "abstract": "",
+    "abstract": "A study on a set of ready-to-eat meals (n = 328) based on cereals, legumes, vegetables, fish and meat was carried out to determine the natural presence of twenty-seven mycotoxins by both liquid chromatography and gas chromatography coupled mass spectrometry in tandem (MS/MS) after QuEChERS extraction. The occurrence of mycotoxins was headed by cereal samples with 35% of samples contaminated by at least one mycotoxin followed by vegetables (32%), legumes (15%) and lastly, 9% of fish and meat samples were contaminated. DON was the most detected mycotoxin in vegetables, meat, fish and cereals with an incidence of 13% 18% 19% and 60%, respectively, and the highest mean levels were found in fish (1.19 μg/kg) and vegetable (1.53 μg/kg), respectively. The highest levels means were for HT-2 toxin ranging from 4.03 to 7.79 μg/kg, in cereal and legume samples respectively. In this last, HT-2 toxin was also the most prevalent (54%). In meat samples, OTA resulted with highest value with 8.09 μg/kg. Likewise, PCA analysis revealed a high correlation between the mycotoxins and the food groups analyzed. The findings indicate that there is no toxicological concern associated with exposure to mycotoxins for consumers as all levels were in accordance with the legislation.",
     "paper_id": "doi:10.1016/j.fct.2018.09.054",
     "source_id": "ZDlGRzlFOUFCQUU",
     "cache_sources": [
       "data/acemap_cache/0bb3b5f386842f492392375d8f48c32d6be607547055f3dc7a6d08650e7dcf9e.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/30adfcdb33b7b19fa3aaf63a3e7f9ef8ad427bce",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "Genomic features of Klebsiella isolates from artisanal ready-to-eat food production facilities",
@@ -5404,14 +5564,19 @@
       "Deval Patel",
       "Raju Rathod"
     ],
-    "abstract": "",
+    "abstract": "Food is one of the basic needs of the human being. It is required for the normal functioning of the body parts and for a healthy growth. Consumer interest in ready-to-eat (RTE) snack and ready-toserve (RTS) food is growing due to their convenience, value, attractive appearance, taste and texture. This paper discusses the relationship between food perception, preferences and food choice. First, we aim to identify and point out what factors affect our food perception, preferences and thereby try to explain the many reasons for differing food choice and preferences. The underlying reasons might come from different sources, and this paper focuses on trying to fully grasp this complexity. Researcher illustrates the variation of factors affecting our ready to eat food preferences. Second, researcher aim to give a general overview over factors affecting ready to eat food choice and the actual decision making process used for food preference and choice. Third, researcher provides a brief discussion regarding the connection between food preferences and food choice. Finally, we conclude by stating that further insight is needed in areas such as cultural, historical and demographic factors.",
     "paper_id": "doi:10.2139/ssrn.4975357",
     "source_id": "ZEJCN0JCRTc5QTk",
     "cache_sources": [
       "data/acemap_cache/0bb3b5f386842f492392375d8f48c32d6be607547055f3dc7a6d08650e7dcf9e.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Crossref",
+      "url": "https://api.crossref.org/works/10.2139%2Fssrn.4975357",
+      "retrieved_at": "2026-11-27T03:10:29.911977+00:00"
+    }
   },
   {
     "title": "Microbiological quality of ready-to-eat food products in southern Taiwan",
@@ -5423,14 +5588,19 @@
       "Sam-Long Hwang",
       "T.-R. Chen"
     ],
-    "abstract": "",
+    "abstract": "This study was to assess the microbiological quality of commercial ready-to-eat (RTE) food products sold in southern Taiwan. A total of 126 RTE food samples, including staple, meat, seafood, and vegetarian food products, were purchased from traditional markets, supermarkets, and warehouse stores. These foods were kept at refrigerator, room temperature, or hot stored at the time of sale. Aerobic plate count (APC), coliform, Escherichia coli, and Staphylococcus aureus were evaluated. APC in excess of 5 log CFU/g was obtained in traditional markets (27 samples), supermarkets (20 samples), and warehouse stores (15 samples). Seafood products were the most contaminated compared to staple products, meat products, or vegetarian foods. The highest incidence of APC greater than 5 log CFU/g was detected from food products stored at room temperature. Refrigerator stored food products were the second incidence, followed by hot kept food products. No significant differences were found for coliform and E. coli among the various markets or food types (p > 0.05). RTE food products sold in the traditional market, supermarkets, and warehouse stores contaminated with S. aureus were 19.0%, 12.7%, and 9.5%, respectively. The percentage of samples over-contaminated with S. aureus was 15.9% (seafood), 9.5% (staple and meat products), and 6.3% (vegetarian food products). RTE food products stored at room temperature had the highest contamination of S. aureus, followed by refrigerator and hot stored food products (p < 0.05).",
     "paper_id": "doi:10.38212/2224-6614.2512",
     "source_id": "ZDlBNzlBNzc4N0M",
     "cache_sources": [
       "data/acemap_cache/0bb3b5f386842f492392375d8f48c32d6be607547055f3dc7a6d08650e7dcf9e.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Crossref",
+      "url": "https://api.crossref.org/works/10.38212%2F2224-6614.2512",
+      "retrieved_at": "2026-11-27T03:10:31.320577+00:00"
+    }
   },
   {
     "title": "Genetic diversity of Listeria monocytogenes isolated from ready-to-eat food products in retail in Poland",
@@ -5447,14 +5617,19 @@
       "Aleksandra Antoszewska",
       "Jacek Postupolski"
     ],
-    "abstract": "",
+    "abstract": "The study describes the characterization of Listeria monocytogenes isolated from the general 2017-2019 national official control and monitoring sampling program. A total of 60,928 of ready-to-eat (RTE) food products were collected in retail in Poland, while the number of L. monocytogenes contaminated samples was 67 (0.1%). The majority of the strains belonged to molecular serotype IVb followed by IIa, frequently associated with human listeriosis. Furthermore, 61.2% of the isolates were resistant at least to one of the tested antimicrobials: penicillin, ampicillin, meropenem, erythromycin, sulfamethoxazole-trimethoprim, amoxicillin-clavulanic acid, ciprofloxacin, chloramphenicol, gentamicin, vancomycin, tetracycline and rifampicin. Virulence genes inlA, inlC, inlJ and lmo2672 were detected in all of the isolates. In our study the llsX gene (encoding LLS) exhibited 11.6% positivity. The 32 strains were grouped into 12 clonal complexes (CCs) which belong to the major clones that are in circulation in Europe. Among them, seven strains with the cgMLST close relatedness (CC2) were isolated from diverse food sectors, underlining a large circulation of this clone in Poland, most likely from multiple introduction sources. Additionally, two RTE strains CC6 and one CC37 were identified as closely related by cgMLST to two publicly available genomes of clinical strains isolated in Poland in 2012-2013. These results indicate the large strain circulation and point to RTE food products as a potential source of human listeriosis. The present study provided data to capture the contamination status of L. monocytogenes in foods at the retail level in Poland and assess the potential risk of this pathogen for human safety.",
     "paper_id": "doi:10.1016/j.ijfoodmicro.2021.109397",
     "source_id": "ZEE4R0U5RURFRjg",
     "cache_sources": [
       "data/acemap_cache/0bb3b5f386842f492392375d8f48c32d6be607547055f3dc7a6d08650e7dcf9e.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/25d76d8b367c73bb505e0577cc4412b3052583a2",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "Whole-Genome Analysis of Staphylococcus aureus Isolates from Ready-to-Eat Food in Russia",
@@ -5491,14 +5666,19 @@
       "Isabella Herold",
       "Julie C. Lumeng"
     ],
-    "abstract": "",
+    "abstract": "Encouraging children to participate in food preparation is recommended by pediatric guidelines and has been included in public health interventions. However, little is known about whether the act of preparing a food specifically increases children’s intake of that food, nor is it known whether this effect might differ for healthy and familiar unhealthy foods. The present study examines whether 5- to 7-year-old children eat more of a food they prepared themselves compared to the same food prepared by someone else. Children participated in a laboratory study in which they prepared either a salad or a dessert and then had the opportunity to eat the food they prepared and/or a nearly identical food prepared by someone else. We found that children ate more of a food they prepared themselves, but no significant difference was observed in children’s ratings of each food. In addition to eating more healthy foods they prepared themselves, children ate more unhealthy foods they prepared themselves, including familiar and well-liked desserts. More specific recommendations are needed if the goal of involving children in food preparation is to promote health.",
     "paper_id": "doi:10.1016/j.appet.2018.11.006",
     "source_id": "ZDlHNzhGOERENzg",
     "cache_sources": [
       "data/acemap_cache/0bb3b5f386842f492392375d8f48c32d6be607547055f3dc7a6d08650e7dcf9e.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/4e770f9034909d4f9661fffe66645551f0e3a4c8",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "qqman: an R package for visualizing GWAS results using Q-Q and manhattan plots",
@@ -5589,14 +5769,19 @@
     "authors": [
       "Fumio Hayashi"
     ],
-    "abstract": "",
+    "abstract": "It is increasingly recognized that Tobin's conjecture that investment is a function of marginal q is equivalent to the firm's optimal capital accumulation problem with adjustment costs. This paper formalizes this idea in a very general fashion and derives the optimal rate of investment as a function of marginal q adjusted for tax parameters. An exact relationship between marginal q and average q is also derived. Marginal q adjusted for tax parameters is then calculated from data on average q assuming the actual U.S. tax system concerning corporate tax rate and depreciation allowances.",
     "paper_id": "doi:10.2307/1912538",
     "source_id": "ZDhHRUU5QjdCRkE",
     "cache_sources": [
       "data/acemap_cache/b0edb5f946a1295e8b19fd7734efddfcbd9e5c4e370b808be732af8ca52af71c.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W1977240483",
+      "retrieved_at": "2026-11-27T03:10:54.954077+00:00"
+    }
   },
   {
     "title": "Exotic tetraquark states with the $$qq\\bar{Q}\\bar{Q}$$ q q Q ¯ Q ¯ configuration",
@@ -5693,14 +5878,19 @@
       "Ryan H. Peters",
       "Lucian A. Taylor"
     ],
-    "abstract": "",
+    "abstract": "The neoclassical theory of investment has mainly been tested with physical investment, but we show that it also helps explain intangible investment. At the firm level, Tobin’s q explains physical and intangible investment roughly equally well, and it explains total investment even better. Compared with physical capital, intangible capital adjusts more slowly to changes in investment opportunities. The classic q theory performs better in firms and years with more intangible capital: Total and even physical investment are better explained by Tobin’s q and are less sensitive to cash flow. At the macro level, Tobin’s q explains intangible investment many times better than physical investment. We propose a simple, new Tobin’s q proxy that accounts for intangible capital, and we show that it is a superior proxy for both physical and intangible investment opportunities.",
     "paper_id": "doi:10.1016/j.jfineco.2016.03.011",
     "source_id": "ZEE4OThGQkVBRjk",
     "cache_sources": [
       "data/acemap_cache/7381b9a824570a1b8b11a0f6036036685cd994a4d538d85c00039990ba0f7fbf.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/edacc439358def46b5431c5b6ebba59dcb000866",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "Generalized ${ q}$-Sampling Imaging",
@@ -5915,16 +6105,21 @@
       "Lining Xing",
       "Yingwu Chen"
     ],
-    "abstract": "",
+    "abstract": "The study of electromagnetic detection satellite scheduling problem (EDSSP) has attracted attention due to the detection requirements for a large number of targets. This paper proposes a mixed-integer programming model for the EDSSP problem and a genetic algorithm based on reinforcement learning (RL-GA). Numerous factors that affect electromagnetic detection are considered in the model, such as detection mode, bandwidth, and other factors. The RL-GA embeds a Q-learning method into an improved genetic algorithm, and the evolution of each individual depends on the decision of the agent. Q-learning is used to guide the population search process by choosing evolution operators. In this way, the search information can be effectively used by the reinforcement learning method. In the algorithm, we design a reward function to update the Q value. According to the problem characteristics, a new combination ofis proposed. The RL-GA also uses an elite individual retention strategy to improve search performance. After that, a task time window selection algorithm (TTWSA) is proposed to evaluate the performance of population evolution. Several experiments are used to examine the scheduling effect of the proposed algorithm. Through the experimental verification of multiple instances, it can be seen that the RL-GA can solve the EDSSP problem effectively. Compared with the state-of-the-art algorithms, the RL-GA performs better in several aspects.",
     "paper_id": "doi:10.1016/j.swevo.2023.101236",
     "source_id": "ZEJBOENDRUJGQUM",
     "cache_sources": [
       "data/acemap_cache/c80937f59771e2f8fd5af55b4e7fa30bda387c339992a500a39f5a74c65d499d.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/18664ce85cda6820e6e700a72da8a111d2158360",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "IG-RL: Inductive Graph Reinforcement Learning for Massive-Scale Traffic Signal Control",
@@ -6065,13 +6260,18 @@
       "Casey C. Bennett",
       "Kris Hauser"
     ],
-    "abstract": "",
+    "abstract": "OBJECTIVE\nIn the modern healthcare system, rapidly expanding costs/complexity, the growing myriad of treatment options, and exploding information streams that often do not effectively reach the front lines hinder the ability to choose optimal treatment decisions over time. The goal in this paper is to develop a general purpose (non-disease-specific) computational/artificial intelligence (AI) framework to address these challenges. This framework serves two potential functions: (1) a simulation environment for exploring various healthcare policies, payment methodologies, etc., and (2) the basis for clinical artificial intelligence - an AI that can \"think like a doctor\".\n\n\nMETHODS\nThis approach combines Markov decision processes and dynamic decision networks to learn from clinical data and develop complex plans via simulation of alternative sequential decision paths while capturing the sometimes conflicting, sometimes synergistic interactions of various components in the healthcare system. It can operate in partially observable environments (in the case of missing observations or data) by maintaining belief states about patient health status and functions as an online agent that plans and re-plans as actions are performed and new observations are obtained. This framework was evaluated using real patient data from an electronic health record.\n\n\nRESULTS\nThe results demonstrate the feasibility of this approach; such an AI framework easily outperforms the current treatment-as-usual (TAU) case-rate/fee-for-service models of healthcare. The cost per unit of outcome change (CPUC) was $189 vs. $497 for AI vs. TAU (where lower is considered optimal) - while at the same time the AI approach could obtain a 30-35% increase in patient outcomes. Tweaking certain AI model parameters could further enhance this advantage, obtaining approximately 50% more improvement (outcome change) for roughly half the costs.\n\n\nCONCLUSION\nGiven careful design and problem formulation, an AI simulation framework can approximate optimal decisions even in complex and uncertain environments. Future work is described that outlines potential lines of research and integration of machine learning algorithms for personalized medicine.",
     "paper_id": "doi:10.1016/j.artmed.2012.12.003",
     "source_id": "ZDk4QTk3RUM3RkY",
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/cacfb6df4937059a166c0c59b2ad152c9b67c42c",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "A Generic Markov Decision Process Model and Reinforcement Learning Method for Scheduling Agile Earth Observation Satellites",
@@ -6104,13 +6304,18 @@
       "Sadegh Asgari",
       "Abbas Rashidi"
     ],
-    "abstract": "",
+    "abstract": "We present a novel workflow based on artificial intelligence (AI) techniques to automate interior design processes. We discuss the essential steps for creating an intelligent agent that can automatically perceive the design environment (perception) and produce design ideas (action). In the first step, we use photographs or video images to model three-dimensional coordinates and exact positions of surface points on objects inside the interior space. We then convert the collected spatial data to a set or cloud of points. To fully model the interior space, we create either a triangulated surface or a mesh from the points and then transform it into a detailed building information model (BIM). Last, we apply texture data to either the 3D surface/mesh or the building information model. In the second step, we develop a sequential decision-making model based on Markov decision process for the intelligent agent to make design decisions in the BIM environment. We apply the proposed workflow to a case study with 512 possible design options, conduct experiments with 20 participants where design decisions are made based on AI insights, and perform statistical analysis on the experiment results. Our findings show the proposed workflow is capable of improving participants’ satisfaction by only searching through on average 5.1% of all possible design options. Also, across all performance measures, design decisions proposed by the AI system outperform designs made randomly.",
     "paper_id": "doi:10.1007/s12205-021-1272-6",
     "source_id": "ZEE4RThFR0RDQjk",
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W3171796542",
+      "retrieved_at": "2026-11-27T03:10:54.955148+00:00"
+    }
   },
   {
     "title": "A Markov decision process approach for managing medical drone deliveries",
@@ -6140,13 +6345,18 @@
       "Jintao Ke",
       "Hai Wang"
     ],
-    "abstract": "",
+    "abstract": "Abstract Ride-sourcing services are increasingly popular because of their ability to accommodate on-demand travel needs. A critical issue faced by ride-sourcing platforms is the supply-demand imbalance, as a result of which drivers may spend substantial time on idle cruising and picking up remote passengers. Some platforms attempt to mitigate the imbalance by providing relocation guidance for idle drivers who may have their own self-relocation strategies and decline to follow the suggestions. Platforms then seek to induce drivers to system-desirable locations by offering them subsidies. This paper proposes a mean-field Markov decision process (MF-MDP) model to depict the dynamics in ride-sourcing markets with mixed agents, whereby the platform aims to optimize some objectives from a system perspective using spatial-temporal subsidies with predefined subsidy rates, and a number of drivers aim to maximize their individual income by following certain self-relocation strategies. To solve the model more efficiently, we further develop a representative-agent reinforcement learning algorithm that uses a representative driver to model the decision-making process of multiple drivers. This approach is shown to achieve significant computational advantages, faster convergence, and better performance. Using case studies, we demonstrate that by providing some spatial-temporal subsidies, the platform is able to well balance a short-term objective of maximizing immediate revenue and a long-term objective of maximizing service rate, while drivers can earn higher income.",
     "paper_id": "doi:10.1016/j.trb.2021.06.014",
     "source_id": "ZEE4RkNHOEZCOEQ",
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/c84bc54bb1ce842d5946ba0c8b4cba1ce659d0fd",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "A Markov decision process approach to vacant taxi routing with e-hailing",
@@ -6159,13 +6369,18 @@
       "Xianbiao Hu",
       "Hyoshin Park"
     ],
-    "abstract": "",
+    "abstract": "Abstract The optimal routing of a vacant taxi is formulated as a Markov Decision Process (MDP) problem to account for long-term profit over the full working period. The state is defined by the node at which a vacant taxi is located, and action is the link to take out of the node. State transition probabilities depend on passenger matching probabilities and passenger destination probabilities. The probability that a vacant taxi is matched with a passenger during the traversal of a link is calculated based on temporal Poisson arrivals of passengers and spatial Poisson distributions of competing vacant taxis. Passenger destination probabilities are calculated directly using observed fractions of passengers going to destinations from a given origin. The MDP problem is solved by value iteration resulting in an optimal routing policy, and the computational efficiency is improved by utilizing parallelized matrix operations. The proposed model and an efficient implementation of the value iteration algorithm are tested in a case study with parameters derived from GPS trajectories of over 12,000 taxis in Shanghai, China for a study period of 5:30 - 11:30 am on a typical weekday. The optimal routing policy is compared with three heuristics based on simulated trajectories. Results show that the optimal routing policy improves average unit profit by 23.0% and 8.4% over the random walk and local hotspot heuristic respectively; and improves occupancy rate by 23.8% and 8.3% respectively. The improvement is larger during higher demand periods.",
     "paper_id": "doi:10.1016/j.trb.2018.12.013",
     "source_id": "ZDlHN0dDQkQ4RDc",
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/9918deb5feba3d3e372deddaffca99399ef2528c",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "Controllable Summarization with Constrained Markov Decision Process",
@@ -6273,13 +6488,18 @@
       "Murat Külahçı",
       "Bo Friis Nielsen"
     ],
-    "abstract": "",
+    "abstract": "Abstract We present a unified modeling framework for Time-Based Maintenance (TBM) and Condition-Based Maintenance (CBM) for optimization of replacements in multi-component systems. The considered system has a K -out-of- N reliability structure, and components deteriorate according to a multivariate gamma process with Levy copula dependence. The TBM and CBM models are formulated as Markov Decision Processes (MDPs), and optimal policies are found using dynamic programming. Solving the CBM model requires that the continuous deterioration process is discretized. We therefore investigate the discretization level required for obtaining a near-optimal policy. Our results indicate that a coarser discretization level than previously suggested in the literature is adequate, indicating that dynamic programming is a feasible approach for optimization in multi-component systems. We further demonstrate this through empirical results for the size limit of the MDP models when solved with an optimized implementation of modified policy iteration. The TBM model can generally be solved with more components than the CBM model, since the former has a sparser state transition structure. In the special case of independent component deterioration, transition probabilities can be calculated efficiently at runtime. This reduces the memory requirements substantially. For this case, we also achieved a tenfold speedup when using ten processors in a parallel implementation of algorithm. Altogether, our results show that the computational requirements for systems with independent component deterioration increase at a slower rate than for systems with stochastic dependence.",
     "paper_id": "doi:10.1016/j.ejor.2021.07.007",
     "source_id": "ZEE4RjdCRkJCRkI",
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/b81d52726a592e422f5ef4ec2c1c43523db77838",
+      "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+    }
   },
   {
     "title": "A Markov decision process model for equitable distribution of supplies under uncertainty",
@@ -6306,13 +6526,18 @@
     "authors": [
       "Michelle LaMar"
     ],
-    "abstract": "",
+    "abstract": "Within-task actions can provide additional information on student competencies but are challenging to model. This paper explores the potential of using a cognitive model for decision making, the Markov decision process, to provide a mapping between within-task actions and latent traits of interest. Psychometric properties of the model are explored, and simulation studies report on parameter recovery within the context of a simple strategy game. The model is then applied to empirical data from an educational game. Estimates from the model are found to correlate more strongly with posttest results than a partial-credit IRT model based on outcome data alone.",
     "paper_id": "doi:10.1007/s11336-017-9570-0",
     "source_id": "ZDlEN0ZBQTlDREM",
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Crossref",
+      "url": "https://api.crossref.org/works/10.1007%2Fs11336-017-9570-0",
+      "retrieved_at": "2026-11-27T03:10:35.520513+00:00"
+    }
   },
   {
     "title": "Adapting Markov Decision Process for Search Result Diversification",

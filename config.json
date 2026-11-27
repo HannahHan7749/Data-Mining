@@ -2,11 +2,11 @@
   "domain_root": "reinforcement learning",
   "max_expansions": 3,
   "page_size": 10,
-  "rrf_k": 60,
+  "rrf_k": 20,
   "relation_weights": {
     "original": 1.0,
-    "relatedEquivalent": 0.8,
-    "superTopicOf": 0.45
+    "relatedEquivalent": 0.95,
+    "superTopicOf": 0.75
   },
   "excluded_expansions": [
     "action selection",

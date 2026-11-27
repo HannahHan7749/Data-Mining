@@ -1,8 +1,8 @@
 """Shared paper storage with per-domain snapshots."""
 import json
-import fcntl
 from functools import lru_cache
 from backend.domains import ROOT, DOMAINS, concepts, map_paper
+from backend.file_lock import exclusive_lock
 
 DATA = ROOT / "data/open_project"
 
@@ -13,8 +13,8 @@ def domain_path(domain_id):
     return DATA / (domain_id + ".json")
 
 
-@lru_cache(maxsize=4)
-def get_papers(domain_id="reinforcement_learning"):
+@lru_cache(maxsize=8)
+def _get_papers(domain_id, version):
     path = domain_path(domain_id)
     papers = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     for paper in papers:
@@ -23,11 +23,19 @@ def get_papers(domain_id="reinforcement_learning"):
     return papers
 
 
+def get_papers(domain_id="reinforcement_learning"):
+    path = domain_path(domain_id)
+    stat = path.stat() if path.exists() else None
+    return _get_papers(domain_id, (stat.st_mtime_ns, stat.st_size) if stat else None)
+
+
+get_papers.cache_clear = _get_papers.cache_clear
+
+
 def save_papers(domain_id, papers):
     path = domain_path(domain_id)
     lock_path = path.with_suffix(".lock")
-    with lock_path.open("w") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with exclusive_lock(lock_path):
         current = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
         by_id = {p["paper_id"]: p for p in current}
         by_id.update({p["paper_id"]: p for p in papers})

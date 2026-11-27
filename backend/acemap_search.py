@@ -32,7 +32,7 @@ class Client:
         key = hashlib.sha256(url.encode()).hexdigest()
         path = self.directory / (key + ".json")
         if path.exists():
-            envelope = json.loads(path.read_text())
+            envelope = json.loads(path.read_text(encoding="utf-8"))
             body = envelope["response"]
             if envelope["url"] != url or envelope["response_sha256"] != digest(body):
                 raise ValueError("缓存校验失败: " + str(path))
@@ -65,7 +65,8 @@ class Client:
                     )
                     tmp = path.with_suffix(".tmp")
                     tmp.write_text(
-                        json.dumps(envelope, ensure_ascii=False, indent=2) + "\n"
+                        json.dumps(envelope, ensure_ascii=False, indent=2) + "\n",
+                        encoding="utf-8",
                     )
                     tmp.replace(path)
                     time.sleep(0.25)
@@ -259,7 +260,8 @@ if __name__ == "__main__":
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
         json.dumps(outputs if args.demo else outputs[0], ensure_ascii=False, indent=2)
-        + "\n"
+        + "\n",
+        encoding="utf-8",
     )
 
     print("结果已保存：", path.resolve())

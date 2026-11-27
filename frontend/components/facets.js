@@ -13,7 +13,9 @@ export function renderFacets(element, data) {
     element.append(heading);
     if (!(data[key] || []).length) {
       const missing = document.createElement('p');
-      missing.textContent = '暂无原文支持的内容。';
+      missing.textContent = data.source === 'heuristic'
+        ? '规则基线未匹配到此项；不代表论文没有相关内容。'
+        : '本次抽取未保留此项：可能未提供内容，或证据未通过原文匹配。';
       element.append(missing);
     }
     for (const facet of data[key] || []) {

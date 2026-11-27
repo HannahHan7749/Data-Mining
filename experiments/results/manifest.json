@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-11-27T07:31:03.193411+00:00",
+  "input_sha256": {
+    "reinforcement_learning.json": "d6ffa511244664702b9d7a2b68f0c8b1a24755c86ab925d8f9716257bdd4807f",
+    "data_mining.json": "73a199527b85ecdb3def832b1ff54e08e322ac3b5efcd8a9868d2e27cc9dd235",
+    "facets.json": "19913ddb899f44dd249c8040078b93f6d2ff12e9a8fbf6e059d7abbf74a454c5",
+    "config.json": "179931a349c8a173967aeb575ae48fd755c0a7e72770b43fabb490b860902243"
+  },
+  "data_counts": {
+    "reinforcement_learning": {
+      "papers": 273,
+      "abstracts": 244,
+      "model_facets": 244
+    },
+    "data_mining": {
+      "papers": 132,
+      "abstracts": 115,
+      "model_facets": 115
+    }
+  },
+  "seeds_per_domain": 12,
+  "seed_selection": "first N by SHA256(paper_id), on papers with all three facets",
+  "seed_ids": {
+    "reinforcement_learning": [
+      "doi:10.1109/lra.2018.2839973",
+      "doi:10.1016/j.matt.2019.08.017",
+      "doi:10.48550/arxiv.1911.04936",
+      "doi:10.1140/epjc/s10052-019-7207-4",
+      "doi:10.1007/s42979-021-00592-x",
+      "doi:10.1016/j.swevo.2023.101236",
+      "doi:10.3390/s20010044",
+      "doi:10.1613/jair.1.12963",
+      "doi:10.1007/s11336-017-9570-0",
+      "doi:10.1007/978-3-642-27645-3_12",
+      "doi:10.1061/ajrua6.0001101",
+      "doi:10.1109/tnnls.2022.3207346"
+    ],
+    "data_mining": [
+      "doi:10.1109/icdm.2018.00088",
+      "doi:10.1007/s40747-021-00607-3",
+      "doi:10.1109/cvpr.2019.00092",
+      "doi:10.3390/info10040150",
+      "doi:10.1007/s11227-021-04066-y",
+      "doi:10.1109/tit.1967.1053964",
+      "doi:10.1186/s13673-016-0064-3",
+      "doi:10.1109/tsmc.1973.4309314",
+      "doi:10.1016/j.mcpro.2021.100126",
+      "doi:10.1145/1143844.1143891",
+      "doi:10.1109/acct.2015.69",
+      "doi:10.1145/3161602"
+    ]
+  },
+  "code_and_cache_sha256": {
+    "backend/facet_search.py": "62e82879cc20f1b7afb1bc7155cd0b079f4ffd5b63784406ef40281cd19c16b7",
+    "backend/acemap_search.py": "174efb68ca903f36700973d0fd70d59f0f7c4bb9596b79a5dc2ccbbde517536f",
+    "backend/graph_search.py": "088356bdf96e51d397877d7cd7db97da1634d873df581888194a0fa6b509e564",
+    "backend/search_enhancements.py": "9f16b0e96e0a652f3bde02302ce320da670a315a7cd06dc0a0bd6c6f1160f8cb",
+    "backend/domains.py": "30ce2e718be90df197ac9cc6e4167fc189af3fe418d65301548a483bdc0b4a8a",
+    "algorithms/embeddings.py": "f7e7d9f3c04432ea967ec7d1e525377625d515b247c2a56346727d359b102b76",
+    "algorithms/ranking.py": "86fa6a77cd2d0c2cfeac56e574cbdf29dce3e027c6c55a077ecee13de29445da",
+    "config.json": "179931a349c8a173967aeb575ae48fd755c0a7e72770b43fabb490b860902243",
+    "experiments/run.py": "96b059a9edd3d400fb5bdd617da46aef3ae595aa643a4a4e1f02c0a7fd4a28e8",
+    "data/CSO.3.5.csv.zip": "5b16a3902e90b704bc90536034665022b2b3d074c7bf3fbf4291e5d6cc0aae20",
+    "data/rl_subgraph.json": "9e590593f792ad55e491219107269b975a4c09c3b438ca602e36a431890fd78f",
+    "data/acemap_cache/04287ba85e6778c675e5231214ef99de5a00d0bf1fd2534ccb7d94cf0905edfc.json": "82b2d941d87f10c22164c41bda9d57660c971842564629ae663361b5bf7ae0f2",
+    "data/acemap_cache/1dd4529c5c9d147246b449972fbf4109aa8e063598583665fd750f3401e78356.json": "6d94e20f5145fa5ba69f855fe61fd14e3b3278b2ae213b913e98f1f70ea2b0a5",
+    "data/acemap_cache/22209344acbc91d96bc99c963800b276958de6848f9c919d9a39a032e0df2870.json": "1cae031bc39993f5c177772ee6ebf148cd3498fe6f7ca14115d605e98075f4f4",
+    "data/acemap_cache/24e730bbdaaea0367a19cca907fb6b5161e7ab2c985b7f400ff11df31035a772.json": "8e7a27fc5fd087aa9d5e4c06bf55e91553e70404b99701b28ad8ddab86fcad10",
+    "data/acemap_cache/520bffbf31f934cc361b21758137c871ecec4bd1f1cc558bf3705143027e4459.json": "20b3b23b026c344e5cedba958d40ccc8d2dab130b61110234644af9d466f24bd",
+    "data/acemap_cache/698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json": "3c09a1d39bb5458c53488d8459cc3adcee6cdcdfd5fb9f71a4011f978506db7e",
+    "data/acemap_cache/6f5f39d534db68781af479933b1b4a1544b37ea9a2bb833cff2b80370586f30b.json": "e0246eb0f07d5991ca594793ff31d2e22d4ec5ed468d72251f19d60dd0a88124",
+    "data/acemap_cache/77f486f8db10c1e620e7869d54a2564c2dbb631008d61f1512b8dfb03838f95a.json": "c9b1cff589ac81c9553adef1bf5c1acbb8cdcac10cb023844ca0b41a3a78d249",
+    "data/acemap_cache/7ba40cdcfc0c4e9a9f389723c02ecdd19dc4476ec74c831ebc7ed48a54768334.json": "85ee53d5a729b679491a8b9d674c0f7ef60ad2c07c2839dee32cb0eca1386a49",
+    "data/acemap_cache/8ab64570585b14fd2ca18ea0c8f51ce023d5b1fef051363a2ac551e8d3d172e1.json": "c4efea2bb0817131a50de943a2824949eab450f1a369351facf7a964ed551b7d",
+    "data/acemap_cache/9dbdb3c8b41667f53e007c8c349f108b834c49e91c0c9f69ab854fddc2aa4b25.json": "ed8112ea4b36cd15ece641582b0bb9bad5537cd7c815f362c8f04079c1118204",
+    "data/acemap_cache/c76d10791f849dc5fd7c3704e87f436fbfb2291d8983e877624da1a5838733d8.json": "2ed028e5bf7fed1e9814c147a2ed3c0d3ae171ef3b4c6840b94739ab048b1af0",
+    "data/acemap_cache/cbc9e6ae3af7f384ae17365fabc2ce34e7b799858451e0ea8062d4141ef16701.json": "066e5422381c413f8b9542afab4c1eee63961e561378fd774ce51dd6b98908b8",
+    "data/acemap_cache/d5170e109ccc0ee76aa7a0df88600806d2561dd4e24ddf928b63ecc4824dfcbf.json": "c116dff714b4218e3ae41d68f582503f359ae41815dbf1610491319cd53185b1",
+    "data/acemap_cache/dc4d0aabe533e0c8c1659b239bb064d6cb4125c52eeafcdd0e46c9f3f7ca2c77.json": "26d3dc4663b71e894653fe878b55f4e9cb05408e900ac60ea1313c28b95cbd2d",
+    "data/acemap_cache/de0ea9e0ee79ac21c56b942c455ddee28717245d0c361345e06eb3537e44525a.json": "99211e5b936ac4d2472e6f3577a0632b3f55d93ac011a16a9535cee038b289c9",
+    "data/acemap_cache/e45ac04f20004b560b0cb98e1f383ca43aabba3897a323f8e65f09833593e365.json": "cadfee9191486d4dfa6b231b3b5541f64e90a4acd7fb0d3742a25fa5c6799704",
+    "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json": "cb643e4fd7f75e44d8604dc16288a9f1a981da21d0fac3e7c7bf347e25789d13",
+    "data/acemap_cache/fb1a6f41ca8081f0e1ae33a499fd13ded3d473201204d17fea91fb6b922d321a.json": "6d16539a0ccb3f080150bcd93df2e07231f4806e18de801a6b7fe4a8951c4839"
+  },
+  "min_target_similarity": 0.2,
+  "max_alternative_similarity": 0.8,
+  "network_requests": 0,
+  "limitations": [
+    "No independent relevance annotations: these are behavioral diagnostics, not Precision/nDCG.",
+    "Facet cosine diagnostics use the same saved labels as retrieval and are not independent semantic accuracy.",
+    "CSO coverage counts mapped phrases, including related/hierarchical concepts."
+  ]
+}
