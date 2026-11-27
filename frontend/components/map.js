@@ -5,27 +5,34 @@ const modeLabels = {overall: '整体相近', other_methods: '同问题的其他�
 
 export function renderMap(element, data, {onSelect, papers = [], selectedId = '', highlightedIds = [],
   visibleIds = null, mode = ''} = {}) {
+  const activeId = element.contains(document.activeElement) ? document.activeElement.dataset.paperId : null;
   const previous = views.get(element);
   previous?.controller.abort();
   const model = {data, view: previous?.data === data ? {...previous.view} : {x: 0, y: 0, w: 1000, h: 600},
-    expanded: previous?.expanded || false, controller: new AbortController()};
+    expanded: previous?.data === data && previous.expanded, controller: new AbortController()};
   views.set(element, model);
   const signal = model.controller.signal;
   element.replaceChildren();
   element.classList.toggle('map-expanded', model.expanded);
   if (!data.points?.length) {
-    element.textContent = '当前领域尚无论文地图。先按 README 获取真实论文。';
+    element.textContent = '当前领域没有可绘制的论文。';
     return;
   }
   const byId = new Map(papers.map(p => [p.paper_id, p]));
-  const points = data.points.filter(p => byId.has(p.paper_id) && (!visibleIds || visibleIds.has(p.paper_id)));
-  const byPoint = new Map(points.map(p => [p.paper_id, p]));
   const highlighted = new Set(highlightedIds);
+  const points = data.points.filter(p => byId.has(p.paper_id) &&
+    (!visibleIds || visibleIds.has(p.paper_id) || highlighted.has(p.paper_id)));
+  if (!points.length) {
+    element.classList.remove('map-expanded');
+    element.textContent = '当前筛选范围没有可显示的论文。';
+    return;
+  }
+  const byPoint = new Map(points.map(p => [p.paper_id, p]));
   const toolbar = document.createElement('div'); toolbar.className = 'map-tools';
   const status = document.createElement('span'); status.className = 'map-zoom';
   const canvas = document.createElement('div'); canvas.className = 'map-canvas';
   const svg = document.createElementNS(NS, 'svg');
-  svg.setAttribute('aria-label', '论文研究地图，可拖动、滚轮或双指缩放');
+  svg.setAttribute('aria-label', '论文研究地图。可拖动或缩放，方向键浏览论文点，回车选中。');
   svg.setAttribute('role', 'group');
   canvas.append(svg);
   const update = () => {
@@ -87,8 +94,8 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
     const paper = byId.get(point.paper_id), isSeed = point.paper_id === selectedId;
     const isRecommended = highlighted.has(point.paper_id);
     const [cx, cy] = xy(point);
-    const group = create('g', {'data-paper-id': point.paper_id, tabindex: '0', role: 'button',
-      'aria-label': paper.title, class: 'map-node'});
+    const group = create('g', {'data-paper-id': point.paper_id, tabindex: '-1', role: 'button',
+      'aria-label': paper.title, 'aria-pressed': String(isSeed), class: 'map-node'});
     create('title', {}, group).textContent = `${paper.title}\n${paper.year || '年份未知'}`;
     create('circle', {cx, cy, r: isSeed ? 9 : isRecommended ? 7 : 4.5,
       class: isSeed ? 'seed-node' : isRecommended ? 'recommended-node' : 'paper-node',
@@ -103,6 +110,25 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
   }
   [...svg.querySelectorAll('.map-node')].filter(node => highlighted.has(node.dataset.paperId) || node.dataset.paperId === selectedId)
     .forEach(node => svg.append(node));
+  const nodes = [...svg.querySelectorAll('.map-node')];
+  const active = nodes.find(node => node.dataset.paperId === activeId);
+  let tabStop = active || nodes.find(node => node.dataset.paperId === selectedId) || nodes[0];
+  tabStop.setAttribute('tabindex', '0');
+  svg.addEventListener('keydown', event => {
+    const index = nodes.indexOf(event.target);
+    if (index < 0) return;
+    let next;
+    if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % nodes.length;
+    else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index + nodes.length - 1) % nodes.length;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = nodes.length - 1;
+    else return;
+    event.preventDefault();
+    tabStop.setAttribute('tabindex', '-1');
+    tabStop = nodes[next];
+    tabStop.setAttribute('tabindex', '0');
+    tabStop.focus();
+  });
   const pointers = new Map();
   let moved = false, start = null, targetId = '';
   svg.addEventListener('pointerdown', event => {
@@ -147,10 +173,13 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
     event.preventDefault(); zoom(Math.exp(-Math.max(-100, Math.min(100, event.deltaY)) * .003), event.clientX, event.clientY);
   }, {passive: false});
   const caption = document.createElement('small');
-  caption.textContent = `显示 ${points.length} / ${data.points.length} 篇 · 橙色：当前论文 · 绿色：推荐论文 · ` +
+  const outside = visibleIds ? points.filter(point => !visibleIds.has(point.paper_id)).length : 0;
+  caption.textContent = `筛选结果 ${points.length - outside} / ${data.points.length} 篇` +
+    (outside ? `，另标出范围外推荐 ${outside} 篇` : '') + ' · 橙色：当前论文 · 绿色：推荐论文 · ' +
     (modeLabels[mode] ? `${edges} 条“${modeLabels[mode]}”推荐连线`
       : mode === 'coverage' ? '覆盖式阅读清单，不绘制种子连线' : '选择论文并运行推荐后显示关系连线');
   const method = document.createElement('small'); method.className = 'map-method';
   method.textContent = data.method || '二维位置仅供浏览';
   element.append(toolbar, canvas, caption, method); update();
+  active?.focus({preventScroll: true});
 }

@@ -7,7 +7,7 @@
     <link rel="preload" href="/assets/fonts/noto-serif-sc-title-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/noto-serif-sc-headings-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/dm-serif-display-title-italic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/styles.css?v=17" />
+    <link rel="stylesheet" href="/styles.css?v=18" />
   </head>
   <body>
     <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -33,23 +33,25 @@
     <main>
       <section class="toolbar">
         <label for="domain">领域 / Field</label>
-        <select id="domain"></select>
+        <select id="domain" disabled></select>
         <label for="search-mode" class="sr-only">检索方式 / Search mode</label>
-        <select id="search-mode"><option value="topic">探索主题 / Topic</option><option value="paper">查找论文 / Paper</option></select>
+        <select id="search-mode" disabled><option value="topic">探索主题 / Topic</option><option value="paper">查找论文 / Paper</option></select>
         <label for="query" id="query-label" class="sr-only">主题关键词 / Topic keywords</label>
-        <input id="query" placeholder="主题关键词 / e.g. q-learning" />
-        <button id="filter">探索主题 / Explore</button>
-        <button id="collect">在线查找 / Find online</button>
+        <input id="query" type="search" placeholder="主题关键词 / e.g. q-learning" disabled />
+        <button id="filter" disabled>探索主题 / Explore</button>
+        <button id="clear-query" disabled>清除关键词 / Clear</button>
+        <button id="collect" disabled>在线查找 / Find online</button>
       </section>
       <p id="search-help" class="help">探索主题，或切换“查找论文”输入标题、DOI、作者。 / Explore a topic, or find a paper by title, DOI or author.</p>
-      <p id="expansion"></p>
+      <p id="expansion" role="status"></p>
       <p id="notice" role="status">正在加载……</p>
+      <button id="retry" hidden>重新加载 / Retry</button>
       <div class="explorer-grid">
         <section id="explore-map" class="panel map-workspace">
           <div class="section-heading"><span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-map"/></svg></span><h2>研究地图 <small lang="en">Research map</small></h2><span class="section-caption">选点 → 查看论文 → 探索关联</span></div>
           <details class="topic-picker">
             <summary>按 CSO 研究话题探索</summary>
-            <div id="topic-path"></div>
+            <nav id="topic-path" aria-label="当前概念路径"></nav>
             <div id="topic-children" class="topic-children"></div>
           </details>
           <div id="map">正在生成地图……</div>
@@ -69,9 +71,10 @@
             </div>
             <details class="facet-evidence" open>
               <summary>问题、方法与证据</summary>
-              <div id="facets">选择一篇论文查看分面。</div>
+              <div id="facets" aria-live="polite">选择一篇论文查看分面。</div>
             </details>
             <h3 id="recommendation-heading">推荐结果</h3>
+            <p id="recommendation-status" class="help" role="status"></p>
             <div id="recommendations" class="result-list">选择推荐方式，探索相关论文。</div>
           </section>
         </aside>
@@ -80,25 +83,25 @@
         <section id="coverage-panel" class="panel coverage-panel">
           <div class="section-heading"><span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg></span><h2>覆盖式阅读清单 <small lang="en">Reading path</small></h2></div>
           <p class="help">输入主题，挑选相关且较少重复的论文，同时覆盖更多研究概念。</p>
-          <div class="coverage-controls"><button id="coverage">生成覆盖式清单 / Build a reading path</button><span id="coverage-summary">从当前领域选出最多 10 篇论文</span></div>
+          <div class="coverage-controls"><button id="coverage" disabled>生成覆盖式清单 / Build a reading path</button><span id="coverage-summary" role="status">从当前领域选出最多 10 篇论文</span></div>
           <div id="coverage-list" class="result-list">在上方输入主题，或直接生成当前领域的阅读清单。</div>
         </section>
         <section class="panel library-panel">
           <h2 id="library-heading"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg><span>论文库<small lang="en">Paper library</small></span><span id="list-count"></span></h2>
           <p class="help">选择论文后，在上方详情面板查看摘要与分面。</p>
-          <label class="library-search" for="library-query"><svg class="ui-icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="sr-only">检索论文名称 / Search paper titles</span><input id="library-query" type="search" placeholder="检索论文名称 / Search paper titles" autocomplete="off" /></label>
-          <div id="papers"></div>
+          <label class="library-search" for="library-query"><svg class="ui-icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="sr-only">筛选地图和论文库 / Filter map and library</span><input id="library-query" type="search" placeholder="按标题筛选地图和论文库 / Filter by title" autocomplete="off" disabled /></label>
+          <div id="papers" tabindex="0" role="region" aria-label="当前筛选的论文"></div>
         </section>
       </div>
       <details id="pilot-panel" class="panel pilot-panel">
         <summary>检索方法对照（可选） / Search method comparison</summary>
         <p class="help">看看知识图谱为检索带来了什么：比较原词检索、CSO 扩词融合与概念近邻重排。可试 reinforcement learning 或 q-learning。</p>
         <p class="help" lang="en">Compare keyword search, graph expansion and concept reranking on saved search responses.</p>
-        <button id="pilot-run">对当前关键词运行对照</button>
+        <button id="pilot-run" disabled>对当前关键词运行对照</button>
         <p id="pilot-status" role="status">读取已保存的 Acemap 响应。</p>
         <div id="pilot-result"></div>
       </details>
     </main>
-    <script type="module" src="/app.js?v=12"></script>
+    <script type="module" src="/app.js?v=13"></script>
   </body>
 </html>

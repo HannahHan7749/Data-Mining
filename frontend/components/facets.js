@@ -5,7 +5,9 @@ export function renderFacets(element, data) {
     return;
   }
   const source = document.createElement('p');
-  source.textContent = `分面来源：${data.source || '未记录'}`;
+  const name = data.source === 'heuristic' ? '规则抽取，待人工核验'
+    : data.source?.startsWith('api:') ? `模型抽取（${data.source.slice(4)}）` : data.source || '未记录';
+  source.textContent = `分面来源：${name}`;
   element.append(source);
   for (const [key, label] of [['problems', '研究问题'], ['methods', '主要方法'], ['applications', '应用场景']]) {
     const heading = document.createElement('strong');
@@ -19,10 +21,11 @@ export function renderFacets(element, data) {
       element.append(missing);
     }
     for (const facet of data[key] || []) {
-      const box = document.createElement('div');
+      const box = document.createElement('details');
       box.className = 'facet';
-      const title = document.createElement('div');
-      title.textContent = facet.label;
+      box.open = true;
+      const title = document.createElement('summary');
+      title.textContent = facet.evidence.trim().startsWith(facet.label.trim()) ? '原文证据' : facet.label;
       const evidence = document.createElement('blockquote');
       evidence.textContent = facet.evidence;
       box.append(title, evidence);

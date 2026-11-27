@@ -8,6 +8,6 @@
 - `components/map.js`：论文散点图和选点交互。
 - `components/papers.js`：论文列表及定位。
 - `components/facets.js`：问题、方法、应用和原文证据展示。
-- `topics.json`：前端概念导航数据；服务端 `/api/topics` 也提供当前 CSO 概念树。
+- 概念导航通过 `/api/topics` 随领域加载。主题、论文检索和标题筛选共同限定论文库及地图的基础点集，范围外推荐会在地图说明中单独标注。
 
-页面只展示已保存或在线取得的论文。查看已有分面不会触发模型调用。接口见 [interfaces.md](../docs/interfaces.md)。
+页面只展示已保存或在线取得的论文。查看已有分面不会触发模型调用。接口见 [interfaces.md](../docs/interfaces.md)，演示步骤见[界面试用记录](../presentation/role-c-demo.md)。

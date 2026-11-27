@@ -213,3 +213,13 @@ h2, h3, .feature-strip strong { font-weight: 600; }
 .comparison-evidence { margin: 10px 0; padding: 10px; background: #f5f8fa; border-radius: 7px; }
 .comparison-evidence .comparison-label { color: #2f7560; font-weight: 600; margin-bottom: 3px; }
 .comparison-evidence blockquote { margin: 4px 0 12px; padding-left: 9px; border-left: 2px solid #bed9ce; color: #667f8b; font-size: 12px; line-height: 1.6; }
+
+#retry { margin-bottom: 12px; }
+#topic-path [aria-current] { padding: 4px; font-weight: 600; }
+#topic-path, #topic-children, #seed, .paper, #notice { overflow-wrap: anywhere; }
+.map-workspace > #map:not(.map-expanded):not(:has(.map-canvas)) { justify-content: center; align-items: center; }
+@media (max-width: 650px) {
+  .toolbar > input { flex-basis: 100%; width: 100%; min-width: 0; }
+  .toolbar > select { min-width: 0; max-width: 100%; }
+  .inspector { height: auto; max-height: none; }
+}
