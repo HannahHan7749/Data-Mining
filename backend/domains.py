@@ -1,18 +1,36 @@
 """Domain configuration and reproducible CSO 3.5 concept views."""
 import csv
+import hashlib
 import io
 import json
 import re
 import urllib.parse
 import zipfile
+from datetime import datetime, timezone
 from functools import lru_cache
 from pathlib import Path
+from backend.file_lock import exclusive_lock
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAINS = {
     "reinforcement_learning": {"label": "强化学习", "root": "reinforcement learning"},
     "data_mining": {"label": "数据挖掘", "root": "data mining"},
 }
+REGISTRY = ROOT / "data/open_project/domains.json"
+
+
+def _load_domains():
+    if REGISTRY.exists():
+        records = json.loads(REGISTRY.read_text(encoding="utf-8"))
+        for key, value in records.items():
+            if (not re.fullmatch(r"[a-z0-9_]{1,80}", key) or not isinstance(value, dict)
+                    or not isinstance(value.get("root_uri"), str)
+                    or not isinstance(value.get("root"), str)):
+                raise ValueError("领域清单格式错误")
+            DOMAINS.setdefault(key, value)
+
+
+_load_domains()
 
 
 def norm(value):
@@ -21,6 +39,77 @@ def norm(value):
 
 def label(uri):
     return urllib.parse.unquote(uri.strip("<>").rsplit("/", 1)[-1]).replace("_", " ")
+
+
+@lru_cache(maxsize=1)
+def computer_topics():
+    aliases, children = ontology()
+    roots = [uri for uri, names in aliases.items() if "computer science" in {norm(n) for n in names}]
+    if not roots:
+        raise ValueError("CSO 中未找到 computer science 根概念")
+    included, queue = set(roots), list(roots)
+    for uri in queue:
+        for child in sorted(children.get(uri, ())):
+            if child not in included:
+                included.add(child)
+                queue.append(child)
+    return included
+
+
+def domain_candidates(query, limit=12):
+    query = norm(query.strip())
+    if len(query) < 2 or len(query) > 100:
+        raise ValueError("请输入 2–100 字符的 CSO 英文领域名称")
+    aliases, _ = ontology()
+    allowed = computer_topics()
+    hits = []
+    for uri in allowed:
+        names = aliases[uri]
+        normalized = [norm(name) for name in names]
+        if query in normalized:
+            rank = 0
+        elif any(name.startswith(query) for name in normalized):
+            rank = 1
+        elif any(query in name for name in normalized):
+            rank = 2
+        else:
+            continue
+        hits.append({"id": uri, "label": min(names, key=len), "aliases": names, "rank": rank})
+    hits.sort(key=lambda x: (x["rank"], len(x["label"]), x["label"]))
+    return [{k: v for k, v in hit.items() if k != "rank"} for hit in hits[:limit]]
+
+
+def register_domain(concept_id):
+    aliases, _ = ontology()
+    if concept_id not in computer_topics() or concept_id not in aliases:
+        raise ValueError("请选择 CSO 计算机领域中的有效概念")
+    name = min(aliases[concept_id], key=lambda x: ("(" in x, len(x), x))
+    existing = next((key for key, value in DOMAINS.items() if value.get("root_uri") == concept_id
+                     or norm(value.get("root", "")) in {norm(x) for x in aliases[concept_id]}), None)
+    if existing:
+        return {"id": existing, **DOMAINS[existing], "created": False}
+    stem = re.sub(r"[^a-z0-9]+", "_", norm(name)).strip("_")[:55] or "topic"
+    key = stem + "_" + hashlib.sha256(concept_id.encode()).hexdigest()[:8]
+    value = {"label": name, "root": name, "root_uri": concept_id,
+             "aliases": aliases[concept_id], "cso_version": "3.5",
+             "created_at": datetime.now(timezone.utc).isoformat()}
+    REGISTRY.parent.mkdir(parents=True, exist_ok=True)
+    with exclusive_lock(REGISTRY.with_suffix(".lock")):
+        records = json.loads(REGISTRY.read_text(encoding="utf-8")) if REGISTRY.exists() else {}
+        duplicate = next((saved_key for saved_key, saved in records.items()
+                          if saved.get("root_uri") == concept_id), None)
+        if duplicate:
+            key = duplicate
+            created = False
+        else:
+            records[key] = value
+            tmp = REGISTRY.with_suffix(".tmp")
+            tmp.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            tmp.replace(REGISTRY)
+            created = True
+        DOMAINS[key] = records[key]
+    domain_graph.cache_clear()
+    return {"id": key, **DOMAINS[key], "created": created}
 
 
 @lru_cache(maxsize=1)
@@ -75,7 +164,8 @@ def domain_graph(domain_id):
         raise ValueError("未知研究领域")
     aliases, children = ontology()
     root_label = DOMAINS[domain_id]["root"]
-    roots = [uri for uri, names in aliases.items() if root_label in {norm(n) for n in names}]
+    roots = ([DOMAINS[domain_id]["root_uri"]] if DOMAINS[domain_id].get("root_uri") else
+             [uri for uri, names in aliases.items() if root_label in {norm(n) for n in names}])
     if not roots:
         raise ValueError("CSO 中未找到领域根概念")
     root = roots[0]

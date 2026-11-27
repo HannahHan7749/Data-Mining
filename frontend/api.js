@@ -14,10 +14,21 @@ async function request(path, options) {
   return data;
 }
 export const api = {
+  health: () => get('/api/health'),
   collect: (domain, query) => request('/api/collect', {
     method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({domain, query}),
   }),
+  collectDomain: (domain) => request('/api/collect', {
+    method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({domain, scope: 'domain'}),
+  }),
   domains: () => get('/api/domains'),
+  domainCandidates: (query) => get('/api/domain_candidates', {query}),
+  createDomain: (conceptId) => request('/api/domains', {
+    method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({concept_id: conceptId}),
+  }),
+  extractFacet: (domain, paperId) => request('/api/extract_facet', {
+    method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({domain, paper_id: paperId}),
+  }),
   papers: (domain) => get('/api/papers', {domain}),
   search: (domain, query) => get('/api/search', {domain, query, limit:100}),
   facets: (domain, paperId) => get('/api/facets', {domain, paper_id: paperId}),

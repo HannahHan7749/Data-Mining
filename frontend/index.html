@@ -7,7 +7,7 @@
     <link rel="preload" href="/assets/fonts/noto-serif-sc-title-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/noto-serif-sc-headings-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/dm-serif-display-title-italic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/styles.css?v=18" />
+    <link rel="stylesheet" href="/styles.css?v=23" />
   </head>
   <body>
     <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -42,17 +42,37 @@
         <button id="clear-query" disabled>清除关键词 / Clear</button>
         <button id="collect" disabled>在线查找 / Find online</button>
       </section>
+      <section class="toolbar new-domain-toolbar" aria-label="创建 CSO 研究领域">
+        <label for="new-domain-query">新领域 / New field</label>
+        <input id="new-domain-query" type="search" placeholder="输入 CSO 英文概念，如 information retrieval" />
+        <button id="find-domain">查找 CSO 概念</button>
+        <select id="domain-candidates" aria-label="选择匹配的 CSO 概念" hidden></select>
+        <button id="create-domain" hidden>创建领域并在线获取论文</button>
+      </section>
+      <p id="domain-notice" class="help" role="status">新领域将按领域主词、等价名称和多个 CSO 下位话题获取候选论文；分面需另行抽取。</p>
+      <details class="usage-guide"><summary>第一次使用？查看完整搜索流程</summary><ol><li>在“新领域”输入英文方向，查找并确认 CSO 概念，再点“创建领域并在线获取论文”；已有领域直接在“领域”中选择。</li><li>想扩充整个方向，点地图上方“扩充领域论文池”；想找特定方向，在“主题关键词”输入词后点“在线查找”，或在 CSO 话题树选择下位话题后点“在线补充”。补充后仍停留在所选话题。</li><li>地图和右侧“论文库”展示当前话题内已保存的候选。点击一个点或论文，查看摘要；“探索主题”只筛选已保存论文，不会联网。</li><li>选中论文后试“整体相近”等推荐；需要问题和方法的详细分析时，按需点击 DeepSeek 按钮。</li><li>想先读几篇，就点“生成覆盖式清单”：它只从当前 CSO 话题的论文中选最多 10 篇。有下位话题时兼顾分支覆盖；叶子话题按相关性排序。清单不会增加论文库数量。</li></ol></details>
       <p id="search-help" class="help">探索主题，或切换“查找论文”输入标题、DOI、作者。 / Explore a topic, or find a paper by title, DOI or author.</p>
       <p id="expansion" role="status"></p>
       <p id="notice" role="status">正在加载……</p>
+      <p id="server-warning" class="server-warning" role="alert" hidden></p>
       <button id="retry" hidden>重新加载 / Retry</button>
       <div class="explorer-grid">
         <section id="explore-map" class="panel map-workspace">
           <div class="section-heading"><span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-map"/></svg></span><h2>研究地图 <small lang="en">Research map</small></h2><span class="section-caption">选点 → 查看论文 → 探索关联</span></div>
-          <details class="topic-picker">
+          <p id="map-scope" class="scope-label" aria-live="polite">当前范围：正在加载……</p>
+          <div class="map-intro">
+            <div class="map-legend" aria-label="地图颜色说明"><span><i class="legend-blue"></i>已保存论文</span><span><i class="legend-orange"></i>当前选中的论文</span><span><i class="legend-green"></i>推荐或阅读清单</span></div>
+            <button id="collect-domain" type="button" disabled>扩充领域论文池</button>
+            <button id="open-topic-picker" type="button">按 CSO 话题补充论文</button>
+          </div>
+          <details id="topic-picker" class="topic-picker">
             <summary>按 CSO 研究话题探索</summary>
             <nav id="topic-path" aria-label="当前概念路径"></nav>
             <div id="topic-children" class="topic-children"></div>
+            <div class="topic-collection">
+              <button id="collect-topic" disabled>在线补充当前话题的论文</button>
+              <span class="help">先选一个下位话题；新论文会加入同一领域，获取后地图继续停留在当前话题。可点路径中的上级话题返回。</span>
+            </div>
           </details>
           <div id="map">正在生成地图……</div>
         </section>
@@ -71,6 +91,10 @@
             </div>
             <details class="facet-evidence" open>
               <summary>问题、方法与证据</summary>
+              <div class="facet-extraction">
+                <button id="extract-facet" disabled>调用 DeepSeek 分析当前论文</button>
+                <span id="extract-facet-status" class="help" role="status">选择有摘要的论文后可按需提取，可能产生 API 费用。</span>
+              </div>
               <div id="facets" aria-live="polite">选择一篇论文查看分面。</div>
             </details>
             <h3 id="recommendation-heading">推荐结果</h3>
@@ -82,13 +106,15 @@
       <div class="bottom-grid">
         <section id="coverage-panel" class="panel coverage-panel">
           <div class="section-heading"><span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg></span><h2>覆盖式阅读清单 <small lang="en">Reading path</small></h2></div>
-          <p class="help">输入主题，挑选相关且较少重复的论文，同时覆盖更多研究概念。</p>
+          <p class="help"><strong>论文库</strong>是当前范围内已保存的候选；<strong>覆盖式清单</strong>从当前 CSO 话题选最多 10 篇。话题有下位分支时兼顾相关性、少重复与概念覆盖；叶子话题按相关性排列。清单不会获取新论文，入选论文会在地图中标绿。</p>
+          <p id="coverage-scope" class="scope-label">当前阅读范围：正在加载……</p>
           <div class="coverage-controls"><button id="coverage" disabled>生成覆盖式清单 / Build a reading path</button><span id="coverage-summary" role="status">从当前领域选出最多 10 篇论文</span></div>
           <div id="coverage-list" class="result-list">在上方输入主题，或直接生成当前领域的阅读清单。</div>
         </section>
         <section class="panel library-panel">
           <h2 id="library-heading"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg><span>论文库<small lang="en">Paper library</small></span><span id="list-count"></span></h2>
-          <p class="help">选择论文后，在上方详情面板查看摘要与分面。</p>
+          <p id="library-scope" class="scope-label">当前范围：正在加载……</p>
+          <p class="help">这里按采集保存顺序显示 Acemap 候选论文，尚未逐篇核验领域相关性；选择论文后可在上方查看摘要并按需提取分面。</p>
           <label class="library-search" for="library-query"><svg class="ui-icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="sr-only">筛选地图和论文库 / Filter map and library</span><input id="library-query" type="search" placeholder="按标题筛选地图和论文库 / Filter by title" autocomplete="off" disabled /></label>
           <div id="papers" tabindex="0" role="region" aria-label="当前筛选的论文"></div>
         </section>
@@ -102,6 +128,6 @@
         <div id="pilot-result"></div>
       </details>
     </main>
-    <script type="module" src="/app.js?v=13"></script>
+    <script type="module" src="/app.js?v=24"></script>
   </body>
 </html>

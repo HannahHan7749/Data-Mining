@@ -1,0 +1,4083 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=gesture+recognition&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "gesture recognition",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-27T12:20:01.286140+00:00",
+  "response_sha256": "0a8332df0931f014f33be7fb35713539e450e94be2ca16a90ecb4bb0ad05616b",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlHREFEQThHRDg",
+        "title": "Survey on Emotional Body Gesture Recognition",
+        "doi": "10.1109/taffc.2018.2874986",
+        "display_name": "Survey on Emotional Body Gesture Recognition",
+        "publication_year": 2018,
+        "publication_date": "2018-10-16",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/taffc.2018.2874986",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg3QkVGN0FEQQ",
+            "display_name": "IEEE Transactions on Affective Computing",
+            "issn_l": "1949-3045",
+            "issn": [
+              "1949-3045",
+              "2371-9850"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/1801.07481",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0FFRjc5OUY",
+              "display_name": "Fatemeh Noroozi",
+              "orcid": "https://orcid.org/0000-0002-4618-1375"
+            },
+            "institutions": [
+              {
+                "id": "UENEN0ZDN0VD",
+                "display_name": "University of Tartu",
+                "ror": "https://ror.org/03z77qz90",
+                "country_code": "EE",
+                "type": "funder",
+                "lineage": [
+                  "UENEN0ZDN0VD"
+                ]
+              }
+            ],
+            "countries": [
+              "EE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Fatemeh Noroozi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Technology, University of Tartu, Tartu, Estonia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Rjc5OUNHNzk",
+              "display_name": "Ciprian Corneanu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDlFR0dGN0FDQ0U",
+                "display_name": "Barcelona Supercomputing Center",
+                "ror": "https://ror.org/05sd8tv96",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UDlFR0dGN0FDQ0U",
+                  "UEdEOEVGQkY"
+                ]
+              },
+              {
+                "id": "UEU4R0dHODlF",
+                "display_name": "Universitat de Barcelona",
+                "ror": "https://ror.org/021018s57",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEU4R0dHODlF"
+                ]
+              },
+              {
+                "id": "UEJBRkU4Q0E3R0Q",
+                "display_name": "Computer Vision Center",
+                "ror": "https://ror.org/00s0nnj93",
+                "country_code": null,
+                "type": "other",
+                "lineage": [
+                  "UEJBRkU4Q0E3Qjc",
+                  "UEJBRkU4Q0E3R0Q"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ciprian Adrian Corneanu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Vision Center, Barcelona, Barcelona, Spain",
+              "University of Barcelona, Barcelona, Spain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OENBQzhFN0U",
+              "display_name": "Dorota Kamińska",
+              "orcid": "https://orcid.org/0000-0002-3416-5554"
+            },
+            "institutions": [
+              {
+                "id": "UDhGRkZGQkQ5OA",
+                "display_name": "Lodz University of Technology",
+                "ror": "https://ror.org/00s8fpf52",
+                "country_code": "PL",
+                "type": "funder",
+                "lineage": [
+                  "UDhGRkZGQkQ5OA"
+                ]
+              }
+            ],
+            "countries": [
+              "PL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dorota Kaminska",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechatronics, Lodz University of Technology, Lodz, Poland"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUE4QzdBQkQ",
+              "display_name": "Tomasz Sapiński",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhGRkZGQkQ5OA",
+                "display_name": "Lodz University of Technology",
+                "ror": "https://ror.org/00s8fpf52",
+                "country_code": "PL",
+                "type": "funder",
+                "lineage": [
+                  "UDhGRkZGQkQ5OA"
+                ]
+              }
+            ],
+            "countries": [
+              "PL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tomasz Sapinski",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechatronics, Lodz University of Technology, Lodz, Poland"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUY5OUZCQUE",
+              "display_name": "Sérgio Escalera",
+              "orcid": "https://orcid.org/0000-0003-0617-8873"
+            },
+            "institutions": [
+              {
+                "id": "UEU4R0dHODlF",
+                "display_name": "Universitat de Barcelona",
+                "ror": "https://ror.org/021018s57",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEU4R0dHODlF"
+                ]
+              },
+              {
+                "id": "UDlFR0dGN0FDQ0U",
+                "display_name": "Barcelona Supercomputing Center",
+                "ror": "https://ror.org/05sd8tv96",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UDlFR0dGN0FDQ0U",
+                  "UEdEOEVGQkY"
+                ]
+              },
+              {
+                "id": "UEJBRkU4Q0E3R0Q",
+                "display_name": "Computer Vision Center",
+                "ror": "https://ror.org/00s0nnj93",
+                "country_code": null,
+                "type": "other",
+                "lineage": [
+                  "UEJBRkU4Q0E3Qjc",
+                  "UEJBRkU4Q0E3R0Q"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sergio Escalera",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Vision Center, Barcelona, Barcelona, Spain",
+              "University of Barcelona, Barcelona, Spain"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0NEN0M5RTc",
+              "display_name": "Gholamreza Anbarjafari",
+              "orcid": "https://orcid.org/0000-0001-8460-5717"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4Q0JBRzg",
+                "display_name": "Hasan Kalyoncu University",
+                "ror": "https://ror.org/054g2pw49",
+                "country_code": "TR",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4Q0JBRzg"
+                ]
+              },
+              {
+                "id": "UENEN0ZDN0VD",
+                "display_name": "University of Tartu",
+                "ror": "https://ror.org/03z77qz90",
+                "country_code": "EE",
+                "type": "funder",
+                "lineage": [
+                  "UENEN0ZDN0VD"
+                ]
+              }
+            ],
+            "countries": [
+              "EE",
+              "TR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gholamreza Anbarjafari",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Electronic Engineering, Hasan Kalyoncu University, Gaziantep, Turkey",
+              "Institute of Technology, University of Tartu, Tartu, Estonia"
+            ]
+          }
+        ],
+        "cited_by_count": 390,
+        "topics": [
+          {
+            "id": "YTg4QUdG",
+            "display_name": "Hand Gesture Recognition Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Human-Computer Interaction",
+              "id": "ejFpbXBsc2t6LzhFN0c"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QUE4",
+            "display_name": "Video Surveillance and Tracking Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9889,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RERF",
+            "display_name": "Emotion and Mood Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9885,
+            "subfield": {
+              "display_name": "Experimental and Cognitive Psychology",
+              "id": "ejFpbXBsc2t6L0E5N0M"
+            },
+            "field": {
+              "display_name": "Psychology",
+              "id": "bXBsc2t6L0E5"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.70986795
+          },
+          {
+            "id": "SjlFRUVCQUY3OUM",
+            "wikidata": "https://www.wikidata.org/wiki/Q1339090",
+            "display_name": "Emotion recognition",
+            "level": 2,
+            "score": 0.55014503
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.5009041
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.480981
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4306409
+          },
+          {
+            "id": "SjhGN0VCRTlBQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q23373",
+            "display_name": "Cognitive psychology",
+            "level": 1,
+            "score": 0.3880524
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.3547297
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.34767228
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.34545904
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.34504473
+          }
+        ],
+        "abstract": "Automatic emotion recognition has become a trending research topic in the past decade. While works based on facial expressions or speech abound, recognizing affect from body gestures remains a less explored topic. We present a new comprehensive survey hoping to boost research in the field. We first introduce emotional body gestures as a component of what is commonly known as \"body language\" and comment general aspects as gender differences and culture dependence. We then define a complete framework for automatic emotional body gesture recognition. We introduce person detection and comment static and dynamic body pose estimation methods both in RGB and 3D. We then comment the recent literature related to representation learning and emotion recognition from images of emotionally expressive gestures. We also discuss multi-modal approaches that combine speech or face with body gestures for improved emotion recognition. While pre-processing methodologies (e.g., human detection and pose estimation) are nowadays mature technologies fully developed for robust large scale analysis, we show that for emotion recognition the quantity of labelled data is scarce. There is no agreement on clearly defined output spaces and the representations are shallow and largely based on naive geometrical representations.",
+        "cite_info": {
+          "GB/T 7714": "Noroozi F, Corneanu C, Kamińska D, et al. Survey on Emotional Body Gesture Recognition[J]. IEEE Transactions on Affective Computing, 2018, 12(2): 505-523.",
+          "MLA": "Noroozi, F, et al. \"Survey on Emotional Body Gesture Recognition.\" IEEE Transactions on Affective Computing 12.2 (2018): 505-523.",
+          "APA": "Noroozi, F., Corneanu, C., Kamińska, D., Sapiński, T., Escalera, S.,  & Anbarjafari, G. (2018). Survey on Emotional Body Gesture Recognition. IEEE Transactions on Affective Computing, 12(2), 505-523.",
+          "BibTeX": "@article{10.1109/taffc.2018.2874986,\n  title={Survey on Emotional Body Gesture Recognition},\n  author={Noroozi, Fatemeh and Corneanu, Ciprian and Kamińska, Dorota and Sapiński, Tomasz and Escalera, Sérgio and Anbarjafari, Gholamreza},\n  journal={IEEE Transactions on Affective Computing},\n  volume={12},\n  issue={2},\n  pages={505--523},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "12",
+          "issue": "2",
+          "first_page": "505",
+          "last_page": "523"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 150
+      },
+      {
+        "id": "ZDlFQkNHQUE5OEc",
+        "title": "A Low Power, Fully Event-Based Gesture Recognition System",
+        "doi": "10.1109/cvpr.2017.781",
+        "display_name": "A Low Power, Fully Event-Based Gesture Recognition System",
+        "publication_year": 2017,
+        "publication_date": "2017-07-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr.2017.781",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhFQ0VFRkY",
+              "display_name": "Arnon Amir",
+              "orcid": "https://orcid.org/0009-0000-6814-165X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Arnon Amir",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhEN0NCRTc",
+              "display_name": "Brian Taba",
+              "orcid": "https://orcid.org/0009-0008-7831-1139"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Brian Taba",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkNCQ0FDQTg",
+              "display_name": "David Van Den Berg",
+              "orcid": "https://orcid.org/0000-0002-5404-5218"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "David Berg",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTlGQjlDQzg",
+              "display_name": "Timothy Melano",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Timothy Melano",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0c5N0RCRDk",
+              "display_name": "Jeffrey L. McKinstry",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jeffrey McKinstry",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhBQzc3QUM",
+              "display_name": "Carmelo di Nolfo",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Carmelo Di Nolfo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlHRURER0Y",
+              "display_name": "Tapan K. Nayak",
+              "orcid": "https://orcid.org/0000-0001-8941-8961"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Tapan Nayak",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0FBRDc5QTc",
+              "display_name": "Alexander Andreopoulos",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Alexander Andreopoulos",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NERTdGRUE",
+              "display_name": "Guillaume Garreau",
+              "orcid": "https://orcid.org/0000-0002-4115-9232"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Guillaume Garreau",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkJGQUE5OEE",
+              "display_name": "Marcela Mendoza",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzdHQUNFRzg",
+                "display_name": "UC San Diego Health System",
+                "ror": "https://ror.org/01kbfgm16",
+                "country_code": "US",
+                "type": "healthcare",
+                "lineage": [
+                  "UDlGNzdHQUNFRzg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marcela Mendoza",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "UC San Diego"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjlERUI4OTc",
+              "display_name": "Jeff Kusnitz",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jeff Kusnitz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUVBRjdHRkY",
+              "display_name": "Michael DeBole",
+              "orcid": "https://orcid.org/0000-0002-3068-9430"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Michael Debole",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODhHQUY4RUE",
+              "display_name": "Steve K. Esser",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Steve Esser",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzhEQzhGQ0U",
+              "display_name": "Tobi Delbrück",
+              "orcid": "https://orcid.org/0000-0001-5479-1141"
+            },
+            "institutions": [
+              {
+                "id": "UDhBOEE5RjhCQQ",
+                "display_name": "Union Bank of Switzerland",
+                "ror": "https://ror.org/01ekk8h85",
+                "country_code": "CH",
+                "type": "other",
+                "lineage": [
+                  "UDhBOEE5RjhCQQ"
+                ]
+              },
+              {
+                "id": "UEFDQkI3N0ZG",
+                "display_name": "ETH Zurich",
+                "ror": "https://ror.org/05a28rw58",
+                "country_code": "CH",
+                "type": "funder",
+                "lineage": [
+                  "UDlFR0dBOUFBRkM",
+                  "UEFDQkI3N0ZG"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tobi Delbruck",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "iniLabs GmbH, UZH-ETH Zurich"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0NHQ0RHQUY",
+              "display_name": "Myron Flickner",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Myron Flickner",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REFFOEZDODg",
+              "display_name": "Dharmendra S. Modha",
+              "orcid": "https://orcid.org/0009-0005-6714-8127"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dharmendra Modha",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM Research"
+            ]
+          }
+        ],
+        "cited_by_count": 707,
+        "topics": [
+          {
+            "id": "YTg3Qzc5",
+            "display_name": "Advanced Memory and Neural Computing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QUdG",
+            "display_name": "Hand Gesture Recognition Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9964,
+            "subfield": {
+              "display_name": "Human-Computer Interaction",
+              "id": "ejFpbXBsc2t6LzhFN0c"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0c5",
+            "display_name": "CCD and CMOS Imaging Sensors",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9958,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Frame rate",
+            "id": "cmw1M3Z5a3ovbXlodGwteWgwbA",
+            "keyword": null,
+            "score": 0.6437692
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.83994126
+          },
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.72928584
+          },
+          {
+            "id": "SjhDOEE4R0dDRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q752739",
+            "display_name": "Asynchronous communication",
+            "level": 2,
+            "score": 0.69443566
+          },
+          {
+            "id": "SkE5RDhCRkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q119565",
+            "display_name": "Frame rate",
+            "level": 2,
+            "score": 0.6437692
+          },
+          {
+            "id": "Sjg5RDdCOUJCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1324888",
+            "display_name": "Frame (networking)",
+            "level": 2,
+            "score": 0.59508175
+          },
+          {
+            "id": "SjlFRUdERDlBREM",
+            "wikidata": "https://www.wikidata.org/wiki/Q5416694",
+            "display_name": "Event (particle physics)",
+            "level": 2,
+            "score": 0.5692438
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.54786265
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5271972
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.51690483
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.51603913
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.51056373
+          },
+          {
+            "id": "SjhEN0RBQURFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q355198",
+            "display_name": "Pixel",
+            "level": 2,
+            "score": 0.500787
+          },
+          {
+            "id": "SkJEREFFRDlE",
+            "wikidata": "https://www.wikidata.org/wiki/Q6693015",
+            "display_name": "Low latency (capital markets)",
+            "level": 2,
+            "score": 0.4732464
+          },
+          {
+            "id": "SkVHQjdBRjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q3988",
+            "display_name": "Real-time computing",
+            "level": 1,
+            "score": 0.45602414
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We present the first gesture recognition system implemented end-to-end on event-based hardware, using a TrueNorth neurosynaptic processor to recognize hand gestures in real-time at low power from events streamed live by a Dynamic Vision Sensor (DVS). The biologically inspired DVS transmits data only when a pixel detects a change, unlike traditional frame-based cameras which sample every pixel at a fixed frame rate. This sparse, asynchronous data representation lets event-based cameras operate at much lower power than frame-based cameras. However, much of the energy efficiency is lost if, as in previous work, the event stream is interpreted by conventional synchronous processors. Here, for the first time, we process a live DVS event stream using TrueNorth, a natively event-based processor with 1 million spiking neurons. Configured here as a convolutional neural network (CNN), the TrueNorth chip identifies the onset of a gesture with a latency of 105 ms while consuming less than 200 mW. The CNN achieves 96.5% out-of-sample accuracy on a newly collected DVS dataset (DvsGesture) comprising 11 hand gesture categories from 29 subjects under 3 illumination conditions.",
+        "cite_info": {
+          "GB/T 7714": "Amir A, Taba B, Berg D V D, et al. A Low Power, Fully Event-Based Gesture Recognition System[Z]. , 2017.",
+          "MLA": "Amir, A, et al. \"A Low Power, Fully Event-Based Gesture Recognition System.\"  (2017).",
+          "APA": "Amir, A., Taba, B., Berg, D. V. D., Melano, T., McKinstry, J. L., Nolfo, C. d., ... & Modha, D. S. (2017). A Low Power, Fully Event-Based Gesture Recognition System. .",
+          "BibTeX": "@article{10.1109/cvpr.2017.781,\n  title={A Low Power, Fully Event-Based Gesture Recognition System},\n  author={Amir, Arnon and Taba, Brian and Berg, David Van Den and Melano, Timothy and McKinstry, Jeffrey L. and Nolfo, Carmelo di and Nayak, Tapan K. and Andreopoulos, Alexander and Garreau, Guillaume and Mendoza, Marcela and Kusnitz, Jeff and DeBole, Michael and Esser, Steve K. and Delbrück, Tobi and Flickner, Myron and Modha, Dharmendra S.},\n  journal={},\n  pages={},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 47
+      },
+      {
+        "id": "ZEE3QkI5RkM4RUM",
+        "title": "Hand Gesture Recognition Based on Computer Vision: A Review of Techniques",
+        "doi": "10.3390/jimaging6080073",
+        "display_name": "Hand Gesture Recognition Based on Computer Vision: A Review of Techniques",
+        "publication_year": 2020,
+        "publication_date": "2020-07-23",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/jimaging6080073",
+          "pdf_url": "https://www.mdpi.com/2313-433X/6/8/73/pdf?version=1595503383",
+          "source": {
+            "id": "WjlFQURCREM3REE",
+            "display_name": "Journal of Imaging",
+            "issn_l": "2313-433X",
+            "issn": [
+              "2313-433X"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2313-433X/6/8/73/pdf?version=1595503383",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlHOUREQ0Y",
+              "display_name": "Munir Oudah",
+              "orcid": "https://orcid.org/0000-0002-5058-357X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEM3RUY",
+                "display_name": "Middle Technical University",
+                "ror": "https://ror.org/02fvkg758",
+                "country_code": "IQ",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEM3RUY"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Munir Oudah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Electrical Engineering Technical College, Middle Technical University, Baghdad 10022, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzc3OUFBRTg",
+              "display_name": "Ali Al‐Naji",
+              "orcid": "https://orcid.org/0000-0002-8840-9235"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEM3RUY",
+                "display_name": "Middle Technical University",
+                "ror": "https://ror.org/02fvkg758",
+                "country_code": "IQ",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEM3RUY"
+                ]
+              },
+              {
+                "id": "UDhFNzlBRzg3RQ",
+                "display_name": "University of South Australia",
+                "ror": "https://ror.org/01p93h210",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhFNzlBRzg3RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AU",
+              "IQ"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Ali Al-Naji",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Electrical Engineering Technical College, Middle Technical University, Baghdad 10022, Iraq",
+              "School of Engineering, University of South Australia, Mawson Lakes SA 5095, Australia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzdBOUVGOUY",
+              "display_name": "Javaan Chahl",
+              "orcid": "https://orcid.org/0000-0001-6496-0543"
+            },
+            "institutions": [
+              {
+                "id": "UDhFNzlBRzg3RQ",
+                "display_name": "University of South Australia",
+                "ror": "https://ror.org/01p93h210",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhFNzlBRzg3RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Javaan Chahl",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Engineering, University of South Australia, Mawson Lakes SA 5095, Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 495,
+        "topics": [
+          {
+            "id": "YTg4QUdG",
+            "display_name": "Hand Gesture Recognition Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Human-Computer Interaction",
+              "id": "ejFpbXBsc2t6LzhFN0c"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9808,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OUZD",
+            "display_name": "Hearing Impairment and Communication",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9794,
+            "subfield": {
+              "display_name": "Developmental and Educational Psychology",
+              "id": "ejFpbXBsc2t6L0E5N0I"
+            },
+            "field": {
+              "display_name": "Psychology",
+              "id": "bXBsc2t6L0E5"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Wired glove",
+            "id": "cmw1M3Z5a3ovM3B5bGstbnN2Mmw",
+            "keyword": null,
+            "score": 0.5394199
+          },
+          {
+            "display_name": "Similarity (geometry)",
+            "id": "cmw1M3Z5a3ovenB0cHNoeXAwNQ",
+            "keyword": null,
+            "score": 0.42029122
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.9430664
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.80932915
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.7516211
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5475881
+          },
+          {
+            "id": "Sjg3RUdDQUNCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172433",
+            "display_name": "Wired glove",
+            "level": 3,
+            "score": 0.5394199
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.5121224
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.48654833
+          },
+          {
+            "id": "SkM5OThHOURBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q34228",
+            "display_name": "Sign language",
+            "level": 2,
+            "score": 0.47677878
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.47148037
+          },
+          {
+            "id": "Sjg3QTlFRkJHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q254465",
+            "display_name": "Similarity (geometry)",
+            "level": 3,
+            "score": 0.42029122
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.12688062
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Hand gestures are a form of nonverbal communication that can be used in several fields such as communication between deaf-mute people, robot control, human–computer interaction (HCI), home automation and medical applications. Research papers based on hand gestures have adopted many different techniques, including those based on instrumented sensor technology and computer vision. In other words, the hand sign can be classified under many headings, such as posture and gesture, as well as dynamic and static, or a hybrid of the two. This paper focuses on a review of the literature on hand gesture techniques and introduces their merits and limitations under different circumstances. In addition, it tabulates the performance of these methods, focusing on computer vision techniques that deal with the similarity and difference points, technique of hand segmentation used, classification algorithms and drawbacks, number and types of gestures, dataset used, detection range (distance) and type of camera used. This paper is a thorough general overview of hand gesture methods with a brief discussion of some possible applications.",
+        "cite_info": {
+          "GB/T 7714": "Oudah M, Al‐Naji A, Chahl J. Hand Gesture Recognition Based on Computer Vision: A Review of Techniques[J]. Journal of Imaging, 2020, 6(8): 73-73.",
+          "MLA": "Oudah, M, Ali Al‐Naji, and Javaan Chahl. \"Hand Gesture Recognition Based on Computer Vision: A Review of Techniques.\" Journal of Imaging 6.8 (2020): 73-73.",
+          "APA": "Oudah, M., Al‐Naji, A.,  & Chahl, J. (2020). Hand Gesture Recognition Based on Computer Vision: A Review of Techniques. Journal of Imaging, 6(8), 73-73.",
+          "BibTeX": "@article{10.3390/jimaging6080073,\n  title={Hand Gesture Recognition Based on Computer Vision: A Review of Techniques},\n  author={Oudah, Munir and Al‐Naji, Ali and Chahl, Javaan},\n  journal={Journal of Imaging},\n  volume={6},\n  issue={8},\n  pages={73--73},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "6",
+          "issue": "8",
+          "first_page": "73",
+          "last_page": "73"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj",
+          "pubmed"
+        ],
+        "referenced_works_count": 104
+      },
+      {
+        "id": "ZDk4REZBRzlBQkU",
+        "title": "Gesture Recognition: A Survey",
+        "doi": "10.1109/tsmcc.2007.893280",
+        "display_name": "Gesture Recognition: A Survey",
+        "publication_year": 2007,
+        "publication_date": "2007-04-24",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tsmcc.2007.893280",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc5OUVDQ0U",
+            "display_name": "IEEE Transactions on Systems Man and Cybernetics Part C (Applications and Reviews)",
+            "issn_l": "1094-6977",
+            "issn": [
+              "1094-6977",
+              "1558-2442"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUY3QUdBR0U",
+              "display_name": "Sushmita Mitra",
+              "orcid": "https://orcid.org/0000-0001-9285-1117"
+            },
+            "institutions": [
+              {
+                "id": "UERCR0ZFQUc",
+                "display_name": "Indian Statistical Institute",
+                "ror": "https://ror.org/00q2w1j53",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UERCR0ZFQUc"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sushmita Mitra",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Machine Intelligence Unit, Indian Statistical Institute, Kolkata, India"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0dHN0M3QUM",
+              "display_name": "Tinku Acharya",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UENDRUE5Q0NE",
+                "display_name": "Arizona State University",
+                "ror": "https://ror.org/03efmqc40",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UENDRUE5Q0NE"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tinku Acharya",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical Engineering, Arizona State University, Tempe, AZ, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 1930,
+        "topics": [
+          {
+            "id": "YTg4QUdG",
+            "display_name": "Hand Gesture Recognition Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Human-Computer Interaction",
+              "id": "ejFpbXBsc2t6LzhFN0c"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Rjg5",
+            "display_name": "Human Pose and Action Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QUE4",
+            "display_name": "Video Surveillance and Tracking Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9985,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Interface (matter)",
+            "id": "cmw1M3Z5a3ovcHUwbHltaGps",
+            "keyword": null,
+            "score": 0.46132794
+          },
+          {
+            "display_name": "Optical Flow",
+            "id": "cmw1M3Z5a3ovdncwcGpocy1tc3Yz",
+            "keyword": null,
+            "score": 0.43010715
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.8972682
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.8239483
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.70151424
+          },
+          {
+            "id": "SjlBOTlCQjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q176769",
+            "display_name": "Hidden Markov model",
+            "level": 2,
+            "score": 0.6795416
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.5105213
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.49268895
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4674379
+          },
+          {
+            "id": "Sjg4QUZCQURCQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q901882",
+            "display_name": "Interface (matter)",
+            "level": 4,
+            "score": 0.46132794
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.4553469
+          },
+          {
+            "id": "SjhDQ0NCOTlBOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q736111",
+            "display_name": "Optical flow",
+            "level": 3,
+            "score": 0.43010715
+          },
+          {
+            "id": "SjhHQ0U3QkJERQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q327968",
+            "display_name": "Facial expression",
+            "level": 2,
+            "score": 0.42114422
+          },
+          {
+            "id": "SkM5Qjk4QTdD",
+            "wikidata": "https://www.wikidata.org/wiki/Q1151499",
+            "display_name": "Particle filter",
+            "level": 3,
+            "score": 0.41639125
+          },
+          {
+            "id": "Sjg3RDhBOEJHOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3072260",
+            "display_name": "Filter (signal processing)",
+            "level": 2,
+            "score": 0.102541804
+          },
+          {
+            "id": "SjhDRUc4Q0ZBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2928001",
+            "display_name": "Bubble",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5R0E3RThCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q6795880",
+            "display_name": "Maximum bubble pressure method",
+            "level": 3,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFQUQ3RjhFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q232661",
+            "display_name": "Parallel computing",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Gesture recognition pertains to recognizing meaningful expressions of motion by a human, involving the hands, arms, face, head, and/or body. It is of utmost importance in designing an intelligent and efficient human-computer interface. The applications of gesture recognition are manifold, ranging from sign language through medical rehabilitation to virtual reality. In this paper, we provide a survey on gesture recognition with particular emphasis on hand gestures and facial expressions. Applications involving hidden Markov models, particle filtering and condensation, finite-state machines, optical flow, skin color, and connectionist models are discussed in detail. Existing challenges and future research possibilities are also highlighted",
+        "cite_info": {
+          "GB/T 7714": "Mitra S, Acharya T. Gesture Recognition: A Survey[J]. IEEE Transactions on Systems Man and Cybernetics Part C (Applications and Reviews), 2007, 37(3): 311-324.",
+          "MLA": "Mitra, S, and Tinku Acharya. \"Gesture Recognition: A Survey.\" IEEE Transactions on Systems Man and Cybernetics Part C (Applications and Reviews) 37.3 (2007): 311-324.",
+          "APA": "Mitra, S.,  & Acharya, T. (2007). Gesture Recognition: A Survey. IEEE Transactions on Systems Man and Cybernetics Part C (Applications and Reviews), 37(3), 311-324.",
+          "BibTeX": "@article{10.1109/tsmcc.2007.893280,\n  title={Gesture Recognition: A Survey},\n  author={Mitra, Sushmita and Acharya, Tinku},\n  journal={IEEE Transactions on Systems Man and Cybernetics Part C (Applications and Reviews)},\n  volume={37},\n  issue={3},\n  pages={311--324},\n  year={2007},\n}"
+        },
+        "biblio": {
+          "volume": "37",
+          "issue": "3",
+          "first_page": "311",
+          "last_page": "324"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 71
+      },
+      {
+        "id": "ZDlDQ0NDQjg3RDg",
+        "title": "Gesture recognition by instantaneous surface EMG images",
+        "doi": "10.1038/srep36571",
+        "display_name": "Gesture recognition by instantaneous surface EMG images",
+        "publication_year": 2016,
+        "publication_date": "2016-11-15",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1038/srep36571",
+          "pdf_url": "https://www.nature.com/articles/srep36571.pdf",
+          "source": {
+            "id": "WjhHREVBQkZCRw",
+            "display_name": "Scientific Reports",
+            "issn_l": "2045-2322",
+            "issn": [
+              "2045-2322"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.nature.com/articles/srep36571.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0c3Q0c4RTg",
+              "display_name": "Weidong Geng",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVEOEE3REc5",
+                "display_name": "Zhejiang University",
+                "ror": "https://ror.org/00a2xv884",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOEE3REc5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Weidong Geng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Zhejiang University, College of Computer Science, Hangzhou, 310027, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBRUdGQTk",
+              "display_name": "Yu Du",
+              "orcid": "https://orcid.org/0000-0003-0368-1115"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOEE3REc5",
+                "display_name": "Zhejiang University",
+                "ror": "https://ror.org/00a2xv884",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOEE3REc5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yu Du",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Zhejiang University, College of Computer Science, Hangzhou, 310027, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4Nzk5OTlGREc",
+              "display_name": "Wenguang Jin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVEOEE3REc5",
+                "display_name": "Zhejiang University",
+                "ror": "https://ror.org/00a2xv884",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOEE3REc5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wenguang Jin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Zhejiang University, College of Computer Science, Hangzhou, 310027, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdDN0NERkM",
+              "display_name": "Wentao Wei",
+              "orcid": "https://orcid.org/0000-0002-9466-9922"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOEE3REc5",
+                "display_name": "Zhejiang University",
+                "ror": "https://ror.org/00a2xv884",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOEE3REc5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wentao Wei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Zhejiang University, College of Computer Science, Hangzhou, 310027, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhGOERBOEc",
+              "display_name": "Yu Hu",
+              "orcid": "https://orcid.org/0000-0002-6302-3539"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOEE3REc5",
+                "display_name": "Zhejiang University",
+                "ror": "https://ror.org/00a2xv884",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOEE3REc5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yu Hu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Zhejiang University, College of Computer Science, Hangzhou, 310027, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdBQzk3QUc",
+              "display_name": "Jiajun Li",
+              "orcid": "https://orcid.org/0000-0002-0679-2809"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOEE3REc5",
+                "display_name": "Zhejiang University",
+                "ror": "https://ror.org/00a2xv884",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOEE3REc5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jiajun Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Zhejiang University, College of Computer Science, Hangzhou, 310027, China"
+            ]
+          }
+        ],
+        "cited_by_count": 537,
+        "topics": [
+          {
+            "id": "YTg3RUZC",
+            "display_name": "Muscle activation and electromyography studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QUFG",
+            "display_name": "Advanced Sensor and Energy Harvesting Materials",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QjlH",
+            "display_name": "EEG and Brain-Computer Interfaces",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9984,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "SIGNAL (programming language)",
+            "id": "cmw1M3Z5a3ovenBudWhz",
+            "keyword": null,
+            "score": 0.45478618
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7804462
+          },
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.7642996
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.61868167
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5978844
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.50590295
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.49092916
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.47215843
+          },
+          {
+            "id": "SjlFRUVDOENFRTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q507369",
+            "display_name": "Electromyography",
+            "level": 2,
+            "score": 0.46516255
+          },
+          {
+            "id": "SjlFRUdGQkFEQzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7390335",
+            "display_name": "SIGNAL (programming language)",
+            "level": 2,
+            "score": 0.45478618
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.45460504
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4RkNDOUNGRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7867",
+            "display_name": "Psychiatry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract Gesture recognition in non-intrusive muscle-computer interfaces is usually based on windowed descriptive and discriminatory surface electromyography (sEMG) features because the recorded amplitude of a myoelectric signal may rapidly fluctuate between voltages above and below zero. Here, we present that the patterns inside the instantaneous values of high-density sEMG enables gesture recognition to be performed merely with sEMG signals at a specific instant. We introduce the concept of an sEMG image spatially composed from high-density sEMG and verify our findings from a computational perspective with experiments on gesture recognition based on sEMG images with a classification scheme of a deep convolutional network. Without any windowed features, the resultant recognition accuracy of an 8-gesture within-subject test reached 89.3% on a single frame of sEMG image and reached 99.0% using simple majority voting over 40 frames with a 1,000 Hz sampling rate. Experiments on the recognition of 52 gestures of NinaPro database and 27 gestures of CSL-HDEMG database also validated that our approach outperforms state-of-the-arts methods. Our findings are a starting point for the development of more fluid and natural muscle-computer interfaces with very little observational latency. For example, active prostheses and exoskeletons based on high-density electrodes could be controlled with instantaneous responses.",
+        "cite_info": {
+          "GB/T 7714": "Geng W, Du Y, Jin W, et al. Gesture recognition by instantaneous surface EMG images[J]. Scientific Reports, 2016, 6(1).",
+          "MLA": "Geng, W, et al. \"Gesture recognition by instantaneous surface EMG images.\" Scientific Reports 6.1 (2016).",
+          "APA": "Geng, W., Du, Y., Jin, W., Wei, W., Hu, Y.,  & Li, J. (2016). Gesture recognition by instantaneous surface EMG images. Scientific Reports, 6(1).",
+          "BibTeX": "@article{10.1038/srep36571,\n  title={Gesture recognition by instantaneous surface EMG images},\n  author={Geng, Weidong and Du, Yu and Jin, Wenguang and Wei, Wentao and Hu, Yu and Li, Jiajun},\n  journal={Scientific Reports},\n  volume={6},\n  issue={1},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": "6",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 49
+      },
+      {
+        "id": "ZEE3OTk5Nzc3RTg",
+        "title": "Hand Gesture Recognition for Sign Language Using 3DCNN",
+        "doi": "10.1109/access.2020.2990434",
+        "display_name": "Hand Gesture Recognition for Sign Language Using 3DCNN",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2020.2990434",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09078786.pdf",
+          "source": {
+            "id": "WjlCRkNDQUVCOEM",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09078786.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REdERkc3OUE",
+              "display_name": "Muneer Al-Hammadi",
+              "orcid": "https://orcid.org/0000-0001-8174-5888"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzk5OEQ4",
+                "display_name": "King Saud University",
+                "ror": "https://ror.org/02f81g417",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzk5OEQ4"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Muneer Al-Hammadi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center of Smart Robotics Research, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia",
+              "Department of Computer Engineering, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdFODhERjg",
+              "display_name": "Ghulam Muhammad",
+              "orcid": "https://orcid.org/0000-0002-9781-3969"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzk5OEQ4",
+                "display_name": "King Saud University",
+                "ror": "https://ror.org/02f81g417",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzk5OEQ4"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ghulam Muhammad",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center of Smart Robotics Research, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia",
+              "Department of Computer Engineering, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkE3RkJCQTc",
+              "display_name": "Wadood Abdul",
+              "orcid": "https://orcid.org/0000-0002-6871-6633"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzk5OEQ4",
+                "display_name": "King Saud University",
+                "ror": "https://ror.org/02f81g417",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzk5OEQ4"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wadood Abdul",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center of Smart Robotics Research, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia",
+              "Department of Computer Engineering, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdBRkdEQkU",
+              "display_name": "Mansour Alsulaiman",
+              "orcid": "https://orcid.org/0000-0003-2866-184X"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzk5OEQ4",
+                "display_name": "King Saud University",
+                "ror": "https://ror.org/02f81g417",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzk5OEQ4"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mansour Alsulaiman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center of Smart Robotics Research, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia",
+              "Department of Computer Engineering, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkRGOEVHNzk",
+              "display_name": "Mohamed A. Bencherif",
+              "orcid": "https://orcid.org/0000-0001-8147-8679"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzk5OEQ4",
+                "display_name": "King Saud University",
+                "ror": "https://ror.org/02f81g417",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzk5OEQ4"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohamed A. Bencherif",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center of Smart Robotics Research, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia",
+              "Department of Computer Engineering, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkVDREQ4RDc",
+              "display_name": "Mohamed Amine Mekhtiche",
+              "orcid": "https://orcid.org/0000-0001-9478-9206"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzk5OEQ4",
+                "display_name": "King Saud University",
+                "ror": "https://ror.org/02f81g417",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzk5OEQ4"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohamed Amine Mekhtiche",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center of Smart Robotics Research, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia",
+              "Department of Computer Engineering, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia"
+            ]
+          }
+        ],
+        "cited_by_count": 178,
+        "topics": [
+          {
+            "id": "YTg4QUdG",
+            "display_name": "Hand Gesture Recognition Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Human-Computer Interaction",
+              "id": "ejFpbXBsc2t6LzhFN0c"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Rjg5",
+            "display_name": "Human Pose and Action Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9985,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUI3",
+            "display_name": "Gait Recognition and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7791786
+          },
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.74742407
+          },
+          {
+            "id": "SkM5OThHOURBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q34228",
+            "display_name": "Sign language",
+            "level": 2,
+            "score": 0.72822845
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.6796919
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.48960954
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.48455945
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.4732205
+          },
+          {
+            "id": "SjhBR0RFREU5QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1193832",
+            "display_name": "Sign (mathematics)",
+            "level": 2,
+            "score": 0.42121744
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.20267239
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.07996702
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Recently, automatic hand gesture recognition has gained increasing importance for two principal reasons: the growth of the deaf and hearing-impaired population, and the development of vision-based applications and touchless control on ubiquitous devices. As hand gesture recognition is at the core of sign language analysis a robust hand gesture recognition system should consider both spatial and temporal features. Unfortunately, finding discriminative spatiotemporal descriptors for a hand gesture sequence is not a trivial task. In this study, we proposed an efficient deep convolutional neural networks approach for hand gesture recognition. The proposed approach employed transfer learning to beat the scarcity of a large labeled hand gesture dataset. We evaluated it using three gesture datasets from color videos: 40, 23, and 10 classes were used from these datasets. The approach obtained recognition rates of 98.12%, 100%, and 76.67% on the three datasets, respectively for the signer-dependent mode. For the signer-independent mode, it obtained recognition rates of 84.38%, 34.9%, and 70% on the three datasets, respectively.",
+        "cite_info": {
+          "GB/T 7714": "Al-Hammadi M, Muhammad G, Abdul W, et al. Hand Gesture Recognition for Sign Language Using 3DCNN[J]. IEEE Access, 2020, 8: 79491-79509.",
+          "MLA": "Al-Hammadi, M, et al. \"Hand Gesture Recognition for Sign Language Using 3DCNN.\" IEEE Access 8 (2020): 79491-79509.",
+          "APA": "Al-Hammadi, M., Muhammad, G., Abdul, W., Alsulaiman, M., Bencherif, M. A.,  & Mekhtiche, M. A. (2020). Hand Gesture Recognition for Sign Language Using 3DCNN. IEEE Access, 8, 79491-79509.",
+          "BibTeX": "@article{10.1109/access.2020.2990434,\n  title={Hand Gesture Recognition for Sign Language Using 3DCNN},\n  author={Al-Hammadi, Muneer and Muhammad, Ghulam and Abdul, Wadood and Alsulaiman, Mansour and Bencherif, Mohamed A. and Mekhtiche, Mohamed Amine},\n  journal={IEEE Access},\n  volume={8},\n  pages={79491--79509},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "8",
+          "issue": null,
+          "first_page": "79491",
+          "last_page": "79509"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 41
+      },
+      {
+        "id": "ZDlHQzdGOTg3Qzc",
+        "title": "Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi",
+        "doi": "10.1145/3307334.3326081",
+        "display_name": "Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi",
+        "publication_year": 2019,
+        "publication_date": "2019-06-12",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3307334.3326081",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3307334.3326081",
+          "source": null,
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3307334.3326081",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhGOThDNzc",
+              "display_name": "Yue Zheng",
+              "orcid": "https://orcid.org/0000-0002-8729-9863"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yue Zheng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUFCN0JGQkQ",
+              "display_name": "Yi Zhang",
+              "orcid": "https://orcid.org/0000-0002-5179-3202"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yi Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RURCQ0FFOUY",
+              "display_name": "Kun Qian",
+              "orcid": "https://orcid.org/0000-0003-4971-8075"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kun Qian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhEREFEOUY",
+              "display_name": "Guidong Zhang",
+              "orcid": "https://orcid.org/0000-0001-8822-9579"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Guidong Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTc3RThFQUM",
+              "display_name": "Yunhao Liu",
+              "orcid": "https://orcid.org/0000-0001-9508-3520"
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yunhao Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Michigan State University &amp; Tsinghua University, East Lansing, MI, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdGQkY5RDk",
+              "display_name": "Chenshu Wu",
+              "orcid": "https://orcid.org/0000-0002-9700-4627"
+            },
+            "institutions": [
+              {
+                "id": "UERER0JEOEE5",
+                "display_name": "University of Maryland, College Park",
+                "ror": "https://ror.org/047s2c258",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERER0JEOEE5"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chenshu Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Univeristy of Maryland, College Park, College Park, MD, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDg4N0FDR0I",
+              "display_name": "Zheng Yang",
+              "orcid": "https://orcid.org/0000-0003-4048-2684"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zheng Yang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          }
+        ],
+        "cited_by_count": 409,
+        "topics": [
+          {
+            "id": "YTg3QTlE",
+            "display_name": "Indoor and Outdoor Localization Technologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OEc5",
+            "display_name": "Underwater Vehicles and Communication Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9968,
+            "subfield": {
+              "display_name": "Ocean Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RkQ3",
+            "display_name": "Speech and Audio Processing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9968,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Zero (linguistics)",
+            "id": "cmw1M3Z5a3ovNmx5dg",
+            "keyword": null,
+            "score": 0.46016476
+          },
+          {
+            "display_name": "Feature (linguistics)",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bA",
+            "keyword": null,
+            "score": 0.42465383
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7835002
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.6399
+          },
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.6394634
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.5426299
+          },
+          {
+            "id": "SjlEQzhFRkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q228039",
+            "display_name": "Key (lock)",
+            "level": 2,
+            "score": 0.52090186
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.48458302
+          },
+          {
+            "id": "SjhFNzhBN0VFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q216378",
+            "display_name": "Usability",
+            "level": 2,
+            "score": 0.47553897
+          },
+          {
+            "id": "SjlFRjdGOEFFR0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q3274237",
+            "display_name": "Zero (linguistics)",
+            "level": 2,
+            "score": 0.46016476
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.42802304
+          },
+          {
+            "id": "SjlFRURCNzg4RUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+            "display_name": "Feature (linguistics)",
+            "level": 2,
+            "score": 0.42465383
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.37018383
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.36160117
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.3360546
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.09415135
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Wi-Fi based sensing systems, although sound as being deployed almost everywhere there is Wi-Fi, are still practically difficult to be used without explicit adaptation efforts to new data domains. Various pioneering approaches have been proposed to resolve this contradiction by either translating features between domains or generating domain-independent features at a higher learning level. Still, extra training efforts are necessary in either data collection or model re-training when new data domains appear, limiting their practical usability. To advance cross-domain sensing and achieve fully zero-effort sensing, a domain-independent feature at the lower signal level acts as a key enabler. In this paper, we propose Widar3.0, a Wi-Fi based zero-effort cross-domain gesture recognition system. The key insight of Widar3.0 is to derive and estimate velocity profiles of gestures at the lower signal level, which represent unique kinetic characteristics of gestures and are irrespective of domains. On this basis, we develop a one-fits-all model that requires only one-time training but can adapt to different data domains. We implement this design and conduct comprehensive experiments. The evaluation results show that without re-training and across various domain factors (i.e. environments, locations and orientations of persons), Widar3.0 achieves 92.7% in-domain recognition accuracy and 82.6%-92.4% cross-domain recognition accuracy, outperforming the state-of-the-art solutions. To the best of our knowledge, Widar3.0 is the first zero-effort cross-domain gesture recognition work via Wi-Fi, a fundamental step towards ubiquitous sensing.",
+        "cite_info": {
+          "GB/T 7714": "Zheng Y, Zhang Y, Qian K, et al. Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi[Z]. , 2019.",
+          "MLA": "Zheng, Y, et al. \"Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi.\"  (2019).",
+          "APA": "Zheng, Y., Zhang, Y., Qian, K., Zhang, G., Liu, Y., Wu, C.,  & Yang, Z. (2019). Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi. .",
+          "BibTeX": "@article{10.1145/3307334.3326081,\n  title={Zero-Effort Cross-Domain Gesture Recognition with Wi-Fi},\n  author={Zheng, Yue and Zhang, Yi and Qian, Kun and Zhang, Guidong and Liu, Yunhao and Wu, Chenshu and Yang, Zheng},\n  journal={},\n  pages={},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 57
+      },
+      {
+        "id": "ZEE4Q0VHN0E4OUE",
+        "title": "Real-Time Hand Gesture Recognition Based on Deep Learning YOLOv3 Model",
+        "doi": "10.3390/app11094164",
+        "display_name": "Real-Time Hand Gesture Recognition Based on Deep Learning YOLOv3 Model",
+        "publication_year": 2021,
+        "publication_date": "2021-05-02",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/app11094164",
+          "pdf_url": "https://www.mdpi.com/2076-3417/11/9/4164/pdf?version=1619945068",
+          "source": {
+            "id": "WkI5ODc5N0NGODk",
+            "display_name": "Applied Sciences",
+            "issn_l": "2076-3417",
+            "issn": [
+              "2076-3417"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2076-3417/11/9/4164/pdf?version=1619945068",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0RBOUNCN0I",
+              "display_name": "Abdullah Mujahid",
+              "orcid": "https://orcid.org/0000-0001-5548-7694"
+            },
+            "institutions": [
+              {
+                "id": "UEZFQkY5QTk3",
+                "display_name": "University of Management and Technology",
+                "ror": "https://ror.org/0095xcq10",
+                "country_code": "PK",
+                "type": "education",
+                "lineage": [
+                  "UEZFQkY5QTk3"
+                ]
+              }
+            ],
+            "countries": [
+              "PK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Abdullah Mujahid",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of Management and Technology, Lahore 54770, Pakistan"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkM5RDdDOUM",
+              "display_name": "Mazhar Javed Awan",
+              "orcid": "https://orcid.org/0000-0003-3535-8005"
+            },
+            "institutions": [
+              {
+                "id": "UEZFQkY5QTk3",
+                "display_name": "University of Management and Technology",
+                "ror": "https://ror.org/0095xcq10",
+                "country_code": "PK",
+                "type": "education",
+                "lineage": [
+                  "UEZFQkY5QTk3"
+                ]
+              }
+            ],
+            "countries": [
+              "PK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mazhar Javed Awan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Software Engineering, University of Management and Technology, Lahore 54770, Pakistan"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTdBQ0dBQjg",
+              "display_name": "Awais Yasin",
+              "orcid": "https://orcid.org/0000-0002-9660-5041"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFHQjk",
+                "display_name": "National University of Technology",
+                "ror": "https://ror.org/05e21fw44",
+                "country_code": "PK",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4QkFHQjk"
+                ]
+              }
+            ],
+            "countries": [
+              "PK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Awais Yasin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Engineering, National University of Technology, Islamabad 44000, Pakistan"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Rzg4Qzg4REQ",
+              "display_name": "Mazin Abed Mohammed",
+              "orcid": "https://orcid.org/0000-0001-9030-8102"
+            },
+            "institutions": [
+              {
+                "id": "UDlFRURGQ0VD",
+                "display_name": "University of Anbar",
+                "ror": "https://ror.org/055a6gk50",
+                "country_code": "IQ",
+                "type": "funder",
+                "lineage": [
+                  "UDlFRURGQ0VD"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mazin Abed Mohammed",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Information Systems Department, College of Computer Science and Information Technology, University of Anbar, Anbar 31001, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjlEQ0FDOUQ",
+              "display_name": "Robertas Damaševičius",
+              "orcid": "https://orcid.org/0000-0001-9990-1084"
+            },
+            "institutions": [
+              {
+                "id": "UDg4Rzc3Qkc4Nw",
+                "display_name": "Silesian University of Technology",
+                "ror": "https://ror.org/02dyjk442",
+                "country_code": "PL",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Rzc3Qkc4Nw"
+                ]
+              }
+            ],
+            "countries": [
+              "PL"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Robertas Damaševičius",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Applied Mathematics, Silesian University of Technology, 44-100 Gliwice, Poland"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUdDN0ZFOUQ",
+              "display_name": "Rytis Maskeliūnas",
+              "orcid": "https://orcid.org/0000-0002-2809-2213"
+            },
+            "institutions": [
+              {
+                "id": "UDhGRkVBNzdCRA",
+                "display_name": "Vytautas Magnus University",
+                "ror": "https://ror.org/04y7eh037",
+                "country_code": "LT",
+                "type": "education",
+                "lineage": [
+                  "UDhGRkVBNzdCRA"
+                ]
+              }
+            ],
+            "countries": [
+              "LT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Rytis Maskeliūnas",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Applied Informatics, Vytautas Magnus University, 44404 Kaunas, Lithuania"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkdHOUE5Q0M",
+              "display_name": "Karrar Hameed Abdulkareem",
+              "orcid": "https://orcid.org/0000-0001-7302-2049"
+            },
+            "institutions": [
+              {
+                "id": "UEM3ODdCRkJBRQ",
+                "display_name": "Al-Muthanna University",
+                "ror": "https://ror.org/03877wr45",
+                "country_code": "IQ",
+                "type": "funder",
+                "lineage": [
+                  "UEM3ODdCRkJBRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Karrar Hameed Abdulkareem",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Agriculture, Al-Muthanna University, Samawah 66001, Iraq"
+            ]
+          }
+        ],
+        "cited_by_count": 252,
+        "topics": [
+          {
+            "id": "YTg4QUdG",
+            "display_name": "Hand Gesture Recognition Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Human-Computer Interaction",
+              "id": "ejFpbXBsc2t6LzhFN0c"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Rjg5",
+            "display_name": "Human Pose and Action Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OUZD",
+            "display_name": "Hearing Impairment and Communication",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9819,
+            "subfield": {
+              "display_name": "Developmental and Educational Psychology",
+              "id": "ejFpbXBsc2t6L0E5N0I"
+            },
+            "field": {
+              "display_name": "Psychology",
+              "id": "bXBsc2t6L0E5"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Pascal (unit)",
+            "id": "cmw1M3Z5a3ovd2h6amhz",
+            "keyword": null,
+            "score": 0.47501978
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.83613884
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.78435886
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6848841
+          },
+          {
+            "id": "SkFCRUFEOEU4",
+            "wikidata": "https://www.wikidata.org/wiki/Q918333",
+            "display_name": "Preprocessor",
+            "level": 2,
+            "score": 0.68296844
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.6251541
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.47723937
+          },
+          {
+            "id": "SkVDRDdGRENG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44395",
+            "display_name": "Pascal (unit)",
+            "level": 2,
+            "score": 0.47501978
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.4715999
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.41050124
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.3612004
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Using gestures can help people with certain disabilities in communicating with other people. This paper proposes a lightweight model based on YOLO (You Only Look Once) v3 and DarkNet-53 convolutional neural networks for gesture recognition without additional preprocessing, image filtering, and enhancement of images. The proposed model achieved high accuracy even in a complex environment, and it successfully detected gestures even in low-resolution picture mode. The proposed model was evaluated on a labeled dataset of hand gestures in both Pascal VOC and YOLO format. We achieved better results by extracting features from the hand and recognized hand gestures of our proposed YOLOv3 based model with accuracy, precision, recall, and an F-1 score of 97.68, 94.88, 98.66, and 96.70%, respectively. Further, we compared our model with Single Shot Detector (SSD) and Visual Geometry Group (VGG16), which achieved an accuracy between 82 and 85%. The trained model can be used for real-time detection, both for static hand images and dynamic gestures recorded on a video.",
+        "cite_info": {
+          "GB/T 7714": "Mujahid A, Awan M J, Yasin A, et al. Real-Time Hand Gesture Recognition Based on Deep Learning YOLOv3 Model[J]. Applied Sciences, 2021, 11(9): 4164-4164.",
+          "MLA": "Mujahid, A, et al. \"Real-Time Hand Gesture Recognition Based on Deep Learning YOLOv3 Model.\" Applied Sciences 11.9 (2021): 4164-4164.",
+          "APA": "Mujahid, A., Awan, M. J., Yasin, A., Mohammed, M. A., Damaševičius, R., Maskeliūnas, R.,  & Abdulkareem, K. H. (2021). Real-Time Hand Gesture Recognition Based on Deep Learning YOLOv3 Model. Applied Sciences, 11(9), 4164-4164.",
+          "BibTeX": "@article{10.3390/app11094164,\n  title={Real-Time Hand Gesture Recognition Based on Deep Learning YOLOv3 Model},\n  author={Mujahid, Abdullah and Awan, Mazhar Javed and Yasin, Awais and Mohammed, Mazin Abed and Damaševičius, Robertas and Maskeliūnas, Rytis and Abdulkareem, Karrar Hameed},\n  journal={Applied Sciences},\n  volume={11},\n  issue={9},\n  pages={4164--4164},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "11",
+          "issue": "9",
+          "first_page": "4164",
+          "last_page": "4164"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 60
+      },
+      {
+        "id": "ZDlCREVEQUJGN0M",
+        "title": "Skeleton-Based Dynamic Hand Gesture Recognition",
+        "doi": "10.1109/cvprw.2016.153",
+        "display_name": "Skeleton-Based Dynamic Hand Gesture Recognition",
+        "publication_year": 2016,
+        "publication_date": "2016-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvprw.2016.153",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://hal.science/hal-01535152/document",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkM4Q0VDOUM",
+              "display_name": "Quentin de Smedt",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OENDOEc",
+                "display_name": "Centre de Recherche en Informatique",
+                "ror": "https://ror.org/020cdve92",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDhHN0VDOUNGQQ",
+                  "UDlFQkQ3QzhDRjc",
+                  "UEI5ODc3RzhEOTg",
+                  "UEI5ODc4OENDOEc",
+                  "UEU3RURGQ0FH"
+                ]
+              },
+              {
+                "id": "UDk3Q0U3QUFFRw",
+                "display_name": "Institut Mines-Télécom",
+                "ror": "https://ror.org/025vp2923",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk3Q0U3QUFFRw"
+                ]
+              },
+              {
+                "id": "UDk5RUdEN0dHRTc",
+                "display_name": "Université de Lille",
+                "ror": "https://ror.org/02kzqn938",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk5RUdEN0dHRTc"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Quentin De Smedt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "3D-SAM - Modeling and Analysis of Static and Dynamic Shapes (France)",
+              "CRIStAL - Centre de Recherche en Informatique, Signal et Automatique de Lille - UMR 9189 (Université de Lille - Campus scientifique - Bâtiment ESPRIT - Avenue Henri Poincaré - 59655 Villeneuve d’Ascq - France)",
+              "Institut TELECOM/TELECOM Lille1 (France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTc4N0FGREc",
+              "display_name": "Hazem Wannous",
+              "orcid": "https://orcid.org/0000-0001-8475-4309"
+            },
+            "institutions": [
+              {
+                "id": "UDk3Q0U3QUFFRw",
+                "display_name": "Institut Mines-Télécom",
+                "ror": "https://ror.org/025vp2923",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk3Q0U3QUFFRw"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OENDOEc",
+                "display_name": "Centre de Recherche en Informatique",
+                "ror": "https://ror.org/020cdve92",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDhHN0VDOUNGQQ",
+                  "UDlFQkQ3QzhDRjc",
+                  "UEI5ODc3RzhEOTg",
+                  "UEI5ODc4OENDOEc",
+                  "UEU3RURGQ0FH"
+                ]
+              },
+              {
+                "id": "UDk5RUdEN0dHRTc",
+                "display_name": "Université de Lille",
+                "ror": "https://ror.org/02kzqn938",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk5RUdEN0dHRTc"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hazem Wannous",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "3D-SAM - Modeling and Analysis of Static and Dynamic Shapes (France)",
+              "CRIStAL - Centre de Recherche en Informatique, Signal et Automatique de Lille - UMR 9189 (Université de Lille - Campus scientifique - Bâtiment ESPRIT - Avenue Henri Poincaré - 59655 Villeneuve d’Ascq - France)",
+              "Institut TELECOM/TELECOM Lille1 (France)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REQ4REM3R0c",
+              "display_name": "Jean‐Philippe Vandeborre",
+              "orcid": "https://orcid.org/0000-0003-2056-8675"
+            },
+            "institutions": [
+              {
+                "id": "UDk5RUdEN0dHRTc",
+                "display_name": "Université de Lille",
+                "ror": "https://ror.org/02kzqn938",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk5RUdEN0dHRTc"
+                ]
+              },
+              {
+                "id": "UDk3Q0U3QUFFRw",
+                "display_name": "Institut Mines-Télécom",
+                "ror": "https://ror.org/025vp2923",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk3Q0U3QUFFRw"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OENDOEc",
+                "display_name": "Centre de Recherche en Informatique",
+                "ror": "https://ror.org/020cdve92",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDhHN0VDOUNGQQ",
+                  "UDlFQkQ3QzhDRjc",
+                  "UEI5ODc3RzhEOTg",
+                  "UEI5ODc4OENDOEc",
+                  "UEU3RURGQ0FH"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jean-Philippe Vandeborre",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "3D-SAM - Modeling and Analysis of Static and Dynamic Shapes (France)",
+              "CRIStAL - Centre de Recherche en Informatique, Signal et Automatique de Lille - UMR 9189 (Université de Lille - Campus scientifique - Bâtiment ESPRIT - Avenue Henri Poincaré - 59655 Villeneuve d’Ascq - France)",
+              "Institut TELECOM/TELECOM Lille1 (France)"
+            ]
+          }
+        ],
+        "cited_by_count": 259,
+        "topics": [
+          {
+            "id": "YTg4QUdG",
+            "display_name": "Hand Gesture Recognition Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Human-Computer Interaction",
+              "id": "ejFpbXBsc2t6LzhFN0c"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Rjg5",
+            "display_name": "Human Pose and Action Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9985,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUI3",
+            "display_name": "Gait Recognition and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9844,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Skeleton (computer programming)",
+            "id": "cmw1M3Z5a3ovenJsc2wwdnU",
+            "keyword": null,
+            "score": 0.66527784
+          },
+          {
+            "display_name": "Pyramid (geometry)",
+            "id": "cmw1M3Z5a3ovdzV5aHRwaw",
+            "keyword": null,
+            "score": 0.5003383
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.49049968
+          },
+          {
+            "display_name": "Topological skeleton",
+            "id": "cmw1M3Z5a3ovMHZ3dnN2bnBqaHMtenJsc2wwdnU",
+            "keyword": null,
+            "score": 0.468513
+          },
+          {
+            "display_name": "Feature vector",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bC0ybGowdnk",
+            "keyword": null,
+            "score": 0.43406814
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.81799936
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.741572
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.71572345
+          },
+          {
+            "id": "SjhGR0RHQUI4",
+            "wikidata": "https://www.wikidata.org/wiki/Q1169129",
+            "display_name": "Skeleton (computer programming)",
+            "level": 2,
+            "score": 0.66527784
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.63576275
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.6248441
+          },
+          {
+            "id": "Sjg5OURFOEJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q282453",
+            "display_name": "Support vector machine",
+            "level": 2,
+            "score": 0.61146307
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.57051736
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.5469329
+          },
+          {
+            "id": "SjhCOUNFQzhGRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3358290",
+            "display_name": "Pyramid (geometry)",
+            "level": 2,
+            "score": 0.5003383
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.49049968
+          },
+          {
+            "id": "SkM5RDk5Qkc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+            "display_name": "Feature extraction",
+            "level": 2,
+            "score": 0.47525713
+          },
+          {
+            "id": "Sjg4OUVGQ0VFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q786441",
+            "display_name": "Topological skeleton",
+            "level": 4,
+            "score": 0.468513
+          },
+          {
+            "id": "SkZBRERDREJE",
+            "wikidata": "https://www.wikidata.org/wiki/Q42139305",
+            "display_name": "Feature vector",
+            "level": 2,
+            "score": 0.43406814
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.19489092
+          },
+          {
+            "id": "Sjg5R0RCODc3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q267189",
+            "display_name": "Active shape model",
+            "level": 3,
+            "score": 0.12609637
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.08431357
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In this paper, a new skeleton-based approach is proposed for 3D hand gesture recognition. Specifically, we exploit the geometric shape of the hand to extract an effective descriptor from hand skeleton connected joints returned by the Intel RealSense depth camera. Each descriptor is then encoded by a Fisher Vector representation obtained using a Gaussian Mixture Model. A multi-level representation of Fisher Vectors and other skeleton-based geometric features is guaranteed by a temporal pyramid to obtain the final feature vector, used later to achieve the classification by a linear SVM classifier. The proposed approach is evaluated on a challenging hand gesture dataset containing 14 gestures, performed by 20 participants performing the same gesture with two different numbers of fingers. Experimental results show that our skeleton-based approach consistently achieves superior performance over a depth-based approach.",
+        "cite_info": {
+          "GB/T 7714": "Smedt Q d, Wannous H, Vandeborre J. Skeleton-Based Dynamic Hand Gesture Recognition[Z]. , 2016: 1206-1214.",
+          "MLA": "Smedt, Q d, Hazem Wannous, and Jean‐Philippe Vandeborre. \"Skeleton-Based Dynamic Hand Gesture Recognition.\"  (2016): 1206-1214.",
+          "APA": "Smedt, Q. d., Wannous, H.,  & Vandeborre, J. (2016). Skeleton-Based Dynamic Hand Gesture Recognition. , 1206-1214.",
+          "BibTeX": "@article{10.1109/cvprw.2016.153,\n  title={Skeleton-Based Dynamic Hand Gesture Recognition},\n  author={Smedt, Quentin de and Wannous, Hazem and Vandeborre, Jean‐Philippe},\n  journal={},\n  pages={1206--1214},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1206",
+          "last_page": "1214"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 29
+      },
+      {
+        "id": "ZEE4OThFRkdHRkI",
+        "title": "Gesture Recognition in Robotic Surgery: A Review",
+        "doi": "10.1109/tbme.2021.3054828",
+        "display_name": "Gesture Recognition in Robotic Surgery: A Review",
+        "publication_year": 2021,
+        "publication_date": "2021-01-26",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tbme.2021.3054828",
+          "pdf_url": null,
+          "source": {
+            "id": "WkM5QjdBQ0Y",
+            "display_name": "IEEE Transactions on Biomedical Engineering",
+            "issn_l": "0018-9294",
+            "issn": [
+              "0018-9294",
+              "1558-2531"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/2102.00027",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OURDOEc4R0I",
+              "display_name": "Beatrice van Amsterdam",
+              "orcid": "https://orcid.org/0000-0002-2279-752X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OTk3OEQ",
+                "display_name": "Wellcome / EPSRC Centre for Interventional and Surgical Sciences",
+                "ror": "https://ror.org/03r42r570",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkFDRUdCRQ",
+                  "UDg5R0dDOUY5OTg",
+                  "UEI5ODc3RkU4N0M",
+                  "UEI5ODc4OTk3OEQ",
+                  "UEJDODlHOUNB",
+                  "UEZFN0JGOUdD"
+                ]
+              },
+              {
+                "id": "UEJDODlHOUNB",
+                "display_name": "University College London",
+                "ror": "https://ror.org/02jx3x895",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QkFDRUdCRQ",
+                  "UEJDODlHOUNB"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Beatrice van Amsterdam",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Wellcome/EPSRC Centre for Interventional and Surgical Sciences (WEISS), University College London, London, U.K."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzhBODhHRjc",
+              "display_name": "Matthew J. Clarkson",
+              "orcid": "https://orcid.org/0000-0002-5565-1252"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Matthew J. Clarkson",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUVEQTc5REU",
+              "display_name": "Danail Stoyanov",
+              "orcid": "https://orcid.org/0000-0002-0980-3227"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Danail Stoyanov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 116,
+        "topics": [
+          {
+            "id": "YTg3RzhE",
+            "display_name": "Surgical Simulation and Training",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Surgery",
+              "id": "ejFpbXBsc2t6LzlFQkQ"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg4R0ZC",
+            "display_name": "Anatomy and Medical Technology",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9896,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThCQzg3",
+            "display_name": "Medical Imaging and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9783,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Discriminative model",
+            "id": "cmw1M3Z5a3ova3B6anlwdHB1aDBwMmwtdHZrbHM",
+            "keyword": null,
+            "score": 0.7189863
+          },
+          {
+            "display_name": "Feature (linguistics)",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bA",
+            "keyword": null,
+            "score": 0.46913454
+          },
+          {
+            "display_name": "Open research",
+            "id": "cmw1M3Z5a3ovdndsdS15bHpsaHlqbw",
+            "keyword": null,
+            "score": 0.41157204
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7692489
+          },
+          {
+            "id": "SkdFR0E4OEE4",
+            "wikidata": "https://www.wikidata.org/wiki/Q5282087",
+            "display_name": "Discriminative model",
+            "level": 2,
+            "score": 0.7189863
+          },
+          {
+            "id": "Sjk3RUFCRUZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q371174",
+            "display_name": "Gesture",
+            "level": 2,
+            "score": 0.7111589
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.64833784
+          },
+          {
+            "id": "SjhDR0JBRUVBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+            "display_name": "Gesture recognition",
+            "level": 3,
+            "score": 0.6271434
+          },
+          {
+            "id": "SkM5RDk5Qkc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+            "display_name": "Feature extraction",
+            "level": 2,
+            "score": 0.52970576
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.49009073
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.47006592
+          },
+          {
+            "id": "SjlFRURCNzg4RUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+            "display_name": "Feature (linguistics)",
+            "level": 2,
+            "score": 0.46913454
+          },
+          {
+            "id": "SjhGRERCQkc3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q194152",
+            "display_name": "Parsing",
+            "level": 2,
+            "score": 0.46561217
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.43988645
+          },
+          {
+            "id": "SjlFRUZCREJEQzk",
+            "wikidata": "https://www.wikidata.org/wiki/Q309849",
+            "display_name": "Open research",
+            "level": 2,
+            "score": 0.41157204
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.32016358
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBREVEQjc5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q466",
+            "display_name": "World Wide Web",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Objective: Surgical activity recognition is a fundamental step in computer-assisted interventions. This paper reviews the state-of-the-art in methods for automatic recognition of fine-grained gestures in robotic surgery focusing on recent data-driven approaches and outlines the open questions and future research directions. Methods: An article search was performed on 5 bibliographic databases with the following search terms: robotic, robot-assisted, JIGSAWS, surgery, surgical, gesture, fine-grained, surgeme, action, trajectory, segmentation, recognition, parsing. Selected articles were classified based on the level of supervision required for training and divided into different groups representing major frameworks for time series analysis and data modelling. Results: A total of 52 articles were reviewed. The research field is showing rapid expansion, with the majority of articles published in the last 4 years. Deep-learning-based temporal models with discriminative feature extraction and multi-modal data integration have demonstrated promising results on small surgical datasets. Currently, unsupervised methods perform significantly less well than the supervised approaches. Conclusion: The development of large and diverse open-source datasets of annotated demonstrations is essential for development and validation of robust solutions for surgical gesture recognition. While new strategies for discriminative feature extraction and knowledge transfer, or unsupervised and semi-supervised approaches, can mitigate the need for data and labels, they have not yet been demonstrated to achieve comparable performance. Important future research directions include detection and forecast of gesture-specific errors and anomalies. Significance: This paper is a comprehensive and structured analysis of surgical gesture recognition methods aiming to summarize the status of this rapidly evolving field.",
+        "cite_info": {
+          "GB/T 7714": "Amsterdam B v, Clarkson M J, Stoyanov D. Gesture Recognition in Robotic Surgery: A Review[J]. IEEE Transactions on Biomedical Engineering, 2021, 68(6): 2021-2035.",
+          "MLA": "Amsterdam, B v, Matthew J. Clarkson, and Danail Stoyanov. \"Gesture Recognition in Robotic Surgery: A Review.\" IEEE Transactions on Biomedical Engineering 68.6 (2021): 2021-2035.",
+          "APA": "Amsterdam, B. v., Clarkson, M. J.,  & Stoyanov, D. (2021). Gesture Recognition in Robotic Surgery: A Review. IEEE Transactions on Biomedical Engineering, 68(6), 2021-2035.",
+          "BibTeX": "@article{10.1109/tbme.2021.3054828,\n  title={Gesture Recognition in Robotic Surgery: A Review},\n  author={Amsterdam, Beatrice van and Clarkson, Matthew J. and Stoyanov, Danail},\n  journal={IEEE Transactions on Biomedical Engineering},\n  volume={68},\n  issue={6},\n  pages={2021--2035},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "68",
+          "issue": "6",
+          "first_page": "2021",
+          "last_page": "2035"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite",
+          "pubmed"
+        ],
+        "referenced_works_count": 98
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

@@ -1,0 +1,1874 @@
+[
+  {
+    "title": "Parameter-Efficient Transfer Learning for NLP",
+    "year": 2019,
+    "doi": "10.48550/arxiv.1902.00751",
+    "url": "https://arxiv.org/abs/1902.00751",
+    "authors": [
+      "Neil Houlsby",
+      "Andrei Giurgiu",
+      "Stanisław Jastrzȩbski",
+      "Bruna Morrone",
+      "Quentin de Laroussilhe",
+      "Andréa Gesmundo",
+      "Mona Attariyan",
+      "Sylvain Gelly"
+    ],
+    "abstract": "Fine-tuning large pre-trained models is an effective transfer mechanism in NLP. However, in the presence of many downstream tasks, fine-tuning is parameter inefficient: an entire new model is required for every task. As an alternative, we propose transfer with adapter modules. Adapter modules yield a compact and extensible model; they add only a few trainable parameters per task, and new tasks can be added without revisiting previous ones. The parameters of the original network remain fixed, yielding a high degree of parameter sharing. To demonstrate adapter's effectiveness, we transfer the recently proposed BERT Transformer model to 26 diverse text classification tasks, including the GLUE benchmark. Adapters attain near state-of-the-art performance, whilst adding only a few parameters per task. On GLUE, we attain within 0.4% of the performance of full fine-tuning, adding only 3.6% parameters per task. By contrast, fine-tuning trains 100% of the parameters per task.",
+    "paper_id": "doi:10.48550/arxiv.1902.00751",
+    "source_id": "ZDlHREJBN0FFRUE",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/text_categorization"
+    ]
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "year": 2020,
+    "doi": "10.48550/arxiv.2005.11401",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "authors": [
+      "Patrick Lewis",
+      "Ethan Perez",
+      "Aleksandara Piktus",
+      "Fabio Petroni",
+      "Vladimir Karpukhin",
+      "Naman Goyal",
+      "Heinrich Küttler",
+      "Mike Lewis",
+      "Wen-tau Yih",
+      "Tim Rocktäschel",
+      "Sebastian Riedel",
+      "Douwe Kiela"
+    ],
+    "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+    "paper_id": "doi:10.48550/arxiv.2005.11401",
+    "source_id": "ZEE3OUVGRUdFRTg",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Energy and Policy Considerations for Deep Learning in NLP",
+    "year": 2019,
+    "doi": "10.18653/v1/p19-1355",
+    "url": "https://doi.org/10.18653/v1/p19-1355",
+    "authors": [
+      "Emma Strubell",
+      "Ananya Ganesh",
+      "Andrew McCallum"
+    ],
+    "abstract": "Recent progress in hardware and methodology for training neural networks has ushered in a new generation of large networks trained on abundant data. These models have obtained notable gains in accuracy across many NLP tasks. However, these accuracy improvements depend on the availability of exceptionally large computational resources that necessitate similarly substantial energy consumption. As a result these models are costly to train and develop, both financially, due to the cost of hardware and electricity or cloud compute time, and environmentally, due to the carbon footprint required to fuel modern tensor processing hardware. In this paper we bring this issue to the attention of NLP researchers by quantifying the approximate financial and environmental costs of training a variety of recently successful neural network models for NLP. Based on these findings, we propose actionable recommendations to reduce costs and improve equity in NLP research and practice.",
+    "paper_id": "doi:10.18653/v1/p19-1355",
+    "source_id": "ZDlHREFGN0c5OUY",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "BERT Rediscovers the Classical NLP Pipeline",
+    "year": 2019,
+    "doi": "10.18653/v1/p19-1452",
+    "url": "https://doi.org/10.18653/v1/p19-1452",
+    "authors": [
+      "Ian Tenney",
+      "Dipanjan Das",
+      "Ellie Pavlick"
+    ],
+    "abstract": "Pre-trained text encoders have rapidly advanced the state of the art on many NLP tasks. We focus on one such model, BERT, and aim to quantify where linguistic information is captured within the network. We find that the model represents the steps of the traditional NLP pipeline in an interpretable and localizable way, and that the regions responsible for each step appear in the expected sequence: POS tagging, parsing, NER, semantic roles, then coreference. Qualitative analysis reveals that the model can and often does adjust this pipeline dynamically, revising lower-level decisions on the basis of disambiguating information from higher-level representations.",
+    "paper_id": "doi:10.18653/v1/p19-1452",
+    "source_id": "ZDlHQkRCOEVHOEE",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/parsing",
+      "https://cso.kmi.open.ac.uk/topics/pos_tagging"
+    ]
+  },
+  {
+    "title": "GEO-Hauptveranstaltung (NLP Harz / Hochharz)",
+    "year": 2018,
+    "doi": "10.15468/sjy3tm",
+    "url": "https://www.gbif.org/dataset/898909e2-f762-11e1-a439-00145eb45e9a",
+    "authors": [
+      "Registry-Migration.Gbif.Org"
+    ],
+    "abstract": "This dataset holds the observations recorded during the GEO Biodiversity Day \"GEO-Hauptveranstaltung (NLP Harz / Hochharz)\" in Sankt Andreasberg",
+    "paper_id": "doi:10.15468/sjy3tm",
+    "source_id": "ZEJBR0M4Q0NGOUM",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Dice Loss for Data-imbalanced NLP Tasks",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.acl-main.45",
+    "url": "https://doi.org/10.18653/v1/2020.acl-main.45",
+    "authors": [
+      "Xiaoya Li",
+      "Xiaofei Sun",
+      "Yuxian Meng",
+      "Junjun Liang",
+      "Fei Wu",
+      "Jiwei Li"
+    ],
+    "abstract": "Many NLP tasks such as tagging and machine reading comprehension are faced with the severe data imbalance issue: negative examples significantly outnumber positive examples, and the huge number of easy-negative examples overwhelms the training. The most commonly used cross entropy (CE) criteria is actually an accuracy-oriented objective, and thus creates a discrepancy between training and test: at training time, each training instance contributes equally to the objective function, while at test time F1 score concerns more about positive examples. In this paper, we propose to use dice loss in replacement of the standard cross-entropy objective for data-imbalanced NLP tasks. Dice loss is based on the Sørensen--Dice coefficient or Tversky index , which attaches similar importance to false positives and false negatives, and is more immune to the data-imbalance issue. To further alleviate the dominating influence from easy-negative examples in training, we propose to associate training examples with dynamically adjusted weights to deemphasize easy-negative examples. Theoretical analysis shows that this strategy narrows down the gap between the F1 score in evaluation and the dice loss in training. With the proposed training objective, we observe significant performance boost on a wide range of data imbalanced NLP tasks. Notably, we are able to achieve SOTA results on CTB5, CTB6 and UD1.4 for the part of speech tagging task; SOTA results on CoNLL03, OntoNotes5.0, MSRA and OntoNotes4.0 for the named entity recognition task; along with competitive results on the tasks of machine reading comprehension and paraphrase identification.",
+    "paper_id": "doi:10.18653/v1/2020.acl-main.45",
+    "source_id": "ZEE3QUJBOUZDQzk",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/named_entity",
+      "https://cso.kmi.open.ac.uk/topics/part_of_speech"
+    ]
+  },
+  {
+    "title": "A Survey of Data Augmentation Approaches for NLP",
+    "year": 2021,
+    "doi": "10.18653/v1/2021.findings-acl.84",
+    "url": "https://doi.org/10.18653/v1/2021.findings-acl.84",
+    "authors": [
+      "Steven Y. Feng",
+      "Varun Gangal",
+      "Jason Wei",
+      "Sarath Chandar",
+      "Soroush Vosoughi",
+      "Teruko Mitamura",
+      "Eduard Hovy"
+    ],
+    "abstract": "Data augmentation has recently seen increased interest in NLP due to more work in lowresource domains, new tasks, and the popularity of large-scale neural networks that require large amounts of training data.Despite this recent upsurge, this area is still relatively underexplored, perhaps due to the challenges posed by the discrete nature of language data.In this paper, we present a comprehensive and unifying survey of data augmentation for NLP by summarizing the literature in a structured manner.We first introduce and motivate data augmentation for NLP, and then discuss major methodologically representative approaches.Next, we highlight techniques that are used for popular NLP applications and tasks.We conclude by outlining current challenges and directions for future research.Overall, our paper aims to clarify the landscape of existing literature in data augmentation for NLP and motivate additional work in this area.We also present a GitHub repository with a paper list that will be continuously updated at https://github.com/styfeng/DataAug4NLP.",
+    "paper_id": "doi:10.18653/v1/2021.findings-acl.84",
+    "source_id": "ZEE4RUJGOUZGRTg",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Dynabench: Rethinking Benchmarking in NLP",
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.324",
+    "url": "https://doi.org/10.18653/v1/2021.naacl-main.324",
+    "authors": [
+      "Douwe Kiela",
+      "Max Bartolo",
+      "Yixin Nie",
+      "Divyansh Kaushik",
+      "Atticus Geiger",
+      "Zhengxuan Wu",
+      "Bertie Vidgen",
+      "Grusha Prasad",
+      "Amanpreet Singh",
+      "Pratik Ringshia",
+      "Zhiyi Ma",
+      "Tristan Thrush",
+      "Sebastian Riedel",
+      "Zeerak Waseem",
+      "Pontus Stenetorp",
+      "Robin Jia",
+      "Mohit Bansal",
+      "Christopher Potts",
+      "Adina Williams"
+    ],
+    "abstract": "Douwe Kiela, Max Bartolo, Yixin Nie, Divyansh Kaushik, Atticus Geiger, Zhengxuan Wu, Bertie Vidgen, Grusha Prasad, Amanpreet Singh, Pratik Ringshia, Zhiyi Ma, Tristan Thrush, Sebastian Riedel, Zeerak Waseem, Pontus Stenetorp, Robin Jia, Mohit Bansal, Christopher Potts, Adina Williams. Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies. 2021.",
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.324",
+    "source_id": "ZEE4RThEQ0JDOUY",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.acl-main.442",
+    "url": "https://doi.org/10.18653/v1/2020.acl-main.442",
+    "authors": [
+      "Marco Túlio Ribeiro",
+      "Tongshuang Wu",
+      "Carlos Guestrin",
+      "Sameer Singh"
+    ],
+    "abstract": "Although measuring held-out accuracy has been the primary approach to evaluate generalization, it often overestimates the performance of NLP models, while alternative approaches for evaluating models either focus on individual tasks or on specific behaviors. Inspired by principles of behavioral testing in software engineering, we introduce CheckList, a task-agnostic methodology for testing NLP models. CheckList includes a matrix of general linguistic capabilities and test types that facilitate comprehensive test ideation, as well as a software tool to generate a large and diverse number of test cases quickly. We illustrate the utility of CheckList with tests for three tasks, identifying critical failures in both commercial and state-of-art models. In a user study, a team responsible for a commercial sentiment analysis model found new and actionable bugs in an extensively tested model. In another user study, NLP practitioners with CheckList created twice as many tests, and found almost three times as many bugs as users without it.",
+    "paper_id": "doi:10.18653/v1/2020.acl-main.442",
+    "source_id": "ZEE3QUNDN0U3Rjg",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/sentiment_analysis"
+    ]
+  },
+  {
+    "title": "ERASER: A Benchmark to Evaluate Rationalized NLP Models",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.acl-main.408",
+    "url": "https://doi.org/10.18653/v1/2020.acl-main.408",
+    "authors": [
+      "Jay DeYoung",
+      "Sarthak Jain",
+      "Nazneen Fatema Rajani",
+      "Eric Lehman",
+      "Caiming Xiong",
+      "Richard Socher",
+      "Byron Wallace"
+    ],
+    "abstract": "Jay DeYoung, Sarthak Jain, Nazneen Fatema Rajani, Eric Lehman, Caiming Xiong, Richard Socher, Byron C. Wallace. Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics. 2020.",
+    "paper_id": "doi:10.18653/v1/2020.acl-main.408",
+    "source_id": "ZEE3QUNDN0FHODc",
+    "cache_sources": [
+      "data/acemap_cache/01e777244a9b071f9b851f68a3a6b123966eaa184f803302772a6a8bd77835ab.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Natural language processing (NLP) in management research: A literature review",
+    "year": 2020,
+    "doi": "10.1080/23270012.2020.1756939",
+    "url": "https://doi.org/10.1080/23270012.2020.1756939",
+    "authors": [
+      "Yue Kang",
+      "Zhao Cai",
+      "Chee‐Wee Tan",
+      "Qian Huang",
+      "Hefu Liu"
+    ],
+    "abstract": "Natural language processing (NLP) is gaining momentum in management research for its ability to automatically analyze and comprehend human language. Yet, despite its extensive application in management research, there is neither a comprehensive review of extant literature on such applications, nor is there a detailed walkthrough on how it can be employed as an analytical technique. To this end, we review articles in the UT Dallas List of 24 Leading Business Journals that employ NLP as their focal analytical technique to elucidate how textual data can be harnessed for advancing management theories across multiple disciplines. We describe the available toolkits and procedural steps for employing NLP as an analytical technique as well as its advantages and disadvantages. In so doing, we highlight the managerial and technological challenges associated with the application of NLP in management research in order to guide future inquires.",
+    "paper_id": "doi:10.1080/23270012.2020.1756939",
+    "source_id": "ZEE3OThBR0NFRkU",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp",
+      "https://cso.kmi.open.ac.uk/topics/textual_data"
+    ]
+  },
+  {
+    "title": "Universal Adversarial Triggers for Attacking and Analyzing NLP",
+    "year": 2019,
+    "doi": "10.18653/v1/d19-1221",
+    "url": "https://doi.org/10.18653/v1/d19-1221",
+    "authors": [
+      "Eric Wallace",
+      "Shi Feng",
+      "Nikhil Kandpal",
+      "Matt Gardner",
+      "Sameer Singh"
+    ],
+    "abstract": "Eric Wallace, Shi Feng, Nikhil Kandpal, Matt Gardner, Sameer Singh. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). 2019.",
+    "paper_id": "doi:10.18653/v1/d19-1221",
+    "source_id": "ZDlHRjlFQ0RCRUI",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Overview of the Transformer-based Models for NLP Tasks",
+    "year": 2020,
+    "doi": "10.15439/2020f20",
+    "url": "https://doi.org/10.15439/2020f20",
+    "authors": [
+      "Anthony Gillioz",
+      "Jacky Casas",
+      "Elena Mugellini",
+      "Omar Abou Khaled"
+    ],
+    "abstract": "In 2017, Vaswani et al. proposed a new neural network architecture named Transformer.That modern architecture quickly revolutionized the natural language processing world.Models like GPT and BERT relying on this Transformer architecture have fully outperformed the previous state-of-theart networks.It surpassed the earlier approaches by such a wide margin that all the recent cutting edge models seem to rely on these Transformer-based architectures.In this paper, we provide an overview and explanations of the latest models.We cover the auto-regressive models such as GPT, GPT-2 and XLNET, as well as the auto-encoder architecture such as BERT and a lot of post-BERT models like RoBERTa, ALBERT, ERNIE 1.0/2.0.",
+    "paper_id": "doi:10.15439/2020f20",
+    "source_id": "ZEE3RzlDQ0VFRjg",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Language (Technology) is Power: A Critical Survey of “Bias” in NLP",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.acl-main.485",
+    "url": "https://doi.org/10.18653/v1/2020.acl-main.485",
+    "authors": [
+      "Su Lin Blodgett",
+      "Solon Barocas",
+      "Hal Daumé",
+      "Hanna Wallach"
+    ],
+    "abstract": "We survey 146 papers analyzing “bias” in NLP systems, finding that their motivations are often vague, inconsistent, and lacking in normative reasoning, despite the fact that analyzing “bias” is an inherently normative process. We further find that these papers’ proposed quantitative techniques for measuring or mitigating “bias” are poorly matched to their motivations and do not engage with the relevant literature outside of NLP. Based on these findings, we describe the beginnings of a path forward by proposing three recommendations that should guide work analyzing “bias” in NLP systems. These recommendations rest on a greater recognition of the relationships between language and social hierarchies, encouraging researchers and practitioners to articulate their conceptualizations of “bias”---i.e., what kinds of system behaviors are harmful, in what ways, to whom, and why, as well as the normative reasoning underlying these statements—and to center work around the lived experiences of members of communities affected by NLP systems, while interrogating and reimagining the power relations between technologists and such communities.",
+    "paper_id": "doi:10.18653/v1/2020.acl-main.485",
+    "source_id": "ZEE3QUVGQTg5QUE",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Post-hoc Interpretability for Neural NLP: A Survey",
+    "year": 2022,
+    "doi": "10.1145/3546577",
+    "url": "https://doi.org/10.1145/3546577",
+    "authors": [
+      "Andreas Nygaard Madsen",
+      "Siva Reddy",
+      "Sarath Chandar"
+    ],
+    "abstract": "Neural networks for NLP are becoming increasingly complex and widespread, and there is a growing concern if these models are responsible to use. Explaining models helps to address the safety and ethical concerns and is essential for accountability. Interpretability serves to provide these explanations in terms that are understandable to humans. Additionally, post-hoc methods provide explanations after a model is learned and are generally model-agnostic. This survey provides a categorization of how recent post-hoc interpretability methods communicate explanations to humans, it discusses each method in-depth, and how they are validated, as the latter is often a common concern.",
+    "paper_id": "doi:10.1145/3546577",
+    "source_id": "ZEE4RkVCREU3Q0M",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks",
+    "year": 2022,
+    "doi": "10.18653/v1/2022.emnlp-main.340",
+    "url": "https://doi.org/10.18653/v1/2022.emnlp-main.340",
+    "authors": [
+      "Yizhong Wang",
+      "Swaroop Mishra",
+      "Pegah Alipoormolabashi",
+      "Yeganeh Kordi",
+      "Amirreza Mirzaei",
+      "Atharva Naik",
+      "Arjun Ashok",
+      "Arut Selvan Dhanasekaran",
+      "Anjana Arunkumar",
+      "David Stap",
+      "Eshaan Pathak",
+      "Giannis Karamanolakis",
+      "Haizhi Lai",
+      "Ishan Purohit",
+      "Ishani Mondal",
+      "Jacob Anderson",
+      "Kirby Kuznia",
+      "Krima Doshi",
+      "Kuntal Kumar Pal",
+      "Maitreya Patel",
+      "Mehrad Moradshahi",
+      "Mihir Parmar",
+      "Mirali Purohit",
+      "Neeraj Varshney",
+      "Phani Rohitha Kaza",
+      "Pulkit Verma",
+      "Ravsehaj Singh Puri",
+      "Rushang Karia",
+      "Savan Doshi",
+      "Shailaja Keyur Sampat",
+      "Siddhartha Mishra",
+      "Sujan Reddy A",
+      "Sumanta Patro",
+      "Tanay Dixit",
+      "Xudong Shen"
+    ],
+    "abstract": "Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza Mirzaei, Atharva Naik, Arjun Ashok, Arut Selvan Dhanasekaran, Anjana Arunkumar, David Stap, Eshaan Pathak, Giannis Karamanolakis, Haizhi Lai, Ishan Purohit, Ishani Mondal, Jacob Anderson, Kirby Kuznia, Krima Doshi, Kuntal Kumar Pal, Maitreya Patel, Mehrad Moradshahi, Mihir Parmar, Mirali Purohit, Neeraj Varshney, Phani Rohitha Kaza, Pulkit Verma, Ravsehaj Singh Puri, Rushang Karia, Savan Doshi, Shailaja Keyur Sampat, Siddhartha Mishra, Sujan Reddy A, Sumanta Patro, Tanay Dixit, Xudong Shen. Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing. 2022.",
+    "paper_id": "doi:10.18653/v1/2022.emnlp-main.340",
+    "source_id": "ZEJBRkNDRTlGQkM",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "The language of proteins: NLP, machine learning &amp; protein sequences",
+    "year": 2021,
+    "doi": "10.1016/j.csbj.2021.03.022",
+    "url": "https://doi.org/10.1016/j.csbj.2021.03.022",
+    "authors": [
+      "Dan Ofer",
+      "Nadav Brandes",
+      "Michal Linial"
+    ],
+    "abstract": "Natural language processing (NLP) is a field of computer science concerned with automated text and language analysis. In recent years, following a series of breakthroughs in deep and machine learning, NLP methods have shown overwhelming progress. Here, we review the success, promise and pitfalls of applying NLP algorithms to the study of proteins. Proteins, which can be represented as strings of amino-acid letters, are a natural fit to many NLP methods. We explore the conceptual similarities and differences between proteins and language, and review a range of protein-related tasks amenable to machine learning. We present methods for encoding the information of proteins as text and analyzing it with NLP methods, reviewing classic concepts such as bag-of-words, k-mers/n-grams and text search, as well as modern techniques such as word embedding, contextualized embedding, deep learning and neural language models. In particular, we focus on recent innovations such as masked language modeling, self-supervised learning and attention-based models. Finally, we discuss trends and challenges in the intersection of NLP and protein research.",
+    "paper_id": "doi:10.1016/j.csbj.2021.03.022",
+    "source_id": "ZEE4QkJFNzg3RkI",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/masked_language_modeling",
+      "https://cso.kmi.open.ac.uk/topics/nlp",
+      "https://cso.kmi.open.ac.uk/topics/word_embedding"
+    ]
+  },
+  {
+    "title": "Bad Characters: Imperceptible NLP Attacks",
+    "year": 2022,
+    "doi": "10.1109/sp46214.2022.9833641",
+    "url": "https://doi.org/10.1109/sp46214.2022.9833641",
+    "authors": [
+      "Nicholas Boucher",
+      "Ilia Shumailov",
+      "Ross Anderson",
+      "Nicolas Papernot"
+    ],
+    "abstract": "Several years of research have shown that machine-learning systems are vulnerable to adversarial examples, both in theory and in practice. Until now, such attacks have primarily targeted visual models, exploiting the gap between human and machine perception. Although text-based models have also been attacked with adversarial examples, such attacks struggled to preserve semantic meaning and indistinguishability. In this paper, we explore a large class of adversarial examples that can be used to attack text-based models in a black-box setting without making any human-perceptible visual modification to inputs. We use encoding-specific perturbations that are imperceptible to the human eye to manipulate the outputs of a wide range of Natural Language Processing (NLP) systems from neural machine-translation pipelines to web search engines. We find that with a single imperceptible encoding injection – representing one invisible character, homoglyph, reordering, or deletion – an attacker can significantly reduce the performance of vulnerable models, and with three injections most models can be functionally broken. Our attacks work against currently-deployed commercial systems, including those produced by Microsoft and Google, in addition to open source models published by Facebook, IBM, and HuggingFace. This novel series of attacks presents a significant threat to many language processing systems: an attacker can affect systems in a targeted manner without any assumptions about the underlying model. We conclude that text-based NLP systems require careful input sanitization, just like conventional applications, and that given such systems are now being deployed rapidly at scale, the urgent attention of architects and operators is required.",
+    "paper_id": "doi:10.1109/sp46214.2022.9833641",
+    "source_id": "ZEE4RURBR0E3Nzg",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/machine_translation",
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Progress in Neural NLP: Modeling, Learning, and Reasoning",
+    "year": 2020,
+    "doi": "10.1016/j.eng.2019.12.014",
+    "url": "https://doi.org/10.1016/j.eng.2019.12.014",
+    "authors": [
+      "Ming Zhou",
+      "Nan Duan",
+      "Shujie Liu",
+      "Heung-Yeung Shum"
+    ],
+    "abstract": "Natural language processing (NLP) is a subfield of artificial intelligence that focuses on enabling computers to understand and process human languages. In the last five years, we have witnessed the rapid development of NLP in tasks such as machine translation, question-answering, and machine reading comprehension based on deep learning and an enormous volume of annotated and unannotated data. In this paper, we will review the latest progress in the neural network-based NLP framework (neural NLP) from three perspectives: modeling, learning, and reasoning. In the modeling section, we will describe several fundamental neural network-based modeling paradigms, such as word embedding, sentence embedding, and sequence-to-sequence modeling, which are widely used in modern NLP engines. In the learning section, we will introduce widely used learning methods for NLP models, including supervised, semi-supervised, and unsupervised learning; multitask learning; transfer learning; and active learning. We view reasoning as a new and exciting direction for neural NLP, but it has yet to be well addressed. In the reasoning section, we will review reasoning mechanisms, including the knowledge, existing non-neural inference methods, and new neural inference methods. We emphasize the importance of reasoning in this paper because it is important for building interpretable and knowledge-driven neural NLP models to handle complex tasks. At the end of this paper, we will briefly outline our thoughts on the future directions of neural NLP.",
+    "paper_id": "doi:10.1016/j.eng.2019.12.014",
+    "source_id": "ZDlHR0c3Rkc3RUU",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/machine_translation",
+      "https://cso.kmi.open.ac.uk/topics/nlp",
+      "https://cso.kmi.open.ac.uk/topics/question_answering",
+      "https://cso.kmi.open.ac.uk/topics/word_embedding"
+    ]
+  },
+  {
+    "title": "Deep Learning for NLP and Speech Recognition",
+    "year": 2019,
+    "doi": "10.1007/978-3-030-14596-5",
+    "url": "https://doi.org/10.1007/978-3-030-14596-5",
+    "authors": [
+      "Uday Kamath",
+      "John Liu",
+      "James Whitaker"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-030-14596-5",
+    "source_id": "ZDlHQ0FBQkFCODk",
+    "cache_sources": [
+      "data/acemap_cache/0c031ebd2449b4c58a6e2a8c38043fa713c16820da5ff19abc62de1bab1dbc70.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "Transformers: State-of-the-Art Natural Language Processing",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-demos.6",
+    "url": "https://doi.org/10.18653/v1/2020.emnlp-demos.6",
+    "authors": [
+      "Thomas Wolf",
+      "Lysandre Debut",
+      "Victor Sanh",
+      "Julien Chaumond",
+      "Clément Delangue",
+      "Anthony Moi",
+      "Pierric Cistac",
+      "Tim Rault",
+      "Rémi Louf",
+      "Morgan Funtowicz",
+      "Joe Davison",
+      "Sam Shleifer",
+      "Patrick von Platen",
+      "Clara Ma",
+      "Yacine Jernite",
+      "Julien Plu",
+      "Canwen Xu",
+      "Teven Le Scao",
+      "Sylvain Gugger",
+      "Mariama Drame",
+      "Quentin Lhoest",
+      "Alexander M. Rush"
+    ],
+    "abstract": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, Remi Louf, Morgan Funtowicz, Joe Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien Plu, Canwen Xu, Teven Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest, Alexander Rush. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. 2020.",
+    "paper_id": "doi:10.18653/v1/2020.emnlp-demos.6",
+    "source_id": "ZDlHRUdGOURFNzk",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Natural Language Processing",
+    "year": 2020,
+    "doi": "10.1007/978-81-322-3972-7_19",
+    "url": "https://doi.org/10.1007/978-81-322-3972-7_19",
+    "authors": [
+      "K. R. Chowdhary"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-81-322-3972-7_19",
+    "source_id": "ZEE4QkI5R0FCQ0E",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Advances in natural language processing",
+    "year": 2015,
+    "doi": "10.1126/science.aaa8685",
+    "url": "https://doi.org/10.1126/science.aaa8685",
+    "authors": [
+      "Julia Hirschberg",
+      "Christopher D. Manning"
+    ],
+    "abstract": "Natural language processing employs computational techniques for the purpose of learning, understanding, and producing human language content. Early computational approaches to language research focused on automating the analysis of the linguistic structure of language and developing basic technologies such as machine translation, speech recognition, and speech synthesis. Today’s researchers refine and make use of such tools in real-world applications, creating spoken dialogue systems and speech-to-speech translation engines, mining social media for information about health or finance, and identifying sentiment and emotion toward products and services. We describe successes and challenges in this rapidly advancing area.",
+    "paper_id": "doi:10.1126/science.aaa8685",
+    "source_id": "ZDhEREFHRkJCQTg",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/dialogue_systems",
+      "https://cso.kmi.open.ac.uk/topics/machine_translation",
+      "https://cso.kmi.open.ac.uk/topics/nlp",
+      "https://cso.kmi.open.ac.uk/topics/speech-to-speech_translation",
+      "https://cso.kmi.open.ac.uk/topics/speech_translation",
+      "https://cso.kmi.open.ac.uk/topics/spoken_dialogue"
+    ]
+  },
+  {
+    "title": "Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing",
+    "year": 2021,
+    "doi": "10.1145/3458754",
+    "url": "https://doi.org/10.1145/3458754",
+    "authors": [
+      "裕二 池谷",
+      "Robert Tinn",
+      "Hao Cheng",
+      "Michael Lucas",
+      "Naoto Usuyama",
+      "Xiaodong Liu",
+      "Tristan Naumann",
+      "Jianfeng Gao",
+      "Hoifung Poon"
+    ],
+    "abstract": "Pretraining large neural language models, such as BERT, has led to impressive gains on many natural language processing (NLP) tasks. However, most pretraining efforts focus on general domain corpora, such as newswire and Web. A prevailing assumption is that even domain-specific pretraining can benefit by starting from general-domain language models. In this article, we challenge this assumption by showing that for domains with abundant unlabeled text, such as biomedicine, pretraining language models from scratch results in substantial gains over continual pretraining of general-domain language models. To facilitate this investigation, we compile a comprehensive biomedical NLP benchmark from publicly available datasets. Our experiments show that domain-specific pretraining serves as a solid foundation for a wide range of biomedical NLP tasks, leading to new state-of-the-art results across the board. Further, in conducting a thorough evaluation of modeling choices, both for pretraining and task-specific fine-tuning, we discover that some common practices are unnecessary with BERT models, such as using complex tagging schemes in named entity recognition. To help accelerate research in biomedical NLP, we have released our state-of-the-art pretrained and task-specific models for the community, and created a leaderboard featuring our BLURB benchmark (short for Biomedical Language Understanding &amp; Reasoning Benchmark) at https://aka.ms/BLURB .",
+    "paper_id": "doi:10.1145/3458754",
+    "source_id": "ZEE3QkRBRUNBOEY",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/named_entity",
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Attention in Natural Language Processing",
+    "year": 2020,
+    "doi": "10.1109/tnnls.2020.3019893",
+    "url": "https://doi.org/10.1109/tnnls.2020.3019893",
+    "authors": [
+      "Andrea Galassi",
+      "Marco Lippi",
+      "Paolo Torroni"
+    ],
+    "abstract": "Attention is an increasingly popular mechanism used in a wide range of neural architectures. The mechanism itself has been realized in a variety of formats. However, because of the fast-paced advances in this domain, a systematic overview of attention is still missing. In this article, we define a unified model for attention architectures in natural language processing, with a focus on those designed to work with vector representations of the textual data. We propose a taxonomy of attention models according to four dimensions: the representation of the input, the compatibility function, the distribution function, and the multiplicity of the input and/or output. We present the examples of how prior information can be exploited in attention models and discuss ongoing research efforts and open challenges in the area, providing the first extensive categorization of the vast body of literature in this exciting domain.",
+    "paper_id": "doi:10.1109/tnnls.2020.3019893",
+    "source_id": "ZEE3QThER0RGR0E",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp",
+      "https://cso.kmi.open.ac.uk/topics/textual_data"
+    ]
+  },
+  {
+    "title": "HuggingFace's Transformers: State-of-the-art Natural Language Processing",
+    "year": 2019,
+    "doi": "10.48550/arxiv.1910.03771",
+    "url": "https://arxiv.org/abs/1910.03771",
+    "authors": [
+      "Thomas Wolf",
+      "Lysandre Debut",
+      "Victor Sanh",
+      "Julien Chaumond",
+      "Clément Delangue",
+      "Anthony Moi",
+      "Pierric Cistac",
+      "Tim Rault",
+      "Rémi Louf",
+      "Morgan Funtowicz",
+      "Jamie Brew"
+    ],
+    "abstract": "Recent progress in natural language processing has been driven by advances in both model architecture and model pretraining. Transformer architectures have facilitated building higher-capacity models and pretraining has made it possible to effectively utilize this capacity for a wide variety of tasks. \\textit{Transformers} is an open-source library with the goal of opening up these advances to the wider machine learning community. The library consists of carefully engineered state-of-the art Transformer architectures under a unified API. Backing this library is a curated collection of pretrained models made by and available for the community. \\textit{Transformers} is designed to be extensible by researchers, simple for practitioners, and fast and robust in industrial deployments. The library is available at \\url{https://github.com/huggingface/transformers}.",
+    "paper_id": "doi:10.48550/arxiv.1910.03771",
+    "source_id": "ZDlHRjc5RjlDOEI",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "The Stanford CoreNLP Natural Language Processing Toolkit",
+    "year": 2014,
+    "doi": "10.3115/v1/p14-5010",
+    "url": "https://doi.org/10.3115/v1/p14-5010",
+    "authors": [
+      "Christopher D. Manning",
+      "Mihai Surdeanu",
+      "John Bauer",
+      "Jenny Rose Finkel",
+      "Steven Bethard",
+      "David McClosky"
+    ],
+    "abstract": "Christopher Manning, Mihai Surdeanu, John Bauer, Jenny Finkel, Steven Bethard, David McClosky. Proceedings of 52nd Annual Meeting of the Association for Computational Linguistics: System Demonstrations. 2014.",
+    "paper_id": "doi:10.3115/v1/p14-5010",
+    "source_id": "ZDk4OUFCQjlCRkc",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Natural language processing: an introduction",
+    "year": 2011,
+    "doi": "10.1136/amiajnl-2011-000464",
+    "url": "https://doi.org/10.1136/amiajnl-2011-000464",
+    "authors": [
+      "Prakash M. Nadkarni",
+      "Lucila Ohno‐Machado",
+      "Wendy W. Chapman"
+    ],
+    "abstract": "Objectives To provide an overview and tutorial of natural language processing (NLP) and modern NLP-system design.",
+    "paper_id": "doi:10.1136/amiajnl-2011-000464",
+    "source_id": "ZDk4REdGOEY5Qkc",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Natural language processing: state of the art, current trends and challenges",
+    "year": 2022,
+    "doi": "10.1007/s11042-022-13428-4",
+    "url": "https://doi.org/10.1007/s11042-022-13428-4",
+    "authors": [
+      "Diksha Khurana",
+      "Aditya Koli",
+      "Kiran Khatter",
+      "Sukhdev Singh"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s11042-022-13428-4",
+    "source_id": "ZDlFQkVERjdFQzg",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Natural Language Processing with Python",
+    "year": 2009,
+    "doi": "",
+    "url": "",
+    "authors": [
+      "Steven Bird",
+      "Ewan Klein",
+      "Edward Loper"
+    ],
+    "abstract": "This book offers a highly accessible introduction to natural language processing, the field that supports a variety of language technologies, from predictive text and email filtering to automatic summarization and translation. With it, you'll learn how to write Python programs that work with large collections of unstructured text. You'll access richly annotated datasets using a comprehensive range of linguistic data structures, and you'll understand the main algorithms for analyzing the content and structure of written communication. Packed with examples and exercises, Natural Language Processing with Python will help you: Extract information from unstructured text, either to guess the topic or identify named entities Analyze linguistic structure in text, including parsing and semantic analysis Access popular linguistic databases, including WordNet and treebanks Integrate techniques drawn from fields as diverse as linguistics and artificial intelligence This book will help you gain practical skills in natural language processing using the Python programming language and the Natural Language Toolkit (NLTK) open source library. If you're interested in developing web applications, analyzing multilingual news sources, or documenting endangered languages -- or if you're simply curious to have a programmer's perspective on how human language works -- you'll find Natural Language Processing with Python both fascinating and immensely useful.",
+    "paper_id": "id:ZDhDOThEOUQ5OEc",
+    "source_id": "ZDhDOThEOUQ5OEc",
+    "cache_sources": [
+      "data/acemap_cache/7043250daddef5293d0f43d51222de4add41d7d0b14492831cc046c74a0d3703.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/automatic_summarization",
+      "https://cso.kmi.open.ac.uk/topics/named_entity",
+      "https://cso.kmi.open.ac.uk/topics/nlp",
+      "https://cso.kmi.open.ac.uk/topics/parsing",
+      "https://cso.kmi.open.ac.uk/topics/treebanks",
+      "https://cso.kmi.open.ac.uk/topics/wordnet"
+    ]
+  },
+  {
+    "title": "Natural language processing systems for capturing and standardizing unstructured clinical information: A systematic review",
+    "year": 2017,
+    "doi": "10.1016/j.jbi.2017.07.012",
+    "url": "https://doi.org/10.1016/j.jbi.2017.07.012",
+    "authors": [
+      "Kory Kreimeyer",
+      "Matthew Foster",
+      "Abhishek Pandey",
+      "Nina Arya",
+      "Gwendolyn Halford",
+      "Sandra F. Jones",
+      "Richard A. Forshee",
+      "Mark Walderhaug",
+      "Taxiarchis Botsis"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.jbi.2017.07.012",
+    "source_id": "ZDlFQUNDRjdBQjg",
+    "cache_sources": [
+      "data/acemap_cache/50afcca98b27ef4ea32c545c9900ad4b4a2d37149a18be0da5f2a1446b1517b4.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Reliability Testing for Natural Language Processing Systems",
+    "year": 2021,
+    "doi": "10.18653/v1/2021.acl-long.321",
+    "url": "https://doi.org/10.18653/v1/2021.acl-long.321",
+    "authors": [
+      "Samson Tan",
+      "Shafiq Joty",
+      "Kathy Baxter",
+      "Araz Taeihagh",
+      "Gregory A. Bennett",
+      "Min‐Yen Kan"
+    ],
+    "abstract": "Samson Tan, Shafiq Joty, Kathy Baxter, Araz Taeihagh, Gregory A. Bennett, Min-Yen Kan. Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2021.",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.321",
+    "source_id": "ZEE4RURFN0FGQUI",
+    "cache_sources": [
+      "data/acemap_cache/50afcca98b27ef4ea32c545c9900ad4b4a2d37149a18be0da5f2a1446b1517b4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "Assessing the Performance of Clinical Natural Language Processing Systems: Development of an Evaluation Methodology",
+    "year": 2021,
+    "doi": "10.2196/20492",
+    "url": "https://doi.org/10.2196/20492",
+    "authors": [
+      "Lea Canales",
+      "Sebastian Menke",
+      "Stéphanie Marchesseau",
+      "Ariel D’Agostino",
+      "Carlos Del Rio‐Bermudez",
+      "Miren Taberna",
+      "Jorge Tello"
+    ],
+    "abstract": "Background Clinical natural language processing (cNLP) systems are of crucial importance due to their increasing capability in extracting clinically important information from free text contained in electronic health records (EHRs). The conversion of a nonstructured representation of a patient’s clinical history into a structured format enables medical doctors to generate clinical knowledge at a level that was not possible before. Finally, the interpretation of the insights gained provided by cNLP systems has a great potential in driving decisions about clinical practice. However, carrying out robust evaluations of those cNLP systems is a complex task that is hindered by a lack of standard guidance on how to systematically approach them. Objective Our objective was to offer natural language processing (NLP) experts a methodology for the evaluation of cNLP systems to assist them in carrying out this task. By following the proposed phases, the robustness and representativeness of the performance metrics of their own cNLP systems can be assured. Methods The proposed evaluation methodology comprised five phases: (1) the definition of the target population, (2) the statistical document collection, (3) the design of the annotation guidelines and annotation project, (4) the external annotations, and (5) the cNLP system performance evaluation. We presented the application of all phases to evaluate the performance of a cNLP system called “EHRead Technology” (developed by Savana, an international medical company), applied in a study on patients with asthma. As part of the evaluation methodology, we introduced the Sample Size Calculator for Evaluations (SLiCE), a software tool that calculates the number of documents needed to achieve a statistically useful and resourceful gold standard. Results The application of the proposed evaluation methodology on a real use-case study of patients with asthma revealed the benefit of the different phases for cNLP system evaluations. By using SLiCE to adjust the number of documents needed, a meaningful and resourceful gold standard was created. In the presented use-case, using as little as 519 EHRs, it was possible to evaluate the performance of the cNLP system and obtain performance metrics for the primary variable within the expected CIs. Conclusions We showed that our evaluation methodology can offer guidance to NLP experts on how to approach the evaluation of their cNLP systems. By following the five phases, NLP experts can assure the robustness of their evaluation and avoid unnecessary investment of human and financial resources. Besides the theoretical guidance, we offer SLiCE as an easy-to-use, open-source Python library.",
+    "paper_id": "doi:10.2196/20492",
+    "source_id": "ZEE4RkNHQzhGOEU",
+    "cache_sources": [
+      "data/acemap_cache/50afcca98b27ef4ea32c545c9900ad4b4a2d37149a18be0da5f2a1446b1517b4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "A systematic review on natural language processing systems for eligibility prescreening in clinical research",
+    "year": 2021,
+    "doi": "10.1093/jamia/ocab228",
+    "url": "https://doi.org/10.1093/jamia/ocab228",
+    "authors": [
+      "Betina Idnay",
+      "Caitlin Dreisbach",
+      "Chunhua Weng",
+      "Rebecca Schnall"
+    ],
+    "abstract": "We conducted a systematic review to assess the effect of natural language processing (NLP) systems in improving the accuracy and efficiency of eligibility prescreening during the clinical research recruitment process.",
+    "paper_id": "doi:10.1093/jamia/ocab228",
+    "source_id": "ZEE5ODdGRkREQkc",
+    "cache_sources": [
+      "data/acemap_cache/50afcca98b27ef4ea32c545c9900ad4b4a2d37149a18be0da5f2a1446b1517b4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp"
+    ]
+  },
+  {
+    "title": "A review of natural language processing techniques for opinion mining systems",
+    "year": 2016,
+    "doi": "10.1016/j.inffus.2016.10.004",
+    "url": "https://doi.org/10.1016/j.inffus.2016.10.004",
+    "authors": [
+      "Shiliang Sun",
+      "Chen Luo",
+      "Junyu Chen"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.inffus.2016.10.004",
+    "source_id": "ZDlDQkY3N0Q3Qjg",
+    "cache_sources": [
+      "data/acemap_cache/50afcca98b27ef4ea32c545c9900ad4b4a2d37149a18be0da5f2a1446b1517b4.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/nlp",
+      "https://cso.kmi.open.ac.uk/topics/opinion_mining"
+    ]
+  },
+  {
+    "title": "Automatic abstracting and indexing—survey and recommendations",
+    "year": 1961,
+    "doi": "10.1145/366532.366545",
+    "url": "https://doi.org/10.1145/366532.366545",
+    "authors": [
+      "H. P. Edmundson",
+      "Ronald E. Wyllys"
+    ],
+    "abstract": "In preparation for the widespread use of automatic scanners which will read documents and transmit their contents to other machines for analysis, this report presents a new concept in automatic analysis: the relative-frequency approach to measuring the significance of words, word groups, and sentences. The relative-frequency approach is discussed in detail, as is its application to problems of automatic indexing and automatic abstracting. Included in the report is a summary of automatic analysis studies published as of the date of writing. Conclusions are drawn that point toward more sophisticated mathematical and linguistic techniques for the solution of problems of automatic analysis.",
+    "paper_id": "doi:10.1145/366532.366545",
+    "source_id": "ZDk3QjlCQTlFQ0Y",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "Authors’ perception on abstracting and indexing databases in different subject domains",
+    "year": 2021,
+    "doi": "10.1007/s11192-021-03896-0",
+    "url": "https://doi.org/10.1007/s11192-021-03896-0",
+    "authors": [
+      "Manjula Wijewickrema"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s11192-021-03896-0",
+    "source_id": "ZEE4QTc4QURGREE",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "Essentials of Abstracting and Indexing for Research Paper Writing",
+    "year": 2021,
+    "doi": "10.1201/9781003202240-2",
+    "url": "https://doi.org/10.1201/9781003202240-2",
+    "authors": [
+      "R. Gurunath",
+      "Debabrata Samanta",
+      "Soumi Dutta",
+      "Joseph Varghese Kureethara"
+    ],
+    "abstract": "\"One of the earliest forms of recording human experiences on earth has been through rock paintings found in most parts of the world\" (National Research Council 1986). Indexing and abstracting are very much encouraging words for authors, editors, reviewers, publishers, and all the stakeholders in the research domain. It showcases different aspects of researched information in a way how it is stored, searched, found, measured, and cited so on. These index methods are used for quality assessment of the journals and articles. Web of Science of Clarivate Analytics, Scopus of Elsevier, EBSCOhost (Elton B. Stephens Company), ProQuest, and many more are the organizations taking care of Abstracting and Indexing databases processes. In this paper the authors give the overall idea of Journal Indexing and rules to get indexed, ethical practices, peer-review types and processes, different research metrics, about COPE (Committee on Publication Ethics), A case study on Scopus, types of indexes, and citation indexing. Finally, a comparison of Journal indexing for two indexing agencies is analyzed.",
+    "paper_id": "doi:10.1201/9781003202240-2",
+    "source_id": "ZEE4R0dEQUFGNzc",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "Bibliometric Study of the Coverage and Overlap of Journals Indexed by Four Abstracting and Indexing Services in Library and Information Science",
+    "year": 2020,
+    "doi": "10.1080/0361526x.2019.1704341",
+    "url": "https://doi.org/10.1080/0361526x.2019.1704341",
+    "authors": [
+      "K. C. Garg",
+      "Suresh Kumar",
+      "Rahul Kumar Singh"
+    ],
+    "abstract": "The article presents an analysis of coverage and overlap of 1601 scholarly journals, magazines and trade journals indexed by four English language bibliographic databases, namely Library, Information Science and Technology Abstracts (LISTA), Library Literature and Information Science Index (LLISI), Information Science and Technology Abstracts (ISTA) and Library and Information Science Abstracts (LISA). The findings indicate that the highest number of titles is indexed by LISTA followed by LLISI, LISA and ISTA. Of the 1601 titles, 1053 (65.8%) titles are scholarly journals followed by trade journals (25.2%) and magazines (9%). Number of countries from which journals are indexed differs for each database. Among all four databases, the highest number of indexed titles was from the USA and the UK, respectively. Commercial publishers contributed the highest number of titles indexed by the four databases. Individual count of titles indicates that a total of 1,601 titles are indexed by four databases. However, the actual number of titles indexed is found to be 977, when all the titles in four databases are merged together. Of the 977 titles, 42 (4.3%) titles overlapped in all four databases, while 116 (11.9%) overlapped in three databases. The highest 259 (26.5%) titles overlapped in two databases and the remaining 560 titles are unique among the four databases.",
+    "paper_id": "doi:10.1080/0361526x.2019.1704341",
+    "source_id": "ZDlHR0c4RURFQUY",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "Automated identification and indexing of dislocations in crystal interfaces",
+    "year": 2012,
+    "doi": "10.1088/0965-0393/20/8/085007",
+    "url": "https://doi.org/10.1088/0965-0393/20/8/085007",
+    "authors": [
+      "Alexander Stukowski",
+      "Vasily V. Bulatov",
+      "A. Arsenlis"
+    ],
+    "abstract": "We present a computational method for identifying partial and interfacial dislocations in atomistic models of crystals with defects. Our automated algorithm is based on a discrete Burgers circuit integral over the elastic displacement field and is not limited to specific lattices or dislocation types. Dislocations in grain boundaries and other interfaces are identified by mapping atomic bonds from the dislocated interface to an ideal template configuration of the coherent interface to reveal incompatible displacements induced by dislocations and to determine their Burgers vectors. In addition, the algorithm generates a continuous line representation of each dislocation segment in the crystal and also identifies dislocation junctions.",
+    "paper_id": "doi:10.1088/0965-0393/20/8/085007",
+    "source_id": "ZDk4QzdCRzlFQUU",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Indexing and Abstracting in Theory and Practice",
+    "year": 1992,
+    "doi": "10.2307/40323202",
+    "url": "https://doi.org/10.2307/40323202",
+    "authors": [
+      "James D. Anderson",
+      "F. Wilfrid Lancaster"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.2307/40323202",
+    "source_id": "ZEJBNzhGRkNCR0M",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "The Declining Value of Subscription-based Abstracting and Indexing Services in the New Knowledge Dissemination Era",
+    "year": 2010,
+    "doi": "10.1080/00987913.2010.10765288",
+    "url": "https://doi.org/10.1080/00987913.2010.10765288",
+    "authors": [
+      "Xiaotian Chen"
+    ],
+    "abstract": "The author uses systematic random sampling to test the hypothesis that all scholarly journals have tables of contents and possibly abstracts and keywords posted on the Internet. This free bibliographic data allows users to browse and search articles and form the base for free interactive services, such as email alerts, RSS (Really Simple Syndication) and API (application programming interface). Free abstracting and indexing services (A&I) around the world are growing both in numbers and in depth and breadth of coverage. With so many free alternatives for article search and retrieval, librarians may want to shift some of their budgets from commercial A&I services to other resources that do not have strong, free alternatives.",
+    "paper_id": "doi:10.1080/00987913.2010.10765288",
+    "source_id": "ZEI5QUI3RUY5RUI",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "Comparative Study on Query Processing and Indexing Techniques in Big Data",
+    "year": 2020,
+    "doi": "10.1109/iciss49785.2020.9315935",
+    "url": "https://doi.org/10.1109/iciss49785.2020.9315935",
+    "authors": [
+      "Praveen Kumar Sadineni"
+    ],
+    "abstract": "Data world is ruling us since last decade. The rapidity at which heterogeneous data is being generated from various bases such as social networks and media, mobile devices, e-commerce applications, bank transactions etc. are contributing to the concept of data known as Big Data having various features such as volume, velocity, variety, value, veracity, variability and visualization. There exist various challenges with regard to efficient storage, processing, and management of day to day increase in heterogeneous data. Hence, comes the picture of Query processing which helps in extracting data from the database efficiently using various indexing techniques in less time. This paper discusses about Big data requirements for indexing, big data query processing and offers a comparison study on different indexing techniques such as Artificial Intelligence (AI) Indexing, Non Artificial Intelligence (NAI) Indexing and Collaborative Artificial Indexing (CAI) Indexing to help future researchers to choose suitable techniques based on their requirements.",
+    "paper_id": "doi:10.1109/iciss49785.2020.9315935",
+    "source_id": "ZEE4OUVBQTdGR0I",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Abstracting And Indexing.",
+    "year": 1949,
+    "doi": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16016839",
+    "authors": [
+      "C S Brewer"
+    ],
+    "abstract": "",
+    "paper_id": "id:ZEE5OEFBQTdGQQ",
+    "source_id": "ZEE5OEFBQTdGQQ",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "A Review of Abstracting and Indexing Services for Biomedical Journals",
+    "year": 2017,
+    "doi": "10.7860/jcdr/2017/28051.10770",
+    "url": "https://doi.org/10.7860/jcdr/2017/28051.10770",
+    "authors": [
+      "Sarita Bhardwaj",
+      "Arun Bhardwaj"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.7860/jcdr/2017/28051.10770",
+    "source_id": "ZDlFREdDREQ5Q0c",
+    "cache_sources": [
+      "data/acemap_cache/7c64bc0494efc0871071733397919dd446888ec2ee8b960358d2383c3072708f.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "Indexing and abstracting bibliographic electronic database: A comparative analysis",
+    "year": 2018,
+    "doi": "10.5958/2249-5576.2018.00021.3",
+    "url": "https://doi.org/10.5958/2249-5576.2018.00021.3",
+    "authors": [
+      "Bedadyuti Sahoo",
+      "Ashok Kumar"
+    ],
+    "abstract": "Indexing and abstracting service provides brief documents assigning descriptors referencing documents. The product of the service may be of abstract of the journal, conference proceeding or any other document which is published in the legitimate manner. This can be served through the gateway of subject bibliography and/or of bibliographic databases. It is required to locate data without being confused and wasting the precious time  the users without searching every row of the database table every time. So, it is highly requires for every categories of users’ in general and students, research scholars and faculty members in particular in academic perspectives. So, the aim of this paper is to highlight the importance of the electronic indexing and abstracting databases in the present scenario.",
+    "paper_id": "doi:10.5958/2249-5576.2018.00021.3",
+    "source_id": "ZDlGRzg4ODdEREU",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Introduction to indexing and abstracting",
+    "year": 1991,
+    "doi": "10.1016/0306-4573(91)90092-z",
+    "url": "https://doi.org/10.1016/0306-4573(91)90092-z",
+    "authors": [
+      "A. Neil Yerkey"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/0306-4573(91)90092-z",
+    "source_id": "ZDlBOEJCQUZHOUc",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "Indexing and active fund management: International evidence",
+    "year": 2016,
+    "doi": "10.1016/j.jfineco.2016.02.008",
+    "url": "https://doi.org/10.1016/j.jfineco.2016.02.008",
+    "authors": [
+      "Martijn Cremers",
+      "Miguel A. Ferreira",
+      "Pedro Matos",
+      "Laura T. Starks"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.jfineco.2016.02.008",
+    "source_id": "ZEE4OUE3QUdCNzc",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "Ultra-high-throughput single-cell RNA sequencing and perturbation screening with combinatorial fluidic indexing",
+    "year": 2021,
+    "doi": "10.1038/s41592-021-01153-z",
+    "url": "https://doi.org/10.1038/s41592-021-01153-z",
+    "authors": [
+      "Paul Datlinger",
+      "André F. Rendeiro",
+      "Thorina Boenke",
+      "Martin Senekowitsch",
+      "Thomas Krausgruber",
+      "Daniele Barreca",
+      "Christoph Bock"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s41592-021-01153-z",
+    "source_id": "ZEE4REM5QkQ5Q0I",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "Achieving, abstracting and indexing",
+    "year": 2020,
+    "doi": "",
+    "url": "https://seprm.com/achieving-abstracting-and-indexing/",
+    "authors": [
+      "irenagrigorova"
+    ],
+    "abstract": "",
+    "paper_id": "id:ZEE4OUY4QzhFRkU",
+    "source_id": "ZEE4OUY4QzhFRkU",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/abstracting_and_indexing"
+    ]
+  },
+  {
+    "title": "Bifrost: highly parallel construction and indexing of colored and compacted de Bruijn graphs",
+    "year": 2020,
+    "doi": "10.1186/s13059-020-02135-8",
+    "url": "https://doi.org/10.1186/s13059-020-02135-8",
+    "authors": [
+      "Guillaume Holley",
+      "Páll Melsted"
+    ],
+    "abstract": "Abstract Memory consumption of de Bruijn graphs is often prohibitive. Most de Bruijn graph-based assemblers reduce the complexity by compacting paths into single vertices, but this is challenging as it requires the uncompacted de Bruijn graph to be available in memory. We present a parallel and memory-efficient algorithm enabling the direct construction of the compacted de Bruijn graph without producing the intermediate uncompacted graph. Bifrost features a broad range of functions, such as indexing, editing, and querying the graph, and includes a graph coloring method that maps each k -mer of the graph to the genomes it occurs in. Availability https://github.com/pmelsted/bifrost",
+    "paper_id": "doi:10.1186/s13059-020-02135-8",
+    "source_id": "ZEE3RkNGRUNEREM",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Grid-based DBSCAN: Indexing and inference",
+    "year": 2019,
+    "doi": "10.1016/j.patcog.2019.01.034",
+    "url": "https://doi.org/10.1016/j.patcog.2019.01.034",
+    "authors": [
+      "Thapana Boonchoo",
+      "Xiang Ao",
+      "Yang Liu",
+      "Weizhong Zhao",
+      "Fuzhen Zhuang",
+      "Qing He"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.patcog.2019.01.034",
+    "source_id": "ZDlHODlCQ0RFN0I",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "Diversity and PAPR Enhancement in OTFS using Indexing",
+    "year": 2021,
+    "doi": "10.1109/vtc2021-spring51267.2021.9448876",
+    "url": "https://doi.org/10.1109/vtc2021-spring51267.2021.9448876",
+    "authors": [
+      "Jickson K Francis",
+      "Rose Mary Augustine",
+      "A. Chockalingam"
+    ],
+    "abstract": "In this paper, we investigate indexing of delay-Doppler (DD) bins in orthogonal time frequency space (OTFS) modulation and propose indexing designs that enhance the diversity order of OTFS. It has been shown in the literature that the asymptotic diversity order of conventional OTFS (without indexing) is just one. In this paper, we show that indexing in the DD domain in OTFS can be used to enhance the asymptotic diversity order to two. Towards this, we consider 2-dimension indexing in OTFS, where indexing is done along both delay as well as Doppler axes. We achieve the enhanced diversity order of two by proposing indexing designs that provably eliminate all the rank one difference matrices. Our simulation results also validate this analytically proven diversity order of two in indexed OTFS. In addition, indexing is shown to offer improved PAPR (peak-to-average power ratio) performance of OTFS.",
+    "paper_id": "doi:10.1109/vtc2021-spring51267.2021.9448876",
+    "source_id": "ZEE4REZBRkNBR0E",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "Functions of adult-born neurons in hippocampal memory interference and indexing",
+    "year": 2019,
+    "doi": "10.1038/s41593-019-0484-2",
+    "url": "https://doi.org/10.1038/s41593-019-0484-2",
+    "authors": [
+      "Samara Miller",
+      "Amar Sahay"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s41593-019-0484-2",
+    "source_id": "ZDlHRThHQkREQkQ",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "LibGuides: Indexing and Abstracting: Indexing and Abstracting",
+    "year": 2019,
+    "doi": "",
+    "url": "https://library.iimb.ac.in/ia",
+    "authors": [
+      "Mansur Khan"
+    ],
+    "abstract": "",
+    "paper_id": "id:ZDlHQkZHNzc4OUQ",
+    "source_id": "ZDlHQkZHNzc4OUQ",
+    "cache_sources": [
+      "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": []
+  },
+  {
+    "title": "Medical subject headings (MeSH) terms",
+    "year": 2014,
+    "doi": "10.4103/0019-5413.139827",
+    "url": "https://doi.org/10.4103/0019-5413.139827",
+    "authors": [
+      "İsh Kumar Dhammi",
+      "Sudhir Kumar"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.4103/0019-5413.139827",
+    "source_id": "ZDk3OUFBRDhGN0M",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "Medical Subject Headings",
+    "year": 1965,
+    "doi": "10.1038/205236a0",
+    "url": "https://doi.org/10.1038/205236a0",
+    "authors": [
+      "Fay Rogers"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/205236a0",
+    "source_id": "ZDk5Q0VGRUQ4QTc",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "A Multilingual Browser Platform for Medical Subject Headings",
+    "year": 2022,
+    "doi": "10.3233/shti210939",
+    "url": "https://doi.org/10.3233/shti210939",
+    "authors": [
+      "Raphael Scheible",
+      "Philip Strecker",
+      "Suhail Yazijy",
+      "Fabian Thomczyk",
+      "Ruslan Talpa",
+      "Andrea Puhl",
+      "Martin Boeker"
+    ],
+    "abstract": "The National Library of Medicine (NLM) controls and publishes the thesaurus Medical Subject Headings which is used for indexing PubMed. Besides an XML export, the NLM offers a web based MeSH browser. The platform contains English terms. The German Institute for Medical Documentation and Information (DIMDI) partially translated and published these terms. Recently, the German National Library of Medicine (ZB-MED) overtook the translation of MeSH. However, there is no dedicated platform which focuses on MeSH and covers multiple languages. Here, we address this gap, by offering a modern multilingual searchable MeSH browser. A modular platform using open source technology is presented. The frontend enables the user to search and browse terms and switch between different languages. The current version of the presented MeSH browser contains English and German MeSH terms and can be accessed at https://mesh-browser.de.",
+    "paper_id": "doi:10.3233/shti210939",
+    "source_id": "ZEI5OUNGN0NFOEI",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "The Work Architecture of the Sears List of Subject Headings (SLSH), Library of Congress Subject Headings (LCSH), and Medical Subject Heading (MeSH): An Introduction",
+    "year": 2022,
+    "doi": "10.22541/au.166212050.03129709/v1",
+    "url": "https://doi.org/10.22541/au.166212050.03129709/v1",
+    "authors": [
+      "Subhajit Panda"
+    ],
+    "abstract": "Subject headings are the creative initiative of a librarian from his love to organise things.Technically, subject headings are the standardized words assigned to a concept.Using subject headings helps to decrease the \"junk,\" or irrelevant results.And it is based on the theme of the topic, not the words that appeared in the text.According to Charles A. Cutter, the most important subject cataloguing principle was a consideration of the best interest of the catalogue user.Cutter stated: \"The convenience of the public is always to be set before the ease of the cataloguer\".",
+    "paper_id": "doi:10.22541/au.166212050.03129709/v1",
+    "source_id": "ZEI5R0I5RkVBQUE",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "How to use the medical subject headings (Me <scp>SH</scp> )",
+    "year": 2016,
+    "doi": "10.1111/ijcp.12767",
+    "url": "https://doi.org/10.1111/ijcp.12767",
+    "authors": [
+      "Niki Baumann"
+    ],
+    "abstract": "A thorough understanding of the National Library of Medicine's Medical Subject Headings can increase the efficiency and precision of one's literature searching skills using the Medline database.To describe how to use the Medical Subject Headings to conduct a search for literature, and how to write up a description of the search strategy.The author interprets National Library of Medicine documentation to describe Medical Subject Headings, and shares strategies from daily literature searching.Knowing how to use Medical Subject Headings improves the efficiency and quality of one's literature searches.",
+    "paper_id": "doi:10.1111/ijcp.12767",
+    "source_id": "ZDk5QUNHQ0NHN0E",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "Use of ‘Pharmaceutical services’ Medical Subject Headings (MeSH) in articles assessing pharmacists' interventions",
+    "year": 2022,
+    "doi": "10.1016/j.rcsop.2022.100172",
+    "url": "https://doi.org/10.1016/j.rcsop.2022.100172",
+    "authors": [
+      "Fernanda S. Tonin",
+      "Vanessa Gmünder",
+      "Aline de Fátima Bonetti",
+      "Antonio M. Mendes",
+      "Fernando Fernández-Llimós"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.rcsop.2022.100172",
+    "source_id": "ZEI5RzlGN0NCRkQ",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "Standardization of pharmacy practice terminology and the Medical Subject Headings (MeSH)",
+    "year": 2020,
+    "doi": "10.1016/j.sapharm.2020.07.005",
+    "url": "https://doi.org/10.1016/j.sapharm.2020.07.005",
+    "authors": [
+      "Fernando Fernández-Llimós",
+      "Teresa M. Salgado"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.sapharm.2020.07.005",
+    "source_id": "ZEE3Qjg3RUVFQUM",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "Medical Subject Headings Used to Search the Biomedical Literature",
+    "year": 2001,
+    "doi": "10.1136/jamia.2001.0080317",
+    "url": "https://doi.org/10.1136/jamia.2001.0080317",
+    "authors": [
+      "Margaret H. Coletti",
+      "H. L. Bleich"
+    ],
+    "abstract": "The National Library of Medicine's MEDLINE (MEDLARS Online) database was the first database to be searched nationwide via value-added telecommunication networks. Now available on the World Wide Web free of charge from the National Library of Medicine and from many other sources, it is the world's most heavily used medical database. MEDLINE is unique in that each reference to the medical literature is indexed under a controlled vocabulary called Medical Subject Headings (MeSH). These headings are the keys that unlock the medical literature. MeSH multiplies the usefulness of the MEDLINE database and makes it possible to search the medical literature as we do today. This paper commemorates the 40th anniversary of the introduction of MeSH and salutes some of the farsighted persons who conceived and developed the MEDLINE database.",
+    "paper_id": "doi:10.1136/jamia.2001.0080317",
+    "source_id": "ZDk4Qkc4Qzg4RkI",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "Characterization of the Medical Subject Headings thesaurus for pharmacy",
+    "year": 2014,
+    "doi": "10.2146/ajhp140073",
+    "url": "https://doi.org/10.2146/ajhp140073",
+    "authors": [
+      "Fernando Minguet",
+      "Lucienne van den Boogerd",
+      "Teresa M. Salgado",
+      "Cassyano Januário Correr",
+      "Fernando Fernández-Llimós"
+    ],
+    "abstract": "The completeness and utility of pharmacy-oriented Medical Subject Headings (MeSH) relative to MeSH terminology pertaining to other healthcare professions (dentistry and nursing) are evaluated.The 2013 version of the MeSH thesaurus-the standard vocabulary used by the National Library of Medicine (NLM) to index articles in PubMed and MEDLINE-was searched for dentistry-, nursing-, and pharmacy-specific terms using a truncation strategy (search terms: nurs*, dent*, and pharm*); the hierarchical level of each term and the number of descendant terms (an indication of the granularity of the associated NLM-indexed content) were determined. PubMed searches were conducted to identify areas of the MeSH hierarchy containing dentistry- and nursing-specific terms but no equivalent pharmacy-specific term.The search of the MeSH thesaurus identified 145 terms representing dentistry-specific activities and 94 and 26 terms specific to nursing and pharmacy practice, respectively. Analysis of the three sets of MeSH terms indicated that dentistry-oriented MeSH terms were generally situated more prominently within the MeSH hierarchy than terms for nursing- and pharmacy-oriented research; the MeSH terminology oriented toward nursing or dentistry practice was relatively more granular, allowing for increased specificity and power of information retrieval during PubMed and MEDLINE searches. Seventeen proposed new MeSH terms describing key areas of pharmacy practice were identified; the inclusion of these terms in the MeSH hierarchy could substantially expand and improve the retrievability of NLM-indexed literature.Imbalances and gaps were found in MeSH coverage of pharmacy concepts and terminology relative to MeSH terminology specific to the nursing and dentistry professions.",
+    "paper_id": "doi:10.2146/ajhp140073",
+    "source_id": "ZDk3RTlFN0U5Qzc",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "Evaluating the impact of MeSH (Medical Subject Headings) terms on different types of searchers",
+    "year": 2017,
+    "doi": "10.1016/j.ipm.2017.03.004",
+    "url": "https://doi.org/10.1016/j.ipm.2017.03.004",
+    "authors": [
+      "Ying‐Hsang Liu",
+      "Nina Wacholder"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.ipm.2017.03.004",
+    "source_id": "ZDlEN0M4QjdERTg",
+    "cache_sources": [
+      "data/acemap_cache/0afac778419601003960cc4c5a7ae32cd7d30bc7b1b9b18f5ad0008776cf9edc.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/subject_headings"
+    ]
+  },
+  {
+    "title": "Class-based n -gram models of natural language",
+    "year": 1992,
+    "doi": "10.5555/176313.176316",
+    "url": "https://ci.nii.ac.jp/naid/80008454395",
+    "authors": [
+      "Peter F. Brown",
+      "P.V. deSouza",
+      "Robert L. Mercer",
+      "Vincent J. Della Pietra",
+      "Jenifer C. Lai"
+    ],
+    "abstract": "We address the problem of predicting a word from previous words in a sample of text. In particular, we discuss n-gram models based on classes of words. We also discuss several statistical algorithms for assigning words to classes based on the frequency of their co-occurrence with other words. We find that we are able to extract classes that have the flavor of either syntactically based groupings or semantically based groupings, depending on the nature of the underlying statistics.",
+    "paper_id": "doi:10.5555/176313.176316",
+    "source_id": "ZDk4OTg5OUU5QkI",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Content Based Fake News Detection Using N-Gram Models",
+    "year": 2019,
+    "doi": "10.1145/3366030.3366116",
+    "url": "https://doi.org/10.1145/3366030.3366116",
+    "authors": [
+      "Hnin Ei Wynne",
+      "Zar Zar Wint"
+    ],
+    "abstract": "Fake news is very popular these days because of the increasing popularity of social media. Detecting fake news is considered as one of the most dangerous types of deception because it is created with dishonest intention to misdirect the public. Many researchers proposed fake news detection systems considering many approaches; content, social-context, and propagation. When the news is detected fake or real, there is a limitation in the accuracy and understandability of language. In this paper, we propose the fake news detection system that considers the content of the online news articles. We investigate two machine learning algorithms with the use of word n-grams and character n-grams analysis. Experiments yield better results using character n-grams with Term-Frequency-Inverted Document Frequency (TF-IDF) and Gradient Boosting Classifier achieves an accuracy of 96%.",
+    "paper_id": "doi:10.1145/3366030.3366116",
+    "source_id": "ZEE3N0VDQThFOEc",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Bugram: bug detection with n-gram language models",
+    "year": 2016,
+    "doi": "10.1145/2970276.2970341",
+    "url": "https://doi.org/10.1145/2970276.2970341",
+    "authors": [
+      "Song Wang",
+      "Devin Chollak",
+      "Dana Movshovitz‐Attias",
+      "Lin Tan"
+    ],
+    "abstract": "To improve software reliability, many rule-based techniques have been proposed to infer programming rules and detect violations of these rules as bugs. These rule-based approaches often rely on the highly frequent appearances of certain patterns in a project to infer rules. It is known that if a pattern does not appear frequently enough, rules are not learned, thus missing many bugs.",
+    "paper_id": "doi:10.1145/2970276.2970341",
+    "source_id": "ZDlDOEJDQUZCQkY",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Federated Learning of N-Gram Language Models",
+    "year": 2019,
+    "doi": "10.18653/v1/k19-1012",
+    "url": "https://doi.org/10.18653/v1/k19-1012",
+    "authors": [
+      "Mingqing Chen",
+      "Ananda Theertha Suresh",
+      "Rajiv Mathews",
+      "Adeline Wong",
+      "Cyril Allauzen",
+      "Françoise Beaufays",
+      "Michael Riley"
+    ],
+    "abstract": "Mingqing Chen, Ananda Theertha Suresh, Rajiv Mathews, Adeline Wong, Cyril Allauzen, Françoise Beaufays, Michael Riley. Proceedings of the 23rd Conference on Computational Natural Language Learning (CoNLL). 2019.",
+    "paper_id": "doi:10.18653/v1/k19-1012",
+    "source_id": "ZDlHRkNHRkRGRjk",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Word n-gram attention models for sentence similarity and inference",
+    "year": 2019,
+    "doi": "10.1016/j.eswa.2019.04.054",
+    "url": "https://doi.org/10.1016/j.eswa.2019.04.054",
+    "authors": [
+      "Iñigo López-Gazpio",
+      "Montse Maritxalar",
+      "Mirella Lapata",
+      "Eneko Agirre"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.eswa.2019.04.054",
+    "source_id": "ZDlHQjg5N0RFQjg",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "Phonetisaurus: Exploring grapheme-to-phoneme conversion with joint n-gram models in the WFST framework",
+    "year": 2015,
+    "doi": "10.1017/s1351324915000315",
+    "url": "https://doi.org/10.1017/s1351324915000315",
+    "authors": [
+      "Josef R. Novak",
+      "Nobuaki Minematsu",
+      "Keikichi Hirose"
+    ],
+    "abstract": "Abstract This paper provides an analysis of several practical issues related to the theory and implementation of Grapheme-to-Phoneme (G2P) conversion systems utilizing the Weighted Finite-State Transducer paradigm. The paper addresses issues related to system accuracy, training time and practical implementation. The focus is on joint n-gram models which have proven to provide an excellent trade-off between system accuracy and training complexity. The paper argues in favor of simple, productive approaches to G2P, which favor a balance between training time, accuracy and model complexity. The paper also introduces the first instance of using joint sequence RnnLMs directly for G2P conversion, and achieves new state-of-the-art performance via ensemble methods combining RnnLMs and n-gram based models. In addition to detailed descriptions of the approach, minor yet novel implementation solutions, and experimental results, the paper introduces Phonetisaurus , a fully-functional, flexible, open-source, BSD-licensed G2P conversion toolkit, which leverages the OpenFst library. The work is intended to be accessible to a broad range of readers.",
+    "paper_id": "doi:10.1017/s1351324915000315",
+    "source_id": "ZDk5RDlBR0FHQkY",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Senti-N-Gram : An n -gram lexicon for sentiment analysis",
+    "year": 2018,
+    "doi": "10.1016/j.eswa.2018.03.004",
+    "url": "https://doi.org/10.1016/j.eswa.2018.03.004",
+    "authors": [
+      "Atanu Dey",
+      "Mamata Jenamani",
+      "Jitesh J. Thakkar"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.eswa.2018.03.004",
+    "source_id": "ZDlFRzg3RDhDRkc",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "Taming Pre-trained Language Models with N-gram Representations for Low-Resource Domain Adaptation",
+    "year": 2021,
+    "doi": "10.18653/v1/2021.acl-long.259",
+    "url": "https://doi.org/10.18653/v1/2021.acl-long.259",
+    "authors": [
+      "Shizhe Diao",
+      "Ruijia Xu",
+      "Hongjin Su",
+      "Yilei Jiang",
+      "Yan Song",
+      "Tong Zhang"
+    ],
+    "abstract": "Shizhe Diao, Ruijia Xu, Hongjin Su, Yilei Jiang, Yan Song, Tong Zhang. Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2021.",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.259",
+    "source_id": "ZEE4RURDRUI4RDk",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "n-Gram Models",
+    "year": 2014,
+    "doi": "10.1007/978-1-4471-6308-4_6",
+    "url": "https://doi.org/10.1007/978-1-4471-6308-4_6",
+    "authors": [
+      "Gernot A. Fink"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-1-4471-6308-4_6",
+    "source_id": "ZDk4RkI3RDhBRkc",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "chrF: character n-gram F-score for automatic MT evaluation",
+    "year": 2015,
+    "doi": "10.18653/v1/w15-3049",
+    "url": "https://doi.org/10.18653/v1/w15-3049",
+    "authors": [
+      "Maja Popović"
+    ],
+    "abstract": "We propose the use of character n-gram F-score for automatic evaluation of machine translation output.Character ngrams have already been used as a part of more complex metrics, but their individual potential has not been investigated yet.We report system-level correlations with human rankings for 6-gram F1-score (CHRF) on the WMT12, WMT13 and WMT14 data as well as segment-level correlation for 6gram F1 (CHRF) and F3-scores (CHRF3) on WMT14 data for all available target languages.The results are very promising, especially for the CHRF3 score -for translation from English, this variant showed the highest segment-level correlations outperforming even the best metrics on the WMT14 shared evaluation task.",
+    "paper_id": "doi:10.18653/v1/w15-3049",
+    "source_id": "ZDk5QzdBQjlHOTg",
+    "cache_sources": [
+      "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Stepwise API usage assistance using n -gram language models",
+    "year": 2016,
+    "doi": "10.1016/j.jss.2016.06.063",
+    "url": "https://doi.org/10.1016/j.jss.2016.06.063",
+    "authors": [
+      "André L. Santos",
+      "Gonçalo Prendi",
+      "Hugo Sousa",
+      "Ricardo Ribeiro"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.jss.2016.06.063",
+    "source_id": "ZDlCREFGQkNHRkI",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "Prediction of N-Gram Language Models Using Sentiment Analysis on E-Learning Reviews",
+    "year": 2020,
+    "doi": "10.1109/iciem48762.2020.9160260",
+    "url": "https://doi.org/10.1109/iciem48762.2020.9160260",
+    "authors": [
+      "P. Rajesh",
+      "G. Suseendran"
+    ],
+    "abstract": "Sentiment Analysis describes the branch of the study of Natural Language Processing that seeks to identify and learn insights from the text or sentences considered to be reviews or opinions about a product or service. These opinions are collected from any platforms like social media, online surveys, online product selling applications, and blogs, etc. The process of sentiment analysis roughly starts by collecting the reviews or opinions, pre-processing of text or sentences, classifying the text to find the polarity whether it is found to be as positive, negative, or neutral. The main objective of this research work is to apply sentiment analysis to the e-learning review dataset. To attain the above-said objective, we predict which n-gram model best suits in feature extraction with machine learning algorithms.",
+    "paper_id": "doi:10.1109/iciem48762.2020.9160260",
+    "source_id": "ZEE3QkVHN0VGR0U",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Bangla-Wave: Improving Bangla Automatic Speech Recognition Utilizing N-gram Language Models",
+    "year": 2023,
+    "doi": "10.1145/3587828.3587872",
+    "url": "https://doi.org/10.1145/3587828.3587872",
+    "authors": [
+      "Mohammed Rakib",
+      "Md. Ismail Hossain",
+      "Nabeel Mohammed",
+      "Fuad Rahman"
+    ],
+    "abstract": "Although over 300M around the world speak Bangla, scant work has been done in improving Bangla voice-to-text transcription due to Bangla being a low-resource language. However, with the introduction of the Bengali Common Voice 9.0 speech dataset, Automatic Speech Recognition (ASR) models can now be significantly improved. With 399hrs of speech recordings, Bengali Common Voice is the largest and most diversified open-source Bengali speech corpus in the world. In this paper, we outperform the State-of-the-Art (SOTA) pretrained Bengali ASR models by finetuning a pretrained wav2vec2 model on the common voice dataset. We also demonstrate how to significantly improve the performance of an ASR model by adding an n-gram language model as a post-processor. Finally, we do some experiments and hyperparameter tuning to generate a robust Bangla ASR model that is better than the existing ASR models.",
+    "paper_id": "doi:10.1145/3587828.3587872",
+    "source_id": "ZEJBRjhBRkdERzk",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "ProphetNet: Predicting Future N-gram for Sequence-to-SequencePre-training",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.findings-emnlp.217",
+    "url": "https://doi.org/10.18653/v1/2020.findings-emnlp.217",
+    "authors": [
+      "Weizhen Qi",
+      "Yu Yan",
+      "Yeyun Gong",
+      "Dayiheng Liu",
+      "Nan Duan",
+      "Jiusheng Chen",
+      "Ruofei Zhang",
+      "Ming Zhou"
+    ],
+    "abstract": "This paper presents a new sequence-to-sequence pre-training model called ProphetNet, which introduces a novel self-supervised objective named future n-gram prediction and the proposed n-stream self-attention mechanism. Instead of optimizing one-step-ahead prediction in the traditional sequence-to-sequence model, the ProphetNet is optimized by n-step ahead prediction that predicts the next n tokens simultaneously based on previous context tokens at each time step. The future n-gram prediction explicitly encourages the model to plan for the future tokens and prevent overfitting on strong local correlations. We pre-train ProphetNet using a base scale dataset (16GB) and a large-scale dataset (160GB), respectively. Then we conduct experiments on CNN/DailyMail, Gigaword, and SQuAD 1.1 benchmarks for abstractive summarization and question generation tasks. Experimental results show that ProphetNet achieves new state-of-the-art results on all these datasets compared to the models using the same scale pre-training corpus.",
+    "paper_id": "doi:10.18653/v1/2020.findings-emnlp.217",
+    "source_id": "ZEE4NzdCQUdGQkU",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "N-gram MalGAN: Evading machine learning detection via feature n-gram",
+    "year": 2021,
+    "doi": "10.1016/j.dcan.2021.11.007",
+    "url": "https://doi.org/10.1016/j.dcan.2021.11.007",
+    "authors": [
+      "Enmin Zhu",
+      "Jianjie Zhang",
+      "Jijie Yan",
+      "Kongyang Chen",
+      "Chong-zhi Gao"
+    ],
+    "abstract": "In recent years, many adversarial malware examples with different feature strategies, especially GAN and its variants, have been introduced to handle the security threats, e.g., evading the detection of machine learning detectors. However, these solutions still suffer from problems of complicated deployment or long running time. In this paper, we propose an n-gram MalGAN method to solve these problems. We borrow the idea of n-gram from the Natural Language Processing (NLP) area to expand feature sources for adversarial malware examples in MalGAN. Generally, the n-gram MalGAN obtains the feature vector directly from the hexadecimal bytecodes of the executable file. It can be implemented easily and conveniently with a simple program language (e.g., C++), with no need for any prior knowledge of the executable file or any professional feature extraction tools. These features are functionally independent and thus can be added to the non-functional area of the malicious program to maintain its original executability. In this way, the n-gram could make the adversarial attack easier and more convenient. Experimental results show that the evasion rate of the n-gram MalGAN is at least 88.58% to attack different machine learning algorithms under an appropriate group rate, growing to even 100% for the Random Forest algorithm.",
+    "paper_id": "doi:10.1016/j.dcan.2021.11.007",
+    "source_id": "ZEE5OERDOUQ5Nzc",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Comparing neural‐ and N‐gram‐based language models for word segmentation",
+    "year": 2018,
+    "doi": "10.1002/asi.24082",
+    "url": "https://doi.org/10.1002/asi.24082",
+    "authors": [
+      "Yerai Doval",
+      "Carlos Gómez‐Rodríguez"
+    ],
+    "abstract": "Word segmentation is the task of inserting or deleting word boundary characters in order to separate character sequences that correspond to words in some language. In this article we propose an approach based on a beam search algorithm and a language model working at the byte/character level, the latter component implemented either as an n-gram model or a recurrent neural network. The resulting system analyzes the text input with no word boundaries one token at a time, which can be a character or a byte, and uses the information gathered by the language model to determine if a boundary must be placed in the current position or not. Our aim is to use this system in a preprocessing step for a microtext normalization system. This means that it needs to effectively cope with the data sparsity present on this kind of texts. We also strove to surpass the performance of two readily available word segmentation systems: The well-known and accessible Word Breaker by Microsoft, and the Python module WordSegment by Grant Jenks. The results show that we have met our objectives, and we hope to continue to improve both the precision and the efficiency of our system in the future.",
+    "paper_id": "doi:10.1002/asi.24082",
+    "source_id": "ZDlHNzlHREI5N0E",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "N-Gram in Swin Transformers for Efficient Lightweight Image Super-Resolution",
+    "year": 2023,
+    "doi": "10.1109/cvpr52729.2023.00206",
+    "url": "https://doi.org/10.1109/cvpr52729.2023.00206",
+    "authors": [
+      "Haram Choi",
+      "Jeongmin Lee",
+      "Jihoon Yang"
+    ],
+    "abstract": "While some studies have proven that Swin Transformer (Swin) with window self-attention (WSA) is suitable for single image super-resolution (SR), the plain WSA ignores the broad regions when reconstructing high-resolution images due to a limited receptive field. In addition, many deep learning SR methods suffer from intensive computations. To address these problems, we introduce the N-Gram context to the low-level vision with Transformers for the first time. We define N-Gram as neighboring local windows in Swin, which differs from text analysis that views N-Gram as consecutive characters or words. N-Grams interact with each other by sliding-WSA, expanding the regions seen to restore degraded pixels. Using the N-Gram context, we propose NGswin, an efficient SR network with SCDP bottleneck taking multi-scale outputs of the hierarchical encoder. Experimental results show that NGswin achieves competitive performance while maintaining an efficient structure when compared with previous leading methods. Moreover, we also improve other Swin-based SR methods with the N-Gram context, thereby building an enhanced model: SwinIR-NG. Our improved SwinIR-NG out-performs the current best lightweight SR approaches and establishes state-of-the-art results. Codes are available at https://github.com/rami0205/NGramSwin.",
+    "paper_id": "doi:10.1109/cvpr52729.2023.00206",
+    "source_id": "ZEJBRkQ3RURENzk",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Logram: Efficient Log Parsing Using n-Gram Dictionaries",
+    "year": 2020,
+    "doi": "10.1109/tse.2020.3007554",
+    "url": "https://doi.org/10.1109/tse.2020.3007554",
+    "authors": [
+      "Hetong Dai",
+      "Heng Li",
+      "Che Shao Chen",
+      "Weiyi Shang",
+      "Tse-Hsun Chen"
+    ],
+    "abstract": "Software systems usually record important runtime information in their logs. Logs help practitioners understand system runtime behaviors and diagnose field failures. As logs are usually very large in size, automated log analysis is needed to assist practitioners in their software operation and maintenance efforts. Typically, the first step of automated log analysis is log parsing, i.e., converting unstructured raw logs into structured data. However, log parsing is challenging, because logs are produced by static templates in the source code (i.e., logging statements) yet the templates are usually inaccessible when parsing logs. Prior work proposed automated log parsing approaches that have achieved high accuracy. However, as the volume of logs grows rapidly in the era of cloud computing, efficiency becomes a major concern in log parsing. In this work, we propose an automated log parsing approach, <i>Logram</i> , which leverages <inline-formula><tex-math notation=\"LaTeX\">$n$</tex-math></inline-formula> -gram dictionaries to achieve efficient log parsing. We evaluated <i>Logram</i> on 16 public log datasets and compared <i>Logram</i> with five state-of-the-art log parsing approaches. We found that <i>Logram</i> achieves a higher parsing accuracy than the best existing approaches (i.e., at least 10 percent higher, on average) and also outperforms these approaches in efficiency (i.e., 1.8 to 5.1 times faster than the second-fastest approaches in terms of end-to-end parsing time). Furthermore, we deployed <i>Logram</i> on <i>Spark</i> and we found that <i>Logram</i> scales out efficiently with the number of <i>Spark</i> nodes (e.g., with near-linear scalability for some logs) without sacrificing parsing accuracy. In addition, we demonstrated that <i>Logram</i> can support effective online parsing of logs, achieving similar parsing results and efficiency to the offline mode.",
+    "paper_id": "doi:10.1109/tse.2020.3007554",
+    "source_id": "ZEE3Qjg5OENERTg",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Effective computational detection of piRNAs using n-gram models and support vector machine",
+    "year": 2017,
+    "doi": "10.1186/s12859-017-1896-1",
+    "url": "https://doi.org/10.1186/s12859-017-1896-1",
+    "authors": [
+      "Chun‐Chi Chen",
+      "Xiaoning Qian",
+      "Byung-Jun Yoon"
+    ],
+    "abstract": "Piwi-interacting RNAs (piRNAs) are a new class of small non-coding RNAs that are known to be associated with RNA silencing. The piRNAs play an important role in protecting the genome from invasive transposons in the germline. Recent studies have shown that piRNAs are linked to the genome stability and a variety of human cancers. Due to their clinical importance, there is a pressing need for effective computational methods that can be used for computational identification of piRNAs. However, piRNAs lack conserved structural motifs and show relatively low sequence similarity across different species, which makes accurate computational prediction of piRNAs challenging. In this paper, we propose a novel method, piRNAdetect, for reliable computational prediction of piRNAs in genome sequences. In the proposed method, we first classify piRNA sequences in the training dataset that share similar sequence motifs and extract effective predictive features through the use of n-gram models (NGMs). The extracted NGM-based features are then used to construct a support vector machine that can be used for accurate prediction of novel piRNAs. We demonstrate the effectiveness of the proposed piRNAdetect algorithm through extensive performance evaluation based on piRNAs in three different species – H. sapiens, R. norvegicus, and M. musculus – obtained from the piRBase and show that piRNAdetect outperforms the current state-of-the-art methods in terms of efficiency and accuracy.",
+    "paper_id": "doi:10.1186/s12859-017-1896-1",
+    "source_id": "ZDlFRUVCNzc3QTc",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Detection of Online Fake News Using N-Gram Analysis and Machine Learning Techniques",
+    "year": 2017,
+    "doi": "10.1007/978-3-319-69155-8_9",
+    "url": "https://doi.org/10.1007/978-3-319-69155-8_9",
+    "authors": [
+      "Hadeer Ahmed",
+      "Issa Traoré",
+      "Sherif Saad"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-319-69155-8_9",
+    "source_id": "ZDlFREFER0c4OUQ",
+    "cache_sources": [
+      "data/acemap_cache/2d59ce698257fd152ef09c9f414e9ca83421218c8e4d6a3847ccf3fee6d6d2bb.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "Efficient MDI Adaptation for n-Gram Language Models",
+    "year": 2020,
+    "doi": "10.21437/interspeech.2020-2909",
+    "url": "https://doi.org/10.21437/interspeech.2020-2909",
+    "authors": [
+      "Ruizhe Huang",
+      "Ke Li",
+      "Ashish Arora",
+      "Daniel Povey",
+      "Sanjeev Khudanpur"
+    ],
+    "abstract": "This paper presents an efficient algorithm for n-gram language model adaptation under the minimum discrimination information (MDI) principle, where an out-of-domain language model is adapted to satisfy the constraints of marginal probabilities of the in-domain data.The challenge for MDI language model adaptation is its computational complexity.By taking advantage of the backoff structure of n-gram model and the idea of hierarchical training method, originally proposed for maximum entropy (ME) language models [1], we show that MDI adaptation can be computed in linear-time complexity to the inputs in each iteration.The complexity remains the same as ME models, although MDI is more general than ME.This makes MDI adaptation practical for large corpus and vocabulary.Experimental results confirm the scalability of our algorithm on very large datasets, while MDI adaptation gets slightly worse perplexity but better word error rate results compared to simple linear interpolation.",
+    "paper_id": "doi:10.21437/interspeech.2020-2909",
+    "source_id": "ZEE3R0JHRkU3Rjk",
+    "cache_sources": [
+      "data/acemap_cache/4b9db17af6df79d1eb949e91a8c418e52e01bab98a1969329b05ee1142e587c5.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "An empirical study of statistical language models: n-gram language models vs. neural network language models",
+    "year": 2018,
+    "doi": "10.1504/ijica.2018.095762",
+    "url": "https://doi.org/10.1504/ijica.2018.095762",
+    "authors": [
+      "Fréha Mezzoudj",
+      "Abdelkader Benyettou"
+    ],
+    "abstract": "Statistical language models are an important module in many areas of successful applications such as speech recognition and machine translation. And n-gram models are basically the state-of-the-art. However, due to sparsity of data, the modelled language cannot be completely represented in the n-gram language model. In fact, if new words appear in the recognition or translation steps, we need to provide a smoothing method to distribute the model probabilities over the unknown values. Recently, neural networks were used to model language based on the idea of projecting words onto a continuous space and performing the probability estimation in this space. In this experimental work, we compare the behaviour of the most popular smoothing methods with statistical n-gram language models and neural network language models in different situations and with different parameters. The language models are trained on two corpora of French and English texts. Good empirical results are obtained by the recurrent neural network language models.",
+    "paper_id": "doi:10.1504/ijica.2018.095762",
+    "source_id": "ZEI5Q0M4Q0NEOEI",
+    "cache_sources": [
+      "data/acemap_cache/4b9db17af6df79d1eb949e91a8c418e52e01bab98a1969329b05ee1142e587c5.json"
+    ],
+    "has_abstract": true
+  }
+]

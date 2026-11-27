@@ -8050,5 +8050,28 @@
         "evidence": "Association rule mining (ARM)"
       }
     ]
+  },
+  "doi:10.1109/access.2021.3101054": {
+    "status": "ready",
+    "source": "api:deepseek-flash",
+    "paper_id": "doi:10.1109/access.2021.3101054",
+    "problems": [
+      {
+        "label": "SiamMask requires manually drawn bounding box for tracking",
+        "evidence": "needs a bounding box to be drawn manually around the object"
+      }
+    ],
+    "methods": [
+      {
+        "label": "Detectron2 and YOLO detection with SiamMask tracking",
+        "evidence": "Detectron2 and YOLO to automatically detect the object and then track using SiamMask"
+      }
+    ],
+    "applications": [
+      {
+        "label": "self-driving cars",
+        "evidence": "self-driving cars"
+      }
+    ]
   }
 }

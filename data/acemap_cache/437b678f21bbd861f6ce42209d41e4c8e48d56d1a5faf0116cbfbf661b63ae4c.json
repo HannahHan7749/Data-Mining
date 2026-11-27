@@ -1,0 +1,3538 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=robot+navigation&order=desc&page=2&size=10",
+  "params": {
+    "keyword": "robot navigation",
+    "order": "desc",
+    "page": 2,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-27T13:48:43.246955+00:00",
+  "response_sha256": "1ca79b9383f51e793398257ff0e33494f13d13a9ebbd04ba770469294e722065",
+  "response": {
+    "results": [
+      {
+        "id": "ZEE4OThEODg4QTk",
+        "title": "Visual SLAM for robot navigation in healthcare facility",
+        "doi": "10.1016/j.patcog.2021.107822",
+        "display_name": "Visual SLAM for robot navigation in healthcare facility",
+        "publication_year": 2021,
+        "publication_date": "2021-01-18",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.patcog.2021.107822",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI4QkNERA",
+            "display_name": "Pattern Recognition",
+            "issn_l": "0031-3203",
+            "issn": [
+              "0031-3203",
+              "1873-5142"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://doi.org/10.1016/j.patcog.2021.107822",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QzdEQzlFOUE",
+              "display_name": "Baofu Fang",
+              "orcid": "https://orcid.org/0000-0002-1742-0250"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQURDQjk5",
+                "display_name": "Hefei University of Technology",
+                "ror": "https://ror.org/02czkny70",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQURDQjk5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Baofu Fang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Anhui Province Key Laboratory of Affective Computing and Advanced Intelligent Machine, (Hefei University of Technology), Hefei, 230009, China",
+              "Intelligent Interconnected Systems Laboratory of Anhui Province (Hefei University of Technology), Hefei, 230009, China",
+              "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230009, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUdFREZHRUQ",
+              "display_name": "Gaofei Mei",
+              "orcid": "https://orcid.org/0000-0002-1595-8647"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQURDQjk5",
+                "display_name": "Hefei University of Technology",
+                "ror": "https://ror.org/02czkny70",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQURDQjk5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gaofei Mei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230009, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OThBQ0M4Nzc",
+              "display_name": "Xiaohui Yuan",
+              "orcid": "https://orcid.org/0000-0001-6897-4563"
+            },
+            "institutions": [
+              {
+                "id": "UDg5QUNBQkFHOQ",
+                "display_name": "University of North Texas",
+                "ror": "https://ror.org/00v97ad02",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QUNBQkFHOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Xiaohui Yuan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, University of North Texas, Denton, TX, 76207, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQzdGN0M",
+              "display_name": "Le Wang",
+              "orcid": "https://orcid.org/0000-0002-7730-9482"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQURDQjk5",
+                "display_name": "Hefei University of Technology",
+                "ror": "https://ror.org/02czkny70",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQURDQjk5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Le Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230009, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUM3QzhCN0U",
+              "display_name": "Zaijun Wang",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UENGR0dDRkRF",
+                "display_name": "Civil Aviation Flight University of China",
+                "ror": "https://ror.org/01xyb1v19",
+                "country_code": "CN",
+                "type": "education",
+                "lineage": [
+                  "UENGR0dDRkRF"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zaijun Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Key Laboratory of Flight Techniques and Flight Safety, Civil Aviation Flight University of China, Guanghan, 618307, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdFOTk3ODg",
+              "display_name": "Junyang Wang",
+              "orcid": "https://orcid.org/0000-0001-6025-5986"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQURDQjk5",
+                "display_name": "Hefei University of Technology",
+                "ror": "https://ror.org/02czkny70",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQURDQjk5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Junyang Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science and Information Engineering, Hefei University of Technology, Hefei, 230009, China"
+            ]
+          }
+        ],
+        "cited_by_count": 91,
+        "topics": [
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDlF",
+            "display_name": "Advanced Image and Video Retrieval Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9981,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9943,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.5482451
+          },
+          {
+            "display_name": "Semantic mapping",
+            "id": "cmw1M3Z5a3ovemx0aHUwcGotdGh3d3B1bg",
+            "keyword": null,
+            "score": 0.5284566
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.75082386
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.6549962
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.55172914
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.5482451
+          },
+          {
+            "id": "SjlFRUNHQ0NBQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q7449071",
+            "display_name": "Semantic mapping",
+            "level": 2,
+            "score": 0.5284566
+          },
+          {
+            "id": "SkZEQURHREVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q1203659",
+            "display_name": "Simultaneous localization and mapping",
+            "level": 4,
+            "score": 0.5013871
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.49047443
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.46926066
+          },
+          {
+            "id": "SkVDQ0NBQ0I5",
+            "wikidata": "https://www.wikidata.org/wiki/Q178161",
+            "display_name": "A priori and a posteriori",
+            "level": 2,
+            "score": 0.43593812
+          },
+          {
+            "id": "SkFEQkRCREdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q451553",
+            "display_name": "Visualization",
+            "level": 2,
+            "score": 0.41774762
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.12291336
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Fang B, Mei G, Yuan X, et al. Visual SLAM for robot navigation in healthcare facility[J]. Pattern Recognition, 2021, 113: 107822-107822.",
+          "MLA": "Fang, B, et al. \"Visual SLAM for robot navigation in healthcare facility.\" Pattern Recognition 113 (2021): 107822-107822.",
+          "APA": "Fang, B., Mei, G., Yuan, X., Wang, L., Wang, Z.,  & Wang, J. (2021). Visual SLAM for robot navigation in healthcare facility. Pattern Recognition, 113, 107822-107822.",
+          "BibTeX": "@article{10.1016/j.patcog.2021.107822,\n  title={Visual SLAM for robot navigation in healthcare facility},\n  author={Fang, Baofu and Mei, Gaofei and Yuan, Xiaohui and Wang, Le and Wang, Zaijun and Wang, Junyang},\n  journal={Pattern Recognition},\n  volume={113},\n  pages={107822--107822},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "113",
+          "issue": null,
+          "first_page": "107822",
+          "last_page": "107822"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 46
+      },
+      {
+        "id": "ZEE4Q0dHR0NGREM",
+        "title": "Robot navigation as hierarchical active inference",
+        "doi": "10.1016/j.neunet.2021.05.010",
+        "display_name": "Robot navigation as hierarchical active inference",
+        "publication_year": 2021,
+        "publication_date": "2021-05-10",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.neunet.2021.05.010",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg5QTc4R0E3Qg",
+            "display_name": "Neural Networks",
+            "issn_l": "0893-6080",
+            "issn": [
+              "0893-6080",
+              "1879-2782"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://biblio.ugent.be/publication/8719684/file/8720069.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUJHR0VGREM",
+              "display_name": "Ozan Çatal",
+              "orcid": "https://orcid.org/0000-0002-0216-7918"
+            },
+            "institutions": [
+              {
+                "id": "UEE5Q0dFOTc3",
+                "display_name": "Ghent University",
+                "ror": "https://ror.org/00cv9y106",
+                "country_code": "BE",
+                "type": "funder",
+                "lineage": [
+                  "UEE5Q0dFOTc3"
+                ]
+              }
+            ],
+            "countries": [
+              "BE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Ozan Çatal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Ghent University - imec, Belgium"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTg5OThCN0Q",
+              "display_name": "Tim Verbelen",
+              "orcid": "https://orcid.org/0000-0003-2731-7262"
+            },
+            "institutions": [
+              {
+                "id": "UEE5Q0dFOTc3",
+                "display_name": "Ghent University",
+                "ror": "https://ror.org/00cv9y106",
+                "country_code": "BE",
+                "type": "funder",
+                "lineage": [
+                  "UEE5Q0dFOTc3"
+                ]
+              }
+            ],
+            "countries": [
+              "BE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tim Verbelen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Ghent University - imec, Belgium"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDlBRUc4REU",
+              "display_name": "Toon Van de Maele",
+              "orcid": "https://orcid.org/0000-0001-7583-3291"
+            },
+            "institutions": [
+              {
+                "id": "UEE5Q0dFOTc3",
+                "display_name": "Ghent University",
+                "ror": "https://ror.org/00cv9y106",
+                "country_code": "BE",
+                "type": "funder",
+                "lineage": [
+                  "UEE5Q0dFOTc3"
+                ]
+              }
+            ],
+            "countries": [
+              "BE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Toon Van de Maele",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Ghent University - imec, Belgium"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlDQ0ZBRUM",
+              "display_name": "Bart Dhoedt",
+              "orcid": "https://orcid.org/0000-0002-7271-7479"
+            },
+            "institutions": [
+              {
+                "id": "UEE5Q0dFOTc3",
+                "display_name": "Ghent University",
+                "ror": "https://ror.org/00cv9y106",
+                "country_code": "BE",
+                "type": "funder",
+                "lineage": [
+                  "UEE5Q0dFOTc3"
+                ]
+              }
+            ],
+            "countries": [
+              "BE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bart Dhoedt",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Ghent University - imec, Belgium"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0dFQUVFRUQ",
+              "display_name": "Adam Safron",
+              "orcid": "https://orcid.org/0000-0002-3102-7623"
+            },
+            "institutions": [
+              {
+                "id": "UDhCQ0E4OEdCRg",
+                "display_name": "Johns Hopkins University",
+                "ror": "https://ror.org/00za53h95",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhCQ0E4OEdCRg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Adam Safron",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Psychedelic and Consciousness Research, Johns Hopkins University School of Medicine, Baltimore, MD, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 67,
+        "topics": [
+          {
+            "id": "YTg3Q0Y4",
+            "display_name": "Neural dynamics and brain function",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9981,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3QkJG",
+            "display_name": "Memory and Neural Mechanisms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9978,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg4REZD",
+            "display_name": "Zebrafish Biomedical Research Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9846,
+            "subfield": {
+              "display_name": "Cell Biology",
+              "id": "ejFpbXBsc2t6LzhBN0U"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Free Energy Principle",
+            "id": "cmw1M3Z5a3ovbXlsbC1sdWx5bjUtd3lwdWpwd3Ns",
+            "keyword": null,
+            "score": 0.48801985
+          },
+          {
+            "display_name": "Generative model",
+            "id": "cmw1M3Z5a3ovbmx1bHloMHAybC10dmtscw",
+            "keyword": null,
+            "score": 0.48196456
+          },
+          {
+            "display_name": "Mobile Robot Navigation",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXl2aXYwLXVoMnBuaDBwdnU",
+            "keyword": null,
+            "score": 0.41806895
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.75307864
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.66271394
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.6228019
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.60707617
+          },
+          {
+            "id": "SjlFRUQ5OEI4RkY",
+            "wikidata": "https://www.wikidata.org/wiki/Q408386",
+            "display_name": "Inference",
+            "level": 2,
+            "score": 0.59617877
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.5689166
+          },
+          {
+            "id": "SkFBQ0NBREc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q17014702",
+            "display_name": "Free energy principle",
+            "level": 2,
+            "score": 0.48801985
+          },
+          {
+            "id": "SjhERUdERDdCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q5532625",
+            "display_name": "Generative model",
+            "level": 3,
+            "score": 0.48196456
+          },
+          {
+            "id": "SjlER0c3ODg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q6887224",
+            "display_name": "Mobile robot navigation",
+            "level": 5,
+            "score": 0.41806895
+          },
+          {
+            "id": "SkFHRkc3QURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q36108",
+            "display_name": "Generative grammar",
+            "level": 2,
+            "score": 0.33820647
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.33048514
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.23509243
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Çatal O, Verbelen T, Maele T V d, et al. Robot navigation as hierarchical active inference[J]. Neural Networks, 2021, 142: 192-204.",
+          "MLA": "Çatal, O, et al. \"Robot navigation as hierarchical active inference.\" Neural Networks 142 (2021): 192-204.",
+          "APA": "Çatal, O., Verbelen, T., Maele, T. V. d., Dhoedt, B.,  & Safron, A. (2021). Robot navigation as hierarchical active inference. Neural Networks, 142, 192-204.",
+          "BibTeX": "@article{10.1016/j.neunet.2021.05.010,\n  title={Robot navigation as hierarchical active inference},\n  author={Çatal, Ozan and Verbelen, Tim and Maele, Toon Van de and Dhoedt, Bart and Safron, Adam},\n  journal={Neural Networks},\n  volume={142},\n  pages={192--204},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "142",
+          "issue": null,
+          "first_page": "192",
+          "last_page": "204"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 97
+      },
+      {
+        "id": "ZEJBOEFCQUNBQTk",
+        "title": "Mobile Robot Navigation Using Deep Reinforcement Learning",
+        "doi": "10.3390/pr10122748",
+        "display_name": "Mobile Robot Navigation Using Deep Reinforcement Learning",
+        "publication_year": 2022,
+        "publication_date": "2022-12-19",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/pr10122748",
+          "pdf_url": "https://www.mdpi.com/2227-9717/10/12/2748/pdf?version=1671611069",
+          "source": {
+            "id": "WkI5ODc5NzhGRUc",
+            "display_name": "Processes",
+            "issn_l": "2227-9717",
+            "issn": [
+              "2227-9717"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2227-9717/10/12/2748/pdf?version=1671611069",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0RBREJCOUY",
+              "display_name": "Min‐Fan Ricky Lee",
+              "orcid": "https://orcid.org/0000-0003-2846-4889"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQkZEQkJFQg",
+                "display_name": "National Taiwan University of Science and Technology",
+                "ror": "https://ror.org/00q09pe49",
+                "country_code": "TW",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQkZEQkJFQg"
+                ]
+              }
+            ],
+            "countries": [
+              "TW"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Min-Fan Ricky Lee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Cyber-Physical System Innovation, National Taiwan University of Science and Technology, Taipei 106335, Taiwan",
+              "Graduate Institute of Automation and Control, National Taiwan University of Science and Technology, Taipei 106335, Taiwan"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QTdEQ0ZHOUQ",
+              "display_name": "Sharfiden Hassen Yusuf",
+              "orcid": "https://orcid.org/0000-0002-6999-7211"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQkZEQkJFQg",
+                "display_name": "National Taiwan University of Science and Technology",
+                "ror": "https://ror.org/00q09pe49",
+                "country_code": "TW",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQkZEQkJFQg"
+                ]
+              }
+            ],
+            "countries": [
+              "TW"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sharfiden Hassen Yusuf",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Graduate Institute of Automation and Control, National Taiwan University of Science and Technology, Taipei 106335, Taiwan"
+            ]
+          }
+        ],
+        "cited_by_count": 44,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9994,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9992,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9921,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Mobile Robot Navigation",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXl2aXYwLXVoMnBuaDBwdnU",
+            "keyword": null,
+            "score": 0.63302016
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.81291187
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.74416065
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.70649326
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.69686764
+          },
+          {
+            "id": "SjlER0c3ODg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q6887224",
+            "display_name": "Mobile robot navigation",
+            "level": 5,
+            "score": 0.63302016
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.5753713
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.5621969
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.53069305
+          },
+          {
+            "id": "SjlFRjg5QUY3R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q175026",
+            "display_name": "Object (grammar)",
+            "level": 2,
+            "score": 0.5278152
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.44246688
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.41956317
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.3584842
+          },
+          {
+            "id": "SkVHQjdBRjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q3988",
+            "display_name": "Real-time computing",
+            "level": 1,
+            "score": 0.33996287
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Learning how to navigate autonomously in an unknown indoor environment without colliding with static and dynamic obstacles is important for mobile robots. The conventional mobile robot navigation system does not have the ability to learn autonomously. Unlike conventional approaches, this paper proposes an end-to-end approach that uses deep reinforcement learning for autonomous mobile robot navigation in an unknown environment. Two types of deep Q-learning agents, such as deep Q-network and double deep Q-network agents are proposed to enable the mobile robot to autonomously learn about collision avoidance and navigation capabilities in an unknown environment. For autonomous mobile robot navigation in an unknown environment, the process of detecting the target object is first carried out using a deep neural network model, and then the process of navigation to the target object is followed using the deep Q-network or double deep Q-network algorithm. The simulation results show that the mobile robot can autonomously navigate, recognize, and reach the target object location in an unknown environment without colliding with static and dynamic obstacles. Similar results are obtained in real-world experiments, but only with static obstacles. The DDQN agent outperforms the DQN agent in reaching the target object location in the test simulation by 5.06%.",
+        "cite_info": {
+          "GB/T 7714": "Lee M R, Yusuf S H. Mobile Robot Navigation Using Deep Reinforcement Learning[J]. Processes, 2022, 10(12): 2748-2748.",
+          "MLA": "Lee, M R, and Sharfiden Hassen Yusuf. \"Mobile Robot Navigation Using Deep Reinforcement Learning.\" Processes 10.12 (2022): 2748-2748.",
+          "APA": "Lee, M. R.,  & Yusuf, S. H. (2022). Mobile Robot Navigation Using Deep Reinforcement Learning. Processes, 10(12), 2748-2748.",
+          "BibTeX": "@article{10.3390/pr10122748,\n  title={Mobile Robot Navigation Using Deep Reinforcement Learning},\n  author={Lee, Min‐Fan Ricky and Yusuf, Sharfiden Hassen},\n  journal={Processes},\n  volume={10},\n  issue={12},\n  pages={2748--2748},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "10",
+          "issue": "12",
+          "first_page": "2748",
+          "last_page": "2748"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 31
+      },
+      {
+        "id": "ZEJBOThFRkFGOEI",
+        "title": "A systematic review on recent advances in autonomous mobile robot navigation",
+        "doi": "10.1016/j.jestch.2023.101343",
+        "display_name": "A systematic review on recent advances in autonomous mobile robot navigation",
+        "publication_year": 2023,
+        "publication_date": "2023-02-24",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.jestch.2023.101343",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlFREJDODdCRkU",
+            "display_name": "Engineering Science and Technology an International Journal",
+            "issn_l": "2215-0986",
+            "issn": [
+              "2215-0986"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://doi.org/10.1016/j.jestch.2023.101343",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4N0dERkI3Q0U",
+              "display_name": "Anbalagan Loganathan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBR0E5OUJFOQ",
+                "display_name": "Universiti Sains Malaysia",
+                "ror": "https://ror.org/02rgb2k63",
+                "country_code": "MY",
+                "type": "funder",
+                "lineage": [
+                  "UDhBR0E5OUJFOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "MY"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anbalagan Loganathan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Electrical & Electronic Engineering, Universiti Sains Malaysia, 14300 Nibong Tebal, Penang, Malaysia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUdBQTg3ODk",
+              "display_name": "Nur Syazreen Ahmad",
+              "orcid": "https://orcid.org/0000-0003-2615-8386"
+            },
+            "institutions": [
+              {
+                "id": "UDhBR0E5OUJFOQ",
+                "display_name": "Universiti Sains Malaysia",
+                "ror": "https://ror.org/02rgb2k63",
+                "country_code": "MY",
+                "type": "funder",
+                "lineage": [
+                  "UDhBR0E5OUJFOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "MY"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Nur Syazreen Ahmad",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Electrical & Electronic Engineering, Universiti Sains Malaysia, 14300 Nibong Tebal, Penang, Malaysia"
+            ]
+          }
+        ],
+        "cited_by_count": 114,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0RF",
+            "display_name": "Vehicle Routing Optimization Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.972,
+            "subfield": {
+              "display_name": "Industrial and Manufacturing Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0c"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3ODc3",
+            "display_name": "Metaheuristic Optimization Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9663,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.57812953
+          },
+          {
+            "display_name": "Scope (computer science)",
+            "id": "cmw1M3Z5a3ovemp2d2w",
+            "keyword": null,
+            "score": 0.57326716
+          },
+          {
+            "display_name": "Popularity",
+            "id": "cmw1M3Z5a3ovd3Z3MXNoeXAwNQ",
+            "keyword": null,
+            "score": 0.5042385
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.62220603
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.57812953
+          },
+          {
+            "id": "SjlFRUY3ODlCQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q1034415",
+            "display_name": "Scope (computer science)",
+            "level": 2,
+            "score": 0.57326716
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.5103969
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.5098123
+          },
+          {
+            "id": "SjlFRjdDRkRHRTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1357284",
+            "display_name": "Popularity",
+            "level": 2,
+            "score": 0.5042385
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.49711493
+          },
+          {
+            "id": "Sjg4OUdBN0M4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+            "display_name": "Risk analysis (engineering)",
+            "level": 1,
+            "score": 0.4727296
+          },
+          {
+            "id": "SjlFRjc4REM3QTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q16869822",
+            "display_name": "Energy consumption",
+            "level": 2,
+            "score": 0.44461682
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3438444
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.27637976
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Recent years have seen a dramatic rise in the popularity of autonomous mobile robots (AMRs) due to their practicality and potential uses in the modern world. Path planning is among the most important tasks in AMR navigation since it demands the robot to identify the best route based on desired performance criteria such as safety margin, shortest time, and energy consumption. The complexity of the problem can however become intractable when challenging scenarios are considered, which include navigation in a dynamic environment and solving multi-objective optimizations. Various classical and heuristic techniques have been proposed by researchers to mitigate such issues. The purpose of this paper is to provide a comprehensive and up-to-date literature review of the path planning strategies that have received a considerable attention over the past decade. A systematic analysis of the strengths, shortcomings, and scope of each method is presented. The trends as well as challenges in practical implementation of the strategies are also discussed at the end of this paper. The outcome of this survey provides useful guidance for future research into creating new strategies that can enhance the autonomy level of AMRs while preserving their robustness against unforeseen circumstances in practice.",
+        "cite_info": {
+          "GB/T 7714": "Loganathan A, Ahmad N S. A systematic review on recent advances in autonomous mobile robot navigation[J]. Engineering Science and Technology an International Journal, 2023, 40: 101343-101343.",
+          "MLA": "Loganathan, A, and Nur Syazreen Ahmad. \"A systematic review on recent advances in autonomous mobile robot navigation.\" Engineering Science and Technology an International Journal 40 (2023): 101343-101343.",
+          "APA": "Loganathan, A.,  & Ahmad, N. S. (2023). A systematic review on recent advances in autonomous mobile robot navigation. Engineering Science and Technology an International Journal, 40, 101343-101343.",
+          "BibTeX": "@article{10.1016/j.jestch.2023.101343,\n  title={A systematic review on recent advances in autonomous mobile robot navigation},\n  author={Loganathan, Anbalagan and Ahmad, Nur Syazreen},\n  journal={Engineering Science and Technology an International Journal},\n  volume={40},\n  pages={101343--101343},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": "40",
+          "issue": null,
+          "first_page": "101343",
+          "last_page": "101343"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 264
+      },
+      {
+        "id": "ZDk3RjlDRkNDRUQ",
+        "title": "Unfreezing the robot: Navigation in dense, interacting crowds",
+        "doi": "10.1109/iros.2010.5654369",
+        "display_name": "Unfreezing the robot: Navigation in dense, interacting crowds",
+        "publication_year": 2010,
+        "publication_date": "2010-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iros.2010.5654369",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0ZEOEI",
+            "display_name": "2011 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": "http://www.eng.auburn.edu/%7Etroppel/courses/00sum13/7970%202013A%20ADvMobRob%20sp13/literature/nav%20in%20crowds%20trautman.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0NDQ0Y5QTk",
+              "display_name": "Peter Trautman",
+              "orcid": "https://orcid.org/0000-0002-9793-7697"
+            },
+            "institutions": [
+              {
+                "id": "UDg5OUI4OEVGRA",
+                "display_name": "California Institute of Technology",
+                "ror": "https://ror.org/05dxps055",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5OUI4OEVGRA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Peter Trautman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Control and Dynamical Systems option, California Institute of Technology, 1200 E. California Blvd, Pasadena, 91125, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0E3QjdGQkE",
+              "display_name": "Andreas Krause",
+              "orcid": "https://orcid.org/0000-0001-7260-9673"
+            },
+            "institutions": [
+              {
+                "id": "UDg5OUI4OEVGRA",
+                "display_name": "California Institute of Technology",
+                "ror": "https://ror.org/05dxps055",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5OUI4OEVGRA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andreas Krause",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science option, California Institute of Technology, 1200 E. California Blvd, Pasadena, 1125, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 570,
+        "topics": [
+          {
+            "id": "YTg4Qzc3",
+            "display_name": "Evacuation and Crowd Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Ocean Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9936,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QUE4",
+            "display_name": "Video Surveillance and Tracking Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9844,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjlFRUVGQzlERzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q13430821",
+            "display_name": "Crowds",
+            "level": 2,
+            "score": 0.90777373
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6817429
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.65818924
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.5390335
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.45075768
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.44137764
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.39805585
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.07177439
+          }
+        ],
+        "abstract": "In this paper, we study the safe navigation of a mobile robot through crowds of dynamic agents with uncertain trajectories. Existing algorithms suffer from the \"freezing robot\" problem: once the environment surpasses a certain level of complexity, the planner decides that all forward paths are unsafe, and the robot freezes in place (or performs unnecessary maneuvers) to avoid collisions. Since a feasible path typically exists, this behavior is suboptimal. Existing approaches have focused on reducing the predictive uncertainty for individual agents by employing more informed models or heuristically limiting the predictive covariance to prevent this overcautious behavior. In this work, we demonstrate that both the individual prediction and the predictive uncertainty have little to do with the frozen robot problem. Our key insight is that dynamic agents solve the frozen robot problem by engaging in \"joint collision avoidance\": They cooperatively make room to create feasible trajectories. We develop IGP, a nonparametric statistical model based on dependent output Gaussian processes that can estimate crowd interaction from data. Our model naturally captures the non-Markov nature of agent trajectories, as well as their goal-driven navigation. We then show how planning in this model can be efficiently implemented using particle based inference. Lastly, we evaluate our model on a dataset of pedestrians entering and leaving a building, first comparing the model with actual pedestrians, and find that the algorithm either outperforms human pedestrians or performs very similarly to the pedestrians. We also present an experiment where a covariance reduction method results in highly overcautious behavior, while our model performs desirably.",
+        "cite_info": {
+          "GB/T 7714": "Trautman P, Krause A. Unfreezing the robot: Navigation in dense, interacting crowds[C]//2011 IEEE/RSJ International Conference on Intelligent Robots and Systems. 2010: 797-803.",
+          "MLA": "Trautman, P, and Andreas Krause. \"Unfreezing the robot: Navigation in dense, interacting crowds.\" 2011 IEEE/RSJ International Conference on Intelligent Robots and Systems. 2010.",
+          "APA": "Trautman, P.,  & Krause, A. (2010). Unfreezing the robot: Navigation in dense, interacting crowds. 2011 IEEE/RSJ International Conference on Intelligent Robots and Systems (pp. 797-803).",
+          "BibTeX": "@inproceedings{10.1109/iros.2010.5654369,\n  title={Unfreezing the robot: Navigation in dense, interacting crowds},\n  author={Trautman, Peter and Krause, Andreas},\n  booktitle={2011 IEEE/RSJ International Conference on Intelligent Robots and Systems},\n  pages={797--803},\n  year={2010},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "797",
+          "last_page": "803"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 31
+      },
+      {
+        "id": "ZEI5OTdGQjdFQUM",
+        "title": "Motion planning and control for mobile robot navigation using machine learning: a survey",
+        "doi": "10.1007/s10514-022-10039-8",
+        "display_name": "Motion planning and control for mobile robot navigation using machine learning: a survey",
+        "publication_year": 2022,
+        "publication_date": "2022-03-20",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s10514-022-10039-8",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhCQjdHODg3Rw",
+            "display_name": "Autonomous Robots",
+            "issn_l": "0929-5593",
+            "issn": [
+              "0929-5593",
+              "1573-7527"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": "https://arxiv.org/pdf/2011.13112",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEVERDk3OUM",
+              "display_name": "Xuesu Xiao",
+              "orcid": "https://orcid.org/0000-0001-5151-2186"
+            },
+            "institutions": [
+              {
+                "id": "UEZEQzhHQTdH",
+                "display_name": "The University of Texas at Austin",
+                "ror": "https://ror.org/00hj54h04",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzhHQTdH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Xuesu Xiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, The University of Texas at Austin, Austin, TX, 78712, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCRDhERkQ",
+              "display_name": "Bo Liu",
+              "orcid": "https://orcid.org/0000-0002-8158-4129"
+            },
+            "institutions": [
+              {
+                "id": "UEZEQzhHQTdH",
+                "display_name": "The University of Texas at Austin",
+                "ror": "https://ror.org/00hj54h04",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzhHQTdH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bo Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, The University of Texas at Austin, Austin, TX, 78712, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdHRjhHNzg",
+              "display_name": "Garrett Warnell",
+              "orcid": "https://orcid.org/0000-0003-3846-8787"
+            },
+            "institutions": [
+              {
+                "id": "UDhEREI4RDg5Rg",
+                "display_name": "DEVCOM Army Research Laboratory",
+                "ror": "https://ror.org/011hc8f90",
+                "country_code": "US",
+                "type": "government",
+                "lineage": [
+                  "UDhBN0I3RjlBOEQ",
+                  "UDhBQTdBQkVFR0Q",
+                  "UDhEREI4RDg5Rg",
+                  "UDlGNzlFN0NEREY",
+                  "UEI5ODc4Q0JCQUU"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Garrett Warnell",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computational and Information Sciences Directorate, Army Research Laboratory, Adelphi, MD, 20783, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3NzhDR0JBQTc",
+              "display_name": "Peter Stone",
+              "orcid": "https://orcid.org/0000-0002-6795-420X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OTlERkI",
+                "display_name": "Sony Computer Science Laboratories",
+                "ror": "https://ror.org/02nc46417",
+                "country_code": "JP",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4OTlERkI"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Peter Stone",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sony AI, Tokyo, Japan"
+            ]
+          }
+        ],
+        "cited_by_count": 156,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Mobile Robot Navigation",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXl2aXYwLXVoMnBuaDBwdnU",
+            "keyword": null,
+            "score": 0.5367618
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.82191825
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.7106479
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5882975
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.5472136
+          },
+          {
+            "id": "SjlER0c3ODg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q6887224",
+            "display_name": "Mobile robot navigation",
+            "level": 5,
+            "score": 0.5367618
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.52987087
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.5158845
+          },
+          {
+            "id": "SjhGRkZGRjlDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353390",
+            "display_name": "Robot learning",
+            "level": 4,
+            "score": 0.46014106
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.44285932
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.4233458
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.34620923
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Xiao X, Liu B, Warnell G, et al. Motion planning and control for mobile robot navigation using machine learning: a survey[J]. Autonomous Robots, 2022, 46(5): 569-597.",
+          "MLA": "Xiao, X, et al. \"Motion planning and control for mobile robot navigation using machine learning: a survey.\" Autonomous Robots 46.5 (2022): 569-597.",
+          "APA": "Xiao, X., Liu, B., Warnell, G.,  & Stone, P. (2022). Motion planning and control for mobile robot navigation using machine learning: a survey. Autonomous Robots, 46(5), 569-597.",
+          "BibTeX": "@article{10.1007/s10514-022-10039-8,\n  title={Motion planning and control for mobile robot navigation using machine learning: a survey},\n  author={Xiao, Xuesu and Liu, Bo and Warnell, Garrett and Stone, Peter},\n  journal={Autonomous Robots},\n  volume={46},\n  issue={5},\n  pages={569--597},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "46",
+          "issue": "5",
+          "first_page": "569",
+          "last_page": "597"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 84
+      },
+      {
+        "id": "ZDk5OUVHN0c4QkM",
+        "title": "Socially compliant mobile robot navigation via inverse reinforcement learning",
+        "doi": "10.1177/0278364915619772",
+        "display_name": "Socially compliant mobile robot navigation via inverse reinforcement learning",
+        "publication_year": 2016,
+        "publication_date": "2016-01-06",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1177/0278364915619772",
+          "pdf_url": null,
+          "source": {
+            "id": "WkVBQkZCODc4",
+            "display_name": "The International Journal of Robotics Research",
+            "issn_l": "0278-3649",
+            "issn": [
+              "0278-3649",
+              "1741-3176"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3OEU",
+            "host_organization_name": "SAGE Publishing",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3OEU"
+            ],
+            "host_organization_lineage_names": [
+              "SAGE Publishing"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODlBQ0NFREc",
+              "display_name": "Henrik Kretzschmar",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhEODdCRDdGOA",
+                "display_name": "University of Freiburg",
+                "ror": "https://ror.org/0245cg223",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhEODdCRDdGOA"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Henrik Kretzschmar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of Freiburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0Y4RUU3Rzg",
+              "display_name": "Markus Spies",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhEODdCRDdGOA",
+                "display_name": "University of Freiburg",
+                "ror": "https://ror.org/0245cg223",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhEODdCRDdGOA"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Markus Spies",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of Freiburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlBOEdFR0Q",
+              "display_name": "Christoph Sprunk",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhEODdCRDdGOA",
+                "display_name": "University of Freiburg",
+                "ror": "https://ror.org/0245cg223",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhEODdCRDdGOA"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Christoph Sprunk",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of Freiburg, Germany"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkJCR0dGRUY",
+              "display_name": "Wolfram Burgard",
+              "orcid": "https://orcid.org/0000-0002-5680-6500"
+            },
+            "institutions": [
+              {
+                "id": "UDhEODdCRDdGOA",
+                "display_name": "University of Freiburg",
+                "ror": "https://ror.org/0245cg223",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhEODdCRDdGOA"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wolfram Burgard",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of Freiburg, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 450,
+        "topics": [
+          {
+            "id": "YTg4Qzc3",
+            "display_name": "Evacuation and Crowd Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9994,
+            "subfield": {
+              "display_name": "Ocean Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QUE4",
+            "display_name": "Video Surveillance and Tracking Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0dH",
+            "display_name": "Autonomous Vehicle Technology and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Automotive Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0E"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.6687645
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.65998834
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.6485033
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5655584
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.51514614
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.4422001
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.39161316
+          }
+        ],
+        "abstract": "Mobile robots are increasingly populating our human environments. To interact with humans in a socially compliant way, these robots need to understand and comply with mutually accepted rules. In this paper, we present a novel approach to model the cooperative navigation behavior of humans. We model their behavior in terms of a mixture distribution that captures both the discrete navigation decisions, such as going left or going right, as well as the natural variance of human trajectories. Our approach learns the model parameters of this distribution that match, in expectation, the observed behavior in terms of user-defined features. To compute the feature expectations over the resulting high-dimensional continuous distributions, we use Hamiltonian Markov chain Monte Carlo sampling. Furthermore, we rely on a Voronoi graph of the environment to efficiently explore the space of trajectories from the robot’s current position to its target position. Using the proposed model, our method is able to imitate the behavior of pedestrians or, alternatively, to replicate a specific behavior that was taught by tele-operation in the target environment of the robot. We implemented our approach on a real mobile robot and demonstrated that it is able to successfully navigate in an office environment in the presence of humans. An extensive set of experiments suggests that our technique outperforms state-of-the-art methods to model the behavior of pedestrians, which also makes it applicable to fields such as behavioral science or computer graphics.",
+        "cite_info": {
+          "GB/T 7714": "Kretzschmar H, Spies M, Sprunk C, et al. Socially compliant mobile robot navigation via inverse reinforcement learning[J]. The International Journal of Robotics Research, 2016, 35(11): 1289-1307.",
+          "MLA": "Kretzschmar, H, et al. \"Socially compliant mobile robot navigation via inverse reinforcement learning.\" The International Journal of Robotics Research 35.11 (2016): 1289-1307.",
+          "APA": "Kretzschmar, H., Spies, M., Sprunk, C.,  & Burgard, W. (2016). Socially compliant mobile robot navigation via inverse reinforcement learning. The International Journal of Robotics Research, 35(11), 1289-1307.",
+          "BibTeX": "@article{10.1177/0278364915619772,\n  title={Socially compliant mobile robot navigation via inverse reinforcement learning},\n  author={Kretzschmar, Henrik and Spies, Markus and Sprunk, Christoph and Burgard, Wolfram},\n  journal={The International Journal of Robotics Research},\n  volume={35},\n  issue={11},\n  pages={1289--1307},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": "35",
+          "issue": "11",
+          "first_page": "1289",
+          "last_page": "1307"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 70
+      },
+      {
+        "id": "ZDlHR0ZGQ0dCN0U",
+        "title": "Semantic Information for Robot Navigation: A Survey",
+        "doi": "10.3390/app10020497",
+        "display_name": "Semantic Information for Robot Navigation: A Survey",
+        "publication_year": 2020,
+        "publication_date": "2020-01-09",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/app10020497",
+          "pdf_url": "https://www.mdpi.com/2076-3417/10/2/497/pdf?version=1579437251",
+          "source": {
+            "id": "WkI5ODc5N0NGODk",
+            "display_name": "Applied Sciences",
+            "issn_l": "2076-3417",
+            "issn": [
+              "2076-3417"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2076-3417/10/2/497/pdf?version=1579437251",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEc5RURFRTg",
+              "display_name": "Jonathan Crespo",
+              "orcid": "https://orcid.org/0000-0003-1458-7167"
+            },
+            "institutions": [
+              {
+                "id": "UDhGOTdGQThDOA",
+                "display_name": "Universidad Rey Juan Carlos",
+                "ror": "https://ror.org/01v5cv687",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UDhGOTdGQThDOA"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Jonathan Crespo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Higher Technical School of Computer Engineering, UniversityRey Juan Carlos, 28933 Móstoles, Spain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkE4Q0c5Qjg",
+              "display_name": "José Carlos Castillo",
+              "orcid": "https://orcid.org/0000-0003-0454-9466"
+            },
+            "institutions": [
+              {
+                "id": "UEM3QUNFNzc4",
+                "display_name": "Universidad Carlos III de Madrid",
+                "ror": "https://ror.org/03ths8210",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEM3QUNFNzc4"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jose Carlos Castillo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Systems Engineering and Automation, University Carlos III of Madrid, 28911 Leganés, Spain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNDREM4QkQ",
+              "display_name": "Óscar Martínez Mozos",
+              "orcid": "https://orcid.org/0000-0002-3908-4921"
+            },
+            "institutions": [
+              {
+                "id": "UDlEQkFFOUNB",
+                "display_name": "Örebro University",
+                "ror": "https://ror.org/05kytsw45",
+                "country_code": "SE",
+                "type": "funder",
+                "lineage": [
+                  "UDlEQkFFOUNB"
+                ]
+              }
+            ],
+            "countries": [
+              "SE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Oscar Martinez Mozos",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Centre for Applied Autonomous Sensor Systems, Örebro University, 70182 Örebro, Sweden"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDlBRjg4Qjc",
+              "display_name": "Ramón Barber",
+              "orcid": "https://orcid.org/0000-0003-2800-2457"
+            },
+            "institutions": [
+              {
+                "id": "UEM3QUNFNzc4",
+                "display_name": "Universidad Carlos III de Madrid",
+                "ror": "https://ror.org/03ths8210",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEM3QUNFNzc4"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ramon Barber",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Systems Engineering and Automation, University Carlos III of Madrid, 28911 Leganés, Spain"
+            ]
+          }
+        ],
+        "cited_by_count": 81,
+        "topics": [
+          {
+            "id": "YTg3OThD",
+            "display_name": "Semantic Web and Ontologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9968,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBQUY5",
+            "display_name": "Robotics and Automated Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9758,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RzdE",
+            "display_name": "AI-based Problem Solving and Planning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9754,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Semantic mapping",
+            "id": "cmw1M3Z5a3ovemx0aHUwcGotdGh3d3B1bg",
+            "keyword": null,
+            "score": 0.58997846
+          },
+          {
+            "display_name": "Mobile Robot Navigation",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXl2aXYwLXVoMnBuaDBwdnU",
+            "keyword": null,
+            "score": 0.47361514
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.43892378
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.69904095
+          },
+          {
+            "id": "SjlFRUNHQ0NBQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q7449071",
+            "display_name": "Semantic mapping",
+            "level": 2,
+            "score": 0.58997846
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.55871284
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.49455592
+          },
+          {
+            "id": "SjlER0c3ODg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q6887224",
+            "display_name": "Mobile robot navigation",
+            "level": 5,
+            "score": 0.47361514
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.46736857
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.43892378
+          },
+          {
+            "id": "SjlBODlBOTk3",
+            "wikidata": "https://www.wikidata.org/wiki/Q816826",
+            "display_name": "Information retrieval",
+            "level": 1,
+            "score": 0.35254413
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.34151945
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.21260077
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.13865161
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "There is a growing trend in robotics for implementing behavioural mechanisms based on human psychology, such as the processes associated with thinking. Semantic knowledge has opened new paths in robot navigation, allowing a higher level of abstraction in the representation of information. In contrast with the early years, when navigation relied on geometric navigators that interpreted the environment as a series of accessible areas or later developments that led to the use of graph theory, semantic information has moved robot navigation one step further. This work presents a survey on the concepts, methodologies and techniques that allow including semantic information in robot navigation systems. The techniques involved have to deal with a range of tasks from modelling the environment and building a semantic map, to including methods to learn new concepts and the representation of the knowledge acquired, in many cases through interaction with users. As understanding the environment is essential to achieve high-level navigation, this paper reviews techniques for acquisition of semantic information, paying attention to the two main groups: human-assisted and autonomous techniques. Some state-of-the-art semantic knowledge representations are also studied, including ontologies, cognitive maps and semantic maps. All of this leads to a recent concept, semantic navigation, which integrates the previous topics to generate high-level navigation systems able to deal with real-world complex situations.",
+        "cite_info": {
+          "GB/T 7714": "Crespo J, Castillo J C, Mozos Ó M, et al. Semantic Information for Robot Navigation: A Survey[J]. Applied Sciences, 2020, 10(2): 497-497.",
+          "MLA": "Crespo, J, et al. \"Semantic Information for Robot Navigation: A Survey.\" Applied Sciences 10.2 (2020): 497-497.",
+          "APA": "Crespo, J., Castillo, J. C., Mozos, Ó. M.,  & Barber, R. (2020). Semantic Information for Robot Navigation: A Survey. Applied Sciences, 10(2), 497-497.",
+          "BibTeX": "@article{10.3390/app10020497,\n  title={Semantic Information for Robot Navigation: A Survey},\n  author={Crespo, Jonathan and Castillo, José Carlos and Mozos, Óscar Martínez and Barber, Ramón},\n  journal={Applied Sciences},\n  volume={10},\n  issue={2},\n  pages={497--497},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "10",
+          "issue": "2",
+          "first_page": "497",
+          "last_page": "497"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 94
+      },
+      {
+        "id": "ZEE4QThCRjlDQUQ",
+        "title": "Robot Navigation in Crowded Environments Using Deep Reinforcement Learning",
+        "doi": "10.1109/iros45743.2020.9341540",
+        "display_name": "Robot Navigation in Crowded Environments Using Deep Reinforcement Learning",
+        "publication_year": 2020,
+        "publication_date": "2020-10-24",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iros45743.2020.9341540",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFQUI",
+            "display_name": "2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEFBOUFHOTc",
+              "display_name": "Lucia Liu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEFDQkI3N0ZG",
+                "display_name": "ETH Zurich",
+                "ror": "https://ror.org/05a28rw58",
+                "country_code": "CH",
+                "type": "funder",
+                "lineage": [
+                  "UDlFR0dBOUFBRkM",
+                  "UEFDQkI3N0ZG"
+                ]
+              },
+              {
+                "id": "UDhBOEE5RjhCQQ",
+                "display_name": "Union Bank of Switzerland",
+                "ror": "https://ror.org/01ekk8h85",
+                "country_code": "CH",
+                "type": "other",
+                "lineage": [
+                  "UDhBOEE5RjhCQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lucia Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Autonomous Systems Lab, ETH Zurich, Zurich, Switzerland",
+              "Sevensense Robotics AG, Zurich, Switzerland"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlCQUY5REY",
+              "display_name": "Daniel Dugas",
+              "orcid": "https://orcid.org/0009-0000-6086-4730"
+            },
+            "institutions": [
+              {
+                "id": "UEFDQkI3N0ZG",
+                "display_name": "ETH Zurich",
+                "ror": "https://ror.org/05a28rw58",
+                "country_code": "CH",
+                "type": "funder",
+                "lineage": [
+                  "UDlFR0dBOUFBRkM",
+                  "UEFDQkI3N0ZG"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Daniel Dugas",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Autonomous Systems Lab, ETH Zurich, Zurich, Switzerland"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODhERkRGQkY",
+              "display_name": "Gianluca Cesari",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBOEE5RjhCQQ",
+                "display_name": "Union Bank of Switzerland",
+                "ror": "https://ror.org/01ekk8h85",
+                "country_code": "CH",
+                "type": "other",
+                "lineage": [
+                  "UDhBOEE5RjhCQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gianluca Cesari",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sevensense Robotics AG, Zurich, Switzerland"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkE3N0E5OTk",
+              "display_name": "Roland Siegwart",
+              "orcid": "https://orcid.org/0000-0002-2760-7983"
+            },
+            "institutions": [
+              {
+                "id": "UEFDQkI3N0ZG",
+                "display_name": "ETH Zurich",
+                "ror": "https://ror.org/05a28rw58",
+                "country_code": "CH",
+                "type": "funder",
+                "lineage": [
+                  "UDlFR0dBOUFBRkM",
+                  "UEFDQkI3N0ZG"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Roland Siegwart",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Autonomous Systems Lab, ETH Zurich, Zurich, Switzerland"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OTdCRUJBRzg",
+              "display_name": "Renaud Dubé",
+              "orcid": "https://orcid.org/0000-0003-0090-3667"
+            },
+            "institutions": [
+              {
+                "id": "UDhBOEE5RjhCQQ",
+                "display_name": "Union Bank of Switzerland",
+                "ror": "https://ror.org/01ekk8h85",
+                "country_code": "CH",
+                "type": "other",
+                "lineage": [
+                  "UDhBOEE5RjhCQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Renaud Dube",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sevensense Robotics AG, Zurich, Switzerland"
+            ]
+          }
+        ],
+        "cited_by_count": 94,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzc3",
+            "display_name": "Evacuation and Crowd Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9987,
+            "subfield": {
+              "display_name": "Ocean Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9985,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.83781064
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.76076066
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.6672868
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.6018294
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5964079
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.5528745
+          },
+          {
+            "id": "Sjg3Qjg4QjhFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q79782",
+            "display_name": "Motion (physics)",
+            "level": 2,
+            "score": 0.503473
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.5023849
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.49800205
+          },
+          {
+            "id": "Sjg5REFGRkNBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1131737",
+            "display_name": "Imitation",
+            "level": 2,
+            "score": 0.44024363
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Mobile robots operating in public environments require the ability to navigate among humans and other obstacles in a socially compliant and safe manner. This work presents a combined imitation learning and deep reinforcement learning approach for motion planning in such crowded and cluttered environments. By separately processing information related to static and dynamic objects, we enable our network to learn motion patterns that are tailored to real-world environments. Our model is also designed such that it can handle usual cases in which robots can be equipped with sensor suites that only offer limited field of view. Our model outperforms current state-of-the-art approaches, which is shown in simulated environments containing human-like agents and static obstacles. Additionally, we demonstrate the real-time performance and applicability of our model by successfully navigating a robotic platform through real-world environments.",
+        "cite_info": {
+          "GB/T 7714": "Liu L, Dugas D, Cesari G, et al. Robot Navigation in Crowded Environments Using Deep Reinforcement Learning[C]//2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2020: 5671-5677.",
+          "MLA": "Liu, L, et al. \"Robot Navigation in Crowded Environments Using Deep Reinforcement Learning.\" 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2020.",
+          "APA": "Liu, L., Dugas, D., Cesari, G., Siegwart, R.,  & Dubé, R. (2020). Robot Navigation in Crowded Environments Using Deep Reinforcement Learning. 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 5671-5677).",
+          "BibTeX": "@inproceedings{10.1109/iros45743.2020.9341540,\n  title={Robot Navigation in Crowded Environments Using Deep Reinforcement Learning},\n  author={Liu, Lucia and Dugas, Daniel and Cesari, Gianluca and Siegwart, Roland and Dubé, Renaud},\n  booktitle={2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n  pages={5671--5677},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "5671",
+          "last_page": "5677"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 32
+      },
+      {
+        "id": "ZDlHQzlBRjhCREM",
+        "title": "Survey of underwater robot positioning navigation",
+        "doi": "10.1016/j.apor.2019.06.002",
+        "display_name": "Survey of underwater robot positioning navigation",
+        "publication_year": 2019,
+        "publication_date": "2019-06-12",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.apor.2019.06.002",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhHQzdBN0dF",
+            "display_name": "Applied Ocean Research",
+            "issn_l": "0141-1187",
+            "issn": [
+              "0141-1187",
+              "1879-1549"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlGRDhHOEE",
+              "display_name": "Yinghao Wu",
+              "orcid": "https://orcid.org/0000-0001-6011-3611"
+            },
+            "institutions": [
+              {
+                "id": "UEM5OENGN0JD",
+                "display_name": "China Agricultural University",
+                "ror": "https://ror.org/04v3ywz14",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OENGN0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yinghao Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Information and Electrical Engineering, China Agricultural University, 17 Tsinghua East Road, Beijing, 100083, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkNFRTlEREU",
+              "display_name": "Xuxiang Ta",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEM5OENGN0JD",
+                "display_name": "China Agricultural University",
+                "ror": "https://ror.org/04v3ywz14",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OENGN0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xuxiang Ta",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Information and Electrical Engineering, China Agricultural University, 17 Tsinghua East Road, Beijing, 100083, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUY5Q0VCQUY",
+              "display_name": "Ruichao Xiao",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEM5OENGN0JD",
+                "display_name": "China Agricultural University",
+                "ror": "https://ror.org/04v3ywz14",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OENGN0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ruichao Xiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Information and Electrical Engineering, China Agricultural University, 17 Tsinghua East Road, Beijing, 100083, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEZGQjhCQ0U",
+              "display_name": "Yaoguang Wei",
+              "orcid": "https://orcid.org/0000-0003-4888-8558"
+            },
+            "institutions": [
+              {
+                "id": "UEM5OENGN0JD",
+                "display_name": "China Agricultural University",
+                "ror": "https://ror.org/04v3ywz14",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OENGN0JD"
+                ]
+              },
+              {
+                "id": "UEI5ODc4Q0RCOUE",
+                "display_name": "National Engineering Research Center for Information Technology in Agriculture",
+                "ror": "https://ror.org/04c3j3t84",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4Q0RCOUE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Yaoguang Wei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Beijing Engineering Technology Research Center of Internet of things in Agriculture, Bejing, China",
+              "College of Information and Electrical Engineering, China Agricultural University, 17 Tsinghua East Road, Beijing, 100083, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzdCQkRGR0Q",
+              "display_name": "Dong An",
+              "orcid": "https://orcid.org/0000-0002-5133-6562"
+            },
+            "institutions": [
+              {
+                "id": "UEM5OENGN0JD",
+                "display_name": "China Agricultural University",
+                "ror": "https://ror.org/04v3ywz14",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OENGN0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Dong An",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Information and Electrical Engineering, China Agricultural University, 17 Tsinghua East Road, Beijing, 100083, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdBRUNHQ0c",
+              "display_name": "Daoliang Li",
+              "orcid": "https://orcid.org/0000-0002-1842-419X"
+            },
+            "institutions": [
+              {
+                "id": "UEM5OENGN0JD",
+                "display_name": "China Agricultural University",
+                "ror": "https://ror.org/04v3ywz14",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OENGN0JD"
+                ]
+              },
+              {
+                "id": "UEI5ODc4Q0RCOUE",
+                "display_name": "National Engineering Research Center for Information Technology in Agriculture",
+                "ror": "https://ror.org/04c3j3t84",
+                "country_code": "CN",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4Q0RCOUE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Daoliang Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Beijing Engineering Technology Research Center of Internet of things in Agriculture, Bejing, China",
+              "College of Information and Electrical Engineering, China Agricultural University, 17 Tsinghua East Road, Beijing, 100083, China"
+            ]
+          }
+        ],
+        "cited_by_count": 136,
+        "topics": [
+          {
+            "id": "YTg4OEc5",
+            "display_name": "Underwater Vehicles and Communication Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Ocean Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9963,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDk5",
+            "display_name": "Maritime Navigation and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9895,
+            "subfield": {
+              "display_name": "Ocean Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.5767166
+          },
+          {
+            "display_name": "Sensor Fusion",
+            "id": "cmw1M3Z5a3ovemx1enZ5LW0xenB2dQ",
+            "keyword": null,
+            "score": 0.47261953
+          },
+          {
+            "display_name": "Navigation System",
+            "id": "cmw1M3Z5a3ovdWgycG5oMHB2dS16NXowbHQ",
+            "keyword": null,
+            "score": 0.47051468
+          },
+          {
+            "display_name": "Mobile Robot Navigation",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXl2aXYwLXVoMnBuaDBwdnU",
+            "keyword": null,
+            "score": 0.42399433
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdGN0ZBQUdH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3246517",
+            "display_name": "Underwater",
+            "level": 2,
+            "score": 0.6666087
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.59418774
+          },
+          {
+            "id": "SkQ3OTlHQzc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q18822",
+            "display_name": "Global Positioning System",
+            "level": 2,
+            "score": 0.5789695
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.5767166
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5268972
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.4824965
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.47347796
+          },
+          {
+            "id": "SkFBR0NCR0VC",
+            "wikidata": "https://www.wikidata.org/wiki/Q486494",
+            "display_name": "Sensor fusion",
+            "level": 2,
+            "score": 0.47261953
+          },
+          {
+            "id": "SjlFRUVGRzhBNzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q3475123",
+            "display_name": "Navigation system",
+            "level": 2,
+            "score": 0.47051468
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.450527
+          },
+          {
+            "id": "SjlER0c3ODg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q6887224",
+            "display_name": "Mobile robot navigation",
+            "level": 5,
+            "score": 0.42399433
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.36258805
+          },
+          {
+            "id": "SkVHQjdBRjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q3988",
+            "display_name": "Real-time computing",
+            "level": 1,
+            "score": 0.33174187
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.20589623
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.08201745
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.077441424
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEREdDRURCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q23498",
+            "display_name": "Archaeology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Wu Y, Ta X, Xiao R, et al. Survey of underwater robot positioning navigation[J]. Applied Ocean Research, 2019, 90: 101845-101845.",
+          "MLA": "Wu, Y, et al. \"Survey of underwater robot positioning navigation.\" Applied Ocean Research 90 (2019): 101845-101845.",
+          "APA": "Wu, Y., Ta, X., Xiao, R., Wei, Y., An, D.,  & Li, D. (2019). Survey of underwater robot positioning navigation. Applied Ocean Research, 90, 101845-101845.",
+          "BibTeX": "@article{10.1016/j.apor.2019.06.002,\n  title={Survey of underwater robot positioning navigation},\n  author={Wu, Yinghao and Ta, Xuxiang and Xiao, Ruichao and Wei, Yaoguang and An, Dong and Li, Daoliang},\n  journal={Applied Ocean Research},\n  volume={90},\n  pages={101845--101845},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "90",
+          "issue": null,
+          "first_page": "101845",
+          "last_page": "101845"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 115
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 2,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 3,
+      "prev_page": 1
+    }
+  }
+}

@@ -376,7 +376,10 @@
     "paper_id": "doi:10.1007/978-3-642-27645-3_12",
     "source_id": "ZEM5OENBN0JH",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+      "https://cso.kmi.open.ac.uk/topics/model_free",
+      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -403,7 +406,9 @@
     "paper_id": "doi:10.1007/s12559-022-10030-6",
     "source_id": "ZEI5RkFBRkFFOEc",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -430,7 +435,9 @@
     "source_id": "ZDlGN0NHN0JEQUM",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/continuous_state",
-      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "https://cso.kmi.open.ac.uk/topics/value_function"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -457,7 +464,8 @@
     "paper_id": "doi:10.1016/j.jss.2020.110518",
     "source_id": "ZDlHR0dFREVDOEY",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "https://cso.kmi.open.ac.uk/topics/sequential_decision_making"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -526,6 +534,7 @@
     "paper_id": "doi:10.1016/j.jet.2018.08.006",
     "source_id": "ZDlHREJHQ0VCRUY",
     "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_spaces",
       "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
     ],
     "has_abstract": true,
@@ -792,6 +801,7 @@
     "source_id": "ZEI5N0U3OThHOUE",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/hierarchical_rl",
+      "https://cso.kmi.open.ac.uk/topics/learning_agents",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
     "has_abstract": true,
@@ -894,7 +904,8 @@
     "paper_id": "doi:10.1007/bf00992698",
     "source_id": "ZEE5QjdBODg5",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/q-learning"
+      "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "https://cso.kmi.open.ac.uk/topics/q-values"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -1147,7 +1158,9 @@
     "abstract": "Large Multimodal Models (LMM) are built across modalities and the misalignment between two modalities can result in “hallucination”, generating textual outputs that are not grounded by the multimodal information in context. To address the multimodal misalignment issue, we adapt the Reinforcement Learning from Human Feedback (RLHF) from the text domain to the vision-language alignment, where human annotators are asked to compare two responses and pinpoint the more hallucinated one, and the vision-language model is trained to maximize the simulated human rewards. We propose a new alignment algorithm called Factually Augmented RLHF that augments the reward model with additional factual information such as image captions and ground-truth multi-choice options, which alleviates the reward hacking phenomenon in RLHF and further improves the performance. We also enhance the GPT-4-generated training data (for vision instruction tuning) with previously available human-written image-text pairs to improve the general capabilities of our model. To evaluate the proposed approach in real-world scenarios, we develop a new evaluation benchmark MMHAL-BENCH with a special focus on penalizing hallucinations. As the first LMM trained with RLHF, our approach achieves remarkable improvement on the LLaVA-Bench dataset with the 96% performance level of the text-only GPT-4 (while previous best methods can only achieve the 87% level), and an improvement of 60% on MMHAL-BENCH over other baselines.",
     "paper_id": "doi:10.18653/v1/2024.findings-acl.775",
     "source_id": "ZEJCNzlERTdGQ0c",
-    "concept_ids": [],
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    ],
     "has_abstract": true,
     "cache_sources": [
       "698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json"
@@ -1308,7 +1321,9 @@
     "abstract": "The reward model for Reinforcement Learning from Human Feedback (RLHF) has proven effective in fine-tuning Large Language Models (LLMs). Notably, collecting human feedback for RLHF can be resource-intensive and lead to scalability issues for LLMs and complex tasks. Our proposed framework Proto-RM leverages prototypical networks to enhance reward models under limited human feedback. By enabling stable and reliable structural learning from fewer samples, Proto-RM significantly enhances LLMs' adaptability and accuracy in interpreting human preferences. Extensive experiments on various datasets demonstrate that Proto-RM significantly improves the performance of reward models and LLMs in human feedback tasks, achieving comparable and usually better results than traditional methods, while requiring significantly less data in data-limited scenarios. This research offers a promising direction for enhancing the efficiency of reward models and optimizing the fine-tuning of language models under restricted feedback conditions.",
     "paper_id": "doi:10.18653/v1/2024.acl-long.748",
     "source_id": "ZEJCNzlERkI4QkM",
-    "concept_ids": [],
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    ],
     "has_abstract": true,
     "cache_sources": [
       "698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json"
@@ -1445,7 +1460,10 @@
     "abstract": "As large language models (LLMs) have increased in their capabilities, so doestheir potential for dual use. To reduce harmful outputs, produces and vendors ofLLMs have used reinforcement learning with human feedback (RLHF). In tandem,LLM vendors have been increasingly enabling fine-tuning of their most powerfulmodels. However, concurrent work has shown that fine-tuning can remove RLHFprotections. We may expect that the most powerful models currently available(GPT-4) are less susceptible to fine-tuning attacks. In this work, we show the contrary: fine-tuning allows attackers to remove RLHFprotections with as few as 340 examples and a 95% success rate. These trainingexamples can be automatically generated with weaker models. We further show thatremoving RLHF protections does not decrease usefulness on non-censored outputs,providing evidence that our fine-tuning strategy does not decrease usefulnessdespite using weaker models to generate training data. Our results show the needfor further research on protections on LLMs.",
     "paper_id": "doi:10.18653/v1/2024.naacl-short.59",
     "source_id": "ZEJCNzg3QjlDQzc",
-    "concept_ids": [],
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/rlhf"
+    ],
     "has_abstract": true,
     "cache_sources": [
       "698ae8edd8ba06375408b7c958ed8e802889b6ed46c22b96c68e037a652c0377.json"
@@ -1868,6 +1886,7 @@
     "paper_id": "doi:10.1631/fitee.1900533",
     "source_id": "ZEE3R0FCOURDRkc",
     "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/model_free",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
     "has_abstract": true,
@@ -2086,7 +2105,8 @@
     "source_id": "ZDlHRzg3QkRDOUE",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
-      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/sequential_decision_making"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -2186,7 +2206,9 @@
     "source_id": "ZDk3RERFR0Q3Qw",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
-      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+      "https://cso.kmi.open.ac.uk/topics/multiagent_learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_techniques"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -2213,7 +2235,8 @@
     "source_id": "ZEE4OEZBRzhDQjk",
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/multi-agent_reinforcement_learning",
-      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_approach"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -3168,7 +3191,9 @@
     "paper_id": "doi:10.1007/s10458-012-9200-2",
     "source_id": "ZDk3Q0NHOTg4REI",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/pomdp"
+      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "https://cso.kmi.open.ac.uk/topics/value_function"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -3470,6 +3495,7 @@
     "paper_id": "doi:10.1038/nature14236",
     "source_id": "ZDk4QkNBQUc5N0U",
     "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/learning_agents",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
     "has_abstract": true,
@@ -3740,7 +3766,8 @@
     "paper_id": "doi:10.1007/s10626-009-0071-x",
     "source_id": "ZDk4REI4QjlCOUM",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "https://cso.kmi.open.ac.uk/topics/pomdp"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -3788,7 +3815,9 @@
     "paper_id": "doi:10.1007/s10489-020-01748-7",
     "source_id": "ZEE3QjhDODdCOTg",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process"
+      "https://cso.kmi.open.ac.uk/topics/partially_observable_markov_decision_process",
+      "https://cso.kmi.open.ac.uk/topics/pomdp",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -4709,6 +4738,7 @@
     "paper_id": "doi:10.1016/j.enconman.2019.05.038",
     "source_id": "ZDlHQkNCR0FHQUE",
     "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/actor_critic",
       "https://cso.kmi.open.ac.uk/topics/continuous_state",
       "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
     ],
@@ -4858,7 +4888,9 @@
     "paper_id": "id:ZEE4NzhHQjc3Q0U",
     "source_id": "ZEE4NzhHQjc3Q0U",
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/q-learning"
+      "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/value_function"
     ],
     "has_abstract": true,
     "cache_sources": [
@@ -5177,7 +5209,9 @@
       "data/acemap_cache/160f3df33ec2f20d4d8d36f51e11ef5f0e1e844b3b2e7c52f941e800ab931aa6.json"
     ],
     "has_abstract": true,
-    "concept_ids": [],
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    ],
     "abstract_source": {
       "source": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/paper/7872f34e2a164c5cf3c34a7a7433dc3342b6c7ea",
@@ -6113,7 +6147,10 @@
     ],
     "has_abstract": true,
     "concept_ids": [
-      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+      "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_method",
+      "https://cso.kmi.open.ac.uk/topics/reward_function"
     ],
     "abstract_source": {
       "source": "Semantic Scholar",
@@ -6186,7 +6223,8 @@
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": []
   },
   {
     "title": "Dynamic Service Migration in Mobile Edge Computing Based on Markov Decision Process",
@@ -6207,7 +6245,10 @@
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/policy_iteration"
+    ]
   },
   {
     "title": "Semi‐selfish mining based on hidden Markov decision process",
@@ -6228,7 +6269,8 @@
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": []
   },
   {
     "title": "Optimal Electric Vehicle Charging Strategy With Markov Decision Process and Reinforcement Learning Technique",
@@ -6249,7 +6291,10 @@
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    ]
   },
   {
     "title": "Artificial intelligence framework for simulating clinical decision-making: A Markov decision process approach",
@@ -6271,7 +6316,8 @@
       "source": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/paper/cacfb6df4937059a166c0c59b2ad152c9b67c42c",
       "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-    }
+    },
+    "concept_ids": []
   },
   {
     "title": "A Generic Markov Decision Process Model and Reinforcement Learning Method for Scheduling Agile Earth Observation Satellites",
@@ -6292,7 +6338,15 @@
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/continuous_state",
+      "https://cso.kmi.open.ac.uk/topics/continuous_state_space",
+      "https://cso.kmi.open.ac.uk/topics/q-learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_method",
+      "https://cso.kmi.open.ac.uk/topics/value_function"
+    ]
   },
   {
     "title": "A Markov Decision Process Workflow for Automating Interior Design",
@@ -6315,7 +6369,10 @@
       "source": "OpenAlex",
       "url": "https://openalex.org/W3171796542",
       "retrieved_at": "2026-11-27T03:10:54.955148+00:00"
-    }
+    },
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/sequential_decision_making"
+    ]
   },
   {
     "title": "A Markov decision process approach for managing medical drone deliveries",
@@ -6333,7 +6390,11 @@
     "cache_sources": [
       "data/acemap_cache/8054abbb6442c71ec66e922c4233a601e78bde80ba66c04fd7141b077080dd00.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning_method"
+    ]
   },
   {
     "title": "A mean-field Markov decision process model for spatial-temporal subsidies in ride-sourcing markets",
@@ -6356,7 +6417,10 @@
       "source": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/paper/c84bc54bb1ce842d5946ba0c8b4cba1ce659d0fd",
       "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-    }
+    },
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reinforcement_learning"
+    ]
   },
   {
     "title": "A Markov decision process approach to vacant taxi routing with e-hailing",
@@ -6380,7 +6444,8 @@
       "source": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/paper/9918deb5feba3d3e372deddaffca99399ef2528c",
       "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-    }
+    },
+    "concept_ids": []
   },
   {
     "title": "Controllable Summarization with Constrained Markov Decision Process",
@@ -6398,7 +6463,10 @@
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/reward_function"
+    ]
   },
   {
     "title": "Real-time energy management of photovoltaic-assisted electric vehicle charging station by markov decision process",
@@ -6418,7 +6486,8 @@
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": []
   },
   {
     "title": "Markov Decision Process-Based Resilience Enhancement for Distribution Systems: An Approximate Dynamic Programming Approach",
@@ -6439,7 +6508,10 @@
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/approximate_dynamic_programming"
+    ]
   },
   {
     "title": "Markov Decision Process for Image-Guided Additive Manufacturing",
@@ -6457,7 +6529,8 @@
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": []
   },
   {
     "title": "Optimizing Maintenance Decision in Rails: A Markov Decision Process Approach",
@@ -6475,7 +6548,8 @@
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": []
   },
   {
     "title": "A numerical study of Markov decision process algorithms for multi-component replacement problems",
@@ -6499,7 +6573,10 @@
       "source": "Semantic Scholar",
       "url": "https://www.semanticscholar.org/paper/b81d52726a592e422f5ef4ec2c1c43523db77838",
       "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-    }
+    },
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/policy_iteration"
+    ]
   },
   {
     "title": "A Markov decision process model for equitable distribution of supplies under uncertainty",
@@ -6516,7 +6593,8 @@
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": false
+    "has_abstract": false,
+    "concept_ids": []
   },
   {
     "title": "Markov Decision Process Measurement Model",
@@ -6537,7 +6615,8 @@
       "source": "Crossref",
       "url": "https://api.crossref.org/works/10.1007%2Fs11336-017-9570-0",
       "retrieved_at": "2026-11-27T03:10:35.520513+00:00"
-    }
+    },
+    "concept_ids": []
   },
   {
     "title": "Adapting Markov Decision Process for Search Result Diversification",
@@ -6558,7 +6637,10 @@
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
     ],
-    "has_abstract": true
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/continuous_state"
+    ]
   },
   {
     "title": "Markov Decision Process",
@@ -6571,6 +6653,860 @@
     "source_id": "ZEI5QkJDREQ5RkU",
     "cache_sources": [
       "data/acemap_cache/a750327a148c749d92995324cb6cff1fe7d0cffe558d4ac148434cab02a1d919.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "The Striatum Organizes 3D Behavior via Moment-to-Moment Action Selection",
+    "year": 2018,
+    "doi": "10.1016/j.cell.2018.04.019",
+    "url": "https://doi.org/10.1016/j.cell.2018.04.019",
+    "authors": [
+      "Jeffrey E. Markowitz",
+      "Winthrop F. Gillis",
+      "Celia Beron",
+      "Shay Q. Neufeld",
+      "Keiramarie Robertson",
+      "Neha D. Bhagat",
+      "Ralph E. Peterson",
+      "Emalee Peterson",
+      "Minsuk Hyun",
+      "Scott W. Linderman",
+      "Bernardo L. Sabatini",
+      "Sandeep Robert Datta"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.cell.2018.04.019",
+    "source_id": "ZDlGN0JEQURHOEI",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "A multilevel multimodal circuit enhances action selection in Drosophila",
+    "year": 2015,
+    "doi": "10.1038/nature14297",
+    "url": "https://doi.org/10.1038/nature14297",
+    "authors": [
+      "Tomoko Ohyama",
+      "Casey M Schneider-Mizell",
+      "Richard D. Fetter",
+      "Javier Valdés-Alemán",
+      "Romain Franconville",
+      "Marta Rivera-Alba",
+      "Brett D. Mensh",
+      "Kristin Branson",
+      "J. Simpson",
+      "James W. Truman",
+      "Albert Cardona",
+      "Marta Zlatic"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nature14297",
+    "source_id": "ZDk3RkVDQkE4QUU",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Cortical mechanisms of action selection: the affordance competition hypothesis",
+    "year": 2007,
+    "doi": "10.1098/rstb.2007.2054",
+    "url": "https://doi.org/10.1098/rstb.2007.2054",
+    "authors": [
+      "Paul Cisek"
+    ],
+    "abstract": "At every moment, the natural world presents animals with two fundamental pragmatic problems: selection between actions that are currently possible and specification of the parameters or metrics of those actions. It is commonly suggested that the brain addresses these by first constructing representations of the world on which to build knowledge and make a decision, and then by computing and executing an action plan. However, neurophysiological data argue against this serial viewpoint. In contrast, it is proposed here that the brain processes sensory information to specify, in parallel, several potential actions that are currently available. These potential actions compete against each other for further processing, while information is collected to bias this competition until a single response is selected. The hypothesis suggests that the dorsal visual system specifies actions which compete against each other within the fronto-parietal cortex, while a variety of biasing influences are provided by prefrontal regions and the basal ganglia. A computational model is described, which illustrates how this competition may take place in the cerebral cortex. Simulations of the model capture qualitative features of neurophysiological data and reproduce various behavioural phenomena.",
+    "paper_id": "doi:10.1098/rstb.2007.2054",
+    "source_id": "ZDk3Q0NCRUE3RkQ",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Weakly Supervised Action Selection Learning in Video",
+    "year": 2021,
+    "doi": "10.1109/cvpr46437.2021.00750",
+    "url": "https://doi.org/10.1109/cvpr46437.2021.00750",
+    "authors": [
+      "W. F. Mader",
+      "Satya Krishna Gorti",
+      "Maksims Volkovs",
+      "Guangwei Yu"
+    ],
+    "abstract": "Localizing actions in video is a core task in computer vision. The weakly supervised temporal localization problem investigates whether this task can be adequately solved with only video-level labels, significantly reducing the amount of expensive and error-prone annotation that is required. A common approach is to train a frame-level classifier where frames with the highest class probability are selected to make a video-level prediction. Frame-level activations are then used for localization. However, the absence of frame-level annotations cause the classifier to impart class bias on every frame. To address this, we propose the Action Selection Learning (ASL) approach to capture the general concept of action, a property we refer to as \"actionness\". Under ASL, the model is trained with a novel class-agnostic task to predict which frames will be selected by the classifier. Empirically, we show that ASL outperforms leading baselines on two popular bench-marks THUMOS-14 and ActivityNet-1.2, with 10.3% and 5.7% relative improvement respectively. We further analyze the properties of ASL and demonstrate the importance of actionness. Full code for this work is available here: https://github.com/layer6ai-labs/ASL.",
+    "paper_id": "doi:10.1109/cvpr46437.2021.00750",
+    "source_id": "ZEE4RUNDRjc3QkI",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "A competitive model for striatal action selection",
+    "year": 2018,
+    "doi": "10.1016/j.brainres.2018.10.009",
+    "url": "https://doi.org/10.1016/j.brainres.2018.10.009",
+    "authors": [
+      "Sebastiano Bariselli",
+      "Wambura Fobbs",
+      "Meaghan C. Creed",
+      "Alexxai V. Kravitz"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.brainres.2018.10.009",
+    "source_id": "ZDlGR0NDQjdDQUE",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "A spike-timing mechanism for action selection",
+    "year": 2014,
+    "doi": "10.1038/nn.3741",
+    "url": "https://doi.org/10.1038/nn.3741",
+    "authors": [
+      "Catherine R. von Reyn",
+      "Patrick Breads",
+      "Martin Y. Peek",
+      "Grace Zhiyu Zheng",
+      "W. Ryan Williamson",
+      "Alyson L. Yee",
+      "Anthony Leonardo",
+      "Gwyneth M Card"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nn.3741",
+    "source_id": "ZDhHRUVERUNDREc",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "The Anterior Cingulate Cortex Predicts Future States to Mediate Model-Based Action Selection",
+    "year": 2020,
+    "doi": "10.1016/j.neuron.2020.10.013",
+    "url": "https://doi.org/10.1016/j.neuron.2020.10.013",
+    "authors": [
+      "Thomas Akam",
+      "Ines Rodrigues-Vaz",
+      "Ivo M. Marcelo",
+      "Xiangyu Zhang",
+      "Michael Pereira",
+      "Rodrigo F. Oliveira",
+      "Peter Dayan",
+      "Rui M. Costa"
+    ],
+    "abstract": "Behavioral control is not unitary. It comprises parallel systems, model based and model free, that respectively generate flexible and habitual behaviors. Model-based decisions use predictions of the specific consequences of actions, but how these are implemented in the brain is poorly understood. We used calcium imaging and optogenetics in a sequential decision task for mice to show that the anterior cingulate cortex (ACC) predicts the state that actions will lead to, not simply whether they are good or bad, and monitors whether outcomes match these predictions. ACC represents the complete state space of the task, with reward signals that depend strongly on the state where reward is obtained but minimally on the preceding choice. Accordingly, ACC is necessary only for updating model-based strategies, not for basic reward-driven action reinforcement. These results reveal that ACC is a critical node in model-based control, with a specific role in predicting future states given chosen actions.",
+    "paper_id": "doi:10.1016/j.neuron.2020.10.013",
+    "source_id": "ZEE3R0U4N0NBN0Y",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection",
+      "https://cso.kmi.open.ac.uk/topics/model_free"
+    ]
+  },
+  {
+    "title": "Policy compression: An information bottleneck in action selection",
+    "year": 2021,
+    "doi": "10.1016/bs.plm.2021.02.004",
+    "url": "https://doi.org/10.1016/bs.plm.2021.02.004",
+    "authors": [
+      "Lucy Lai",
+      "Samuel J. Gershman"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/bs.plm.2021.02.004",
+    "source_id": "ZEE4Q0dEN0NEQ0Q",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Mushroom body output neurons encode valence and guide memory-based action selection in Drosophila",
+    "year": 2014,
+    "doi": "10.7554/elife.04580",
+    "url": "https://doi.org/10.7554/elife.04580",
+    "authors": [
+      "Yoshinori Aso",
+      "Divya Sitaraman",
+      "Toshiharu Ichinose",
+      "Karla R. Kaun",
+      "Katrin Vogt",
+      "Ghislain Belliart-Guérin",
+      "Pierre-Yves Plaçais",
+      "Alice A. Robie",
+      "Nobuhiro Yamagata",
+      "Christopher Schnaitmann",
+      "William J. Rowell",
+      "Rebecca M. Johnston",
+      "Teri-T B. Ngo",
+      "Nan Chen",
+      "Wyatt Korff",
+      "Michael N. Nitabach",
+      "Ulrike Heberlein",
+      "Thomas Préat",
+      "Kristin Branson",
+      "Hiromu Tanimoto",
+      "Gerald M. Rubin"
+    ],
+    "abstract": "Animals discriminate stimuli, learn their predictive value and use this knowledge to modify their behavior. In Drosophila, the mushroom body (MB) plays a key role in these processes. Sensory stimuli are sparsely represented by ∼2000 Kenyon cells, which converge onto 34 output neurons (MBONs) of 21 types. We studied the role of MBONs in several associative learning tasks and in sleep regulation, revealing the extent to which information flow is segregated into distinct channels and suggesting possible roles for the multi-layered MBON network. We also show that optogenetic activation of MBONs can, depending on cell type, induce repulsion or attraction in flies. The behavioral effects of MBON perturbation are combinatorial, suggesting that the MBON ensemble collectively represents valence. We propose that local, stimulus-specific dopaminergic modulation selectively alters the balance within the MBON network for those stimuli. Our results suggest that valence encoded by the MBON ensemble biases memory-based action selection.",
+    "paper_id": "doi:10.7554/elife.04580",
+    "source_id": "ZDhHR0dHRkNDQkE",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Dynamic Nigrostriatal Dopamine Biases Action Selection",
+    "year": 2017,
+    "doi": "10.1016/j.neuron.2017.02.029",
+    "url": "https://doi.org/10.1016/j.neuron.2017.02.029",
+    "authors": [
+      "Christopher D. Howard",
+      "Hao Li",
+      "Claire E. Geddes",
+      "Xin Jin"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neuron.2017.02.029",
+    "source_id": "ZDlDRzlFODdERDk",
+    "cache_sources": [
+      "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Neural Control of Action Selection Among Innate Behaviors",
+    "year": 2022,
+    "doi": "10.1007/s12264-022-00886-x",
+    "url": "https://doi.org/10.1007/s12264-022-00886-x",
+    "authors": [
+      "Xinyu Jiang",
+      "Yufeng Pan"
+    ],
+    "abstract": "Abstract Nervous systems must not only generate specific adaptive behaviors, such as reproduction, aggression, feeding, and sleep, but also select a single behavior for execution at any given time, depending on both internal states and external environmental conditions. Despite their tremendous biological importance, the neural mechanisms of action selection remain poorly understood. In the past decade, studies in the model animal Drosophila melanogaster have demonstrated valuable neural mechanisms underlying action selection of innate behaviors. In this review, we summarize circuit mechanisms with a particular focus on a small number of sexually dimorphic neurons in controlling action selection among sex, fight, feeding, and sleep behaviors in both sexes of flies. We also discuss potentially conserved circuit configurations and neuromodulation of action selection in both the fly and mouse models, aiming to provide insights into action selection and the sexually dimorphic prioritization of innate behaviors.",
+    "paper_id": "doi:10.1007/s12264-022-00886-x",
+    "source_id": "ZEI5RjhFN0JCREY",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "SMART Frame Selection for Action Recognition",
+    "year": 2021,
+    "doi": "10.1609/aaai.v35i2.16235",
+    "url": "https://doi.org/10.1609/aaai.v35i2.16235",
+    "authors": [
+      "Shreyank N Gowda",
+      "Marcus Rohrbach",
+      "Laura Sevilla-Lara"
+    ],
+    "abstract": "Video classification is computationally expensive. In this paper, we address theproblem of frame selection to reduce the computational cost of video classification.Recent work has successfully leveraged frame selection for long, untrimmed videos,where much of the content is not relevant, and easy to discard. In this work, however,we focus on the more standard short, trimmed video classification problem. Weargue that good frame selection can not only reduce the computational cost of videoclassification but also increase the accuracy by getting rid of frames that are hard toclassify. In contrast to previous work, we propose a method that instead of selectingframes by considering one at a time, considers them jointly. This results in a moreefficient selection, where “good\" frames are more effectively distributed over thevideo, like snapshots that tell a story. We call the proposed frame selection SMARTand we test it in combination with different backbone architectures and on multiplebenchmarks (Kinetics [5], Something-something [14], UCF101 [31]). We showthat the SMART frame selection consistently improves the accuracy compared toother frame selection strategies while reducing the computational cost by a factorof 4 to 10 times. Additionally, we show that when the primary goal is recognitionperformance, our selection strategy can improve over recent state-of-the-art modelsand frame selection strategies on various benchmarks (UCF101, HMDB51 [21],FCVID [17], and ActivityNet [4]).",
+    "paper_id": "doi:10.1609/aaai.v35i2.16235",
+    "source_id": "ZEE4RUU4QjhBRkQ",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": []
+  },
+  {
+    "title": "History-based action selection bias in posterior parietal cortex",
+    "year": 2017,
+    "doi": "10.1038/s41467-017-01356-z",
+    "url": "https://doi.org/10.1038/s41467-017-01356-z",
+    "authors": [
+      "Eun Jung Hwang",
+      "Jeffrey E. Dahlen",
+      "Madan Mukundan",
+      "Takaki Komiyama"
+    ],
+    "abstract": "Making decisions based on choice-outcome history is a crucial, adaptive ability in life. However, the neural circuit mechanisms underlying history-dependent decision-making are poorly understood. In particular, history-related signals have been found in many brain areas during various decision-making tasks, but the causal involvement of these signals in guiding behavior is unclear. Here we addressed this issue utilizing behavioral modeling, two-photon calcium imaging, and optogenetic inactivation in mice. We report that a subset of neurons in the posterior parietal cortex (PPC) closely reflect the choice-outcome history and history-dependent decision biases, and PPC inactivation diminishes the history dependency of choice. Specifically, many PPC neurons show history- and bias-tuning during the inter-trial intervals (ITI), and history dependency of choice is affected by PPC inactivation during ITI and not during trial. These results indicate that PPC is a critical region mediating the subjective use of history in biasing action selection.",
+    "paper_id": "doi:10.1038/s41467-017-01356-z",
+    "source_id": "ZDlFREM4ODlFOUc",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "The Psychology of Reaching: Action Selection, Movement Implementation, and Sensorimotor Learning",
+    "year": 2020,
+    "doi": "10.1146/annurev-psych-010419-051053",
+    "url": "https://doi.org/10.1146/annurev-psych-010419-051053",
+    "authors": [
+      "Hyosub E. Kim",
+      "Guy Avraham",
+      "Richard B. Ivry"
+    ],
+    "abstract": "The study of motor planning and learning in humans has undergone a dramatic transformation in the 20 years since this journal's last review of this topic. The behavioral analysis of movement, the foundational approach for psychology, has been complemented by ideas from control theory, computer science, statistics, and, most notably, neuroscience. The result of this interdisciplinary approach has been a focus on the computational level of analysis, leading to the development of mechanistic models at the psychological level to explain how humans plan, execute, and consolidate skilled reaching movements. This review emphasizes new perspectives on action selection and motor planning, research that stands in contrast to the previously dominant representation-based perspective of motor programming, as well as an emerging literature highlighting the convergent operation of multiple processes in sensorimotor learning.",
+    "paper_id": "doi:10.1146/annurev-psych-010419-051053",
+    "source_id": "ZEE3RkZFQ0Q3Rkc",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "A connectome of the Drosophila central complex reveals network motifs suitable for flexible navigation and context-dependent action selection",
+    "year": 2021,
+    "doi": "10.7554/elife.66039",
+    "url": "https://doi.org/10.7554/elife.66039",
+    "authors": [
+      "Brad K. Hulse",
+      "Hannah Haberkern",
+      "Romain Franconville",
+      "Daniel B. Turner‐Evans",
+      "Shin-ya Takemura",
+      "Tanya Wolff",
+      "Marcella Noorman",
+      "Marisa Dreher",
+      "Chuntao Dan",
+      "Ruchi Parekh",
+      "Ann M. Hermundstad",
+      "Gerald M. Rubin",
+      "Vivek Jayaraman"
+    ],
+    "abstract": "Flexible behaviors over long timescales are thought to engage recurrent neural networks in deep brain regions, which are experimentally challenging to study. In insects, recurrent circuit dynamics in a brain region called the central complex (CX) enable directed locomotion, sleep, and context- and experience-dependent spatial navigation. We describe the first complete electron microscopy-based connectome of the",
+    "paper_id": "doi:10.7554/elife.66039",
+    "source_id": "ZEE5N0Y5RERFRTg",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Controllability governs the balance between Pavlovian and instrumental action selection",
+    "year": 2019,
+    "doi": "10.1038/s41467-019-13737-7",
+    "url": "https://doi.org/10.1038/s41467-019-13737-7",
+    "authors": [
+      "Hayley M. Dorfman",
+      "Samuel J. Gershman"
+    ],
+    "abstract": "Abstract A Pavlovian bias to approach reward-predictive cues and avoid punishment-predictive cues can conflict with instrumentally-optimal actions. Here, we propose that the brain arbitrates between Pavlovian and instrumental control by inferring which is a better predictor of reward. The instrumental predictor is more flexible; it can learn values that depend on both stimuli and actions, whereas the Pavlovian predictor learns values that depend only on stimuli. The arbitration theory predicts that the Pavlovian predictor will be favored when rewards are relatively uncontrollable, because the additional flexibility of the instrumental predictor is not useful. Consistent with this hypothesis, we find that the Pavlovian approach bias is stronger under low control compared to high control contexts.",
+    "paper_id": "doi:10.1038/s41467-019-13737-7",
+    "source_id": "ZDlHR0NDQ0VGRkc",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Conjunctive representations that integrate stimuli, responses, and rules are critical for action selection",
+    "year": 2020,
+    "doi": "10.1073/pnas.1922166117",
+    "url": "https://doi.org/10.1073/pnas.1922166117",
+    "authors": [
+      "Atsushi Kikumoto",
+      "Ulrich Mayr"
+    ],
+    "abstract": "People can use abstract rules to flexibly configure and select actions for specific situations, yet how exactly rules shape actions toward specific sensory and/or motor requirements remains unclear. Both research from animal models and human-level theories of action control point to the role of highly integrated, conjunctive representations, sometimes referred to as event files. These representations are thought to combine rules with other, goal-relevant sensory and motor features in a nonlinear manner and represent a necessary condition for action selection. However, so far, no methods exist to track such representations in humans during action selection with adequate temporal resolution. Here, we applied time-resolved representational similarity analysis to the spectral-temporal profiles of electroencephalography signals while participants performed a cued, rule-based action selection task. In two experiments, we found that conjunctive representations were active throughout the entire selection period and were functionally dissociable from the representation of constituent features. Specifically, the strength of conjunctions was a highly robust predictor of trial-by-trial variability in response times and was selectively related to an important behavioral indicator of conjunctive representations, the so-called partial-overlap priming pattern. These results provide direct evidence for conjunctive representations as critical precursors of action selection in humans.",
+    "paper_id": "doi:10.1073/pnas.1922166117",
+    "source_id": "ZEE3OEVFQkRBOTg",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Distinct roles of dorsal and ventral subthalamic neurons in action selection and cancellation",
+    "year": 2021,
+    "doi": "10.1016/j.neuron.2020.12.025",
+    "url": "https://doi.org/10.1016/j.neuron.2020.12.025",
+    "authors": [
+      "Clayton P. Mosher",
+      "Adam N. Mamelak",
+      "Mahsa Malekmohammadi",
+      "Nader Pouratian",
+      "Ueli Rutishauser"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neuron.2020.12.025",
+    "source_id": "ZEE4OUQ4OEY5RkE",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": false,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Ascending neurons convey behavioral state to integrative sensory and action selection brain regions",
+    "year": 2023,
+    "doi": "10.1038/s41593-023-01281-z",
+    "url": "https://doi.org/10.1038/s41593-023-01281-z",
+    "authors": [
+      "Chin‐Lin Chen",
+      "Florian Aymanns",
+      "Ryo Minegishi",
+      "Victor Daniel Vasquez Matsuda",
+      "Nicolas Talabot",
+      "Semih Günel",
+      "Barry J. Dickson",
+      "Pavan P Ramdya"
+    ],
+    "abstract": "Knowing one's own behavioral state has long been theorized as critical for contextualizing dynamic sensory cues and identifying appropriate future behaviors. Ascending neurons (ANs) in the motor system that project to the brain are well positioned to provide such behavioral state signals. However, what ANs encode and where they convey these signals remains largely unknown. Here, through large-scale functional imaging in behaving animals and morphological quantification, we report the behavioral encoding and brain targeting of hundreds of genetically identifiable ANs in the adult fly, Drosophila melanogaster. We reveal that ANs encode behavioral states, specifically conveying self-motion to the anterior ventrolateral protocerebrum, an integrative sensory hub, as well as discrete actions to the gnathal ganglia, a locus for action selection. Additionally, AN projection patterns within the motor system are predictive of their encoding. Thus, ascending populations are well poised to inform distinct brain hubs of self-motion and ongoing behaviors and may provide an important substrate for computations that are required for adaptive behavior.",
+    "paper_id": "doi:10.1038/s41593-023-01281-z",
+    "source_id": "ZEJBRDdEODlCOUc",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Towards morally sensitive action selection for autonomous social robots",
+    "year": 2015,
+    "doi": "10.1109/roman.2015.7333661",
+    "url": "https://doi.org/10.1109/roman.2015.7333661",
+    "authors": [
+      "Matthias Scheutz",
+      "Bertram F. Malle",
+      "Gordon Briggs"
+    ],
+    "abstract": "Autonomous social robots embedded in human societies have to be sensitive to human social interactions and thus to moral norms and principles guiding these interactions. Actions that violate norms can lead to the violator being blamed. Robots thus need to be able to anticipate possible norm violations and attempt to prevent them while they execute actions. If norm violations cannot be prevented (e.g., in a moral dilemma situation in which every action leads to a norm violation), then the robot needs to be able to justify the action to address any potential blame. In this paper, we present a first attempt at an action execution system for social robots that can (a) detect (some) norm violations, (b) consult an ethical reasoner for guidance on what to do in moral dilemma situations, and (c) it can keep track of execution traces and any resulting states that might have violated norms in order to produce justifications.",
+    "paper_id": "doi:10.1109/roman.2015.7333661",
+    "source_id": "ZDk4QTlEQ0NCQUc",
+    "cache_sources": [
+      "data/acemap_cache/dae9793f1dcc4428a39d273c225178615ba54bb6c5d789f23abca68de484fcb4.json"
+    ],
+    "has_abstract": true,
+    "concept_ids": [
+      "https://cso.kmi.open.ac.uk/topics/action_selection"
+    ]
+  },
+  {
+    "title": "Soft Actor-Critic Algorithms and Applications",
+    "year": 2018,
+    "doi": "10.48550/arxiv.1812.05905",
+    "url": "https://arxiv.org/abs/1812.05905",
+    "authors": [
+      "Tuomas Haarnoja",
+      "Aurick Zhou",
+      "Kristian Hartikainen",
+      "George Tucker",
+      "Sehoon Ha",
+      "Jie Tan",
+      "Vikash Kumar",
+      "Henry Zhu",
+      "Abhishek Gupta",
+      "Pieter Abbeel",
+      "Sergey Levine"
+    ],
+    "abstract": "Model-free deep reinforcement learning (RL) algorithms have been successfully applied to a range of challenging sequential decision making and control tasks. However, these methods typically suffer from two major challenges: high sample complexity and brittleness to hyperparameters. Both of these challenges limit the applicability of such methods to real-world domains. In this paper, we describe Soft Actor-Critic (SAC), our recently introduced off-policy actor-critic algorithm based on the maximum entropy RL framework. In this framework, the actor aims to simultaneously maximize expected return and entropy. That is, to succeed at the task while acting as randomly as possible. We extend SAC to incorporate a number of modifications that accelerate training and improve stability with respect to the hyperparameters, including a constrained formulation that automatically tunes the temperature hyperparameter. We systematically evaluate SAC on a range of benchmark tasks, as well as real-world challenging tasks such as locomotion for a quadrupedal robot and robotic manipulation with a dexterous hand. With these improvements, SAC achieves state-of-the-art performance, outperforming prior on-policy and off-policy methods in sample-efficiency and asymptotic performance. Furthermore, we demonstrate that, in contrast to other off-policy algorithms, our approach is very stable, achieving similar performance across different random seeds. These results suggest that SAC is a promising candidate for learning in real-world robotics tasks.",
+    "paper_id": "doi:10.48550/arxiv.1812.05905",
+    "source_id": "ZDlHN0I5QkQ3R0Q",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Actor-critic algorithms",
+    "year": 2002,
+    "doi": "",
+    "url": "https://papers.nips.cc/paper/1786-actor-critic-algorithms.pdf",
+    "authors": [
+      "Vijay R. Konda",
+      "John N. Tsitsiklis"
+    ],
+    "abstract": "Many complex decision making problems like scheduling in manufacturing systems, portfolio management in finance, admission control in communication networks etc., with clear and precise objectives, can be formulated as stochastic dynamic programming problems in which the objective of decision making is to maximize a single “overall” reward. In these formulations, finding an optimal decision policy involves computing a certain “value function” which assigns to each state the optimal reward one would obtain if the system was started from that state. This function then naturally prescribes the optimal policy, which is to take decisions that drive the system to states with maximum value. \r\nFor many practical problems, the computation of the exact value function is intractable, analytically and numerically, due to the enormous size of the state space. Therefore one has to resort to one of the following approximation methods to find a good sub-optimal policy: (1) Approximate the value function. (2) Restrict the search for a good policy to a smaller family of policies. \r\nIn this thesis, we propose and study actor-critic algorithms which combine the above two approaches with simulation to find the best policy among a parameterized class of policies. Actor-critic algorithms have two learning units: an actor and a critic. An actor is a decision maker with a tunable parameter. A critic is a function approximator. The critic tries to approximate the value function of the policy used by the actor, and the actor in turn tries to improve its policy based on the current approximation provided by the critic. Furthermore, the critic evolves on a faster time-scale than the actor. \r\nWe propose several variants of actor-critic algorithms. In all the variants, the critic uses Temporal Difference (TD) learning with linear function approximation. Some of the variants are inspired by a new geometric interpretation of the formula for the gradient of the overall reward with respect to the actor parameters. This interpretation suggests a natural set of basis functions for the critic, determined by the family of policies parameterized by the actor's parameters. We concentrate on the average expected reward criterion but we also show how the algorithms can be modified for other objective criteria. We prove convergence of the algorithms for problems with general (finite, countable, or continuous) state and decision spaces. \r\nTo compute the rate of convergence (ROC) of our algorithms, we develop a general theory of the ROC of two-time-scale algorithms and we apply it to study our algorithms. In the process, we study the ROC of TD learning and compare it with related methods such as Least Squares TD (LSTD). We study the effect of the basis functions used for linear function approximation on the ROC of TD. We also show that the ROC of actor-critic algorithms does not depend on the actual basis functions used in the critic but depends only on the subspace spanned by them and study this dependence. \r\nFinally, we compare the performance of our algorithms with other algorithms that optimize over a parameterized family of policies. We show that when only the “natural” basis functions are used for the critic, the rate of convergence of the actor critic algorithms is the same as that of certain stochastic gradient descent algorithms. However, with appropriate additional basis functions for the critic, we show that our algorithms outperform the existing ones in terms of ROC. (Copies available exclusively from MIT Libraries, Rm. 14-0551, Cambridge, MA 02139-4307. Ph. 617-253-5668; Fax 617-253-1690.)",
+    "paper_id": "id:ZDk4Q0RFQUU5QUM",
+    "source_id": "ZDk4Q0RFQUU5QUM",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Natural actor–critic algorithms",
+    "year": 2009,
+    "doi": "10.1016/j.automatica.2009.07.008",
+    "url": "https://doi.org/10.1016/j.automatica.2009.07.008",
+    "authors": [
+      "Shalabh Bhatnagar",
+      "Richard Sutton",
+      "Mohammad Ghavamzadeh",
+      "Mark Lee"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.automatica.2009.07.008",
+    "source_id": "ZDk3R0JBRkVFOUc",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "A Robust Approach for Continuous Interactive Actor-Critic Algorithms",
+    "year": 2021,
+    "doi": "10.1109/access.2021.3099071",
+    "url": "https://doi.org/10.1109/access.2021.3099071",
+    "authors": [
+      "Cristian Millán-Arias",
+      "Bruno Fernandes",
+      "Francisco Cruz",
+      "Richard Dazeley",
+      "Sérgio Fernandes"
+    ],
+    "abstract": "Reinforcement learning refers to a machine learning paradigm in which an agent interacts with the environment to learn how to perform a task. The characteristics of the environment may change over time or be affected by disturbances not controlled, avoiding the agent finding a proper policy. Some approaches attempt to address these problems, as interactive reinforcement learning, where an external entity helps the agent learn through advice. Other approaches, such as robust reinforcement learning, allow the agent to learn the task, acting in a disturbed environment. In this paper, we propose an approach that addresses interactive reinforcement learning problems in a dynamic environment, where advice provides information on the task and the dynamics of the environment. Thus, an agent learns a policy in a disturbed environment while receiving advice. We implement our approach in the dynamic version of the cart-pole balancing task and a simulated robotic arm dynamic environment to organize objects. Our results show that the proposed approach allows an agent to complete the task satisfactorily in a dynamic, continuous state-action domain. Moreover, experimental results suggest agents trained with our approach are less sensitive to changes in the characteristics of the environment than interactive reinforcement learning agents.",
+    "paper_id": "doi:10.1109/access.2021.3099071",
+    "source_id": "ZEE4RkQ3QUM4QkY",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+    "year": 2018,
+    "doi": "10.48550/arxiv.1801.01290",
+    "url": "https://arxiv.org/abs/1801.01290",
+    "authors": [
+      "Tuomas Haarnoja",
+      "Aurick Zhou",
+      "Pieter Abbeel",
+      "Sergey Levine"
+    ],
+    "abstract": "Model-free deep reinforcement learning (RL) algorithms have been demonstrated on a range of challenging decision making and control tasks. However, these methods typically suffer from two major challenges: very high sample complexity and brittle convergence properties, which necessitate meticulous hyperparameter tuning. Both of these challenges severely limit the applicability of such methods to complex, real-world domains. In this paper, we propose soft actor-critic, an off-policy actor-critic deep RL algorithm based on the maximum entropy reinforcement learning framework. In this framework, the actor aims to maximize expected reward while also maximizing entropy. That is, to succeed at the task while acting as randomly as possible. Prior deep RL methods based on this framework have been formulated as Q-learning methods. By combining off-policy updates with a stable stochastic actor-critic formulation, our method achieves state-of-the-art performance on a range of continuous control benchmark tasks, outperforming prior on-policy and off-policy methods. Furthermore, we demonstrate that, in contrast to other off-policy algorithms, our approach is very stable, achieving very similar performance across different random seeds.",
+    "paper_id": "doi:10.48550/arxiv.1801.01290",
+    "source_id": "ZDlFRjhFOUREOUQ",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Addressing Function Approximation Error in Actor-Critic Methods",
+    "year": 2018,
+    "doi": "10.48550/arxiv.1802.09477",
+    "url": "https://arxiv.org/abs/1802.09477",
+    "authors": [
+      "Scott Fujimoto",
+      "Herke van Hoof",
+      "David Meger"
+    ],
+    "abstract": "In value-based reinforcement learning methods such as deep Q-learning, function approximation errors are known to lead to overestimated value estimates and suboptimal policies. We show that this problem persists in an actor-critic setting and propose novel mechanisms to minimize its effects on both the actor and the critic. Our algorithm builds on Double Q-learning, by taking the minimum value between a pair of critics to limit overestimation. We draw the connection between target networks and overestimation bias, and suggest delaying policy updates to reduce per-update error and further improve performance. We evaluate our method on the suite of OpenAI gym tasks, outperforming the state of the art in every environment tested.",
+    "paper_id": "doi:10.48550/arxiv.1802.09477",
+    "source_id": "ZDlFRkVHQUZEQjk",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Distillation and Ordinary Federated Learning Actor-Critic Algorithms in Heterogeneous UAV-Aided Networks",
+    "year": 2023,
+    "doi": "10.1109/access.2023.3273123",
+    "url": "https://doi.org/10.1109/access.2023.3273123",
+    "authors": [
+      "Maedeh Nasr-Azadani",
+      "Jamshid Abouei",
+      "Konstantinos N. Plataniotis"
+    ],
+    "abstract": "In recent years, there has been growing enthusiasm for employing Unmanned Aerial Vehicles (UAVs) as an innovative technology with significant potential for the next generation of wireless networks. Hence, the Quality of Service (QoS) of clients within the Internet of Things (IoT) infrastructure can be considerably enhanced by integrating UAVs into wireless systems. However, maximizing QoS and ensuring user information security poses significant challenges in determining the trajectory of UAVs, as they need to account for the mobility and density of users. This article addresses this issue and considers a heterogeneous UAV-assisted network in which UAVs as Base Stations (BSs) have the role of finding the best trajectory based on the movement and density of Ground Users (GUs) in a way that the enhancement of the security of the covered users' information and QoS is guaranteed. To achieve these objectives, we first introduce the Actor-Critic (AC) scheme for the optimal trajectory of UAVs due to the use of a continuous environment with a large number of states and actions. In addition, the accuracy and learning speed of the agent in AC algorithms is higher than in other Reinforcement Learning (RL) schemes. Then, the combination of ordinary Federated Learning (FL) and Distillation Federated Learning (DFL) algorithms with AC is presented to increase the security of users' data, the learning speed of UAVs, and improve the QoS of GUs. In the FL scheme, access to the principal information of users is limited, but it cannot prevent reverse engineering techniques to attain users' data. To intercept such incidents, we use the DFL scheme. Due to the dynamic nature of weight updating in the neural network, this method is associated with a low hacking probability. Simulation results demonstrate that utilizing FL- and DFL-AC algorithms can significantly enhance the learning speed of the proposed schemes, while increasing the downlink rate of users by approximately 1.1% and 1.5%, respectively, compared to the AC method.",
+    "paper_id": "doi:10.1109/access.2023.3273123",
+    "source_id": "ZEJBRjhHRjlGQ0Q",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Variance-constrained actor-critic algorithms for discounted and average reward MDPs",
+    "year": 2016,
+    "doi": "10.1007/s10994-016-5569-5",
+    "url": "https://doi.org/10.1007/s10994-016-5569-5",
+    "authors": [
+      "L. A. Prashanth",
+      "Mohammad Ghavamzadeh"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s10994-016-5569-5",
+    "source_id": "ZDlHREFGQ0Q4R0c",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms",
+    "year": 2022,
+    "doi": "10.1609/aaai.v36i8.20908",
+    "url": "https://doi.org/10.1609/aaai.v36i8.20908",
+    "authors": [
+      "Liyuan Zheng",
+      "Tanner Fiez",
+      "Zane Alumbaugh",
+      "Benjamin J. Chasnov",
+      "Lillian J. Ratliff"
+    ],
+    "abstract": "The hierarchical interaction between the actor and critic in actor-critic based reinforcement learning algorithms naturally lends itself to a game-theoretic interpretation. We adopt this viewpoint and model the actor and critic interaction as a two-player general-sum game with a leader-follower structure known as a Stackelberg game. Given this abstraction, we propose a meta-framework for Stackelberg actor-critic algorithms where the leader player follows the total derivative of its objective instead of the usual individual gradient. From a theoretical standpoint, we develop a policy gradient theorem for the refined update and provide a local convergence guarantee for the Stackelberg actor-critic algorithms to a local Stackelberg equilibrium. From an empirical standpoint, we demonstrate via simple examples that the learning dynamics we study mitigate cycling and accelerate convergence compared to the usual gradient dynamics given cost structures induced by actor-critic formulations. Finally, extensive experiments on OpenAI gym environments show that Stackelberg actor-critic algorithms always perform at least as well and often significantly outperform the standard actor-critic algorithm counterparts.",
+    "paper_id": "doi:10.1609/aaai.v36i8.20908",
+    "source_id": "ZEE5N0FHQTdHQkc",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments",
+    "year": 2017,
+    "doi": "10.48550/arxiv.1706.02275",
+    "url": "https://arxiv.org/abs/1706.02275",
+    "authors": [
+      "Ryan Lowe",
+      "Yi Wu",
+      "Aviv Tamar",
+      "Jean Harb",
+      "Pieter Abbeel",
+      "Igor Mordatch"
+    ],
+    "abstract": "We explore deep reinforcement learning methods for multi-agent domains. We begin by analyzing the difficulty of traditional algorithms in the multi-agent case: Q-learning is challenged by an inherent non-stationarity of the environment, while policy gradient suffers from a variance that increases as the number of agents grows. We then present an adaptation of actor-critic methods that considers action policies of other agents and is able to successfully learn policies that require complex multi-agent coordination. Additionally, we introduce a training regimen utilizing an ensemble of policies for each agent that leads to more robust multi-agent policies. We show the strength of our approach compared to existing methods in cooperative as well as competitive scenarios, where agent populations are able to discover various physical and informational coordination strategies.",
+    "paper_id": "doi:10.48550/arxiv.1706.02275",
+    "source_id": "ZEI5R0dGNzlFR0U",
+    "cache_sources": [
+      "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Distributed Actor–Critic Algorithms for Multiagent Reinforcement Learning Over Directed Graphs",
+    "year": 2022,
+    "doi": "10.1109/tnnls.2021.3139138",
+    "url": "https://doi.org/10.1109/tnnls.2021.3139138",
+    "authors": [
+      "Pengcheng Dai",
+      "Wenwu Yu",
+      "He Wang",
+      "Simone Baldi"
+    ],
+    "abstract": "Actor–critic (AC) cooperative multiagent reinforcement learning (MARL) over directed graphs is studied in this article. The goal of the agents in MARL is to maximize the globally averaged return in a distributed way, i.e., each agent can only exchange information with its neighboring agents. AC methods proposed in the literature require the communication graphs to be undirected and the weight matrices to be doubly stochastic (more precisely, the weight matrices are row stochastic and their expectation are column stochastic). Differently from these methods, we propose a distributed AC algorithm for MARL over directed graph with fixed topology that only requires the weight matrix to be row stochastic. Then, we also study the MARL over directed graphs (possibly not connected) with changing topologies, proposing a different distributed AC algorithm based on the push-sum protocol that only requires the weight matrices to be column stochastic. Convergence of the proposed algorithms is proven for linear function approximation of the action value function. Simulations are presented to demonstrate the effectiveness of the proposed algorithms.",
+    "paper_id": "doi:10.1109/tnnls.2021.3139138",
+    "source_id": "ZEI5OUQ3Q0dERUM",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Asymptotic Convergence of Deep Multi-Agent Actor-Critic Algorithms",
+    "year": 2022,
+    "doi": "",
+    "url": "http://arxiv.org/abs/2201.00570",
+    "authors": [
+      "Adrian Redder",
+      "Arunselvan Ramaswamy",
+      "Holger Karl"
+    ],
+    "abstract": "We present sufficient conditions that ensure convergence of the multi-agent Deep Deterministic Policy Gradient (DDPG) algorithm. It is an example of one of the most popular paradigms of Deep Reinforcement Learning (DeepRL) for tackling continuous action spaces: the actor-critic paradigm. In the setting considered herein, each agent observes a part of the global state space in order to take local actions, for which it receives local rewards. For every agent, DDPG trains a local actor (policy) and a local critic (Q-function). The analysis shows that multi-agent DDPG using neural networks to approximate the local policies and critics converge to limits with the following properties: The critic limits minimize the average squared Bellman loss; the actor limits parameterize a policy that maximizes the local critic's approximation of $Q_i^*$, where $i$ is the agent index. The averaging is with respect to a probability distribution over the global state-action space. It captures the asymptotics of all local training processes. Finally, we extend the analysis to a fully decentralized setting where agents communicate over a wireless network prone to delays and losses; a typical scenario in, e.g., robotic applications.",
+    "paper_id": "id:ZEI5OTg4QjhCRjk",
+    "source_id": "ZEI5OTg4QjhCRjk",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Incremental Natural Actor-Critic Algorithms",
+    "year": 2007,
+    "doi": "",
+    "url": "http://books.nips.cc/papers/files/nips20/NIPS2007_0294.pdf",
+    "authors": [
+      "Shalabh Bhatnagar",
+      "Mohammad Ghavamzadeh",
+      "Mark Lee",
+      "Richard S. Sutton"
+    ],
+    "abstract": "We present four new reinforcement learning algorithms based on actor-critic and natural-gradient ideas, and provide their convergence proofs. Actor-critic reinforcement learning methods are online approximations to policy iteration in which the value-function parameters are estimated using temporal difference learning and the policy parameters are updated by stochastic gradient descent. Methods based on policy gradients in this way are of special interest because of their compatibility with function approximation methods, which are needed to handle large or infinite state spaces. The use of temporal difference learning in this way is of interest because in many applications it dramatically reduces the variance of the gradient estimates. The use of the natural gradient is of interest because it can produce better conditioned parameterizations and has been shown to further reduce variance in some cases. Our results extend prior two-timescale convergence results for actor-critic methods by Konda and Tsitsiklis by using temporal difference learning in the actor and by incorporating natural gradients, and they extend prior empirical studies of natural actor-critic methods by Peters, Vijayakumar and Schaal by providing the first convergence proofs and the first fully incremental algorithms.",
+    "paper_id": "id:ZDk4QURENzlHOTk",
+    "source_id": "ZDk4QURENzlHOTk",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Boosting Exploration in Actor-Critic Algorithms by Incentivizing Plausible Novel States",
+    "year": 2023,
+    "doi": "10.1109/cdc49753.2023.10383350",
+    "url": "https://doi.org/10.1109/cdc49753.2023.10383350",
+    "authors": [
+      "Chayan Banerjee",
+      "Zhiyong Chen",
+      "Nasimul Noman"
+    ],
+    "abstract": "Improvement of exploration and exploitation using more efficient samples is a critical issue in reinforcement learning algorithms. A basic strategy of a learning algorithm is to facilitate indiscriminate exploration of the entire environment state space, as well as to encourage exploration of rarely visited states rather than frequently visited ones. Under this strategy, we propose a new method to boost exploration through an intrinsic reward, based on the measurement of a state's novelty and the associated benefit of exploring the state, collectively called plausible novelty. By incentivizing exploration of plausible novel states, an actor-critic (AC) algorithm can improve its sample efficiency and, consequently, its training performance. The new method is verified through extensive simulations of continuous control tasks in MuJoCo environments, using a variety of prominent off-policy AC algorithms.",
+    "paper_id": "doi:10.1109/cdc49753.2023.10383350",
+    "source_id": "ZEJBRzg3OTc4RTk",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Toward Resilient Multi-Agent Actor-Critic Algorithms for Distributed Reinforcement Learning",
+    "year": 2020,
+    "doi": "10.23919/acc45564.2020.9147381",
+    "url": "https://doi.org/10.23919/acc45564.2020.9147381",
+    "authors": [
+      "Yixuan Lin",
+      "Shripad Gade",
+      "Romeil Sandhu",
+      "Ji Liu"
+    ],
+    "abstract": "This paper considers a distributed reinforcement learning problem in the presence of Byzantine agents. The system consists of a central coordinating authority called \"master agent\" and multiple computational entities called \"worker agents\". The master agent is assumed to be reliable, while, a small fraction of the workers can be Byzantine (malicious) adversaries. The workers are interested in cooperatively maximize a convex combination of the honest (non-malicious) worker agents' long-term returns through communication between the master agent and worker agents. A distributed actor-critic algorithm is studied which makes use of entry-wise trimmed mean. The algorithm's communication-efficiency is improved by allowing the worker agents to send only a scalar-valued variable to the master agent, instead of the entire parameter vector, at each iteration. The improved algorithm involves computing a trimmed mean over only the received scalar-valued variable. It is shown that both algorithms converge almost surely.",
+    "paper_id": "doi:10.23919/acc45564.2020.9147381",
+    "source_id": "ZEE3QkNFRDdBRkc",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Soft Actor-Critic for Discrete Action Settings",
+    "year": 2019,
+    "doi": "10.48550/arxiv.1910.07207",
+    "url": "https://arxiv.org/abs/1910.07207",
+    "authors": [
+      "Petros Christodoulou"
+    ],
+    "abstract": "Soft Actor-Critic is a state-of-the-art reinforcement learning algorithm for continuous action settings that is not applicable to discrete action settings. Many important settings involve discrete actions, however, and so here we derive an alternative version of the Soft Actor-Critic algorithm that is applicable to discrete action settings. We then show that, even without any hyperparameter tuning, it is competitive with the tuned model-free state-of-the-art on a selection of games from the Atari suite.",
+    "paper_id": "doi:10.48550/arxiv.1910.07207",
+    "source_id": "ZDlHRjg3QUVEQ0U",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Adaptive bias-variance trade-off in advantage estimator for actor–critic algorithms",
+    "year": 2023,
+    "doi": "10.1016/j.neunet.2023.10.023",
+    "url": "https://doi.org/10.1016/j.neunet.2023.10.023",
+    "authors": [
+      "Yurou Chen",
+      "Fengyi Zhang",
+      "Zhiyong Liu"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neunet.2023.10.023",
+    "source_id": "ZEJBRkY3QkdEQzk",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "Pretraining Deep Actor-Critic Reinforcement Learning Algorithms With Expert Demonstrations",
+    "year": 2018,
+    "doi": "10.48550/arxiv.1801.10459",
+    "url": "https://arxiv.org/abs/1801.10459",
+    "authors": [
+      "Xiaoqin Zhang",
+      "Huimin Ma"
+    ],
+    "abstract": "Pretraining with expert demonstrations have been found useful in speeding up the training process of deep reinforcement learning algorithms since less online simulation data is required. Some people use supervised learning to speed up the process of feature learning, others pretrain the policies by imitating expert demonstrations. However, these methods are unstable and not suitable for actor-critic reinforcement learning algorithms. Also, some existing methods rely on the global optimum assumption, which is not true in most scenarios. In this paper, we employ expert demonstrations in a actor-critic reinforcement learning framework, and meanwhile ensure that the performance is not affected by the fact that expert demonstrations are not global optimal. We theoretically derive a method for computing policy gradients and value estimators with only expert demonstrations. Our method is theoretically plausible for actor-critic reinforcement learning algorithms that pretrains both policy and value functions. We apply our method to two of the typical actor-critic reinforcement learning algorithms, DDPG and ACER, and demonstrate with experiments that our method not only outperforms the RL algorithms without pretraining process, but also is more simulation efficient.",
+    "paper_id": "doi:10.48550/arxiv.1801.10459",
+    "source_id": "ZDlFRkRGNzdFQUE",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": true
+  },
+  {
+    "title": "Natural Actor-Critic",
+    "year": 2008,
+    "doi": "10.1016/j.neucom.2007.11.026",
+    "url": "https://doi.org/10.1016/j.neucom.2007.11.026",
+    "authors": [
+      "Jan Peters",
+      "Stefan Schaal"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neucom.2007.11.026",
+    "source_id": "ZDk4RTlHREZEQkE",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
+    ],
+    "has_abstract": false
+  },
+  {
+    "title": "Actor-Critic Algorithms for Risk-Sensitive MDPs",
+    "year": 2013,
+    "doi": "",
+    "url": "https://hal.inria.fr/hal-00794721",
+    "authors": [
+      "L. A. Prashanth",
+      "Mohammad Ghavamzadeh"
+    ],
+    "abstract": "In many sequential decision-making problems we may want to manage risk by minimizing some measure of variability in rewards in addition to maximizing a standard criterion. Variance-related risk measures are among the most common risk-sensitive criteria in finance and operations research. However, optimizing many such criteria is known to be a hard problem. In this paper, we consider both discounted and average reward Markov decision processes. For each formulation, we first define a measure of variability for a policy, which in turn gives us a set of risk-sensitive criteria to optimize. For each of these criteria, we derive a formula for computing its gradient. We then devise actor-critic algorithms for estimating the gradient and updating the policy parameters in the ascent direction. We establish the convergence of our algorithms to locally risk-sensitive optimal policies. Finally, we demonstrate the usefulness of our algorithms in a traffic signal control application.",
+    "paper_id": "id:ZDk4Qjg5N0FEQjg",
+    "source_id": "ZDk4Qjg5N0FEQjg",
+    "cache_sources": [
+      "data/acemap_cache/782c70e868f916317f87962947a4a465e4afa85541e020a0b2cfc36e86586836.json"
     ],
     "has_abstract": true
   }

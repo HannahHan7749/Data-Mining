@@ -8,12 +8,13 @@ from urllib.parse import parse_qs, unquote, urlsplit
 
 from algorithms.map_layout import build_map
 from algorithms.ranking import recommend_coverage
-from backend.domains import DOMAINS, expansion, topic_tree
+from backend.domains import DOMAINS, domain_candidates, register_domain, expansion, topic_tree
 from backend.facet_search import recommend_facets
 from backend.repository import get_concepts, get_facets, get_papers
 from backend.author_hops import recommend_author_hops
 from backend.search_enhancements import compare_pilot
 from backend.paper_search import search_papers
+from backend.topic_scope import child_groups, scoped_papers
 
 ROOT = Path(__file__).resolve().parents[1]
 FRONTEND = ROOT / "frontend"
@@ -41,10 +42,12 @@ class Handler(BaseHTTPRequestHandler):
             if domain_id not in DOMAINS:
                 raise ValueError("未知研究领域")
             if request.path == "/api/health":
-                self.send_json({"status": "ok", "stage": "working"})
+                self.send_json({"status": "ok", "stage": "working", "api_version": "topic-coverage-v2"})
             elif request.path == "/api/domains":
                 self.send_json({"domains": [{"id": key, **data, "papers": len(get_papers(key))}
                                             for key, data in DOMAINS.items()]})
+            elif request.path == "/api/domain_candidates":
+                self.send_json({"candidates": domain_candidates(value("query"))})
             elif request.path == "/api/papers":
                 papers = get_papers(domain_id)
                 self.send_json({"papers": papers, "total": len(papers),
@@ -78,7 +81,23 @@ class Handler(BaseHTTPRequestHandler):
                 if not 1 <= limit <= 50:
                     raise ValueError("limit 应在 1 到 50 之间")
                 if mode == "coverage":
-                    result = recommend_coverage(papers, query=value("query"), limit=limit)
+                    requested_query = value("query").strip()
+                    topic_id = value("topic_id") or topic_tree(domain_id)["root"]
+                    papers, topic, scope = scoped_papers(papers, domain_id, topic_id)
+                    aliases = DOMAINS[domain_id].get("aliases", [])
+                    full_names = [name for name in aliases if " " in name]
+                    domain_query = min(full_names, key=len) if full_names else DOMAINS[domain_id]["root"]
+                    effective_query = requested_query or (domain_query if scope == "domain" else topic["label"])
+                    strategy = "diverse" if topic["children"] else "relevance"
+                    groups = child_groups(papers, domain_id, topic_id) if strategy == "diverse" else {}
+                    result = recommend_coverage(papers, query=effective_query, limit=limit,
+                                                strategy=strategy, groups_by_paper=groups,
+                                                include_zero_relevance=not requested_query)
+                    result["effective_query"] = effective_query
+                    result["query_source"] = "user" if requested_query else scope
+                    result["topic_id"] = topic_id
+                    result["topic_label"] = topic["label"]
+                    result["scope_total"] = len(papers)
                 elif mode == "author_hops":
                     result = recommend_author_hops(papers, value("seed_id"), limit=limit)
                 else:
@@ -98,20 +117,34 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json({"error": str(exc)}, 500)
 
     def do_POST(self):
-        if urlsplit(self.path).path != "/api/collect":
+        path = urlsplit(self.path).path
+        if path not in {"/api/collect", "/api/domains", "/api/extract_facet"}:
             self.send_json({"error": "接口不存在"}, 404)
             return
         try:
-            from backend.prepare_domain import fetch_query
             size = int(self.headers.get("Content-Length", "0"))
             if not 0 < size <= 4096:
                 raise ValueError("请求体过大或为空")
             body = json.loads(self.rfile.read(size))
+            if not isinstance(body, dict):
+                raise ValueError("请求体必须是 JSON 对象")
+            if path == "/api/domains":
+                self.send_json(register_domain(str(body.get("concept_id", ""))), 201)
+                return
             domain_id = body.get("domain", "")
             if domain_id not in DOMAINS:
                 raise ValueError("未知研究领域")
-            query = str(body.get("query", "")).strip()
-            result = fetch_query(domain_id, query, pages=2, online=True, proxy=self.server.proxy)
+            if path == "/api/extract_facet":
+                from backend.extract_facets import extract_saved_paper
+                record, cached = extract_saved_paper(domain_id, str(body.get("paper_id", "")))
+                self.send_json({"facet": record, "cached": cached})
+                return
+            from backend.prepare_domain import fetch_domain_initial, fetch_query
+            if body.get("scope") == "domain":
+                result = fetch_domain_initial(domain_id, online=True, proxy=self.server.proxy)
+            else:
+                query = str(body.get("query", "")).strip()
+                result = fetch_query(domain_id, query, pages=2, online=True, proxy=self.server.proxy)
             self.send_json(result)
         except (ValueError, json.JSONDecodeError) as exc:
             self.send_json({"error": str(exc)}, 400)

@@ -1,7 +1,7 @@
 export function renderFacets(element, data) {
   element.replaceChildren();
   if (data.status !== 'ready') {
-    element.textContent = '尚无抽取结果。可先运行离线分面抽取。';
+    element.textContent = '尚无分面结果。可点击上方按钮分析当前论文；整体相似和作者探索仍可使用。';
     return;
   }
   const source = document.createElement('p');

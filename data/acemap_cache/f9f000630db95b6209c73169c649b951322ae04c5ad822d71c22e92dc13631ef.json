@@ -1,0 +1,3643 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=path-planning&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "path-planning",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-27T14:11:12.726367+00:00",
+  "response_sha256": "2a71c519d8a388596b4485fac668989bac5e9f1753ad3511ac4f8bfad3a16d84",
+  "response": {
+    "results": [
+      {
+        "id": "ZEE3ODhEQkQ5N0U",
+        "title": "Neural RRT*: Learning-Based Optimal Path Planning",
+        "doi": "10.1109/tase.2020.2976560",
+        "display_name": "Neural RRT*: Learning-Based Optimal Path Planning",
+        "publication_year": 2020,
+        "publication_date": "2020-03-17",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tase.2020.2976560",
+          "pdf_url": null,
+          "source": {
+            "id": "WkFCRkY4Q0FH",
+            "display_name": "IEEE Transactions on Automation Science and Engineering",
+            "issn_l": "1545-5955",
+            "issn": [
+              "1545-5955",
+              "1558-3783"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkFCRDhFRkI",
+              "display_name": "Jiankun Wang",
+              "orcid": "https://orcid.org/0000-0001-9139-0291"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jiankun Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEJFQ0dFQkc",
+              "display_name": "Wenzheng Chi",
+              "orcid": "https://orcid.org/0000-0002-8121-2624"
+            },
+            "institutions": [
+              {
+                "id": "UEFHOUFERjk",
+                "display_name": "Soochow University",
+                "ror": "https://ror.org/05t8y2r12",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEFHOUFERjk"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wenzheng Chi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Mechanical and Electric Engineering, Soochow University, Suzhou, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFN0FGOEY",
+              "display_name": "Chenming Li",
+              "orcid": "https://orcid.org/0000-0001-6322-0834"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chenming Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdEOERHQkc",
+              "display_name": "Chaoqun Wang",
+              "orcid": "https://orcid.org/0000-0001-5780-7284"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chaoqun Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OThDQTg4QkE",
+              "display_name": "Max Q.‐H. Meng",
+              "orcid": "https://orcid.org/0000-0002-5255-5898"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Max Q.-H. Meng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong, China"
+            ]
+          }
+        ],
+        "cited_by_count": 386,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0dH",
+            "display_name": "Autonomous Vehicle Technology and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9984,
+            "subfield": {
+              "display_name": "Automotive Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0E"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9942,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Any-angle path planning",
+            "id": "cmw1M3Z5a3ovaHU1LWh1bnNsLXdoMG8td3NodXVwdW4",
+            "keyword": null,
+            "score": 0.43680924
+          },
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.4274273
+          },
+          {
+            "display_name": "Random tree",
+            "id": "cmw1M3Z5a3oveWh1a3Z0LTB5bGw",
+            "keyword": null,
+            "score": 0.4214667
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.8292494
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.65761167
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.6376823
+          },
+          {
+            "id": "SjlFRUVBN0FCN0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q759757",
+            "display_name": "Convergence (economics)",
+            "level": 2,
+            "score": 0.4928801
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.48688498
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.4845268
+          },
+          {
+            "id": "SjhFRDk4RUJGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860554",
+            "display_name": "Metric (unit)",
+            "level": 2,
+            "score": 0.44979006
+          },
+          {
+            "id": "SjhDRkJGQzdCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4778119",
+            "display_name": "Any-angle path planning",
+            "level": 4,
+            "score": 0.43680924
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.43597072
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.4274273
+          },
+          {
+            "id": "SjlFRURGQUdEQUM",
+            "wikidata": "https://www.wikidata.org/wiki/Q14942679",
+            "display_name": "Random tree",
+            "level": 4,
+            "score": 0.4214667
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.37484747
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.18102723
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.13799053
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk4Q0JFNzhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+            "display_name": "Operations management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Rapidly random-exploring tree (RRT) and its variants are very popular due to their ability to quickly and efficiently explore the state space. However, they suffer sensitivity to the initial solution and slow convergence to the optimal solution, which means that they consume a lot of memory and time to find the optimal path. It is critical to quickly find a short path in many applications such as the autonomous vehicle with limited power/fuel. To overcome these limitations, we propose a novel optimal path planning algorithm based on the convolutional neural network (CNN), namely the neural RRT* (NRRT*). The NRRT* utilizes a nonuniform sampling distribution generated from a CNN model. The model is trained using quantities of successful path planning cases. In this article, we use the A* algorithm to generate the training data set consisting of the map information and the optimal path. For a given task, the proposed CNN model can predict the probability distribution of the optimal path on the map, which is used to guide the sampling process. The time cost and memory usage of the planned path are selected as the metric to demonstrate the effectiveness and efficiency of the NRRT*. The simulation results reveal that the NRRT* can achieve convincing performance compared with the state-of-the-art path planning algorithms. Note to Practitioners-The motivation of this article stems from the need to develop a fast and efficient path planning algorithm for practical applications such as autonomous driving, warehouse robot, and countless others. Sampling-based algorithms are widely used in these areas due to their good scalability and high efficiency. However, the quality of the initial path is not guaranteed and it takes much time to converge to the optimal path. To quickly obtain a high-quality initial path and accelerate the convergence speed, we propose the NRRT*. It utilizes a nonuniform sampling distribution and achieves better performance. The NRRT* can be also applied to other sampling-based algorithms for improved results in different applications.",
+        "cite_info": {
+          "GB/T 7714": "Wang J, Chi W, Li C, et al. Neural RRT*: Learning-Based Optimal Path Planning[J]. IEEE Transactions on Automation Science and Engineering, 2020, 17(4): 1748-1758.",
+          "MLA": "Wang, J, et al. \"Neural RRT*: Learning-Based Optimal Path Planning.\" IEEE Transactions on Automation Science and Engineering 17.4 (2020): 1748-1758.",
+          "APA": "Wang, J., Chi, W., Li, C., Wang, C.,  & Meng, M. Q. (2020). Neural RRT*: Learning-Based Optimal Path Planning. IEEE Transactions on Automation Science and Engineering, 17(4), 1748-1758.",
+          "BibTeX": "@article{10.1109/tase.2020.2976560,\n  title={Neural RRT*: Learning-Based Optimal Path Planning},\n  author={Wang, Jiankun and Chi, Wenzheng and Li, Chenming and Wang, Chaoqun and Meng, Max Q.‐H.},\n  journal={IEEE Transactions on Automation Science and Engineering},\n  volume={17},\n  issue={4},\n  pages={1748--1758},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "17",
+          "issue": "4",
+          "first_page": "1748",
+          "last_page": "1758"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 34
+      },
+      {
+        "id": "ZEE5OEU4RTc4Rjg",
+        "title": "Path Planning for Autonomous Mobile Robots: A Review",
+        "doi": "10.3390/s21237898",
+        "display_name": "Path Planning for Autonomous Mobile Robots: A Review",
+        "publication_year": 2021,
+        "publication_date": "2021-11-26",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/s21237898",
+          "pdf_url": "https://www.mdpi.com/1424-8220/21/23/7898/pdf?version=1638260371",
+          "source": {
+            "id": "Wjg3OEdCR0VHQQ",
+            "display_name": "Sensors",
+            "issn_l": "1424-8220",
+            "issn": [
+              "1424-8220"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/1424-8220/21/23/7898/pdf?version=1638260371",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkFCRDlERUQ",
+              "display_name": "J. Ricardo Sánchez-Ibáñez",
+              "orcid": "https://orcid.org/0000-0002-5130-3808"
+            },
+            "institutions": [
+              {
+                "id": "UEY5RURFQkJC",
+                "display_name": "Universidad de Málaga",
+                "ror": "https://ror.org/036b2ww28",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEY5RURFQkJC"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "José Ricardo Sánchez-Ibáñez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Space Robotics Laboratory, Department of Systems Engineering and Automation, Universidad de Málaga, C/Ortiz Ramos s/n, 29071 Málaga, Spain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEREOEJFQkM",
+              "display_name": "Carlos J. Pérez-del-Pulgar",
+              "orcid": "https://orcid.org/0000-0001-5819-8310"
+            },
+            "institutions": [
+              {
+                "id": "UEY5RURFQkJC",
+                "display_name": "Universidad de Málaga",
+                "ror": "https://ror.org/036b2ww28",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEY5RURFQkJC"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Carlos J. Pérez-del-Pulgar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Space Robotics Laboratory, Department of Systems Engineering and Automation, Universidad de Málaga, C/Ortiz Ramos s/n, 29071 Málaga, Spain"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QzlCRURCR0Y",
+              "display_name": "Alfonso García-Cerezo",
+              "orcid": "https://orcid.org/0000-0003-3432-3230"
+            },
+            "institutions": [
+              {
+                "id": "UEY5RURFQkJC",
+                "display_name": "Universidad de Málaga",
+                "ror": "https://ror.org/036b2ww28",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEY5RURFQkJC"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alfonso García-Cerezo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Space Robotics Laboratory, Department of Systems Engineering and Automation, Universidad de Málaga, C/Ortiz Ramos s/n, 29071 Málaga, Spain"
+            ]
+          }
+        ],
+        "cited_by_count": 292,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDk5",
+            "display_name": "Maritime Navigation and Safety",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.991,
+            "subfield": {
+              "display_name": "Ocean Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDhD",
+            "display_name": "Control and Dynamics of Mobile Robots",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9906,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.72789085
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.6887361
+          },
+          {
+            "id": "Sjg5RThBOEVF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1900281",
+            "display_name": "Perspective (graphical)",
+            "level": 2,
+            "score": 0.6379899
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.6280849
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.6047658
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5943646
+          },
+          {
+            "id": "SjlGRThHN0dG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44946",
+            "display_name": "Point (geometry)",
+            "level": 2,
+            "score": 0.5143696
+          },
+          {
+            "id": "SjhHOTk3R0Q5RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q190909",
+            "display_name": "Focus (optics)",
+            "level": 2,
+            "score": 0.49009144
+          },
+          {
+            "id": "SkRDQjhCN0RC",
+            "wikidata": "https://www.wikidata.org/wiki/Q484105",
+            "display_name": "Autonomy",
+            "level": 2,
+            "score": 0.4335554
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.431165
+          },
+          {
+            "id": "SjlFRjdCOUY5OEc",
+            "wikidata": "https://www.wikidata.org/wiki/Q16952335",
+            "display_name": "Cover (algebra)",
+            "level": 2,
+            "score": 0.4305972
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.4294025
+          },
+          {
+            "id": "Sjg5N0E4QkdGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q180634",
+            "display_name": "Distributed computing",
+            "level": 1,
+            "score": 0.3545985
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.3216795
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.28753316
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.08996156
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.08909118
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5N0REQ0ZBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q14620",
+            "display_name": "Optics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Providing mobile robots with autonomous capabilities is advantageous. It allows one to dispense with the intervention of human operators, which may prove beneficial in economic and safety terms. Autonomy requires, in most cases, the use of path planners that enable the robot to deliberate about how to move from its location at one moment to another. Looking for the most appropriate path planning algorithm according to the requirements imposed by users can be challenging, given the overwhelming number of approaches that exist in the literature. Moreover, the past review works analyzed here cover only some of these approaches, missing important ones. For this reason, our paper aims to serve as a starting point for a clear and comprehensive overview of the research to date. It introduces a global classification of path planning algorithms, with a focus on those approaches used along with autonomous ground vehicles, but is also extendable to other robots moving on surfaces, such as autonomous boats. Moreover, the models used to represent the environment, together with the robot mobility and dynamics, are also addressed from the perspective of path planning. Each of the path planning categories presented in the classification is disclosed and analyzed, and a discussion about their applicability is added at the end.",
+        "cite_info": {
+          "GB/T 7714": "Sánchez-Ibáñez J R, Pérez-del-Pulgar C J, García-Cerezo A. Path Planning for Autonomous Mobile Robots: A Review[J]. Sensors, 2021, 21(23): 7898-7898.",
+          "MLA": "Sánchez-Ibáñez, J R, Carlos J. Pérez-del-Pulgar, and Alfonso García-Cerezo. \"Path Planning for Autonomous Mobile Robots: A Review.\" Sensors 21.23 (2021): 7898-7898.",
+          "APA": "Sánchez-Ibáñez, J. R., Pérez-del-Pulgar, C. J.,  & García-Cerezo, A. (2021). Path Planning for Autonomous Mobile Robots: A Review. Sensors, 21(23), 7898-7898.",
+          "BibTeX": "@article{10.3390/s21237898,\n  title={Path Planning for Autonomous Mobile Robots: A Review},\n  author={Sánchez-Ibáñez, J. Ricardo and Pérez-del-Pulgar, Carlos J. and García-Cerezo, Alfonso},\n  journal={Sensors},\n  volume={21},\n  issue={23},\n  pages={7898--7898},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "21",
+          "issue": "23",
+          "first_page": "7898",
+          "last_page": "7898"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj",
+          "pubmed"
+        ],
+        "referenced_works_count": 193
+      },
+      {
+        "id": "ZEJBREVGQUdFOEM",
+        "title": "Path planning techniques for mobile robots: Review and prospect",
+        "doi": "10.1016/j.eswa.2023.120254",
+        "display_name": "Path planning techniques for mobile robots: Review and prospect",
+        "publication_year": 2023,
+        "publication_date": "2023-05-03",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.eswa.2023.120254",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBOEJCOTg4",
+            "display_name": "Expert Systems with Applications",
+            "issn_l": "0957-4174",
+            "issn": [
+              "0957-4174",
+              "1873-6793"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://doi.org/10.1016/j.eswa.2023.120254",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdEOUJGOTg",
+              "display_name": "Lixing Liu",
+              "orcid": "https://orcid.org/0000-0002-2094-0863"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RjhEN0JFRQ",
+                "display_name": "Hebei Agricultural University",
+                "ror": "https://ror.org/009fw8j44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RjhEN0JFRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lixing Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Mechanical and Electrical Engineering, Hebei Agricultural University, Baoding 071000, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCN0VFRzk",
+              "display_name": "Xu Wang",
+              "orcid": "https://orcid.org/0000-0001-5775-0847"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RjhEN0JFRQ",
+                "display_name": "Hebei Agricultural University",
+                "ror": "https://ror.org/009fw8j44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RjhEN0JFRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xu Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Mechanical and Electrical Engineering, Hebei Agricultural University, Baoding 071000, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODlGQUE5QUM",
+              "display_name": "Xin Yang",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg3RjhEN0JFRQ",
+                "display_name": "Hebei Agricultural University",
+                "ror": "https://ror.org/009fw8j44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RjhEN0JFRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Xin Yang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Mechanical and Electrical Engineering, Hebei Agricultural University, Baoding 071000, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REFHRUNFRDk",
+              "display_name": "Hongjie Liu",
+              "orcid": "https://orcid.org/0000-0001-8268-4618"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RjhEN0JFRQ",
+                "display_name": "Hebei Agricultural University",
+                "ror": "https://ror.org/009fw8j44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RjhEN0JFRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hongjie Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Mechanical and Electrical Engineering, Hebei Agricultural University, Baoding 071000, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBRTdEOEQ",
+              "display_name": "Jianping Li",
+              "orcid": "https://orcid.org/0000-0002-7522-272X"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RjhEN0JFRQ",
+                "display_name": "Hebei Agricultural University",
+                "ror": "https://ror.org/009fw8j44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RjhEN0JFRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jianping Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Mechanical and Electrical Engineering, Hebei Agricultural University, Baoding 071000, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdBR0dDQ0E",
+              "display_name": "Pengfei Wang",
+              "orcid": "https://orcid.org/0000-0002-3061-9897"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RjhEN0JFRQ",
+                "display_name": "Hebei Agricultural University",
+                "ror": "https://ror.org/009fw8j44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RjhEN0JFRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Pengfei Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Mechanical and Electrical Engineering, Hebei Agricultural University, Baoding 071000, China"
+            ]
+          }
+        ],
+        "cited_by_count": 342,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBQUY5",
+            "display_name": "Robotics and Automated Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9859,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Any-angle path planning",
+            "id": "cmw1M3Z5a3ovaHU1LWh1bnNsLXdoMG8td3NodXVwdW4",
+            "keyword": null,
+            "score": 0.6602718
+          },
+          {
+            "display_name": "Mobile Robot Navigation",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXl2aXYwLXVoMnBuaDBwdnU",
+            "keyword": null,
+            "score": 0.44224292
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.8364264
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.71884173
+          },
+          {
+            "id": "SjhDRkJGQzdCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4778119",
+            "display_name": "Any-angle path planning",
+            "level": 4,
+            "score": 0.6602718
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.6451273
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5011525
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.4726994
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.46616963
+          },
+          {
+            "id": "Sjk5Q0c3OUM5",
+            "wikidata": "https://www.wikidata.org/wiki/Q1058754",
+            "display_name": "Shortest path problem",
+            "level": 3,
+            "score": 0.4577841
+          },
+          {
+            "id": "SjlER0c3ODg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q6887224",
+            "display_name": "Mobile robot navigation",
+            "level": 5,
+            "score": 0.44224292
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.30559736
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.19572827
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.16710779
+          }
+        ],
+        "abstract": "Mobile robot path planning refers to the design of the safely collision-free path with shortest distance and least time-consuming from the starting point to the end point by a mobile robot autonomously. In this paper, a systematic review of mobile robot path planning techniques is presented. Firstly, path planning is classified into global path planning and local path planning according to the mastery of environmental information. In the global path planning, environment modeling methods and path evaluation method are introduced. The methods of environment modeling include grid method, topology method, geometric feature method and mixed representation method. In the local path planning, we introduce the sensors commonly used in the detection environment, including laser radar and visual sensor. Next, according to the characteristics of algorithms, mobile robot path planning algorithms are divided into three categories: classical algorithms, bionic algorithms and artificial intelligence algorithms. Among the classical algorithms, we introduce the cell decomposition method, sampling based method, graph search algorithm, artificial potential field method and dynamic window method. In the algorithm based on bionics, we introduce genetic algorithm, ant colony algorithm, gray wolf algorithm, etc. in detail. In artificial intelligence algorithm, we introduce neural network algorithm and fuzzy logic. Finally, we compare the key technologies of mobile robot path planning in the form of graphs and charts based on the classification statistics of the collected literature to provide references for future research.",
+        "cite_info": {
+          "GB/T 7714": "Liu L, Wang X, Yang X, et al. Path planning techniques for mobile robots: Review and prospect[J]. Expert Systems with Applications, 2023, 227: 120254-120254.",
+          "MLA": "Liu, L, et al. \"Path planning techniques for mobile robots: Review and prospect.\" Expert Systems with Applications 227 (2023): 120254-120254.",
+          "APA": "Liu, L., Wang, X., Yang, X., Liu, H., Li, J.,  & Wang, P. (2023). Path planning techniques for mobile robots: Review and prospect. Expert Systems with Applications, 227, 120254-120254.",
+          "BibTeX": "@article{10.1016/j.eswa.2023.120254,\n  title={Path planning techniques for mobile robots: Review and prospect},\n  author={Liu, Lixing and Wang, Xu and Yang, Xin and Liu, Hongjie and Li, Jianping and Wang, Pengfei},\n  journal={Expert Systems with Applications},\n  volume={227},\n  pages={120254--120254},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": "227",
+          "issue": null,
+          "first_page": "120254",
+          "last_page": "120254"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 187
+      },
+      {
+        "id": "ZDk3OEdFQUZCRkc",
+        "title": "A survey on coverage path planning for robotics",
+        "doi": "10.1016/j.robot.2013.09.004",
+        "display_name": "A survey on coverage path planning for robotics",
+        "publication_year": 2013,
+        "publication_date": "2013-09-20",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.robot.2013.09.004",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBQUVERjg4Qw",
+            "display_name": "Robotics and Autonomous Systems",
+            "issn_l": "0921-8890",
+            "issn": [
+              "0921-8890",
+              "1872-793X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODk5NzdDODg",
+              "display_name": "Enric Galceran",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDlDOEI5Qjk3Rw",
+                "display_name": "Universitat de Girona",
+                "ror": "https://ror.org/01xdxns91",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UDlDOEI5Qjk3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Enric Galceran",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Girona, Underwater Robotics Research Center (CIRS), Pic de Peguera, 13, 17003 Girona, Catalonia, Spain"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEZCQjdGQ0E",
+              "display_name": "Marc Carreras",
+              "orcid": "https://orcid.org/0000-0003-3117-9691"
+            },
+            "institutions": [
+              {
+                "id": "UDlDOEI5Qjk3Rw",
+                "display_name": "Universitat de Girona",
+                "ror": "https://ror.org/01xdxns91",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UDlDOEI5Qjk3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marc Carreras",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Girona, Underwater Robotics Research Center (CIRS), Pic de Peguera, 13, 17003 Girona, Catalonia, Spain"
+            ]
+          }
+        ],
+        "cited_by_count": 1353,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9909,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDhD",
+            "display_name": "Control and Dynamics of Mobile Robots",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9746,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8135729
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.6978555
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.665103
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.6577617
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.5855583
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.582604
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5305636
+          },
+          {
+            "id": "SjlGRThHN0dG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44946",
+            "display_name": "Point (geometry)",
+            "level": 2,
+            "score": 0.49617252
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.46746993
+          },
+          {
+            "id": "SjlFRUZFQzg4ODk",
+            "wikidata": "https://www.wikidata.org/wiki/Q835016",
+            "display_name": "Window (computing)",
+            "level": 2,
+            "score": 0.42791075
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.3690408
+          },
+          {
+            "id": "Sjk3OEdHQ0FCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q682496",
+            "display_name": "Systems engineering",
+            "level": 1,
+            "score": 0.31875783
+          },
+          {
+            "id": "SjhBREVEQjc5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q466",
+            "display_name": "World Wide Web",
+            "level": 1,
+            "score": 0.09940085
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Galceran E, Carreras M. A survey on coverage path planning for robotics[J]. Robotics and Autonomous Systems, 2013, 61(12): 1258-1276.",
+          "MLA": "Galceran, E, and Marc Carreras. \"A survey on coverage path planning for robotics.\" Robotics and Autonomous Systems 61.12 (2013): 1258-1276.",
+          "APA": "Galceran, E.,  & Carreras, M. (2013). A survey on coverage path planning for robotics. Robotics and Autonomous Systems, 61(12), 1258-1276.",
+          "BibTeX": "@article{10.1016/j.robot.2013.09.004,\n  title={A survey on coverage path planning for robotics},\n  author={Galceran, Enric and Carreras, Marc},\n  journal={Robotics and Autonomous Systems},\n  volume={61},\n  issue={12},\n  pages={1258--1276},\n  year={2013},\n}"
+        },
+        "biblio": {
+          "volume": "61",
+          "issue": "12",
+          "first_page": "1258",
+          "last_page": "1276"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 113
+      },
+      {
+        "id": "ZDlHQjlBN0VCQUU",
+        "title": "A review: On path planning strategies for navigation of mobile robot",
+        "doi": "10.1016/j.dt.2019.04.011",
+        "display_name": "A review: On path planning strategies for navigation of mobile robot",
+        "publication_year": 2019,
+        "publication_date": "2019-04-27",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.dt.2019.04.011",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlFQUREOTg3OEM",
+            "display_name": "Defence Technology",
+            "issn_l": "2214-9147",
+            "issn": [
+              "2214-9147",
+              "2096-3459"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://doi.org/10.1016/j.dt.2019.04.011",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODk4Q0ZCQUM",
+              "display_name": "B. K. Patle",
+              "orcid": "https://orcid.org/0000-0001-8038-6238"
+            },
+            "institutions": [],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "B.K. Patle",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical Engineering, CVR College of Engineering, Hyderabad, India"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkdHRkRFQkc",
+              "display_name": "Ganesh Babu L",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEc3RkY5N0E3OA",
+                "display_name": "Tishk International University",
+                "ror": "https://ror.org/03pbhyy22",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UEc3RkY5N0E3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ganesh Babu L",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechatronics Engineering, Tishik International University, Erbil, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTk3RUFEN0Q",
+              "display_name": "Anish Pandey",
+              "orcid": "https://orcid.org/0000-0001-9089-3727"
+            },
+            "institutions": [],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anish Pandey",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical Engineering, KITS University Bhubaneshwar, India"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REc5QUU4Rkc",
+              "display_name": "Dayal R. Parhi",
+              "orcid": "https://orcid.org/0000-0002-2073-7136"
+            },
+            "institutions": [
+              {
+                "id": "UDhEOUc5R0Y5",
+                "display_name": "National Institute of Technology Rourkela",
+                "ror": "https://ror.org/011gmn932",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEOUc5R0Y5"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "D.R.K. Parhi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical Engineering, NIT Rourkela, India"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUE4QUc4RUU",
+              "display_name": "A. Jagadeesh",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZFQ0dCQkJERw",
+                "display_name": "Koneru Lakshmaiah Education Foundation",
+                "ror": "https://ror.org/02k949197",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UEZFQ0dCQkJERw"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "A. Jagadeesh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical Engineering, KL University, Guntur, India"
+            ]
+          }
+        ],
+        "cited_by_count": 783,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9912,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDhD",
+            "display_name": "Control and Dynamics of Mobile Robots",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.988,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Cuckoo search",
+            "id": "cmw1M3Z5a3ovajFqcnZ2LXpsaHlqbw",
+            "keyword": null,
+            "score": 0.52858096
+          },
+          {
+            "display_name": "Firefly Algorithm",
+            "id": "cmw1M3Z5a3ovbXB5bG1zNS1oc252eXAwb3Q",
+            "keyword": null,
+            "score": 0.4700514
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI3ODlGOTlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q460851",
+            "display_name": "Ant colony optimization algorithms",
+            "level": 2,
+            "score": 0.65629375
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.61410654
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5849356
+          },
+          {
+            "id": "Sjg4RTlCOENFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5192379",
+            "display_name": "Cuckoo search",
+            "level": 3,
+            "score": 0.52858096
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5085815
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.4991014
+          },
+          {
+            "id": "SkZGRjdGRUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q187787",
+            "display_name": "Genetic algorithm",
+            "level": 2,
+            "score": 0.49687436
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.4886723
+          },
+          {
+            "id": "SkZDRDhFOEdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q2072794",
+            "display_name": "Particle swarm optimization",
+            "level": 2,
+            "score": 0.4703232
+          },
+          {
+            "id": "SjhDQkdGOTlCQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5451844",
+            "display_name": "Firefly algorithm",
+            "level": 3,
+            "score": 0.4700514
+          },
+          {
+            "id": "SjhEOEZCN0M4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q186131",
+            "display_name": "Terrain",
+            "level": 2,
+            "score": 0.44569847
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.41351995
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.37271857
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.35821426
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.09809101
+          },
+          {
+            "id": "SkNGREI3QkJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42515",
+            "display_name": "Cartography",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This paper presents the rigorous study of mobile robot navigation techniques used so far. The step by step investigations of classical and reactive approaches are made here to understand the development of path planning strategies in various environmental conditions and to identify research gap. The classical approaches such as cell decomposition (CD), roadmap approach (RA), artificial potential field (APF); reactive approaches such as genetic algorithm (GA), fuzzy logic (FL), neural network (NN), firefly algorithm (FA), particle swarm optimization (PSO), ant colony optimization (ACO), bacterial foraging optimization (BFO), artificial bee colony (ABC), cuckoo search (CS), shuffled frog leaping algorithm (SFLA) and other miscellaneous algorithms (OMA) are considered for study. The navigation over static and dynamic condition is analyzed (for single and multiple robot systems) and it has been observed that the reactive approaches are more robust and perform well in all terrain when compared to classical approaches. It is also observed that the reactive approaches are used to improve the performance of the classical approaches as a hybrid algorithm. Hence, reactive approaches are more popular and widely used for path planning of mobile robot. The paper concludes with tabular data and charts comparing the frequency of individual navigational strategies which can be used for specific application in robotics.",
+        "cite_info": {
+          "GB/T 7714": "Patle B K, L G B, Pandey A, et al. A review: On path planning strategies for navigation of mobile robot[J]. Defence Technology, 2019, 15(4): 582-606.",
+          "MLA": "Patle, B K, et al. \"A review: On path planning strategies for navigation of mobile robot.\" Defence Technology 15.4 (2019): 582-606.",
+          "APA": "Patle, B. K., L, G. B., Pandey, A., Parhi, D. R.,  & Jagadeesh, A. (2019). A review: On path planning strategies for navigation of mobile robot. Defence Technology, 15(4), 582-606.",
+          "BibTeX": "@article{10.1016/j.dt.2019.04.011,\n  title={A review: On path planning strategies for navigation of mobile robot},\n  author={Patle, B. K. and L, Ganesh Babu and Pandey, Anish and Parhi, Dayal R. and Jagadeesh, A.},\n  journal={Defence Technology},\n  volume={15},\n  issue={4},\n  pages={582--606},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "15",
+          "issue": "4",
+          "first_page": "582",
+          "last_page": "606"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 217
+      },
+      {
+        "id": "ZEE4RkVDODhDOUI",
+        "title": "A Survey of Path Planning Algorithms for Mobile Robots",
+        "doi": "10.3390/vehicles3030027",
+        "display_name": "A Survey of Path Planning Algorithms for Mobile Robots",
+        "publication_year": 2021,
+        "publication_date": "2021-08-04",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/vehicles3030027",
+          "pdf_url": "https://www.mdpi.com/2624-8921/3/3/27/pdf?version=1628151277",
+          "source": {
+            "id": "WkI5ODc5QUFDRkU",
+            "display_name": "Vehicles",
+            "issn_l": "2624-8921",
+            "issn": [
+              "2624-8921"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2624-8921/3/3/27/pdf?version=1628151277",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REJDQ0c4RkU",
+              "display_name": "Karthik Karur",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Karthik Karur",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, Michigan State University, East Lansing, MI 48824, USA",
+              "Halla Mechatronics, 3933 Monitor Rd, Bay City, MI 48706, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RERCOTc4N0E",
+              "display_name": "Nitin Sharma",
+              "orcid": "https://orcid.org/0000-0003-0969-0178"
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nitin Sharma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, Michigan State University, East Lansing, MI 48824, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTg3N0FBODg",
+              "display_name": "Chinmay Dharmatti",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chinmay Dharmatti",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, Michigan State University, East Lansing, MI 48824, USA",
+              "Halla Mechatronics, 3933 Monitor Rd, Bay City, MI 48706, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODlBQUY4Q0E",
+              "display_name": "Joshua Siegel",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZFOThEQzhB",
+                "display_name": "Michigan State University",
+                "ror": "https://ror.org/05hs6h993",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZFOThEQzhB"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Joshua E. Siegel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Michigan State University, East Lansing, MI 48824, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 272,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9899,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUJH",
+            "display_name": "Distributed Control Multi-Agent Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9858,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Holonomic",
+            "id": "cmw1M3Z5a3ovb3ZzdnV2dHBq",
+            "keyword": null,
+            "score": 0.49173573
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.78319275
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6673611
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.6170868
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.5980073
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.57994854
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.572509
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.56715643
+          },
+          {
+            "id": "SjlEQzhFRkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q228039",
+            "display_name": "Key (lock)",
+            "level": 2,
+            "score": 0.5400676
+          },
+          {
+            "id": "SjlGRThHN0dG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44946",
+            "display_name": "Point (geometry)",
+            "level": 2,
+            "score": 0.52847046
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.51609343
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.50362414
+          },
+          {
+            "id": "SjlFRUVHREJCQUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q5884201",
+            "display_name": "Holonomic",
+            "level": 2,
+            "score": 0.49173573
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.113824636
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.108017534
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Path planning algorithms are used by mobile robots, unmanned aerial vehicles, and autonomous cars in order to identify safe, efficient, collision-free, and least-cost travel paths from an origin to a destination. Choosing an appropriate path planning algorithm helps to ensure safe and effective point-to-point navigation, and the optimal algorithm depends on the robot geometry as well as the computing constraints, including static/holonomic and dynamic/non-holonomically-constrained systems, and requires a comprehensive understanding of contemporary solutions. The goal of this paper is to help novice practitioners gain an awareness of the classes of path planning algorithms used today and to understand their potential use cases—particularly within automated or unmanned systems. To that end, we provide broad, rather than deep, coverage of key and foundational algorithms, with popular algorithms and variants considered in the context of different robotic systems. The definitions, summaries, and comparisons are relevant to novice robotics engineers and embedded system developers seeking a primer of available algorithms.",
+        "cite_info": {
+          "GB/T 7714": "Karur K, Sharma N, Dharmatti C, et al. A Survey of Path Planning Algorithms for Mobile Robots[J]. Vehicles, 2021, 3(3): 448-468.",
+          "MLA": "Karur, K, et al. \"A Survey of Path Planning Algorithms for Mobile Robots.\" Vehicles 3.3 (2021): 448-468.",
+          "APA": "Karur, K., Sharma, N., Dharmatti, C.,  & Siegel, J. (2021). A Survey of Path Planning Algorithms for Mobile Robots. Vehicles, 3(3), 448-468.",
+          "BibTeX": "@article{10.3390/vehicles3030027,\n  title={A Survey of Path Planning Algorithms for Mobile Robots},\n  author={Karur, Karthik and Sharma, Nitin and Dharmatti, Chinmay and Siegel, Joshua},\n  journal={Vehicles},\n  volume={3},\n  issue={3},\n  pages={448--468},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "3",
+          "issue": "3",
+          "first_page": "448",
+          "last_page": "468"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 87
+      },
+      {
+        "id": "ZDlGR0NEQkVFN0c",
+        "title": "Path Planning for the Mobile Robot: A Review",
+        "doi": "10.3390/sym10100450",
+        "display_name": "Path Planning for the Mobile Robot: A Review",
+        "publication_year": 2018,
+        "publication_date": "2018-10-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/sym10100450",
+          "pdf_url": "https://www.mdpi.com/2073-8994/10/10/450/pdf?version=1538379396",
+          "source": {
+            "id": "WjhHN0VGRUVDRA",
+            "display_name": "Symmetry",
+            "issn_l": "2073-8994",
+            "issn": [
+              "2073-8994"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2073-8994/10/10/450/pdf?version=1538379396",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RENCRzc3Nzk",
+              "display_name": "Han-ye Zhang",
+              "orcid": "https://orcid.org/0000-0001-6699-4261"
+            },
+            "institutions": [
+              {
+                "id": "UDhBQkQ5REQ3Qg",
+                "display_name": "Jiujiang University",
+                "ror": "https://ror.org/0066vpg85",
+                "country_code": "CN",
+                "type": "education",
+                "lineage": [
+                  "UDhBQkQ5REQ3Qg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Han-ye Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Mechanical & Materials Engineering, Jiujiang University, Jiujiang 332005, Jiangxi Province, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdGQ0VEQ0Q",
+              "display_name": "Weiming Lin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBQkQ5REQ3Qg",
+                "display_name": "Jiujiang University",
+                "ror": "https://ror.org/0066vpg85",
+                "country_code": "CN",
+                "type": "education",
+                "lineage": [
+                  "UDhBQkQ5REQ3Qg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wei-ming Lin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Mechanical & Materials Engineering, Jiujiang University, Jiujiang 332005, Jiangxi Province, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QzhCOTdFODc",
+              "display_name": "Aixia Chen",
+              "orcid": "https://orcid.org/0000-0002-6198-7721"
+            },
+            "institutions": [
+              {
+                "id": "UDhBQkQ5REQ3Qg",
+                "display_name": "Jiujiang University",
+                "ror": "https://ror.org/0066vpg85",
+                "country_code": "CN",
+                "type": "education",
+                "lineage": [
+                  "UDhBQkQ5REQ3Qg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ai-xia Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Mechanical & Materials Engineering, Jiujiang University, Jiujiang 332005, Jiangxi Province, China"
+            ]
+          }
+        ],
+        "cited_by_count": 375,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDhD",
+            "display_name": "Control and Dynamics of Mobile Robots",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9961,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9894,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.78471917
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.7558227
+          },
+          {
+            "id": "SkI3ODlGOTlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q460851",
+            "display_name": "Ant colony optimization algorithms",
+            "level": 2,
+            "score": 0.709336
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.63758653
+          },
+          {
+            "id": "SkZGRjdGRUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q187787",
+            "display_name": "Genetic algorithm",
+            "level": 2,
+            "score": 0.6062758
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.5819018
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.5810004
+          },
+          {
+            "id": "SkZDRDhFOEdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q2072794",
+            "display_name": "Particle swarm optimization",
+            "level": 2,
+            "score": 0.5540506
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.41265497
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.3773764
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.37495297
+          },
+          {
+            "id": "SkVHQjdBRjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q3988",
+            "display_name": "Real-time computing",
+            "level": 1,
+            "score": 0.3250584
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.16213205
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.11336908
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.10941252
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.09179708
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Good path planning technology of mobile robot can not only save a lot of time, but also reduce the wear and capital investment of mobile robot. Several methodologies have been proposed and reported in the literature for the path planning of mobile robot. Although these methodologies do not guarantee an optimal solution, they have been successfully applied in their works. The purpose of this paper is to review the modeling, optimization criteria and solution algorithms for the path planning of mobile robot. The survey shows GA (genetic algorithm), PSO (particle swarm optimization algorithm), APF (artificial potential field), and ACO (ant colony optimization algorithm) are the most used approaches to solve the path planning of mobile robot. Finally, future research is discussed which could provide reference for the path planning of mobile robot.",
+        "cite_info": {
+          "GB/T 7714": "Zhang H, Lin W, Chen A. Path Planning for the Mobile Robot: A Review[J]. Symmetry, 2018, 10(10): 450-450.",
+          "MLA": "Zhang, H, Weiming Lin, and Aixia Chen. \"Path Planning for the Mobile Robot: A Review.\" Symmetry 10.10 (2018): 450-450.",
+          "APA": "Zhang, H., Lin, W.,  & Chen, A. (2018). Path Planning for the Mobile Robot: A Review. Symmetry, 10(10), 450-450.",
+          "BibTeX": "@article{10.3390/sym10100450,\n  title={Path Planning for the Mobile Robot: A Review},\n  author={Zhang, Han-ye and Lin, Weiming and Chen, Aixia},\n  journal={Symmetry},\n  volume={10},\n  issue={10},\n  pages={450--450},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "10",
+          "issue": "10",
+          "first_page": "450",
+          "last_page": "450"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 56
+      },
+      {
+        "id": "ZDlHRjhCRDdGRjc",
+        "title": "Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges",
+        "doi": "10.1016/j.comcom.2019.10.014",
+        "display_name": "Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges",
+        "publication_year": 2019,
+        "publication_date": "2019-10-22",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.comcom.2019.10.014",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg4Qzc3QkNGRA",
+            "display_name": "Computer Communications",
+            "issn_l": "0140-3664",
+            "issn": [
+              "0140-3664",
+              "1873-703X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QTk3OUFEREM",
+              "display_name": "Shubhani Aggarwal",
+              "orcid": "https://orcid.org/0000-0002-1832-6151"
+            },
+            "institutions": [
+              {
+                "id": "UDhEOTdBN0Y5RQ",
+                "display_name": "Thapar Institute of Engineering & Technology",
+                "ror": "https://ror.org/00wdq3744",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEOTdBN0Y5RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shubhani Aggarwal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science and Engineering Department, Thapar Institute of Engineering and Technology, Patiala, Punjab, India"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdCN0dBN0Q",
+              "display_name": "Neeraj Kumar",
+              "orcid": "https://orcid.org/0000-0002-3020-3947"
+            },
+            "institutions": [
+              {
+                "id": "UDhEOTdBN0Y5RQ",
+                "display_name": "Thapar Institute of Engineering & Technology",
+                "ror": "https://ror.org/00wdq3744",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhEOTdBN0Y5RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Neeraj Kumar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science and Engineering Department, Thapar Institute of Engineering and Technology, Patiala, Punjab, India"
+            ]
+          }
+        ],
+        "cited_by_count": 740,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OEFB",
+            "display_name": "UAV Applications and Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9988,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9642,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Any-angle path planning",
+            "id": "cmw1M3Z5a3ovaHU1LWh1bnNsLXdoMG8td3NodXVwdW4",
+            "keyword": null,
+            "score": 0.66858935
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.8055048
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.79767
+          },
+          {
+            "id": "Sjk5Q0c3OUM5",
+            "wikidata": "https://www.wikidata.org/wiki/Q1058754",
+            "display_name": "Shortest path problem",
+            "level": 3,
+            "score": 0.7551337
+          },
+          {
+            "id": "SjhDRkJGQzdCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4778119",
+            "display_name": "Any-angle path planning",
+            "level": 4,
+            "score": 0.66858935
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.5746139
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.48776585
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.47538128
+          },
+          {
+            "id": "SkVHQjdBRjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q3988",
+            "display_name": "Real-time computing",
+            "level": 1,
+            "score": 0.37996125
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.23118207
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.18701023
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.1205343
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.118397534
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.07593906
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Aggarwal S, Kumar N. Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges[J]. Computer Communications, 2019, 149: 270-299.",
+          "MLA": "Aggarwal, S, and Neeraj Kumar. \"Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges.\" Computer Communications 149 (2019): 270-299.",
+          "APA": "Aggarwal, S.,  & Kumar, N. (2019). Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges. Computer Communications, 149, 270-299.",
+          "BibTeX": "@article{10.1016/j.comcom.2019.10.014,\n  title={Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges},\n  author={Aggarwal, Shubhani and Kumar, Neeraj},\n  journal={Computer Communications},\n  volume={149},\n  pages={270--299},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "149",
+          "issue": null,
+          "first_page": "270",
+          "last_page": "299"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 312
+      },
+      {
+        "id": "ZDk4OUZHRzdGQzg",
+        "title": "Probabilistic roadmaps for path planning in high-dimensional configuration spaces",
+        "doi": "10.1109/70.508439",
+        "display_name": "Probabilistic roadmaps for path planning in high-dimensional configuration spaces",
+        "publication_year": 1996,
+        "publication_date": "1996-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/70.508439",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg4REI5N0NBRA",
+            "display_name": "IEEE Transactions on Robotics and Automation",
+            "issn_l": "1042-296X",
+            "issn": [
+              "1042-296X",
+              "2374-958X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://dspace.library.uu.nl/bitstream/handle/1874/17328/kavraki_94_probabilistic.pdf?sequence=1&isAllowed=y",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REU5N0NHRkY",
+              "display_name": "Lydia E. Kavraki",
+              "orcid": "https://orcid.org/0000-0003-0699-8038"
+            },
+            "institutions": [
+              {
+                "id": "UEdFNzhGNzdC",
+                "display_name": "Stanford University",
+                "ror": "https://ror.org/00f54p054",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdFNzhGNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "L.E. Kavraki",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "[Dept. of Comput. Sci., Stanford Univ., CA, USA]"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUVDOEJHREU",
+              "display_name": "P. Švestka",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhHQUREOUFDQQ",
+                "display_name": "Utrecht University",
+                "ror": "https://ror.org/04pp8hn57",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UDhHQUREOUFDQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "P. Svestka",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "[Dept Of Computer Science, University of Utrecht, Utrecht, Netherlands]"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4OEFEQ0ZFQkI",
+              "display_name": "J.-C. Latombe",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEdFNzhGNzdC",
+                "display_name": "Stanford University",
+                "ror": "https://ror.org/00f54p054",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdFNzhGNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "J.-C. Latombe",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "[Robotics Laboratory Department of Computer Science, University of Stanford, Stanford, CA, USA]"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0dERENGQkQ",
+              "display_name": "M.H. Overmars",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhHQUREOUFDQQ",
+                "display_name": "Utrecht University",
+                "ror": "https://ror.org/04pp8hn57",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UDhHQUREOUFDQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "NL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "M.H. Overmars",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "[Dept Of Computer Science, University of Utrecht, Utrecht, Netherlands]"
+            ]
+          }
+        ],
+        "cited_by_count": 5942,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9986,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0U4",
+            "display_name": "Robotic Mechanisms and Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9976,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Probabilistic roadmap",
+            "id": "cmw1M3Z5a3ovd3l2aWhpcHNwejBwai15dmhrdGh3",
+            "keyword": null,
+            "score": 0.87479115
+          },
+          {
+            "display_name": "Work space",
+            "id": "cmw1M3Z5a3ovM3Z5cnp3aGps",
+            "keyword": null,
+            "score": 0.8661611
+          },
+          {
+            "display_name": "Holonomic",
+            "id": "cmw1M3Z5a3ovb3ZzdnV2dHBq",
+            "keyword": null,
+            "score": 0.5769789
+          },
+          {
+            "display_name": "Configuration space",
+            "id": "cmw1M3Z5a3ovanZ1bXBuMXloMHB2dS16d2hqbA",
+            "keyword": null,
+            "score": 0.47234905
+          },
+          {
+            "display_name": "Any-angle path planning",
+            "id": "cmw1M3Z5a3ovaHU1LWh1bnNsLXdoMG8td3NodXVwdW4",
+            "keyword": null,
+            "score": 0.45434472
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRUZGN0FBRkc",
+            "wikidata": "https://www.wikidata.org/wiki/Q7246866",
+            "display_name": "Probabilistic roadmap",
+            "level": 4,
+            "score": 0.87479115
+          },
+          {
+            "id": "SkNGQ0Y4OUU5",
+            "wikidata": "https://www.wikidata.org/wiki/Q12741163",
+            "display_name": "Workspace",
+            "level": 3,
+            "score": 0.8661611
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.76614535
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.7222189
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.68217456
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.6696115
+          },
+          {
+            "id": "SjlFRUVHREJCQUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q5884201",
+            "display_name": "Holonomic",
+            "level": 2,
+            "score": 0.5769789
+          },
+          {
+            "id": "SkJHR0FFQkNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q2599292",
+            "display_name": "Probabilistic logic",
+            "level": 2,
+            "score": 0.57614404
+          },
+          {
+            "id": "Skc3RUFGRkU4",
+            "wikidata": "https://www.wikidata.org/wiki/Q41642869",
+            "display_name": "Configuration space",
+            "level": 2,
+            "score": 0.47234905
+          },
+          {
+            "id": "SjhDRkJGQzdCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4778119",
+            "display_name": "Any-angle path planning",
+            "level": 4,
+            "score": 0.45434472
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.45285136
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.38785177
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.38471144
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.35250038
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.27819818
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.17750141
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "A new motion planning method for robots in static workspaces is presented. This method proceeds in two phases: a learning phase and a query phase. In the learning phase, a probabilistic roadmap is constructed and stored as a graph whose nodes correspond to collision-free configurations and whose edges correspond to feasible paths between these configurations. These paths are computed using a simple and fast local planner. In the query phase, any given start and goal configurations of the robot are connected to two nodes of the roadmap; the roadmap is then searched for a path joining these two nodes. The method is general and easy to implement. It can be applied to virtually any type of holonomic robot. It requires selecting certain parameters (e.g., the duration of the learning phase) whose values depend on the scene, that is the robot and its workspace. But these values turn out to be relatively easy to choose, Increased efficiency can also be achieved by tailoring some components of the method (e.g., the local planner) to the considered robots. In this paper the method is applied to planar articulated robots with many degrees of freedom. Experimental results show that path planning can be done in a fraction of a second on a contemporary workstation (/spl ap/150 MIPS), after learning for relatively short periods of time (a few dozen seconds).",
+        "cite_info": {
+          "GB/T 7714": "Kavraki L E, Švestka P, Latombe J, et al. Probabilistic roadmaps for path planning in high-dimensional configuration spaces[J]. IEEE Transactions on Robotics and Automation, 1996, 12(4): 566-580.",
+          "MLA": "Kavraki, L E, et al. \"Probabilistic roadmaps for path planning in high-dimensional configuration spaces.\" IEEE Transactions on Robotics and Automation 12.4 (1996): 566-580.",
+          "APA": "Kavraki, L. E., Švestka, P., Latombe, J.,  & Overmars, M. (1996). Probabilistic roadmaps for path planning in high-dimensional configuration spaces. IEEE Transactions on Robotics and Automation, 12(4), 566-580.",
+          "BibTeX": "@article{10.1109/70.508439,\n  title={Probabilistic roadmaps for path planning in high-dimensional configuration spaces},\n  author={Kavraki, Lydia E. and Švestka, P. and Latombe, J.-C. and Overmars, M.H.},\n  journal={IEEE Transactions on Robotics and Automation},\n  volume={12},\n  issue={4},\n  pages={566--580},\n  year={1996},\n}"
+        },
+        "biblio": {
+          "volume": "12",
+          "issue": "4",
+          "first_page": "566",
+          "last_page": "580"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 51
+      },
+      {
+        "id": "ZDlHN0RFREJCOEc",
+        "title": "Survey on Coverage Path Planning with Unmanned Aerial Vehicles",
+        "doi": "10.3390/drones3010004",
+        "display_name": "Survey on Coverage Path Planning with Unmanned Aerial Vehicles",
+        "publication_year": 2019,
+        "publication_date": "2019-01-04",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/drones3010004",
+          "pdf_url": "https://www.mdpi.com/2504-446X/3/1/4/pdf?version=1547013323",
+          "source": {
+            "id": "WkI5ODc4R0FBQzc",
+            "display_name": "Drones",
+            "issn_l": "2504-446X",
+            "issn": [
+              "2504-446X"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2504-446X/3/1/4/pdf?version=1547013323",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUM5RUdFRkM",
+              "display_name": "Tauã M. Cabreira",
+              "orcid": "https://orcid.org/0000-0002-8134-4272"
+            },
+            "institutions": [
+              {
+                "id": "UDhERzlCRjhEOA",
+                "display_name": "Universidade Federal de Pelotas",
+                "ror": "https://ror.org/05msy9z54",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhERzlCRjhEOA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Tauã Cabreira",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Programa de Pós-Graduação em Computação (PPGC), Universidade Federal de Pelotas (UFPel), 96010-610 Pelotas, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkNBOEY3QUY",
+              "display_name": "Lisane Brisolara",
+              "orcid": "https://orcid.org/0000-0003-3552-4456"
+            },
+            "institutions": [
+              {
+                "id": "UDhERzlCRjhEOA",
+                "display_name": "Universidade Federal de Pelotas",
+                "ror": "https://ror.org/05msy9z54",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhERzlCRjhEOA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lisane Brisolara",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Programa de Pós-Graduação em Computação (PPGC), Universidade Federal de Pelotas (UFPel), 96010-610 Pelotas, Brazil"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUdDQUZBQkQ",
+              "display_name": "Paulo R. Ferreira",
+              "orcid": "https://orcid.org/0000-0001-5631-6766"
+            },
+            "institutions": [
+              {
+                "id": "UDhERzlCRjhEOA",
+                "display_name": "Universidade Federal de Pelotas",
+                "ror": "https://ror.org/05msy9z54",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhERzlCRjhEOA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Paulo R. Ferreira Jr.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Programa de Pós-Graduação em Computação (PPGC), Universidade Federal de Pelotas (UFPel), 96010-610 Pelotas, Brazil"
+            ]
+          }
+        ],
+        "cited_by_count": 474,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OEFB",
+            "display_name": "UAV Applications and Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9977,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEc4",
+            "display_name": "Robotics and Sensor-Based Localization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.997,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Point of interest",
+            "id": "cmw1M3Z5a3ovd3ZwdTAtdm0tcHUwbHlsejA",
+            "keyword": null,
+            "score": 0.72474414
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhDNzhCN0VFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q960648",
+            "display_name": "Point of interest",
+            "level": 2,
+            "score": 0.72474414
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6869938
+          },
+          {
+            "id": "SkY4N0VCN0ZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q366872",
+            "display_name": "Motion planning",
+            "level": 3,
+            "score": 0.6697229
+          },
+          {
+            "id": "SjhEOEZCN0M4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q186131",
+            "display_name": "Terrain",
+            "level": 2,
+            "score": 0.6217966
+          },
+          {
+            "id": "Sjg5QkRGOEdDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q339062",
+            "display_name": "Decomposition",
+            "level": 2,
+            "score": 0.5678355
+          },
+          {
+            "id": "SjhGRURHODhGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2020720",
+            "display_name": "Grid",
+            "level": 2,
+            "score": 0.50427043
+          },
+          {
+            "id": "SjlFRUVFQUNFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q817765",
+            "display_name": "Path (computing)",
+            "level": 2,
+            "score": 0.46093053
+          },
+          {
+            "id": "Sjg4RUJDQ0RHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q190149",
+            "display_name": "Photogrammetry",
+            "level": 2,
+            "score": 0.4199971
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.3279457
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.31600702
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.2787422
+          },
+          {
+            "id": "SkNGREI3QkJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42515",
+            "display_name": "Cartography",
+            "level": 1,
+            "score": 0.17893586
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.13568607
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.13280168
+          },
+          {
+            "id": "SjhGRzdBOUdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7150",
+            "display_name": "Ecology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Coverage path planning consists of finding the route which covers every point of a certain area of interest. In recent times, Unmanned Aerial Vehicles (UAVs) have been employed in several application domains involving terrain coverage, such as surveillance, smart farming, photogrammetry, disaster management, civil security, and wildfire tracking, among others. This paper aims to explore and analyze the existing studies in the literature related to the different approaches employed in coverage path planning problems, especially those using UAVs. We address simple geometric flight patterns and more complex grid-based solutions considering full and partial information about the area of interest. The surveyed coverage approaches are classified according to a classical taxonomy, such as no decomposition, exact cellular decomposition, and approximate cellular decomposition. This review also contemplates different shapes of the area of interest, such as rectangular, concave and convex polygons. The performance metrics usually applied to evaluate the success of the coverage missions are also presented.",
+        "cite_info": {
+          "GB/T 7714": "Cabreira T M, Brisolara L, Ferreira P R. Survey on Coverage Path Planning with Unmanned Aerial Vehicles[J]. Drones, 2019, 3(1): 4-4.",
+          "MLA": "Cabreira, T M, Lisane Brisolara, and Paulo R. Ferreira. \"Survey on Coverage Path Planning with Unmanned Aerial Vehicles.\" Drones 3.1 (2019): 4-4.",
+          "APA": "Cabreira, T. M., Brisolara, L.,  & Ferreira, P. R. (2019). Survey on Coverage Path Planning with Unmanned Aerial Vehicles. Drones, 3(1), 4-4.",
+          "BibTeX": "@article{10.3390/drones3010004,\n  title={Survey on Coverage Path Planning with Unmanned Aerial Vehicles},\n  author={Cabreira, Tauã M. and Brisolara, Lisane and Ferreira, Paulo R.},\n  journal={Drones},\n  volume={3},\n  issue={1},\n  pages={4--4},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "3",
+          "issue": "1",
+          "first_page": "4",
+          "last_page": "4"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 92
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

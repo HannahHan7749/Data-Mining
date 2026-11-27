@@ -1,0 +1,4098 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=biped+locomotion&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "biped locomotion",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-27T14:11:21.808918+00:00",
+  "response_sha256": "66c2caf1d792b1dae0171ccb471c7b3f80f0b9c1eccbb12b253f55523d5620cd",
+  "response": {
+    "results": [
+      {
+        "id": "ZEE3N0FEQkU4RkY",
+        "title": "Sim-to-Real Transfer for Biped Locomotion",
+        "doi": "10.1109/iros40897.2019.8968053",
+        "display_name": "Sim-to-Real Transfer for Biped Locomotion",
+        "publication_year": 2019,
+        "publication_date": "2019-11-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iros40897.2019.8968053",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFQUI",
+            "display_name": "2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1903.01390",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OENDOUJCRUU",
+              "display_name": "Wenhao Yu",
+              "orcid": "https://orcid.org/0000-0001-8263-8224"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Wenhao Yu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Interactive Computing, Georgia Institute of Technology, Atlanta, GA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUFDRkI4REQ",
+              "display_name": "Visak Kumar",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Visak CV Kumar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Interactive Computing, Georgia Institute of Technology, Atlanta, GA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REVCQ0RGRUU",
+              "display_name": "Greg Turk",
+              "orcid": "https://orcid.org/0000-0002-3419-6369"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Greg Turk",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Interactive Computing, Georgia Institute of Technology, Atlanta, GA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkZBQUZHOEI",
+              "display_name": "C. Karen Liu",
+              "orcid": "https://orcid.org/0000-0001-5926-0905"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0U3OEJCQg",
+                "display_name": "Georgia Institute of Technology",
+                "ror": "https://ror.org/01zkghx44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0U3OEJCQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "C. Karen Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Interactive Computing, Georgia Institute of Technology, Atlanta, GA"
+            ]
+          }
+        ],
+        "cited_by_count": 73,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9988,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9932,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Identification",
+            "id": "cmw1M3Z5a3ovcGtsdTBwbXBqaDBwdnU",
+            "keyword": null,
+            "score": 0.63763344
+          },
+          {
+            "display_name": "Transfer of learning",
+            "id": "cmw1M3Z5a3ovMHlodXptbHktdm0tc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.5101886
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6770308
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.6507896
+          },
+          {
+            "id": "Sjg4REZBQjlDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+            "display_name": "Identification (biology)",
+            "level": 2,
+            "score": 0.63763344
+          },
+          {
+            "id": "SjlEQzhFRkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q228039",
+            "display_name": "Key (lock)",
+            "level": 2,
+            "score": 0.5759416
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.56707007
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.52389777
+          },
+          {
+            "id": "SjhDN0ZHR0I4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1820378",
+            "display_name": "Transfer of learning",
+            "level": 2,
+            "score": 0.5101886
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4908443
+          },
+          {
+            "id": "Sjg3Qjg4QjhFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q79782",
+            "display_name": "Motion (physics)",
+            "level": 2,
+            "score": 0.46032703
+          },
+          {
+            "id": "Sjk3QkE5QThDOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q905424",
+            "display_name": "Range (aeronautics)",
+            "level": 2,
+            "score": 0.4516966
+          },
+          {
+            "id": "SjhDOEY3N0NGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2370000",
+            "display_name": "Gait",
+            "level": 2,
+            "score": 0.42501736
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.41624016
+          },
+          {
+            "id": "SjhBREQ5Rzg3",
+            "wikidata": "https://www.wikidata.org/wiki/Q193139",
+            "display_name": "Trajectory",
+            "level": 2,
+            "score": 0.41016138
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.33061934
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.13045129
+          },
+          {
+            "id": "SkI5QjdFQUNF",
+            "wikidata": "https://www.wikidata.org/wiki/Q521",
+            "display_name": "Physiology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNHRjk5OEY5",
+            "wikidata": "https://www.wikidata.org/wiki/Q441",
+            "display_name": "Botany",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OEdHQ0FCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q682496",
+            "display_name": "Systems engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCREdFRkJDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3798668",
+            "display_name": "Aerospace engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RURHQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q333",
+            "display_name": "Astronomy",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We present a new approach for transfer of dynamic robot control policies such as biped locomotion from simulation to real hardware. Key to our approach is to perform system identification of the model parameters μ of the hardware (e.g. friction, center-of-mass) in two distinct stages, before policy learning (pre-sysID) and after policy learning (post-sysID). Pre-sysID begins by collecting trajectories from the physical hardware based on a set of generic motion sequences. Because the trajectories may not be related to the task of interest, presysID does not attempt to accurately identify the true value of μ, but only to approximate the range of μ to guide the policy learning. Next, a Projected Universal Policy (PUP) is created by simultaneously training a network that projects μ to a low-dimensional latent variable η and a family of policies that are conditioned on η. The second round of system identification (post-sysID) is then carried out by deploying the PUP on the robot hardware using task-relevant trajectories. We use Bayesian Optimization to determine the values for η that optimize the performance of PUP on the real hardware. We have used this approach to create three successful biped locomotion controllers (walk forward, walk backwards, walk sideways) on the Darwin OP2 robot.",
+        "cite_info": {
+          "GB/T 7714": "Yu W, Kumar V, Turk G, et al. Sim-to-Real Transfer for Biped Locomotion[C]//2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2019.",
+          "MLA": "Yu, W, et al. \"Sim-to-Real Transfer for Biped Locomotion.\" 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 2019.",
+          "APA": "Yu, W., Kumar, V., Turk, G.,  & Liu, C. K. (2019). Sim-to-Real Transfer for Biped Locomotion. 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS).",
+          "BibTeX": "@inproceedings{10.1109/iros40897.2019.8968053,\n  title={Sim-to-Real Transfer for Biped Locomotion},\n  author={Yu, Wenhao and Kumar, Visak and Turk, Greg and Liu, C. Karen},\n  booktitle={2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n  pages={},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 42
+      },
+      {
+        "id": "ZEI5RkRCOUFGQkU",
+        "title": "Whole-Body Model Predictive Control for Biped Locomotion on a Torque-Controlled Humanoid Robot",
+        "doi": "10.1109/humanoids53995.2022.10000129",
+        "display_name": "Whole-Body Model Predictive Control for Biped Locomotion on a Torque-Controlled Humanoid Robot",
+        "publication_year": 2022,
+        "publication_date": "2022-11-28",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/humanoids53995.2022.10000129",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0ZDRjc",
+            "display_name": "2022 IEEE-RAS 21st International Conference on Humanoid Robots (Humanoids)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://hal.science/hal-03724019/document",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0dCQUVDRkQ",
+              "display_name": "Ewen Dantec",
+              "orcid": "https://orcid.org/0000-0001-7059-894X"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRkREQUJH",
+                "display_name": "Université Fédérale de Toulouse Midi-Pyrénées",
+                "ror": "https://ror.org/004raaa70",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRkREQUJH"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              },
+              {
+                "id": "UDhHN0JHRUc3QQ",
+                "display_name": "Laboratoire d'Analyse et d'Architecture des Systèmes",
+                "ror": "https://ror.org/03vcm6439",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHN0JHRUc3QQ",
+                  "UDhHREJDQkVHRA",
+                  "UDk3Q0VCRUE3Qg",
+                  "UEI5ODc3R0NGQkc",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJBRkU4Q0E5Q0M",
+                  "UEJCODlCRDc3OUc"
+                ]
+              },
+              {
+                "id": "UEZCQzc3N0NF",
+                "display_name": "Institut de Mathématiques de Toulouse",
+                "ror": "https://ror.org/014vp6c30",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHREJDQkVHRA",
+                  "UEI5ODc4QjhHQzc",
+                  "UEI5ODc4QzlCOTk",
+                  "UEJCODlCRDc3OUc",
+                  "UEJCODlCRDc4QkM",
+                  "UEZCQzc3N0NF"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ewen Dantec",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Artificial and Natural Intelligence Toulouse Institute, France",
+              "LAAS-CNRS, CNRS, Universite de Toulouse, Toulouse, France"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0dBOEVBQjk",
+              "display_name": "Maximilien Naveau",
+              "orcid": "https://orcid.org/0000-0002-1350-262X"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRkREQUJH",
+                "display_name": "Université Fédérale de Toulouse Midi-Pyrénées",
+                "ror": "https://ror.org/004raaa70",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRkREQUJH"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              },
+              {
+                "id": "UDhHN0JHRUc3QQ",
+                "display_name": "Laboratoire d'Analyse et d'Architecture des Systèmes",
+                "ror": "https://ror.org/03vcm6439",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHN0JHRUc3QQ",
+                  "UDhHREJDQkVHRA",
+                  "UDk3Q0VCRUE3Qg",
+                  "UEI5ODc3R0NGQkc",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJBRkU4Q0E5Q0M",
+                  "UEJCODlCRDc3OUc"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Maximilien Naveau",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LAAS-CNRS, CNRS, Universite de Toulouse, Toulouse, France"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTdBRjlFOUM",
+              "display_name": "Pierre Fernbach",
+              "orcid": "https://orcid.org/0000-0002-6850-7110"
+            },
+            "institutions": [],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Pierre Fernbach",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "TOWARD, Toulouse, France"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzhDOEI4OUE",
+              "display_name": "Nahuel Villa",
+              "orcid": "https://orcid.org/0000-0002-9522-9697"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRkREQUJH",
+                "display_name": "Université Fédérale de Toulouse Midi-Pyrénées",
+                "ror": "https://ror.org/004raaa70",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRkREQUJH"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              },
+              {
+                "id": "UDhHN0JHRUc3QQ",
+                "display_name": "Laboratoire d'Analyse et d'Architecture des Systèmes",
+                "ror": "https://ror.org/03vcm6439",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHN0JHRUc3QQ",
+                  "UDhHREJDQkVHRA",
+                  "UDk3Q0VCRUE3Qg",
+                  "UEI5ODc3R0NGQkc",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJBRkU4Q0E5Q0M",
+                  "UEJCODlCRDc3OUc"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nahuel Villa",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LAAS-CNRS, CNRS, Universite de Toulouse, Toulouse, France"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qkc3OUQ5QUM",
+              "display_name": "Guilhem Saurel",
+              "orcid": "https://orcid.org/0000-0002-0867-1664"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRkREQUJH",
+                "display_name": "Université Fédérale de Toulouse Midi-Pyrénées",
+                "ror": "https://ror.org/004raaa70",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRkREQUJH"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              },
+              {
+                "id": "UDhHN0JHRUc3QQ",
+                "display_name": "Laboratoire d'Analyse et d'Architecture des Systèmes",
+                "ror": "https://ror.org/03vcm6439",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHN0JHRUc3QQ",
+                  "UDhHREJDQkVHRA",
+                  "UDk3Q0VCRUE3Qg",
+                  "UEI5ODc3R0NGQkc",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJBRkU4Q0E5Q0M",
+                  "UEJCODlCRDc3OUc"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Guilhem Saurel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LAAS-CNRS, CNRS, Universite de Toulouse, Toulouse, France"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTg3QkZDRDc",
+              "display_name": "Olivier Stasse",
+              "orcid": "https://orcid.org/0000-0001-8569-6155"
+            },
+            "institutions": [
+              {
+                "id": "UDhHN0JHRUc3QQ",
+                "display_name": "Laboratoire d'Analyse et d'Architecture des Systèmes",
+                "ror": "https://ror.org/03vcm6439",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHN0JHRUc3QQ",
+                  "UDhHREJDQkVHRA",
+                  "UDk3Q0VCRUE3Qg",
+                  "UEI5ODc3R0NGQkc",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJBRkU4Q0E5Q0M",
+                  "UEJCODlCRDc3OUc"
+                ]
+              },
+              {
+                "id": "UDhFRkREQUJH",
+                "display_name": "Université Fédérale de Toulouse Midi-Pyrénées",
+                "ror": "https://ror.org/004raaa70",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRkREQUJH"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Olivier Stasse",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LAAS-CNRS, CNRS, Universite de Toulouse, Toulouse, France"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REFHQ0RERUQ",
+              "display_name": "Michel Taïx",
+              "orcid": "https://orcid.org/0000-0001-7822-1848"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRkREQUJH",
+                "display_name": "Université Fédérale de Toulouse Midi-Pyrénées",
+                "ror": "https://ror.org/004raaa70",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRkREQUJH"
+                ]
+              },
+              {
+                "id": "UDhHN0JHRUc3QQ",
+                "display_name": "Laboratoire d'Analyse et d'Architecture des Systèmes",
+                "ror": "https://ror.org/03vcm6439",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHN0JHRUc3QQ",
+                  "UDhHREJDQkVHRA",
+                  "UDk3Q0VCRUE3Qg",
+                  "UEI5ODc3R0NGQkc",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJBRkU4Q0E5Q0M",
+                  "UEJCODlCRDc3OUc"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michel Taix",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LAAS-CNRS, CNRS, Universite de Toulouse, Toulouse, France"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkRGRURCRTg",
+              "display_name": "Nicolas Mansard",
+              "orcid": "https://orcid.org/0000-0002-8090-0601"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRkREQUJH",
+                "display_name": "Université Fédérale de Toulouse Midi-Pyrénées",
+                "ror": "https://ror.org/004raaa70",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRkREQUJH"
+                ]
+              },
+              {
+                "id": "UDhHN0JHRUc3QQ",
+                "display_name": "Laboratoire d'Analyse et d'Architecture des Systèmes",
+                "ror": "https://ror.org/03vcm6439",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHN0JHRUc3QQ",
+                  "UDhHREJDQkVHRA",
+                  "UDk3Q0VCRUE3Qg",
+                  "UEI5ODc3R0NGQkc",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJBRkU4Q0E5Q0M",
+                  "UEJCODlCRDc3OUc"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              },
+              {
+                "id": "UEZCQzc3N0NF",
+                "display_name": "Institut de Mathématiques de Toulouse",
+                "ror": "https://ror.org/014vp6c30",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBQkNEN0NDQw",
+                  "UDhHREJDQkVHRA",
+                  "UEI5ODc4QjhHQzc",
+                  "UEI5ODc4QzlCOTk",
+                  "UEJCODlCRDc3OUc",
+                  "UEJCODlCRDc4QkM",
+                  "UEZCQzc3N0NF"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicolas Mansard",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Artificial and Natural Intelligence Toulouse Institute, France",
+              "LAAS-CNRS, CNRS, Universite de Toulouse, Toulouse, France"
+            ]
+          }
+        ],
+        "cited_by_count": 21,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4NzlB",
+            "display_name": "Prosthetics and Rehabilitation Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9925,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkI4",
+            "display_name": "Muscle Physiology and Disorders",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9796,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Model Predictive Control",
+            "id": "cmw1M3Z5a3ovdHZrbHMtd3lsa3BqMHAybC1qdnUweXZz",
+            "keyword": null,
+            "score": 0.8073469
+          },
+          {
+            "display_name": "Zero moment point",
+            "id": "cmw1M3Z5a3ovNmx5di10dnRsdTAtd3ZwdTA",
+            "keyword": null,
+            "score": 0.52041966
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkQ3REc5RkY4",
+            "wikidata": "https://www.wikidata.org/wiki/Q584529",
+            "display_name": "Humanoid robot",
+            "level": 3,
+            "score": 0.822937
+          },
+          {
+            "id": "SjhFOTk3QzhDRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1782962",
+            "display_name": "Model predictive control",
+            "level": 3,
+            "score": 0.8073469
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.6958499
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6797347
+          },
+          {
+            "id": "SjhCQjhFOEVEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q48103",
+            "display_name": "Torque",
+            "level": 2,
+            "score": 0.6633134
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.63846177
+          },
+          {
+            "id": "Sjk3QUJFR0c5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+            "display_name": "Controller (irrigation)",
+            "level": 2,
+            "score": 0.5789827
+          },
+          {
+            "id": "SjhHOUJDQkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q279038",
+            "display_name": "Zero moment point",
+            "level": 4,
+            "score": 0.52041966
+          },
+          {
+            "id": "Sjk3RjdGOEFFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q274502",
+            "display_name": "Degrees of freedom (physics and chemistry)",
+            "level": 2,
+            "score": 0.45303214
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.4393947
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.41400456
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.24900028
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.20771748
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.20176819
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdFQUNDRkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q11473",
+            "display_name": "Thermodynamics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Locomotion of biped robots requires predictive controllers due to its unstable dynamics and physical limitations of contact forces. A real-time controller designed to perform complex motions while maintaining balance over feet must generate whole-body trajectories, predicting a few seconds in the future with a high enough updating rate to reduce model errors. Due to the huge computational power demanded by such solvers, future trajectories are usually generated using a reduced order model that contains the unstable dynamics. However, this simplification introduces feasibility problems on many edge cases. Considering the permanent improvement of computers and algorithms, whole-body locomotion in real-time is becoming a viable option for humanoids, and this article aims at illustrating this point. We propose a whole-body model predictive control scheme based on differential dynamic programming that takes into account the full dynamics of the system and decides the optimal actuation for the robot's lower body (20 degrees of freedom) along a preview horizon of 1.5 s. Our experimental validation on the torque-controlled robot Talos shows good and promising results for dynamic locomotion at different gaits as well as 10 cm height stairstep crossing.",
+        "cite_info": {
+          "GB/T 7714": "Dantec E, Naveau M, Fernbach P, et al. Whole-Body Model Predictive Control for Biped Locomotion on a Torque-Controlled Humanoid Robot[C]//2022 IEEE-RAS 21st International Conference on Humanoid Robots (Humanoids). 2022: 638-644.",
+          "MLA": "Dantec, E, et al. \"Whole-Body Model Predictive Control for Biped Locomotion on a Torque-Controlled Humanoid Robot.\" 2022 IEEE-RAS 21st International Conference on Humanoid Robots (Humanoids). 2022.",
+          "APA": "Dantec, E., Naveau, M., Fernbach, P., Villa, N., Saurel, G., Stasse, O., ... & Mansard, N. (2022). Whole-Body Model Predictive Control for Biped Locomotion on a Torque-Controlled Humanoid Robot. 2022 IEEE-RAS 21st International Conference on Humanoid Robots (Humanoids) (pp. 638-644).",
+          "BibTeX": "@inproceedings{10.1109/humanoids53995.2022.10000129,\n  title={Whole-Body Model Predictive Control for Biped Locomotion on a Torque-Controlled Humanoid Robot},\n  author={Dantec, Ewen and Naveau, Maximilien and Fernbach, Pierre and Villa, Nahuel and Saurel, Guilhem and Stasse, Olivier and Taïx, Michel and Mansard, Nicolas},\n  booktitle={2022 IEEE-RAS 21st International Conference on Humanoid Robots (Humanoids)},\n  pages={638--644},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "638",
+          "last_page": "644"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 36
+      },
+      {
+        "id": "ZEI5QzlDODdHRjk",
+        "title": "Biped Locomotion",
+        "doi": "10.1007/978-3-642-83006-8",
+        "display_name": "Biped Locomotion",
+        "publication_year": 1990,
+        "publication_date": "1990-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-642-83006-8",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCREFHQUU",
+            "display_name": "Springer eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHREM",
+            "host_organization_name": "Springer Nature",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4ODc5R0Q5OUE",
+              "display_name": "Miomir Vukobratović",
+              "orcid": "https://orcid.org/0000-0001-8596-6426"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Miomir Vukobratović",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUE5RDdGOEU",
+              "display_name": "Branislav Borovać",
+              "orcid": "https://orcid.org/0000-0001-7446-1027"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Branislav Borovac",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODg4Q0JERkE",
+              "display_name": "Dušan Surla",
+              "orcid": "https://orcid.org/0000-0003-2040-8735"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dušan Surla",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Rjk5RUZCQ0c",
+              "display_name": "Dragan Stokić",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dragan Stokić",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 486,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9593,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.39055485
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Vukobratović M, Borovać B, Surla D, et al. Biped Locomotion[M]. Springer eBooks, 1990.",
+          "MLA": "Vukobratović, M, et al. \"Biped Locomotion.\" Springer eBooks (1990).",
+          "APA": "Vukobratović, M., Borovać, B., Surla, D.,  & Stokić, D. (1990). Biped Locomotion. Springer eBooks.",
+          "BibTeX": "@article{10.1007/978-3-642-83006-8,\n  title={Biped Locomotion},\n  author={Vukobratović, Miomir and Borovać, Branislav and Surla, Dušan and Stokić, Dragan},\n  journal={Springer eBooks},\n  pages={},\n  year={1990},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEE5N0JDQUNCRzk",
+        "title": "Robust biped locomotion using deep reinforcement learning on top of an analytical control approach",
+        "doi": "10.1016/j.robot.2021.103900",
+        "display_name": "Robust biped locomotion using deep reinforcement learning on top of an analytical control approach",
+        "publication_year": 2021,
+        "publication_date": "2021-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.robot.2021.103900",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBQUVERjg4Qw",
+            "display_name": "Robotics and Autonomous Systems",
+            "issn_l": "0921-8890",
+            "issn": [
+              "0921-8890",
+              "1872-793X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/2104.10592",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Qjg4QTlDODc",
+              "display_name": "Mohammadreza Kasaei",
+              "orcid": "https://orcid.org/0000-0003-4932-1457"
+            },
+            "institutions": [
+              {
+                "id": "UEQ3RkNGRThG",
+                "display_name": "University of Aveiro",
+                "ror": "https://ror.org/00nt41z93",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UEQ3RkNGRThG"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Mohammadreza Kasaei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IEETA/DETI University of Aveiro, 3810-193 Aveiro, Portugal"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0U4RDhGODc",
+              "display_name": "Miguel Abreu",
+              "orcid": "https://orcid.org/0000-0002-6342-2054"
+            },
+            "institutions": [
+              {
+                "id": "UDhGOUNBQjk4QQ",
+                "display_name": "Universidade do Porto",
+                "ror": "https://ror.org/043pwc612",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UDhGOUNBQjk4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Miguel Abreu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Porto, LIACC/FEUP, Artificial Intelligence and Computer Science Lab, Faculty of Engineering of the University of Porto, Portugal"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0NDREdFRjg",
+              "display_name": "Nuno Lau",
+              "orcid": "https://orcid.org/0000-0003-0513-158X"
+            },
+            "institutions": [
+              {
+                "id": "UEQ3RkNGRThG",
+                "display_name": "University of Aveiro",
+                "ror": "https://ror.org/00nt41z93",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UEQ3RkNGRThG"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nuno Lau",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IEETA/DETI University of Aveiro, 3810-193 Aveiro, Portugal"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDlGOUI3RUI",
+              "display_name": "Artur Pereira",
+              "orcid": "https://orcid.org/0000-0002-7099-1247"
+            },
+            "institutions": [
+              {
+                "id": "UEQ3RkNGRThG",
+                "display_name": "University of Aveiro",
+                "ror": "https://ror.org/00nt41z93",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UEQ3RkNGRThG"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Artur Pereira",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IEETA/DETI University of Aveiro, 3810-193 Aveiro, Portugal"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkdGODk4REQ",
+              "display_name": "Luís Paulo Reis",
+              "orcid": "https://orcid.org/0000-0002-4709-1718"
+            },
+            "institutions": [
+              {
+                "id": "UDhGOUNBQjk4QQ",
+                "display_name": "Universidade do Porto",
+                "ror": "https://ror.org/043pwc612",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UDhGOUNBQjk4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Luis Paulo Reis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Porto, LIACC/FEUP, Artificial Intelligence and Computer Science Lab, Faculty of Engineering of the University of Porto, Portugal"
+            ]
+          }
+        ],
+        "cited_by_count": 24,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4NzlB",
+            "display_name": "Prosthetics and Rehabilitation Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Qjc3",
+            "display_name": "Neurogenetic and Muscular Disorders Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9731,
+            "subfield": {
+              "display_name": "Genetics",
+              "id": "ejFpbXBsc2t6LzlFOEQ"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.86512125
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.7974439
+          },
+          {
+            "id": "SjlFRjdDR0ZBN0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q65921492",
+            "display_name": "Flexibility (engineering)",
+            "level": 2,
+            "score": 0.69495124
+          },
+          {
+            "id": "Sjg3OEJERkREQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1620158",
+            "display_name": "Modular design",
+            "level": 2,
+            "score": 0.60699
+          },
+          {
+            "id": "SkQ3REc5RkY4",
+            "wikidata": "https://www.wikidata.org/wiki/Q584529",
+            "display_name": "Humanoid robot",
+            "level": 3,
+            "score": 0.499573
+          },
+          {
+            "id": "Sjk3QUJFR0c5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+            "display_name": "Controller (irrigation)",
+            "level": 2,
+            "score": 0.4946098
+          },
+          {
+            "id": "Sjg4RTlDOEE3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1849855",
+            "display_name": "Parametric statistics",
+            "level": 2,
+            "score": 0.47548687
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4686486
+          },
+          {
+            "id": "Sjg4OUdFOThBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7595718",
+            "display_name": "Stability (learning theory)",
+            "level": 2,
+            "score": 0.44481534
+          },
+          {
+            "id": "SjhDOEY3N0NGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2370000",
+            "display_name": "Gait",
+            "level": 2,
+            "score": 0.4292177
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.40731937
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.3652796
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.34089136
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.21231225
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.21072635
+          },
+          {
+            "id": "SkI5QjdFQUNF",
+            "wikidata": "https://www.wikidata.org/wiki/Q521",
+            "display_name": "Physiology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Kasaei M, Abreu M, Lau N, et al. Robust biped locomotion using deep reinforcement learning on top of an analytical control approach[J]. Robotics and Autonomous Systems, 2021, 146: 103900-103900.",
+          "MLA": "Kasaei, M, et al. \"Robust biped locomotion using deep reinforcement learning on top of an analytical control approach.\" Robotics and Autonomous Systems 146 (2021): 103900-103900.",
+          "APA": "Kasaei, M., Abreu, M., Lau, N., Pereira, A.,  & Reis, L. P. (2021). Robust biped locomotion using deep reinforcement learning on top of an analytical control approach. Robotics and Autonomous Systems, 146, 103900-103900.",
+          "BibTeX": "@article{10.1016/j.robot.2021.103900,\n  title={Robust biped locomotion using deep reinforcement learning on top of an analytical control approach},\n  author={Kasaei, Mohammadreza and Abreu, Miguel and Lau, Nuno and Pereira, Artur and Reis, Luís Paulo},\n  journal={Robotics and Autonomous Systems},\n  volume={146},\n  pages={103900--103900},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "146",
+          "issue": null,
+          "first_page": "103900",
+          "last_page": "103900"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 68
+      },
+      {
+        "id": "ZDk4QkNHQkJGRUU",
+        "title": "On the Stability of Biped Locomotion",
+        "doi": "10.1109/tbme.1970.4502681",
+        "display_name": "On the Stability of Biped Locomotion",
+        "publication_year": 1970,
+        "publication_date": "1970-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tbme.1970.4502681",
+          "pdf_url": null,
+          "source": {
+            "id": "WkM5QjdBQ0Y",
+            "display_name": "IEEE Transactions on Biomedical Engineering",
+            "issn_l": "0018-9294",
+            "issn": [
+              "0018-9294",
+              "1558-2531"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4ODc5R0Q5OUE",
+              "display_name": "Miomir Vukobratović",
+              "orcid": "https://orcid.org/0000-0001-8596-6426"
+            },
+            "institutions": [
+              {
+                "id": "UDg3Q0U5OUJG",
+                "display_name": "Institut Mihajlo Pupin",
+                "ror": "https://ror.org/00jk2b778",
+                "country_code": "RS",
+                "type": "facility",
+                "lineage": [
+                  "UDg3Q0U5OUJG",
+                  "UEI3REY4R0E"
+                ]
+              }
+            ],
+            "countries": [
+              "RS"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "M. Vukobratovic",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Mihailo Pupin Institute, Belgrade, Yugoslavia."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODhFQjk5OTc",
+              "display_name": "Andrew A. Frank",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBQ0E4NzdFQg",
+                "display_name": "University of Wisconsin–Madison",
+                "ror": "https://ror.org/01y2jtd41",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBQ0E4NzdFQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "A. A. Frank",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical Engineering, University of Wisconsin, Madison, Wis. 53706."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkNHRzlGOEQ",
+              "display_name": "Davor Juričić",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhFRThDREZCRA",
+                "display_name": "South Dakota State University",
+                "ror": "https://ror.org/015jmes13",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRThDREZCRA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "D. Juricic",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical Engineering, South Dakota State University, Brookings, S. Dak."
+            ]
+          }
+        ],
+        "cited_by_count": 478,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDhD",
+            "display_name": "Control and Dynamics of Mobile Robots",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9697,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9544,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Biomechanics",
+            "id": "cmw1M3Z5a3ovaXB2dGxqb2h1cGp6",
+            "keyword": null,
+            "score": 0.44595978
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg4OUdFOThBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7595718",
+            "display_name": "Stability (learning theory)",
+            "level": 2,
+            "score": 0.52984095
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.46813545
+          },
+          {
+            "id": "SjhFN0U3N0ZFOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q193378",
+            "display_name": "Biomechanics",
+            "level": 2,
+            "score": 0.44595978
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.41338557
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.3273812
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.32566506
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.20791984
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.14088249
+          },
+          {
+            "id": "Sjg3Q0U3OUM4Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q514",
+            "display_name": "Anatomy",
+            "level": 1,
+            "score": 0.13476145
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The stability of legged machines in locomotion is considered. The general machine has a rigid body to which legs are attached. Locomotion is performed on level smooth surfaces.",
+        "cite_info": {
+          "GB/T 7714": "Vukobratović M, Frank A A, Juričić D. On the Stability of Biped Locomotion[J]. IEEE Transactions on Biomedical Engineering, 1970, BME-17(1): 25-36.",
+          "MLA": "Vukobratović, M, Andrew A. Frank, and Davor Juričić. \"On the Stability of Biped Locomotion.\" IEEE Transactions on Biomedical Engineering BME-17.1 (1970): 25-36.",
+          "APA": "Vukobratović, M., Frank, A. A.,  & Juričić, D. (1970). On the Stability of Biped Locomotion. IEEE Transactions on Biomedical Engineering, BME-17(1), 25-36.",
+          "BibTeX": "@article{10.1109/tbme.1970.4502681,\n  title={On the Stability of Biped Locomotion},\n  author={Vukobratović, Miomir and Frank, Andrew A. and Juričić, Davor},\n  journal={IEEE Transactions on Biomedical Engineering},\n  volume={BME-17},\n  issue={1},\n  pages={25--36},\n  year={1970},\n}"
+        },
+        "biblio": {
+          "volume": "BME-17",
+          "issue": "1",
+          "first_page": "25",
+          "last_page": "36"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 3
+      },
+      {
+        "id": "ZEE3R0JBR0VHNzk",
+        "title": "Leg design for biped locomotion with mono-articular and bi-articular linear actuation",
+        "doi": "10.1016/j.mechmachtheory.2020.104138",
+        "display_name": "Leg design for biped locomotion with mono-articular and bi-articular linear actuation",
+        "publication_year": 2020,
+        "publication_date": "2020-10-21",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.mechmachtheory.2020.104138",
+          "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0094114X20303554",
+          "source": {
+            "id": "WkRFRkNFQjg",
+            "display_name": "Mechanism and Machine Theory",
+            "issn_l": "0094-114X",
+            "issn": [
+              "0094-114X",
+              "1873-3999"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "publisher-specific-oa",
+          "version": "acceptedVersion",
+          "is_accepted": true,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0094114X20303554",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0E4RkFGN0M",
+              "display_name": "Christine Chevallereau",
+              "orcid": "https://orcid.org/0000-0002-1929-5211"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkJBRjg",
+                "display_name": "Institut de Recherches en Technologies et Sciences pour le Vivant",
+                "ror": "https://ror.org/039javj55",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UEI5ODc4QkJBRjg"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OEU3N0M",
+                "display_name": "Laboratoire des Sciences du Numérique de Nantes",
+                "ror": "https://ror.org/02snf8m58",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg3N0JCQ0ZFRg",
+                  "UDg5R0JERThDRzc",
+                  "UDhBOURCR0Y5RkE",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4OEU3N0M",
+                  "UEI5ODc4OUI5OEM",
+                  "UEI5ODc4OUVDRTk",
+                  "UEI5ODc4QUdHRTg",
+                  "UEdFOEZGQkQ3"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Christine Chevallereau",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LS2N - équipe ReV - Robotique Et Vivant (France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDg5QkdFREE",
+              "display_name": "Philippe Wenger",
+              "orcid": "https://orcid.org/0000-0002-6608-4484"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkJBRjg",
+                "display_name": "Institut de Recherches en Technologies et Sciences pour le Vivant",
+                "ror": "https://ror.org/039javj55",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UEI5ODc4QkJBRjg"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OEU3N0M",
+                "display_name": "Laboratoire des Sciences du Numérique de Nantes",
+                "ror": "https://ror.org/02snf8m58",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg3N0JCQ0ZFRg",
+                  "UDg5R0JERThDRzc",
+                  "UDhBOURCR0Y5RkE",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4OEU3N0M",
+                  "UEI5ODc4OUI5OEM",
+                  "UEI5ODc4OUVDRTk",
+                  "UEI5ODc4QUdHRTg",
+                  "UEdFOEZGQkQ3"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Philippe Wenger",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LS2N - équipe ReV - Robotique Et Vivant (France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNFRUJDQ0U",
+              "display_name": "Yannick Aoustin",
+              "orcid": "https://orcid.org/0000-0002-3484-117X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkJBRjg",
+                "display_name": "Institut de Recherches en Technologies et Sciences pour le Vivant",
+                "ror": "https://ror.org/039javj55",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UEI5ODc4QkJBRjg"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OEU3N0M",
+                "display_name": "Laboratoire des Sciences du Numérique de Nantes",
+                "ror": "https://ror.org/02snf8m58",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg3N0JCQ0ZFRg",
+                  "UDg5R0JERThDRzc",
+                  "UDhBOURCR0Y5RkE",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4OEU3N0M",
+                  "UEI5ODc4OUI5OEM",
+                  "UEI5ODc4OUVDRTk",
+                  "UEI5ODc4QUdHRTg",
+                  "UEdFOEZGQkQ3"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yannick Aoustin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LS2N - équipe ReV - Robotique Et Vivant (France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdER0JGOTk",
+              "display_name": "Franck Mercier",
+              "orcid": "https://orcid.org/0000-0003-1663-1651"
+            },
+            "institutions": [
+              {
+                "id": "UEJHQkM4RUFB",
+                "display_name": "Université d'Angers",
+                "ror": "https://ror.org/04yrqp957",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UEJHQkM4RUFB"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OENCQkM",
+                "display_name": "Laboratoire Angevin de Recherche en Mathématiques",
+                "ror": "https://ror.org/036j0y719",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UEI5ODc4OENCQkM",
+                  "UEI5ODc4QjhHQzc",
+                  "UEJHQkM4RUFB"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Franck Mercier",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LARIS - Laboratoire Angevin de Recherche en Ingénierie des Systèmes (Université d'Angers, LARIS | Polytech Angers, 62 Avenue Notre Dame du Lac - 49000 Angers - France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REE3OUdFRUI",
+              "display_name": "Nicolas Delanoue",
+              "orcid": "https://orcid.org/0000-0001-6927-6281"
+            },
+            "institutions": [
+              {
+                "id": "UEJHQkM4RUFB",
+                "display_name": "Université d'Angers",
+                "ror": "https://ror.org/04yrqp957",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UEJHQkM4RUFB"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OENCQkM",
+                "display_name": "Laboratoire Angevin de Recherche en Mathématiques",
+                "ror": "https://ror.org/036j0y719",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UEI5ODc4OENCQkM",
+                  "UEI5ODc4QjhHQzc",
+                  "UEJHQkM4RUFB"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicolas Delanoue",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LARIS - Laboratoire Angevin de Recherche en Ingénierie des Systèmes (Université d'Angers, LARIS | Polytech Angers, 62 Avenue Notre Dame du Lac - 49000 Angers - France)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUU5OTc3RkU",
+              "display_name": "Philippe Lucidarme",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OENCQkM",
+                "display_name": "Laboratoire Angevin de Recherche en Mathématiques",
+                "ror": "https://ror.org/036j0y719",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UEI5ODc4OENCQkM",
+                  "UEI5ODc4QjhHQzc",
+                  "UEJHQkM4RUFB"
+                ]
+              },
+              {
+                "id": "UEJHQkM4RUFB",
+                "display_name": "Université d'Angers",
+                "ror": "https://ror.org/04yrqp957",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UEJHQkM4RUFB"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Philippe Lucidarme",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LARIS - Laboratoire Angevin de Recherche en Ingénierie des Systèmes (Université d'Angers, LARIS | Polytech Angers, 62 Avenue Notre Dame du Lac - 49000 Angers - France)"
+            ]
+          }
+        ],
+        "cited_by_count": 16,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4NzlB",
+            "display_name": "Prosthetics and Rehabilitation Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0U4",
+            "display_name": "Robotic Mechanisms and Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9935,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhFOUU3RTg5Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q423488",
+            "display_name": "Actuator",
+            "level": 2,
+            "score": 0.6568522
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.5989882
+          },
+          {
+            "id": "SjhFQUY3OEZFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q201413",
+            "display_name": "Heuristic",
+            "level": 2,
+            "score": 0.54680765
+          },
+          {
+            "id": "SkJEOEM3RUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1164566",
+            "display_name": "Linear motor",
+            "level": 2,
+            "score": 0.5328992
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.51572233
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.49025443
+          },
+          {
+            "id": "SkVFRDhGOUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1155772",
+            "display_name": "Scheme (mathematics)",
+            "level": 2,
+            "score": 0.47862855
+          },
+          {
+            "id": "SjhGRUQ5REJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42213",
+            "display_name": "Work (physics)",
+            "level": 2,
+            "score": 0.44648153
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.43195412
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.32652286
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.15033028
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.14516836
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.13873312
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Chevallereau C, Wenger P, Aoustin Y, et al. Leg design for biped locomotion with mono-articular and bi-articular linear actuation[J]. Mechanism and Machine Theory, 2020, 156: 104138-104138.",
+          "MLA": "Chevallereau, C, et al. \"Leg design for biped locomotion with mono-articular and bi-articular linear actuation.\" Mechanism and Machine Theory 156 (2020): 104138-104138.",
+          "APA": "Chevallereau, C., Wenger, P., Aoustin, Y., Mercier, F., Delanoue, N.,  & Lucidarme, P. (2020). Leg design for biped locomotion with mono-articular and bi-articular linear actuation. Mechanism and Machine Theory, 156, 104138-104138.",
+          "BibTeX": "@article{10.1016/j.mechmachtheory.2020.104138,\n  title={Leg design for biped locomotion with mono-articular and bi-articular linear actuation},\n  author={Chevallereau, Christine and Wenger, Philippe and Aoustin, Yannick and Mercier, Franck and Delanoue, Nicolas and Lucidarme, Philippe},\n  journal={Mechanism and Machine Theory},\n  volume={156},\n  pages={104138--104138},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "156",
+          "issue": null,
+          "first_page": "104138",
+          "last_page": "104138"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 45
+      },
+      {
+        "id": "ZEE5N0NHRkE4N0E",
+        "title": "3D biped locomotion control including seamless transition between walking and running via 3D ZMP manipulation",
+        "doi": "10.1109/icra48506.2021.9561503",
+        "display_name": "3D biped locomotion control including seamless transition between walking and running via 3D ZMP manipulation",
+        "publication_year": 2021,
+        "publication_date": "2021-05-30",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/icra48506.2021.9561503",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OTdHRDhCQkM",
+              "display_name": "Tomomichi Sugihara",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4RERDREQ",
+                "display_name": "Preferred Networks (Japan)",
+                "ror": "https://ror.org/05xeefy56",
+                "country_code": "JP",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc4RERDREQ"
+                ]
+              },
+              {
+                "id": "UEdGOUZDRzdG",
+                "display_name": "The University of Osaka",
+                "ror": "https://ror.org/035t8zc32",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UEdGOUZDRzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tomomichi Sugihara",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Graduate School of Engineering, Osaka University, Osaka, Japan",
+              "Preferred Networks, Inc., Tokyo, Japan"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEdFREVBOUM",
+              "display_name": "Kenta Imanishi",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEdGOUZDRzdG",
+                "display_name": "The University of Osaka",
+                "ror": "https://ror.org/035t8zc32",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UEdGOUZDRzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kenta Imanishi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Graduate School of Engineering, Osaka University, Osaka, Japan"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0VEQ0I3OEc",
+              "display_name": "Takanobu Yamamoto",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEdGOUZDRzdG",
+                "display_name": "The University of Osaka",
+                "ror": "https://ror.org/035t8zc32",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UEdGOUZDRzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Takanobu Yamamoto",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Graduate School of Engineering, Osaka University, Osaka, Japan"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QTk4QUc5OUU",
+              "display_name": "Stéphane Caron",
+              "orcid": "https://orcid.org/0000-0003-2906-692X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzhFQkE",
+                "display_name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier",
+                "ror": "https://ror.org/013yean28",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBOURCR0Y5RkE",
+                  "UDhDODlHQ0JDOA",
+                  "UDhHRkdCQTdF",
+                  "UEI5ODc4NzhFQkE",
+                  "UEI5ODc4Q0c5QkM",
+                  "UEJCODlCRDdDOUM"
+                ]
+              },
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              },
+              {
+                "id": "UDhBOEE5RjhCQQ",
+                "display_name": "Union Bank of Switzerland",
+                "ror": "https://ror.org/01ekk8h85",
+                "country_code": "CH",
+                "type": "other",
+                "lineage": [
+                  "UDhBOEE5RjhCQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CH",
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Stephane Caron",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "ANYbotics AG, Zürich, Switzerland",
+              "CNRS–UM LIRMM, Montpellier, France"
+            ]
+          }
+        ],
+        "cited_by_count": 20,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4NzlB",
+            "display_name": "Prosthetics and Rehabilitation Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9927,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9769,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Model Predictive Control",
+            "id": "cmw1M3Z5a3ovdHZrbHMtd3lsa3BqMHAybC1qdnUweXZz",
+            "keyword": null,
+            "score": 0.42807043
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHOUc5ODdERw",
+            "wikidata": "https://www.wikidata.org/wiki/Q550134",
+            "display_name": "Inverted pendulum",
+            "level": 3,
+            "score": 0.7954086
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.67888105
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.6726663
+          },
+          {
+            "id": "Sjk3QUJFR0c5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+            "display_name": "Controller (irrigation)",
+            "level": 2,
+            "score": 0.58618903
+          },
+          {
+            "id": "SjhEOEZCN0M4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q186131",
+            "display_name": "Terrain",
+            "level": 2,
+            "score": 0.5649038
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.55890214
+          },
+          {
+            "id": "SkVFRDhGOUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1155772",
+            "display_name": "Scheme (mathematics)",
+            "level": 2,
+            "score": 0.5239558
+          },
+          {
+            "id": "SjhCQ0NEQ0E5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q852514",
+            "display_name": "Motion control",
+            "level": 3,
+            "score": 0.4648629
+          },
+          {
+            "id": "Sjg3Qjg4QjhFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q79782",
+            "display_name": "Motion (physics)",
+            "level": 2,
+            "score": 0.44464839
+          },
+          {
+            "id": "SjhFOTk3QzhDRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1782962",
+            "display_name": "Model predictive control",
+            "level": 3,
+            "score": 0.42807043
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.42087597
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.2733357
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.2566231
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.12533727
+          },
+          {
+            "id": "SjhDRkQ5OUdBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q660848",
+            "display_name": "Nonlinear system",
+            "level": 2,
+            "score": 0.098961234
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.08330223
+          },
+          {
+            "id": "SjhGRzdBOUdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7150",
+            "display_name": "Ecology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "A novel control scheme for biped robots to manipulate the ZMP three-dimensionally apart from the actual ground profile is presented. It is shown that the linear inverted-pendulum-like dynamics with this scheme can represent a wider class of movements including variation of the body height. Moreover, this can also represent the motion in aerial phase. Based on this, the foot-guided controller proposed by the authors is enhanced to enable the robots to locomote on highly uneven terrains and also to seamlessly transition between walking and running without pre-planning the overall motion reference. The controller guarantees the capturability at landing and defines the motion by a time-variant state feedback, which is analytically derived from a model predictive optimization. It is verified through some computer simulations.",
+        "cite_info": {
+          "GB/T 7714": "Sugihara T, Imanishi K, Yamamoto T, et al. 3D biped locomotion control including seamless transition between walking and running via 3D ZMP manipulation[Z]. , 2021.",
+          "MLA": "Sugihara, T, et al. \"3D biped locomotion control including seamless transition between walking and running via 3D ZMP manipulation.\"  (2021).",
+          "APA": "Sugihara, T., Imanishi, K., Yamamoto, T.,  & Caron, S. (2021). 3D biped locomotion control including seamless transition between walking and running via 3D ZMP manipulation. .",
+          "BibTeX": "@article{10.1109/icra48506.2021.9561503,\n  title={3D biped locomotion control including seamless transition between walking and running via 3D ZMP manipulation},\n  author={Sugihara, Tomomichi and Imanishi, Kenta and Yamamoto, Takanobu and Caron, Stéphane},\n  journal={},\n  pages={},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 31
+      },
+      {
+        "id": "ZEI5RkdFQ0JFNzg",
+        "title": "A learning-based model predictive control scheme and its application in biped locomotion",
+        "doi": "10.1016/j.engappai.2022.105246",
+        "display_name": "A learning-based model predictive control scheme and its application in biped locomotion",
+        "publication_year": 2022,
+        "publication_date": "2022-08-04",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.engappai.2022.105246",
+          "pdf_url": null,
+          "source": {
+            "id": "Wkc3N0dFOThFRA",
+            "display_name": "Engineering Applications of Artificial Intelligence",
+            "issn_l": "0952-1976",
+            "issn": [
+              "0952-1976",
+              "1873-6769"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdER0JHR0Y",
+              "display_name": "Jingchao Li",
+              "orcid": "https://orcid.org/0000-0002-5908-4988"
+            },
+            "institutions": [
+              {
+                "id": "UDhFOEJDNzdC",
+                "display_name": "Northwestern Polytechnical University",
+                "ror": "https://ror.org/01y0j0j86",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhFOEJDNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Jingchao Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Automation, Northwestern Polytechnical University, Xi’an, 710129, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzdBNzhFN0c",
+              "display_name": "Zhaohui Yuan",
+              "orcid": "https://orcid.org/0000-0002-2040-7815"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhaohui Yuan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkFFRUVBRjk",
+              "display_name": "Sheng Dong",
+              "orcid": "https://orcid.org/0000-0001-9302-4893"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sheng Dong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RURCREI4OUc",
+              "display_name": "Xiaoyue Sang",
+              "orcid": "https://orcid.org/0000-0002-5661-7160"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaoyue Sang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OThHN0RBOUQ",
+              "display_name": "Jian Kang",
+              "orcid": "https://orcid.org/0000-0001-8972-7094"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jian Kang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 10,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9961,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4NzlB",
+            "display_name": "Prosthetics and Rehabilitation Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9883,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QUU5",
+            "display_name": "Hydraulic and Pneumatic Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9702,
+            "subfield": {
+              "display_name": "Mechanical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODc"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Model Predictive Control",
+            "id": "cmw1M3Z5a3ovdHZrbHMtd3lsa3BqMHAybC1qdnUweXZz",
+            "keyword": null,
+            "score": 0.6854469
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.5953248
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8306688
+          },
+          {
+            "id": "SjhFOTk3QzhDRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1782962",
+            "display_name": "Model predictive control",
+            "level": 3,
+            "score": 0.6854469
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.5953248
+          },
+          {
+            "id": "SjhDQ0M4OUFFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q287450",
+            "display_name": "Residual",
+            "level": 2,
+            "score": 0.56866217
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.5636233
+          },
+          {
+            "id": "SkVFRDhGOUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1155772",
+            "display_name": "Scheme (mathematics)",
+            "level": 2,
+            "score": 0.51618487
+          },
+          {
+            "id": "SjlFRjdHRzk3Nzc",
+            "wikidata": "https://www.wikidata.org/wiki/Q17016113",
+            "display_name": "Generator (circuit theory)",
+            "level": 3,
+            "score": 0.43574888
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.36412814
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.36261666
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.17019638
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.106720895
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEQTlDRjlCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25342",
+            "display_name": "Power (physics)",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Li J, Yuan Z, Dong S, et al. A learning-based model predictive control scheme and its application in biped locomotion[J]. Engineering Applications of Artificial Intelligence, 2022, 115: 105246-105246.",
+          "MLA": "Li, J, et al. \"A learning-based model predictive control scheme and its application in biped locomotion.\" Engineering Applications of Artificial Intelligence 115 (2022): 105246-105246.",
+          "APA": "Li, J., Yuan, Z., Dong, S., Sang, X.,  & Kang, J. (2022). A learning-based model predictive control scheme and its application in biped locomotion. Engineering Applications of Artificial Intelligence, 115, 105246-105246.",
+          "BibTeX": "@article{10.1016/j.engappai.2022.105246,\n  title={A learning-based model predictive control scheme and its application in biped locomotion},\n  author={Li, Jingchao and Yuan, Zhaohui and Dong, Sheng and Sang, Xiaoyue and Kang, Jian},\n  journal={Engineering Applications of Artificial Intelligence},\n  volume={115},\n  pages={105246--105246},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "115",
+          "issue": null,
+          "first_page": "105246",
+          "last_page": "105246"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 23
+      },
+      {
+        "id": "ZDlHOEJHRjhCQkQ",
+        "title": "Enhancing Biped Locomotion on Unknown Terrain Using Tactile Feedback",
+        "doi": "10.1109/humanoids.2018.8625024",
+        "display_name": "Enhancing Biped Locomotion on Unknown Terrain Using Tactile Feedback",
+        "publication_year": 2018,
+        "publication_date": "2018-11-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/humanoids.2018.8625024",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RURCQ0ZBR0I",
+              "display_name": "J. Rogelio Guadarrama-Olvera",
+              "orcid": "https://orcid.org/0000-0002-8967-9472"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OUVCQkI",
+                "display_name": "Fraunhofer Institute for Cognitive Systems",
+                "ror": "https://ror.org/02fez3815",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4OUVCQkI",
+                  "UEJHOUFBOUI"
+                ]
+              },
+              {
+                "id": "UEQ5RzhEQzdG",
+                "display_name": "Technical University of Munich",
+                "ror": "https://ror.org/02kkvpp62",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEQ5RzhEQzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "J. Rogelio Guadarrama-Olvera",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute for Cognitive Systems, Technical University of Munich"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REQ3RjdEOUE",
+              "display_name": "Florian Bergner",
+              "orcid": "https://orcid.org/0000-0002-2012-5199"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OUVCQkI",
+                "display_name": "Fraunhofer Institute for Cognitive Systems",
+                "ror": "https://ror.org/02fez3815",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4OUVCQkI",
+                  "UEJHOUFBOUI"
+                ]
+              },
+              {
+                "id": "UEQ5RzhEQzdG",
+                "display_name": "Technical University of Munich",
+                "ror": "https://ror.org/02kkvpp62",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEQ5RzhEQzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Florian Bergner",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute for Cognitive Systems, Technical University of Munich"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUZFRjlBRkM",
+              "display_name": "Emmanuel Dean-León",
+              "orcid": "https://orcid.org/0000-0002-1155-7088"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OUVCQkI",
+                "display_name": "Fraunhofer Institute for Cognitive Systems",
+                "ror": "https://ror.org/02fez3815",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4OUVCQkI",
+                  "UEJHOUFBOUI"
+                ]
+              },
+              {
+                "id": "UEQ5RzhEQzdG",
+                "display_name": "Technical University of Munich",
+                "ror": "https://ror.org/02kkvpp62",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEQ5RzhEQzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Emmanuel Dean",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute for Cognitive Systems, Technical University of Munich"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkZHRUM3OEc",
+              "display_name": "Gordon Cheng",
+              "orcid": "https://orcid.org/0000-0003-0770-8717"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OUVCQkI",
+                "display_name": "Fraunhofer Institute for Cognitive Systems",
+                "ror": "https://ror.org/02fez3815",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4OUVCQkI",
+                  "UEJHOUFBOUI"
+                ]
+              },
+              {
+                "id": "UEQ5RzhEQzdG",
+                "display_name": "Technical University of Munich",
+                "ror": "https://ror.org/02kkvpp62",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UEQ5RzhEQzdG"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gordon Cheng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute for Cognitive Systems, Technical University of Munich"
+            ]
+          }
+        ],
+        "cited_by_count": 28,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4NzlB",
+            "display_name": "Prosthetics and Rehabilitation Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.987,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUZC",
+            "display_name": "Muscle activation and electromyography studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.984,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Tactile sensor",
+            "id": "cmw1M3Z5a3ovMGhqMHBzbC16bHV6dnk",
+            "keyword": null,
+            "score": 0.53456885
+          },
+          {
+            "display_name": "Footprint",
+            "id": "cmw1M3Z5a3ovbXZ2MHd5cHUw",
+            "keyword": null,
+            "score": 0.52465487
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.66871166
+          },
+          {
+            "id": "SjhCQjhFOEVEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q48103",
+            "display_name": "Torque",
+            "level": 2,
+            "score": 0.62900513
+          },
+          {
+            "id": "SkVEQ0I5OThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q604830",
+            "display_name": "Center of pressure (fluid mechanics)",
+            "level": 3,
+            "score": 0.59508127
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.57797647
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.55087376
+          },
+          {
+            "id": "SjhEOEZCN0M4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q186131",
+            "display_name": "Terrain",
+            "level": 2,
+            "score": 0.53615355
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.53515273
+          },
+          {
+            "id": "SkJERTk5Q0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7674139",
+            "display_name": "Tactile sensor",
+            "level": 3,
+            "score": 0.53456885
+          },
+          {
+            "id": "SjhBOUdCQUdCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2562511",
+            "display_name": "Footprint",
+            "level": 2,
+            "score": 0.52465487
+          },
+          {
+            "id": "SkQ3REc5RkY4",
+            "wikidata": "https://www.wikidata.org/wiki/Q584529",
+            "display_name": "Humanoid robot",
+            "level": 3,
+            "score": 0.502269
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.48719352
+          },
+          {
+            "id": "SjlFRUZEQjdFRkI",
+            "wikidata": "https://www.wikidata.org/wiki/Q168002",
+            "display_name": "Ankle",
+            "level": 2,
+            "score": 0.47545666
+          },
+          {
+            "id": "SjhDOTdGRDhFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q3030571",
+            "display_name": "Haptic technology",
+            "level": 2,
+            "score": 0.4648985
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.3916627
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.29527617
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.083212435
+          },
+          {
+            "id": "SjhGRzdBOUdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7150",
+            "display_name": "Ecology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCOUU5QjlFOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7208",
+            "display_name": "Pathology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQUdBQUJF",
+            "wikidata": "https://www.wikidata.org/wiki/Q8424",
+            "display_name": "Aerodynamics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkdFQUNDRkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q11473",
+            "display_name": "Thermodynamics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCREdFRkJDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3798668",
+            "display_name": "Aerospace engineering",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Human bipedal balance during standing and walking depends on several receptors including the cutaneous receptors in the glabrous skin of the foot sole. It has been shown in human-involved studies that the different areas of the sole have distinct sensitivities and serve a different purpose in both walking and standing. In humanoid robotics, the feedback to keep balance is mainly achieved using force-torque sensors mounted at the robot's ankles. Although these sensors can accurately estimate the center of pressure of a foothold, they cannot provide information about the pressure shape of the footprint and therefore can miss ill terrain conditions during locomotion. In this paper, we present a biologically inspired sole skin sensor based on the robot skin developed at our lab. The robot skin can enhance and complement the ankle force-torque sensors used in balancing and walking controllers by providing additional information that a force-torque sensor cannot produce. This additional information can be used to reconstruct the supporting polygon and the pressure footprint online. We present a case study where a force-torque sensor fails to detect the terrain conditions while the skin succeeds and the information is used to re-plan the footstep position.",
+        "cite_info": {
+          "GB/T 7714": "Guadarrama-Olvera J R, Bergner F, Dean-León E, et al. Enhancing Biped Locomotion on Unknown Terrain Using Tactile Feedback[Z]. , 2018.",
+          "MLA": "Guadarrama-Olvera, J R, et al. \"Enhancing Biped Locomotion on Unknown Terrain Using Tactile Feedback.\"  (2018).",
+          "APA": "Guadarrama-Olvera, J. R., Bergner, F., Dean-León, E.,  & Cheng, G. (2018). Enhancing Biped Locomotion on Unknown Terrain Using Tactile Feedback. .",
+          "BibTeX": "@article{10.1109/humanoids.2018.8625024,\n  title={Enhancing Biped Locomotion on Unknown Terrain Using Tactile Feedback},\n  author={Guadarrama-Olvera, J. Rogelio and Bergner, Florian and Dean-León, Emmanuel and Cheng, Gordon},\n  journal={},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 32
+      },
+      {
+        "id": "ZDlHRUNBOThHREM",
+        "title": "Natural Oscillation Gait in Humanoid Biped Locomotion",
+        "doi": "10.1109/tcst.2019.2939955",
+        "display_name": "Natural Oscillation Gait in Humanoid Biped Locomotion",
+        "publication_year": 2019,
+        "publication_date": "2019-09-23",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tcst.2019.2939955",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBQUFEQUVBRg",
+            "display_name": "IEEE Transactions on Control Systems Technology",
+            "issn_l": "1063-6536",
+            "issn": [
+              "1063-6536",
+              "1558-0865",
+              "2374-0159"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0NHRUNGN0Q",
+              "display_name": "Uzair Khan",
+              "orcid": "https://orcid.org/0000-0002-1393-8255"
+            },
+            "institutions": [
+              {
+                "id": "UEVGRUNFQ0I5",
+                "display_name": "University of Newcastle Australia",
+                "ror": "https://ror.org/00eae9z71",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UEVGRUNFQ0I5"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Uzair Ijaz Khan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Electrical Engineering and Computing, The University of Newcastle, Callaghan, NSW, Australia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdBRTc3Q0E",
+              "display_name": "Zhiyong Chen",
+              "orcid": "https://orcid.org/0000-0002-2033-4249"
+            },
+            "institutions": [
+              {
+                "id": "UEVGRUNFQ0I5",
+                "display_name": "University of Newcastle Australia",
+                "ror": "https://ror.org/00eae9z71",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UEVGRUNFQ0I5"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhiyong Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Electrical Engineering and Computing, The University of Newcastle, Callaghan, NSW, Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 8,
+        "topics": [
+          {
+            "id": "YTg3RkVH",
+            "display_name": "Robotic Locomotion and Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VG",
+            "display_name": "Soil Mechanics and Vehicle Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9877,
+            "subfield": {
+              "display_name": "Civil and Structural Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0M"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4NzlB",
+            "display_name": "Prosthetics and Rehabilitation Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9831,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Oscillation (cell signaling)",
+            "id": "cmw1M3Z5a3ovdnpqcHNzaDBwdnU",
+            "keyword": null,
+            "score": 0.63380986
+          },
+          {
+            "display_name": "Robot locomotion",
+            "id": "cmw1M3Z5a3oveXZpdjAtc3ZqdnR2MHB2dQ",
+            "keyword": null,
+            "score": 0.5003431
+          },
+          {
+            "display_name": "Classification of discontinuities",
+            "id": "cmw1M3Z5a3ovanNoenpwbXBqaDBwdnUtdm0ta3B6anZ1MHB1MXAwcGx6",
+            "keyword": null,
+            "score": 0.47039708
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.761601
+          },
+          {
+            "id": "SjlFRUZCQUdDQjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7106412",
+            "display_name": "Oscillation (cell signaling)",
+            "level": 2,
+            "score": 0.63380986
+          },
+          {
+            "id": "SkQ3REc5RkY4",
+            "wikidata": "https://www.wikidata.org/wiki/Q584529",
+            "display_name": "Humanoid robot",
+            "level": 3,
+            "score": 0.6239508
+          },
+          {
+            "id": "SjhDRkQ5OUdBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q660848",
+            "display_name": "Nonlinear system",
+            "level": 2,
+            "score": 0.5853759
+          },
+          {
+            "id": "SkFHRzk3QjhG",
+            "wikidata": "https://www.wikidata.org/wiki/Q11476",
+            "display_name": "Kinematics",
+            "level": 2,
+            "score": 0.542761
+          },
+          {
+            "id": "SkQ4Nzg5N0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353391",
+            "display_name": "Robot locomotion",
+            "level": 5,
+            "score": 0.5003431
+          },
+          {
+            "id": "SjhDRDlFN0FF",
+            "wikidata": "https://www.wikidata.org/wiki/Q541961",
+            "display_name": "Classification of discontinuities",
+            "level": 2,
+            "score": 0.47039708
+          },
+          {
+            "id": "SjhDOEY3N0NGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2370000",
+            "display_name": "Gait",
+            "level": 2,
+            "score": 0.45317063
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.45251206
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.44199076
+          },
+          {
+            "id": "SjhCQUVBQTlGOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q372949",
+            "display_name": "Bipedalism",
+            "level": 2,
+            "score": 0.42375702
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.24898097
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.18942046
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.16733983
+          },
+          {
+            "id": "SkRDQjc4OEI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+            "display_name": "Robot control",
+            "level": 4,
+            "score": 0.13352427
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.11028561
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.10229179
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.097041845
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNCQUNDOUFB",
+            "wikidata": "https://www.wikidata.org/wiki/Q7162",
+            "display_name": "Genetics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkI5QjdFQUNF",
+            "wikidata": "https://www.wikidata.org/wiki/Q521",
+            "display_name": "Physiology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Biped locomotion is complex to analyze in general. Most of the models in the literature for biped locomotion utilize hybrid dynamics. This makes the kinematics of the model simple to understand. However, it makes the model difficult to analyze in the presence of discontinuous terms in its differential equations. This article presents a continuous-time mathematical model for biped robots, modeling the discontinuities in impact with a nonlinear function. Natural oscillation is defined as a free response under damping compensation to achieve persistent oscillation. The phenomenon of natural oscillation was previously exploited in the linear dynamics of multi-segmental locomotor, and it is now extended to this continuous-time biped locomotion model with the contact force from the ground modeled as a nonlinear bump function. The idea of natural oscillation is preceded in this article by a complete framework on analysis and entrainment control. The research would ensure that these natural oscillations are responsible for forward locomotion of biped robots under certain conditions. The locomotion profile of the bipeds further validates the model that the velocity achieved through the natural oscillation is comparable to human jogging speeds when practical constraints are enforced.",
+        "cite_info": {
+          "GB/T 7714": "Khan U, Chen Z. Natural Oscillation Gait in Humanoid Biped Locomotion[J]. IEEE Transactions on Control Systems Technology, 2019, 28(6): 2309-2321.",
+          "MLA": "Khan, U, and Zhiyong Chen. \"Natural Oscillation Gait in Humanoid Biped Locomotion.\" IEEE Transactions on Control Systems Technology 28.6 (2019): 2309-2321.",
+          "APA": "Khan, U.,  & Chen, Z. (2019). Natural Oscillation Gait in Humanoid Biped Locomotion. IEEE Transactions on Control Systems Technology, 28(6), 2309-2321.",
+          "BibTeX": "@article{10.1109/tcst.2019.2939955,\n  title={Natural Oscillation Gait in Humanoid Biped Locomotion},\n  author={Khan, Uzair and Chen, Zhiyong},\n  journal={IEEE Transactions on Control Systems Technology},\n  volume={28},\n  issue={6},\n  pages={2309--2321},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "28",
+          "issue": "6",
+          "first_page": "2309",
+          "last_page": "2321"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 43
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

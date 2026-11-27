@@ -1,0 +1,4122 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=manipulator&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "manipulator",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-27T14:10:53.428399+00:00",
+  "response_sha256": "7fc3c7f610b0c023c125615b5b09dbabd42763b128235655bb065bb265b6bd8f",
+  "response": {
+    "results": [
+      {
+        "id": "ZEE3QkFHRjk3RDg",
+        "title": "Origami-inspired miniature manipulator for teleoperated microsurgery",
+        "doi": "10.1038/s42256-020-0203-4",
+        "display_name": "Origami-inspired miniature manipulator for teleoperated microsurgery",
+        "publication_year": 2020,
+        "publication_date": "2020-07-27",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1038/s42256-020-0203-4",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlHODk5QjhCN0E",
+            "display_name": "Nature Machine Intelligence",
+            "issn_l": "2522-5839",
+            "issn": [
+              "2522-5839"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkRFODhBQUM",
+              "display_name": "Hiroyuki Suzuki",
+              "orcid": "https://orcid.org/0000-0002-7637-0089"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OTlERkI",
+                "display_name": "Sony Computer Science Laboratories",
+                "ror": "https://ror.org/02nc46417",
+                "country_code": "JP",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4OTlERkI"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Hiroyuki Suzuki",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Sony Corporation, Shinagawa-ku Tokyo, Japan"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REZEOEFGQUc",
+              "display_name": "Robert J. Wood",
+              "orcid": "https://orcid.org/0000-0001-7969-038X"
+            },
+            "institutions": [
+              {
+                "id": "UDhBRDhHR0dGQg",
+                "display_name": "Harvard University",
+                "ror": "https://ror.org/03vek6s52",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRDhHR0dGQg"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Robert J. Wood",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "John A. Paulson School of Engineering and Applied Sciences and Wyss Institute for Biologically Inspired Engineering, Harvard University, Cambridge, MA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 160,
+        "topics": [
+          {
+            "id": "YTg3RkRG",
+            "display_name": "Soft Robotics and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QkZE",
+            "display_name": "Micro and Nano Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9927,
+            "subfield": {
+              "display_name": "Condensed Matter Physics",
+              "id": "ejFpbXBsc2t6L0E4N0I"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QUVF",
+            "display_name": "Retinal and Macular Surgery",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9904,
+            "subfield": {
+              "display_name": "Radiology, Nuclear Medicine and Imaging",
+              "id": "ejFpbXBsc2t6LzlFQjg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Teleoperation",
+            "id": "cmw1M3Z5a3ovMGxzbHZ3bHloMHB2dQ",
+            "keyword": null,
+            "score": 0.9179876
+          },
+          {
+            "display_name": "Payload (computing)",
+            "id": "cmw1M3Z5a3ovd2g1c3Zoaw",
+            "keyword": null,
+            "score": 0.5841822
+          },
+          {
+            "display_name": "Transoral laser microsurgery",
+            "id": "cmw1M3Z5a3ovMHlodXp2eWhzLXNoemx5LXRwanl2ejF5bmx5NQ",
+            "keyword": null,
+            "score": 0.43875843
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhEOEVDR0VHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q3982902",
+            "display_name": "Teleoperation",
+            "level": 3,
+            "score": 0.9179876
+          },
+          {
+            "id": "SjhBQjdERERFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1424639",
+            "display_name": "Payload (computing)",
+            "level": 3,
+            "score": 0.5841822
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5771633
+          },
+          {
+            "id": "SjlFRjhCQUVBN0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q977628",
+            "display_name": "Microsurgery",
+            "level": 2,
+            "score": 0.57471365
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.5721215
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.47063515
+          },
+          {
+            "id": "SkJCOENCRkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q45045",
+            "display_name": "Simulation",
+            "level": 1,
+            "score": 0.4695801
+          },
+          {
+            "id": "SjhBREQ5Rzg3",
+            "wikidata": "https://www.wikidata.org/wiki/Q193139",
+            "display_name": "Trajectory",
+            "level": 2,
+            "score": 0.46087366
+          },
+          {
+            "id": "SjlFRUZHR0E3Nzc",
+            "wikidata": "https://www.wikidata.org/wiki/Q7834753",
+            "display_name": "Transoral laser microsurgery",
+            "level": 4,
+            "score": 0.43875843
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.28690112
+          },
+          {
+            "id": "SjhCODdFOEJENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q40821",
+            "display_name": "Surgery",
+            "level": 1,
+            "score": 0.15059847
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.14649338
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.13111722
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFRjdCRUJGN0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q9637",
+            "display_name": "Larynx",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RURHQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q333",
+            "display_name": "Astronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFRjg4Q0VDRjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1472065",
+            "display_name": "Laryngectomy",
+            "level": 3,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDRkFFR0VDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q214111",
+            "display_name": "Network packet",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Suzuki H, Wood R J. Origami-inspired miniature manipulator for teleoperated microsurgery[J]. Nature Machine Intelligence, 2020, 2(8): 437-446.",
+          "MLA": "Suzuki, H, and Robert J. Wood. \"Origami-inspired miniature manipulator for teleoperated microsurgery.\" Nature Machine Intelligence 2.8 (2020): 437-446.",
+          "APA": "Suzuki, H.,  & Wood, R. J. (2020). Origami-inspired miniature manipulator for teleoperated microsurgery. Nature Machine Intelligence, 2(8), 437-446.",
+          "BibTeX": "@article{10.1038/s42256-020-0203-4,\n  title={Origami-inspired miniature manipulator for teleoperated microsurgery},\n  author={Suzuki, Hiroyuki and Wood, Robert J.},\n  journal={Nature Machine Intelligence},\n  volume={2},\n  issue={8},\n  pages={437--446},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "2",
+          "issue": "8",
+          "first_page": "437",
+          "last_page": "446"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 49
+      },
+      {
+        "id": "ZDlGR0VFRjk3RkI",
+        "title": "Discrete Cosserat Approach for Multisection Soft Manipulator Dynamics",
+        "doi": "10.1109/tro.2018.2868815",
+        "display_name": "Discrete Cosserat Approach for Multisection Soft Manipulator Dynamics",
+        "publication_year": 2018,
+        "publication_date": "2018-10-19",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tro.2018.2868815",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhCQkQ5N0dBNw",
+            "display_name": "IEEE Transactions on Robotics",
+            "issn_l": "1552-3098",
+            "issn": [
+              "1552-3098",
+              "1941-0468"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1702.03660",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkFGOUE3OUE",
+              "display_name": "Federico Renda",
+              "orcid": "https://orcid.org/0000-0002-1833-9809"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREQ3OEFFQw",
+                "display_name": "Khalifa University of Science and Technology",
+                "ror": "https://ror.org/05hffr360",
+                "country_code": "AE",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREQ3OEFFQw"
+                ]
+              }
+            ],
+            "countries": [
+              "AE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Federico Renda",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Khalifa University for Science Technology [Abou Dabi] (Abou Dabi - United Arab Emirates)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTc4OENGREU",
+              "display_name": "Frédéric Boyer",
+              "orcid": "https://orcid.org/0000-0003-0021-9590"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OUVDRTk",
+                "display_name": "IMT Atlantique",
+                "ror": "https://ror.org/030hj3061",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4OUVDRTk"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OEU3N0M",
+                "display_name": "Laboratoire des Sciences du Numérique de Nantes",
+                "ror": "https://ror.org/02snf8m58",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg3N0JCQ0ZFRg",
+                  "UDg5R0JERThDRzc",
+                  "UDhBOURCR0Y5RkE",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4OEU3N0M",
+                  "UEI5ODc4OUI5OEM",
+                  "UEI5ODc4OUVDRTk",
+                  "UEI5ODc4QUdHRTg",
+                  "UEdFOEZGQkQ3"
+                ]
+              },
+              {
+                "id": "UEI5ODc4QkJBRjg",
+                "display_name": "Institut de Recherches en Technologies et Sciences pour le Vivant",
+                "ror": "https://ror.org/039javj55",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UEI5ODc4QkJBRjg"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Frederic Boyer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IMT Atlantique - DAPI - Département Automatique, Productique et Informatique (IMT Atlantique - Campus de Nantes - La Chantrerie - 4, rue Alfred Kastler - CS 20722 - 44307 NANTES Cedex 3 - France)",
+              "LS2N - équipe ReV - Robotique Et Vivant (France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODk3Q0FCQ0U",
+              "display_name": "Jorge Dias",
+              "orcid": "https://orcid.org/0000-0002-2725-8867"
+            },
+            "institutions": [
+              {
+                "id": "UEVERzdBQUJE",
+                "display_name": "University of Coimbra",
+                "ror": "https://ror.org/04z8k9a98",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UEVERzdBQUJE"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jorge Dias",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Coimbra (Portugal)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUJGRDk4QUY",
+              "display_name": "Lakmal Seneviratne",
+              "orcid": "https://orcid.org/0000-0001-6405-8402"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREQ3OEFFQw",
+                "display_name": "Khalifa University of Science and Technology",
+                "ror": "https://ror.org/05hffr360",
+                "country_code": "AE",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREQ3OEFFQw"
+                ]
+              }
+            ],
+            "countries": [
+              "AE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lakmal Seneviratne",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Khalifa University for Science Technology [Abou Dabi] (Abou Dabi - United Arab Emirates)"
+            ]
+          }
+        ],
+        "cited_by_count": 263,
+        "topics": [
+          {
+            "id": "YTg3RkRG",
+            "display_name": "Soft Robotics and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QkZE",
+            "display_name": "Micro and Nano Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Condensed Matter Physics",
+              "id": "ejFpbXBsc2t6L0E4N0I"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUZC",
+            "display_name": "Modular Robots and Swarm Intelligence",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9962,
+            "subfield": {
+              "display_name": "Mechanical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODc"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Constant curvature",
+            "id": "cmw1M3Z5a3ovanZ1ejBodTAtajF5MmgwMXls",
+            "keyword": null,
+            "score": 0.7012617
+          },
+          {
+            "display_name": "Constant (computer programming)",
+            "id": "cmw1M3Z5a3ovanZ1ejBodTA",
+            "keyword": null,
+            "score": 0.5094982
+          },
+          {
+            "display_name": "Soft Robotics",
+            "id": "cmw1M3Z5a3ovenZtMC15dml2MHBqeg",
+            "keyword": null,
+            "score": 0.45101717
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRUdEREZGR0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q2250422",
+            "display_name": "Constant curvature",
+            "level": 3,
+            "score": 0.7012617
+          },
+          {
+            "id": "SjhEQkREN0ZHQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2037833",
+            "display_name": "Piecewise",
+            "level": 2,
+            "score": 0.6879181
+          },
+          {
+            "id": "SkVBNzc3R0M5",
+            "wikidata": "https://www.wikidata.org/wiki/Q17007827",
+            "display_name": "Discretization",
+            "level": 2,
+            "score": 0.57121706
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.52190995
+          },
+          {
+            "id": "SjhCOEFDQkVCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q17227",
+            "display_name": "Cantilever",
+            "level": 2,
+            "score": 0.51530933
+          },
+          {
+            "id": "SjlFRUU3OUU5OEc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1284190",
+            "display_name": "Constant (computer programming)",
+            "level": 2,
+            "score": 0.5094982
+          },
+          {
+            "id": "SjlFRUQ3Q0ZFREU",
+            "wikidata": "https://www.wikidata.org/wiki/Q24327151",
+            "display_name": "Soft robotics",
+            "level": 3,
+            "score": 0.45101717
+          },
+          {
+            "id": "SjhHQzdEQ0NDQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q214881",
+            "display_name": "Curvature",
+            "level": 2,
+            "score": 0.4323124
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.41042534
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.40826708
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.38280886
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.27616027
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.2464444
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.17981824
+          },
+          {
+            "id": "SkRER0FGQUZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q633538",
+            "display_name": "Structural engineering",
+            "level": 1,
+            "score": 0.15834218
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.13606659
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Nowadays, the most adopted model for the design and control of soft robots is the piecewise constant curvature model, with its consolidated benefits and drawbacks. In this work, an alternative model for multisection soft manipulator dynamics is presented based on a discrete Cosserat approach, in which the continuous Cosserat model is discretized by assuming a piecewise constant strain along the soft arm. As a consequence, the soft manipulator state is described by a finite set of constant strains. This approach has several advantages with respect to the existing models. First, it takes into account shear and torsional deformations, which are both essential to cope with out-of-plane external loads. Furthermore, it inherits desirable geometrical and mechanical properties of the continuous Cosserat model, such as intrinsic parameterization and greater generality. Finally, this approach allows to extend to soft manipulators, the recursive composite-rigid-body and articulated-body algorithms, whose performances are compared through a cantilever beam simulation. The soundness of the model is demonstrated through extensive simulation and experimental results.",
+        "cite_info": {
+          "GB/T 7714": "Renda F, Boyer F, Dias J, et al. Discrete Cosserat Approach for Multisection Soft Manipulator Dynamics[J]. IEEE Transactions on Robotics, 2018, 34(6): 1518-1533.",
+          "MLA": "Renda, F, et al. \"Discrete Cosserat Approach for Multisection Soft Manipulator Dynamics.\" IEEE Transactions on Robotics 34.6 (2018): 1518-1533.",
+          "APA": "Renda, F., Boyer, F., Dias, J.,  & Seneviratne, L. (2018). Discrete Cosserat Approach for Multisection Soft Manipulator Dynamics. IEEE Transactions on Robotics, 34(6), 1518-1533.",
+          "BibTeX": "@article{10.1109/tro.2018.2868815,\n  title={Discrete Cosserat Approach for Multisection Soft Manipulator Dynamics},\n  author={Renda, Federico and Boyer, Frédéric and Dias, Jorge and Seneviratne, Lakmal},\n  journal={IEEE Transactions on Robotics},\n  volume={34},\n  issue={6},\n  pages={1518--1533},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "34",
+          "issue": "6",
+          "first_page": "1518",
+          "last_page": "1533"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 46
+      },
+      {
+        "id": "ZEI5QkRHOUFERjc",
+        "title": "Robot Manipulator Control",
+        "doi": "10.1201/9780203026953",
+        "display_name": "Robot Manipulator Control",
+        "publication_year": 2003,
+        "publication_date": "2003-12-12",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1201/9780203026953",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCREE3RUM",
+            "display_name": "CRC Press eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdCQkc",
+            "host_organization_name": "Informa",
+            "host_organization_lineage": [
+              "V0JBODdBOTdCQkc"
+            ],
+            "host_organization_lineage_names": [
+              "Informa"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEQ4QUU4RkY",
+              "display_name": "Frank L. Lewis",
+              "orcid": "https://orcid.org/0000-0003-4074-1615"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Frank L. Lewis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODk5OEFGQzg",
+              "display_name": "D.M. Dawson",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Darren M. Dawson",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUNDQTlCR0M",
+              "display_name": "Chaouki T. Abdallah",
+              "orcid": "https://orcid.org/0000-0001-8259-097X"
+            },
+            "institutions": [
+              {
+                "id": "UDhER0M5OEdFQQ",
+                "display_name": "University of New Mexico",
+                "ror": "https://ror.org/05fs6jp91",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhER0M5OEdFQQ"
+                ]
+              },
+              {
+                "id": "UEZEQzc4R0JD",
+                "display_name": "University of Delaware",
+                "ror": "https://ror.org/01sbq1a82",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQzc4R0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chaouki T. Abdallah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Education, University of Delaware,EdD, Center for Learning and Attention Disorders, Seacoast Mental Health Center, Portsmouth, NH,University of New Mexico, Albuquerque, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 418,
+        "topics": [
+          {
+            "id": "YThBODhB",
+            "display_name": "Engineering Technology and Methodologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.1562,
+            "subfield": {
+              "display_name": "Industrial and Manufacturing Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0c"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0U4",
+            "display_name": "Robotic Mechanisms and Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.134,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Manipulator (device)",
+            "id": "cmw1M3Z5a3ovdGh1cHcxc2gwdnk",
+            "keyword": null,
+            "score": 0.69670063
+          },
+          {
+            "display_name": "Robot manipulator",
+            "id": "cmw1M3Z5a3oveXZpdjAtdGh1cHcxc2gwdnk",
+            "keyword": null,
+            "score": 0.48210075
+          },
+          {
+            "display_name": "Mobile manipulator",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXRodXB3MXNoMHZ5",
+            "keyword": null,
+            "score": 0.41163716
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjhBQkVHR0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q1587588",
+            "display_name": "Manipulator (device)",
+            "level": 3,
+            "score": 0.69670063
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.55426526
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5016196
+          },
+          {
+            "id": "SjlHRkNDOUVGRkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q1587588",
+            "display_name": "Robot manipulator",
+            "level": 3,
+            "score": 0.48210075
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.4374137
+          },
+          {
+            "id": "SjhHN0U5RURCRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1941532",
+            "display_name": "Mobile manipulator",
+            "level": 4,
+            "score": 0.41163716
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.30417246
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.17825004
+          }
+        ],
+        "abstract": "Robot Manipulator Control offers a complete survey of control systems for serial-link robot arms and acknowledges how robotic device performance hinges upon a well-developed control system. Containing over 750 essential equations, this thoroughly up-to-date Second Edition, the book explicates theoretical and mathematical requisites for controls design and summarizes current techniques in computer simulation and implementation of controllers. It also addresses procedures and issues in computed-torque, robust, adaptive, neural network, and force control. New chapters relay practical information on commercial robot manipulators and devices and cutting-edge methods in neural network control.",
+        "cite_info": {
+          "GB/T 7714": "Lewis F L, Dawson D, Abdallah C T. Robot Manipulator Control[M]. CRC Press eBooks, 2003.",
+          "MLA": "Lewis, F L, D.M. Dawson, and Chaouki T. Abdallah. \"Robot Manipulator Control.\" CRC Press eBooks (2003).",
+          "APA": "Lewis, F. L., Dawson, D.,  & Abdallah, C. T. (2003). Robot Manipulator Control. CRC Press eBooks.",
+          "BibTeX": "@article{10.1201/9780203026953,\n  title={Robot Manipulator Control},\n  author={Lewis, Frank L. and Dawson, D.M. and Abdallah, Chaouki T.},\n  journal={CRC Press eBooks},\n  pages={},\n  year={2003},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlFREU5REU4QkQ",
+        "title": "Segmented terahertz electron accelerator and manipulator (STEAM)",
+        "doi": "10.1038/s41566-018-0138-z",
+        "display_name": "Segmented terahertz electron accelerator and manipulator (STEAM)",
+        "publication_year": 2018,
+        "publication_date": "2018-03-29",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1038/s41566-018-0138-z",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg5N0FHOTk4Qw",
+            "display_name": "Nature Photonics",
+            "issn_l": "1749-4885",
+            "issn": [
+              "1749-4885",
+              "1749-4893"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1711.03024",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhHR0REQkI",
+              "display_name": "Dongfang Zhang",
+              "orcid": "https://orcid.org/0000-0002-0837-503X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Dongfang Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUI3RjhEREY",
+              "display_name": "Arya Fallahi",
+              "orcid": "https://orcid.org/0000-0002-5142-8934"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Arya Fallahi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0dERjlCOUQ",
+              "display_name": "M. Hemmer",
+              "orcid": "https://orcid.org/0000-0002-8614-8203"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michael Hemmer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkFCQUFDQ0E",
+              "display_name": "Xiaojun Wu",
+              "orcid": "https://orcid.org/0000-0001-8737-6286"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaojun Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0dBRTdBOUM",
+              "display_name": "Moein Fakhari",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Moein Fakhari",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODdFR0I4ODk",
+              "display_name": "Yi Hua",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yi Hua",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REQ5QjlHQ0U",
+              "display_name": "Hüseyin Çankaya",
+              "orcid": "https://orcid.org/0000-0001-7262-8831"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Huseyin Cankaya",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNFOEdDR0Y",
+              "display_name": "Anne-Laure Calendron",
+              "orcid": "https://orcid.org/0000-0003-4857-9691"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anne-Laure Calendron",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkFDRTk5RDg",
+              "display_name": "Luís Zapata",
+              "orcid": "https://orcid.org/0000-0002-1386-2019"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Luis E. Zapata",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkY3RENHOUQ",
+              "display_name": "Nicholas H. Matlis",
+              "orcid": "https://orcid.org/0000-0003-2990-3484"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkFBRTg",
+                "display_name": "Center for Free-Electron Laser Science",
+                "ror": "https://ror.org/04fme8709",
+                "country_code": "DE",
+                "type": "facility",
+                "lineage": [
+                  "UDhBN0NHR0RCOEI",
+                  "UDhCR0ZHRzg4RQ",
+                  "UDhDRzhFREE3Rw",
+                  "UDlGNzhGRUQ4Rkc",
+                  "UEI5ODc4QkFBRTg",
+                  "UEI5ODc4QkdFRkI"
+                ]
+              },
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicholas H. Matlis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center for Free-Electron Laser Science, Deutsches Elektronen Synchrotron, Hamburg, Germany"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODlBR0ZBN0Y",
+              "display_name": "Franz X. Kärtner",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDRzhFREE3Rw",
+                "display_name": "Universität Hamburg",
+                "ror": "https://ror.org/00g30e956",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzhFREE3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Franz X. Kärtner",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Physics and The Hamburg Centre for Ultrafast Imaging, University of Hamburg, Hamburg, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 289,
+        "topics": [
+          {
+            "id": "YTg3Q0NH",
+            "display_name": "Particle Accelerators and Free-Electron Lasers",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OEVD",
+            "display_name": "Gyrotron and Vacuum Electronics Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9967,
+            "subfield": {
+              "display_name": "Atomic and Molecular Physics, and Optics",
+              "id": "ejFpbXBsc2t6L0E4N0U"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUM5",
+            "display_name": "Terahertz technology and applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Ultrafast electron diffraction",
+            "id": "cmw1M3Z5a3ovMXMweWhtaHowLWxzbGoweXZ1LWtwbW15aGowcHZ1",
+            "keyword": null,
+            "score": 0.69839436
+          },
+          {
+            "display_name": "Bunches",
+            "id": "cmw1M3Z5a3ovaTF1am9seg",
+            "keyword": null,
+            "score": 0.59337485
+          },
+          {
+            "display_name": "Streaking",
+            "id": "cmw1M3Z5a3ovejB5bGhycHVu",
+            "keyword": null,
+            "score": 0.47575065
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3RUY4RDk4Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q647887",
+            "display_name": "Terahertz radiation",
+            "level": 2,
+            "score": 0.7751432
+          },
+          {
+            "id": "SjhFRkNHREdBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q844471",
+            "display_name": "Ultrashort pulse",
+            "level": 3,
+            "score": 0.7367095
+          },
+          {
+            "id": "SjlFRUQ5QUJHQkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q18356231",
+            "display_name": "Ultrafast electron diffraction",
+            "level": 4,
+            "score": 0.69839436
+          },
+          {
+            "id": "SjlFRUVDRUI3Rzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q10619158",
+            "display_name": "Bunches",
+            "level": 3,
+            "score": 0.59337485
+          },
+          {
+            "id": "Sjg5N0REQ0ZBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q14620",
+            "display_name": "Optics",
+            "level": 1,
+            "score": 0.586891
+          },
+          {
+            "id": "SkM5N0JBQkRDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q38867",
+            "display_name": "Laser",
+            "level": 2,
+            "score": 0.5574261
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.5517228
+          },
+          {
+            "id": "SjhCRTg5N0dGRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2225",
+            "display_name": "Electron",
+            "level": 2,
+            "score": 0.49704173
+          },
+          {
+            "id": "SkFBRDc3QjlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q2384832",
+            "display_name": "Streaking",
+            "level": 2,
+            "score": 0.47575065
+          },
+          {
+            "id": "Sjg4RUZHREZENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q11376",
+            "display_name": "Acceleration",
+            "level": 2,
+            "score": 0.44714105
+          },
+          {
+            "id": "SkJHN0I3RjhF",
+            "wikidata": "https://www.wikidata.org/wiki/Q193091",
+            "display_name": "Optoelectronics",
+            "level": 1,
+            "score": 0.39059183
+          },
+          {
+            "id": "SjhHOUNEOUI3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q228736",
+            "display_name": "Materials science",
+            "level": 0,
+            "score": 0.32589507
+          },
+          {
+            "id": "SjhERkZBQkNBRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q3705329",
+            "display_name": "Beam (structure)",
+            "level": 2,
+            "score": 0.19723314
+          },
+          {
+            "id": "SjhGQ0NCQkNEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q81197",
+            "display_name": "Nuclear physics",
+            "level": 1,
+            "score": 0.084576756
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Zhang D, Fallahi A, Hemmer M, et al. Segmented terahertz electron accelerator and manipulator (STEAM)[J]. Nature Photonics, 2018, 12(6): 336-342.",
+          "MLA": "Zhang, D, et al. \"Segmented terahertz electron accelerator and manipulator (STEAM).\" Nature Photonics 12.6 (2018): 336-342.",
+          "APA": "Zhang, D., Fallahi, A., Hemmer, M., Wu, X., Fakhari, M., Hua, Y., ... & Kärtner, F. X. (2018). Segmented terahertz electron accelerator and manipulator (STEAM). Nature Photonics, 12(6), 336-342.",
+          "BibTeX": "@article{10.1038/s41566-018-0138-z,\n  title={Segmented terahertz electron accelerator and manipulator (STEAM)},\n  author={Zhang, Dongfang and Fallahi, Arya and Hemmer, M. and Wu, Xiaojun and Fakhari, Moein and Hua, Yi and Çankaya, Hüseyin and Calendron, Anne-Laure and Zapata, Luís and Matlis, Nicholas H. and Kärtner, Franz X.},\n  journal={Nature Photonics},\n  volume={12},\n  issue={6},\n  pages={336--342},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "12",
+          "issue": "6",
+          "first_page": "336",
+          "last_page": "342"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite",
+          "pubmed"
+        ],
+        "referenced_works_count": 42
+      },
+      {
+        "id": "ZEI5OURCQkJEN0U",
+        "title": "Diversified Regularization Enhanced Training for Effective Manipulator Calibration",
+        "doi": "10.1109/tnnls.2022.3153039",
+        "display_name": "Diversified Regularization Enhanced Training for Effective Manipulator Calibration",
+        "publication_year": 2022,
+        "publication_date": "2022-03-09",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tnnls.2022.3153039",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4RUNDOUE",
+            "display_name": "IEEE Transactions on Neural Networks and Learning Systems",
+            "issn_l": "2162-237X",
+            "issn": [
+              "2162-237X",
+              "2162-2388"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdBQzhDQ0Y",
+              "display_name": "Zhibin Li",
+              "orcid": "https://orcid.org/0000-0002-0501-2305"
+            },
+            "institutions": [
+              {
+                "id": "UDg3Q0FDQUY5",
+                "display_name": "Chongqing University of Posts and Telecommunications",
+                "ror": "https://ror.org/03dgaqz26",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3Q0FDQUY5"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OUE3OTg",
+                "display_name": "Chongqing Institute of Green and Intelligent Technology",
+                "ror": "https://ror.org/031npqv35",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRjk3QURE",
+                  "UEI5ODc4OUE3OTg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhibin Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Chinese Academy of Sciences, Chongqing Institute of Green and Intelligent Technology, Chongqing, 400714, China",
+              "School of Computer Science and Technology, Chongqing University of Posts and Telecommunications, Chongqing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCOUI3REI",
+              "display_name": "Shuai Li",
+              "orcid": "https://orcid.org/0000-0001-8316-5289"
+            },
+            "institutions": [
+              {
+                "id": "UEFHQ0ZEQ0ZH",
+                "display_name": "Swansea University",
+                "ror": "https://ror.org/053fq8t95",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEFHQ0ZEQ0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shuai Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electronics and Electrical Engineering, Swansea University, Swansea, U.K."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTc5RkNFQ0I",
+              "display_name": "Omaimah Bamasag",
+              "orcid": "https://orcid.org/0000-0003-3150-0350"
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzhEQUVGRA",
+                "display_name": "King Abdulaziz University",
+                "ror": "https://ror.org/02ma4wv74",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzhEQUVGRA"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Omaimah Omar Bamasag",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Center of Excellence in Smart Environment Research, King Abdulaziz University, Jeddah, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REJBR0I5RkY",
+              "display_name": "Areej Alhothali",
+              "orcid": "https://orcid.org/0000-0001-9727-0178"
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzhEQUVGRA",
+                "display_name": "King Abdulaziz University",
+                "ror": "https://ror.org/02ma4wv74",
+                "country_code": "SA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzhEQUVGRA"
+                ]
+              }
+            ],
+            "countries": [
+              "SA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Areej Alhothali",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkZHQ0NBRzk",
+              "display_name": "Xin Luo",
+              "orcid": "https://orcid.org/0000-0002-1348-5305"
+            },
+            "institutions": [
+              {
+                "id": "UDg3Q0FDQUY5",
+                "display_name": "Chongqing University of Posts and Telecommunications",
+                "ror": "https://ror.org/03dgaqz26",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg3Q0FDQUY5"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OUE3OTg",
+                "display_name": "Chongqing Institute of Green and Intelligent Technology",
+                "ror": "https://ror.org/031npqv35",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRjk3QURE",
+                  "UEI5ODc4OUE3OTg"
+                ]
+              },
+              {
+                "id": "UEFHQ0ZEQ0ZH",
+                "display_name": "Swansea University",
+                "ror": "https://ror.org/053fq8t95",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEFHQ0ZEQ0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xin Luo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Chongqing Institute of Green and Intelligent Technology, Chinese Academy of Sciences, Chongqing, China",
+              "Department of Electronics and Electrical Engineering, Swansea University, Swansea, U.K.",
+              "School of Computer Science and Technology, Chongqing University of Posts and Telecommunications, Chongqing, China"
+            ]
+          }
+        ],
+        "cited_by_count": 98,
+        "topics": [
+          {
+            "id": "YTg3Q0U4",
+            "display_name": "Robotic Mechanisms and Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9986,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Q0ZB",
+            "display_name": "Advanced Measurement and Metrology Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9916,
+            "subfield": {
+              "display_name": "Mechanical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5ODc"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5ODg4",
+            "display_name": "Industrial Vision Systems and Defect Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9905,
+            "subfield": {
+              "display_name": "Industrial and Manufacturing Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0c"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Overfitting",
+            "id": "cmw1M3Z5a3ovdjJseW1wMDBwdW4",
+            "keyword": null,
+            "score": 0.90430135
+          },
+          {
+            "display_name": "Regularization",
+            "id": "cmw1M3Z5a3oveWxuMXNoeXA2aDBwdnU",
+            "keyword": null,
+            "score": 0.6821132
+          },
+          {
+            "display_name": "Robot manipulator",
+            "id": "cmw1M3Z5a3oveXZpdjAtdGh1cHcxc2gwdnk",
+            "keyword": null,
+            "score": 0.45192572
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjk5NzhHREM5",
+            "wikidata": "https://www.wikidata.org/wiki/Q331309",
+            "display_name": "Overfitting",
+            "level": 3,
+            "score": 0.90430135
+          },
+          {
+            "id": "SjlFRUQ4QUNDOEM",
+            "wikidata": "https://www.wikidata.org/wiki/Q17143721",
+            "display_name": "Regularization (linguistics)",
+            "level": 2,
+            "score": 0.6821132
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.6202524
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.60030025
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5531878
+          },
+          {
+            "id": "SkFHRzk3QjhG",
+            "wikidata": "https://www.wikidata.org/wiki/Q11476",
+            "display_name": "Kinematics",
+            "level": 2,
+            "score": 0.5273531
+          },
+          {
+            "id": "SkM5QTk4QkI5QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q192047",
+            "display_name": "Machining",
+            "level": 2,
+            "score": 0.46795404
+          },
+          {
+            "id": "SjlHRkNDOUVGRkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q1587588",
+            "display_name": "Robot manipulator",
+            "level": 3,
+            "score": 0.45192572
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.3303197
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.22947314
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.16602406
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Recently, robot arms have become an irreplaceable production tool, which play an important role in the industrial production. It is necessary to ensure the absolute positioning accuracy of the robot to realize automatic production. Due to the influence of machining tolerance, assembly tolerance, the robot positioning accuracy is poor. Therefore, in order to enable the precise operation of the robot, it is necessary to calibrate the robotic kinematic parameters. The least square method and Levenberg-Marquardt (LM) algorithm are commonly used to identify the positioning error of robot. However, it generally has the overfitting caused by improper regularization schemes. To solve this problem, this article discusses six regularization schemes based on its error models, i.e., L1 , L2 , dropout, elastic, log, and swish. Moreover, this article proposes a scheme with six regularization to obtain a reliable ensemble, which can effectively avoid overfitting. The positioning accuracy of the robot is improved significantly after calibration by enough experiments, which verifies the feasibility of the proposed method.",
+        "cite_info": {
+          "GB/T 7714": "Li Z, Li S, Bamasag O, et al. Diversified Regularization Enhanced Training for Effective Manipulator Calibration[J]. IEEE Transactions on Neural Networks and Learning Systems, 2022, 34(11): 8778-8790.",
+          "MLA": "Li, Z, et al. \"Diversified Regularization Enhanced Training for Effective Manipulator Calibration.\" IEEE Transactions on Neural Networks and Learning Systems 34.11 (2022): 8778-8790.",
+          "APA": "Li, Z., Li, S., Bamasag, O., Alhothali, A.,  & Luo, X. (2022). Diversified Regularization Enhanced Training for Effective Manipulator Calibration. IEEE Transactions on Neural Networks and Learning Systems, 34(11), 8778-8790.",
+          "BibTeX": "@article{10.1109/tnnls.2022.3153039,\n  title={Diversified Regularization Enhanced Training for Effective Manipulator Calibration},\n  author={Li, Zhibin and Li, Shuai and Bamasag, Omaimah and Alhothali, Areej and Luo, Xin},\n  journal={IEEE Transactions on Neural Networks and Learning Systems},\n  volume={34},\n  issue={11},\n  pages={8778--8790},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "34",
+          "issue": "11",
+          "first_page": "8778",
+          "last_page": "8790"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 74
+      },
+      {
+        "id": "ZEI5NzdCOUZER0Q",
+        "title": "A review of soft manipulator research, applications, and opportunities",
+        "doi": "10.1002/rob.22051",
+        "display_name": "A review of soft manipulator research, applications, and opportunities",
+        "publication_year": 2021,
+        "publication_date": "2021-12-06",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1002/rob.22051",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhDODlHR0FGNw",
+            "display_name": "Journal of Field Robotics",
+            "issn_l": "1556-4959",
+            "issn": [
+              "1556-4959",
+              "1556-4967"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdDR0M",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "V0JBODdBOTdDR0M"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdFODlFREc",
+              "display_name": "Xiaoqian Chen",
+              "orcid": "https://orcid.org/0000-0003-0967-6720"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzlDQjg3Q0E",
+                "display_name": "Academy of Military Medical Sciences",
+                "ror": "https://ror.org/02bv3c993",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzlDQjg3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaoqian Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "National Innovation Institute of Defense Technology, Academy of Military Sciences, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBREZGQ0I",
+              "display_name": "Xiang Zhang",
+              "orcid": "https://orcid.org/0000-0002-3272-894X"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzlDQjg3Q0E",
+                "display_name": "Academy of Military Medical Sciences",
+                "ror": "https://ror.org/02bv3c993",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzlDQjg3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Xiang Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "National Innovation Institute of Defense Technology, Academy of Military Sciences, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUJBRkFERkU",
+              "display_name": "Yiyong Huang",
+              "orcid": "https://orcid.org/0000-0001-6209-8304"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzlDQjg3Q0E",
+                "display_name": "Academy of Military Medical Sciences",
+                "ror": "https://ror.org/02bv3c993",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzlDQjg3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yiyong Huang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "National Innovation Institute of Defense Technology, Academy of Military Sciences, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlFN0dBOTg",
+              "display_name": "Lu Cao",
+              "orcid": "https://orcid.org/0000-0001-5893-5085"
+            },
+            "institutions": [
+              {
+                "id": "UDlGNzlDQjg3Q0E",
+                "display_name": "Academy of Military Medical Sciences",
+                "ror": "https://ror.org/02bv3c993",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlGNzlDQjg3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lu Cao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "National Innovation Institute of Defense Technology, Academy of Military Sciences, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDdGRUU5QUU",
+              "display_name": "Jinguo Liu",
+              "orcid": "https://orcid.org/0000-0002-6790-6582"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOTdFRkVFQQ",
+                "display_name": "Shenyang Institute of Automation",
+                "ror": "https://ror.org/00ft6nj33",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOTdFRkVFQQ",
+                  "UDhHRjk3QURE"
+                ]
+              },
+              {
+                "id": "UDhHRjk3QURE",
+                "display_name": "Chinese Academy of Sciences",
+                "ror": "https://ror.org/034t30j35",
+                "country_code": "CN",
+                "type": "government",
+                "lineage": [
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jinguo Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang, China"
+            ]
+          }
+        ],
+        "cited_by_count": 106,
+        "topics": [
+          {
+            "id": "YTg3RkRG",
+            "display_name": "Soft Robotics and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QkZE",
+            "display_name": "Micro and Nano Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Condensed Matter Physics",
+              "id": "ejFpbXBsc2t6L0E4N0I"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QUFG",
+            "display_name": "Advanced Sensor and Energy Harvesting Materials",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9824,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Soft Robotics",
+            "id": "cmw1M3Z5a3ovenZtMC15dml2MHBqeg",
+            "keyword": null,
+            "score": 0.5489042
+          },
+          {
+            "display_name": "Manipulator (device)",
+            "id": "cmw1M3Z5a3ovdGh1cHcxc2gwdnk",
+            "keyword": null,
+            "score": 0.5275856
+          },
+          {
+            "display_name": "Soft Computing",
+            "id": "cmw1M3Z5a3ovenZtMC1qdnR3MTBwdW4",
+            "keyword": null,
+            "score": 0.46544585
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkFHRzk3QjhG",
+            "wikidata": "https://www.wikidata.org/wiki/Q11476",
+            "display_name": "Kinematics",
+            "level": 2,
+            "score": 0.5570042
+          },
+          {
+            "id": "SjlFRUQ3Q0ZFREU",
+            "wikidata": "https://www.wikidata.org/wiki/Q24327151",
+            "display_name": "Soft robotics",
+            "level": 3,
+            "score": 0.5489042
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.5368581
+          },
+          {
+            "id": "SjlFRjhBQkVHR0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q1587588",
+            "display_name": "Manipulator (device)",
+            "level": 3,
+            "score": 0.5275856
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.49777654
+          },
+          {
+            "id": "SjhCNzdFQUFEOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q738759",
+            "display_name": "Soft computing",
+            "level": 3,
+            "score": 0.46544585
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.4642478
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.45087665
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.31920823
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.09113264
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract Soft manipulator is a kind of special manipulator that uses soft material or flexible structure to perform manipulation task under the specific drive mode inspired by the soft tissue. It is developing gradually as an important component of the soft robot. In this paper, the typical design cases of the soft manipulators as well as the related research teams are firstly investigated. The characteristics of different drive modes are compared and analyzed. Based on these investigations, the enabling technologies are systematically summarized in five aspects, such as kinematic and dynamic modeling, motion control, shape detection, dynamic tactile perception, and stiffening method. Currently, the research on soft manipulator has initially formed a technical system, although it is still in the primary stage. With the development of the soft manipulator, its overall technology maturity will be gradually improved. Currently, the applications of the soft manipulator lie mainly in the fields of the ground rescue, the underwater grabbing, the medical operation, the assist maintenance, the man–machine interaction, the space manipulation and so on. The application fields, such as origami soft manipulator, biomimetic soft microrobots, self‐healing soft robot, space soft manipulator and so on, emerge new opportunities and challenges for the soft manipulators.",
+        "cite_info": {
+          "GB/T 7714": "Chen X, Zhang X, Huang Y, et al. A review of soft manipulator research, applications, and opportunities[J]. Journal of Field Robotics, 2021, 39(3): 281-311.",
+          "MLA": "Chen, X, et al. \"A review of soft manipulator research, applications, and opportunities.\" Journal of Field Robotics 39.3 (2021): 281-311.",
+          "APA": "Chen, X., Zhang, X., Huang, Y., Cao, L.,  & Liu, J. (2021). A review of soft manipulator research, applications, and opportunities. Journal of Field Robotics, 39(3), 281-311.",
+          "BibTeX": "@article{10.1002/rob.22051,\n  title={A review of soft manipulator research, applications, and opportunities},\n  author={Chen, Xiaoqian and Zhang, Xiang and Huang, Yiyong and Cao, Lu and Liu, Jinguo},\n  journal={Journal of Field Robotics},\n  volume={39},\n  issue={3},\n  pages={281--311},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "39",
+          "issue": "3",
+          "first_page": "281",
+          "last_page": "311"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 258
+      },
+      {
+        "id": "ZEJBOThBQkdDN0Y",
+        "title": "Jerk-bounded trajectory planning for rotary flexible joint manipulator: an experimental approach",
+        "doi": "10.1007/s00500-023-07923-5",
+        "display_name": "Jerk-bounded trajectory planning for rotary flexible joint manipulator: an experimental approach",
+        "publication_year": 2023,
+        "publication_date": "2023-02-18",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s00500-023-07923-5",
+          "pdf_url": null,
+          "source": {
+            "id": "WkRDRUNBRkE3",
+            "display_name": "Soft Computing",
+            "issn_l": "1432-7643",
+            "issn": [
+              "1432-7643",
+              "1433-7479"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OTg3OUJHRjk",
+              "display_name": "Hazrat Bilal",
+              "orcid": "https://orcid.org/0000-0002-7328-3705"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Hazrat Bilal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Automation, University of Science and Technology of China, Hefei, 2300271, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUREQ0NER0E",
+              "display_name": "Baoqun Yin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Baoqun Yin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Automation, University of Science and Technology of China, Hefei, 2300271, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdCQkFGRkc",
+              "display_name": "Aakash Kumar",
+              "orcid": "https://orcid.org/0000-0003-1338-2530"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Aakash Kumar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Automation, University of Science and Technology of China, Hefei, 2300271, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0E4RUY4REQ",
+              "display_name": "Munawar Ali",
+              "orcid": "https://orcid.org/0009-0005-3990-5418"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Munawar Ali",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Automation, University of Science and Technology of China, Hefei, 2300271, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFQ0U4Nzg",
+              "display_name": "Jing Zhang",
+              "orcid": "https://orcid.org/0000-0002-3732-7432"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jing Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Automation, University of Science and Technology of China, Hefei, 2300271, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUQ3QUdDN0U",
+              "display_name": "Jinfa Yao",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEFDQjg3Rg",
+                "display_name": "Minjiang University",
+                "ror": "https://ror.org/00s7tkw17",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEFDQjg3Rg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jinfa Yao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Mathematics and Data Sciences (Software College), Minjiang University, Fuzhou, 350108, China"
+            ]
+          }
+        ],
+        "cited_by_count": 125,
+        "topics": [
+          {
+            "id": "YTg5OTdE",
+            "display_name": "Vibration and Dynamic Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0I3",
+            "display_name": "Adaptive Control of Nonlinear Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9956,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RjdD",
+            "display_name": "Vehicle Dynamics and Control Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9924,
+            "subfield": {
+              "display_name": "Automotive Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0E"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Jerk",
+            "id": "cmw1M3Z5a3ovcWx5cg",
+            "keyword": null,
+            "score": 0.9048669
+          },
+          {
+            "display_name": "Position (finance)",
+            "id": "cmw1M3Z5a3ovd3Z6cDBwdnU",
+            "keyword": null,
+            "score": 0.45103392
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhGOEQ3QzlERw",
+            "wikidata": "https://www.wikidata.org/wiki/Q497332",
+            "display_name": "Jerk",
+            "level": 3,
+            "score": 0.9048669
+          },
+          {
+            "id": "SjhBREQ5Rzg3",
+            "wikidata": "https://www.wikidata.org/wiki/Q193139",
+            "display_name": "Trajectory",
+            "level": 2,
+            "score": 0.69331664
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.6844834
+          },
+          {
+            "id": "Sjg4RUZHREZENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q11376",
+            "display_name": "Acceleration",
+            "level": 2,
+            "score": 0.6343093
+          },
+          {
+            "id": "SkFCQUZGQkFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q2267362",
+            "display_name": "Bounded function",
+            "level": 2,
+            "score": 0.5312443
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.52743536
+          },
+          {
+            "id": "SjhHRjdGOTlHQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q3399648",
+            "display_name": "Position (finance)",
+            "level": 2,
+            "score": 0.45103392
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.36334506
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.18244004
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.12967995
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.08637756
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3OEFGQUI5",
+            "wikidata": "https://www.wikidata.org/wiki/Q43015",
+            "display_name": "Finance",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RURHQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q333",
+            "display_name": "Astronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Bilal H, Yin B, Kumar A, et al. Jerk-bounded trajectory planning for rotary flexible joint manipulator: an experimental approach[J]. Soft Computing, 2023, 27(7): 4029-4039.",
+          "MLA": "Bilal, H, et al. \"Jerk-bounded trajectory planning for rotary flexible joint manipulator: an experimental approach.\" Soft Computing 27.7 (2023): 4029-4039.",
+          "APA": "Bilal, H., Yin, B., Kumar, A., Ali, M., Zhang, J.,  & Yao, J. (2023). Jerk-bounded trajectory planning for rotary flexible joint manipulator: an experimental approach. Soft Computing, 27(7), 4029-4039.",
+          "BibTeX": "@article{10.1007/s00500-023-07923-5,\n  title={Jerk-bounded trajectory planning for rotary flexible joint manipulator: an experimental approach},\n  author={Bilal, Hazrat and Yin, Baoqun and Kumar, Aakash and Ali, Munawar and Zhang, Jing and Yao, Jinfa},\n  journal={Soft Computing},\n  volume={27},\n  issue={7},\n  pages={4029--4039},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": "27",
+          "issue": "7",
+          "first_page": "4029",
+          "last_page": "4039"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 25
+      },
+      {
+        "id": "ZDlGR0U3NzhEOEE",
+        "title": "Inverse kinematics of mobile manipulator using bidirectional particle swarm optimization by manipulator decoupling",
+        "doi": "10.1016/j.mechmachtheory.2018.09.022",
+        "display_name": "Inverse kinematics of mobile manipulator using bidirectional particle swarm optimization by manipulator decoupling",
+        "publication_year": 2018,
+        "publication_date": "2018-10-18",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.mechmachtheory.2018.09.022",
+          "pdf_url": null,
+          "source": {
+            "id": "WkRFRkNFQjg",
+            "display_name": "Mechanism and Machine Theory",
+            "issn_l": "0094-114X",
+            "issn": [
+              "0094-114X",
+              "1873-3999"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4ODlBRzlDRkY",
+              "display_name": "R.V. Ram",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDQkZDODc3Rg",
+                "display_name": "Indian Institute of Technology Roorkee",
+                "ror": "https://ror.org/00582g326",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQkZDODc3Rg"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "R.V. Ram",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical and Industrial Engineering, Indian Institute of Technology Roorkee, Roorkee, India"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0ZHOUc3RkY",
+              "display_name": "Pushparaj Mani Pathak",
+              "orcid": "https://orcid.org/0000-0001-7068-8574"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQkZDODc3Rg",
+                "display_name": "Indian Institute of Technology Roorkee",
+                "ror": "https://ror.org/00582g326",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQkZDODc3Rg"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "P.M. Pathak",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical and Industrial Engineering, Indian Institute of Technology Roorkee, Roorkee, India"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0ZGOUVBRkQ",
+              "display_name": "Sergio Junco",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI4QjhDRkc",
+                "display_name": "National University of Rosario",
+                "ror": "https://ror.org/02tphfq59",
+                "country_code": "AR",
+                "type": "funder",
+                "lineage": [
+                  "UEI4QjhDRkc"
+                ]
+              }
+            ],
+            "countries": [
+              "AR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "S.J. Junco",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Universidad Nacional de Rosario, Rosario, Argentina"
+            ]
+          }
+        ],
+        "cited_by_count": 77,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0U4",
+            "display_name": "Robotic Mechanisms and Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9988,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDhD",
+            "display_name": "Control and Dynamics of Mobile Robots",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9963,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Mobile manipulator",
+            "id": "cmw1M3Z5a3ovdHZpcHNsLXRodXB3MXNoMHZ5",
+            "keyword": null,
+            "score": 0.7360639
+          },
+          {
+            "display_name": "Work space",
+            "id": "cmw1M3Z5a3ovM3Z5cnp3aGps",
+            "keyword": null,
+            "score": 0.69915533
+          },
+          {
+            "display_name": "Obstacle avoidance",
+            "id": "cmw1M3Z5a3ovdml6MGhqc2wtaDJ2cGtodWps",
+            "keyword": null,
+            "score": 0.6036389
+          },
+          {
+            "display_name": "Decoupling (probability)",
+            "id": "cmw1M3Z5a3ova2xqdjF3c3B1bg",
+            "keyword": null,
+            "score": 0.58470035
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHN0U5RURCRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1941532",
+            "display_name": "Mobile manipulator",
+            "level": 4,
+            "score": 0.7360639
+          },
+          {
+            "id": "SkZDRDhFOEdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q2072794",
+            "display_name": "Particle swarm optimization",
+            "level": 2,
+            "score": 0.73042643
+          },
+          {
+            "id": "SkNGQ0Y4OUU5",
+            "wikidata": "https://www.wikidata.org/wiki/Q12741163",
+            "display_name": "Workspace",
+            "level": 3,
+            "score": 0.69915533
+          },
+          {
+            "id": "SjhFRjhEQ0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1501872",
+            "display_name": "Inverse kinematics",
+            "level": 3,
+            "score": 0.66027504
+          },
+          {
+            "id": "SkFHRzk3QjhG",
+            "wikidata": "https://www.wikidata.org/wiki/Q11476",
+            "display_name": "Kinematics",
+            "level": 2,
+            "score": 0.6292737
+          },
+          {
+            "id": "SkRERkE5Q0E",
+            "wikidata": "https://www.wikidata.org/wiki/Q7075535",
+            "display_name": "Obstacle avoidance",
+            "level": 4,
+            "score": 0.6036389
+          },
+          {
+            "id": "Sjk3Q0Q3RDdEOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5249645",
+            "display_name": "Decoupling (probability)",
+            "level": 2,
+            "score": 0.58470035
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.5808687
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5194385
+          },
+          {
+            "id": "SjhBRjdHQkM3RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12065277",
+            "display_name": "Parallel manipulator",
+            "level": 3,
+            "score": 0.41747022
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.35215437
+          },
+          {
+            "id": "SjhHR0REQkVG",
+            "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+            "display_name": "Mobile robot",
+            "level": 3,
+            "score": 0.29423043
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.28494585
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.28418452
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.22302586
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.21386853
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.19241172
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.17350963
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkVCREM3QjhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q11397",
+            "display_name": "Classical mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Ram R, Pathak P M, Junco S. Inverse kinematics of mobile manipulator using bidirectional particle swarm optimization by manipulator decoupling[J]. Mechanism and Machine Theory, 2018, 131: 385-405.",
+          "MLA": "Ram, R, Pushparaj Mani Pathak, and Sergio Junco. \"Inverse kinematics of mobile manipulator using bidirectional particle swarm optimization by manipulator decoupling.\" Mechanism and Machine Theory 131 (2018): 385-405.",
+          "APA": "Ram, R., Pathak, P. M.,  & Junco, S. (2018). Inverse kinematics of mobile manipulator using bidirectional particle swarm optimization by manipulator decoupling. Mechanism and Machine Theory, 131, 385-405.",
+          "BibTeX": "@article{10.1016/j.mechmachtheory.2018.09.022,\n  title={Inverse kinematics of mobile manipulator using bidirectional particle swarm optimization by manipulator decoupling},\n  author={Ram, R.V. and Pathak, Pushparaj Mani and Junco, Sergio},\n  journal={Mechanism and Machine Theory},\n  volume={131},\n  pages={385--405},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "131",
+          "issue": null,
+          "first_page": "385",
+          "last_page": "405"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 44
+      },
+      {
+        "id": "ZEI5N0Q3QUI5Rzg",
+        "title": "A fuzzy logic controller for a three links robotic manipulator",
+        "doi": "10.1063/5.0066871",
+        "display_name": "A fuzzy logic controller for a three links robotic manipulator",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1063/5.0066871",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlFREJER0REOTk",
+            "display_name": "AIP conference proceedings",
+            "issn_l": "0094-243X",
+            "issn": [
+              "0094-243X",
+              "1551-7616",
+              "1935-0465"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc5Q0U",
+            "host_organization_name": "American Institute of Physics",
+            "host_organization_lineage": [
+              "V0JBODdBOTc5Q0U"
+            ],
+            "host_organization_lineage_names": [
+              "American Institute of Physics"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEFHREdEREc",
+              "display_name": "Ali Muhssen Abdul-Sadah",
+              "orcid": "https://orcid.org/0000-0002-1688-0175"
+            },
+            "institutions": [
+              {
+                "id": "UDlFR0dHOUE5R0c",
+                "display_name": "University of Alkafeel",
+                "ror": "https://ror.org/05qxq4371",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UDlFR0dHOUE5R0c"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ali Muhssen Abdul-Sadah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Techniques Engineering, College of Technical Engineering, University of Alkafeel, Al-Najaf, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZCN0U3QTg",
+              "display_name": "Kamal M. H. Raheem",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDlFR0dHOUE5R0c",
+                "display_name": "University of Alkafeel",
+                "ror": "https://ror.org/05qxq4371",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UDlFR0dHOUE5R0c"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Kamal M. H. Raheem",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Techniques Engineering, College of Technical Engineering, University of Alkafeel, Al-Najaf, Iraq"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEc4QzhGOEU",
+              "display_name": "Mohammed Mahdi Salih Altufaili",
+              "orcid": "https://orcid.org/0000-0003-3938-8797"
+            },
+            "institutions": [
+              {
+                "id": "UDlFR0dHOUE5R0c",
+                "display_name": "University of Alkafeel",
+                "ror": "https://ror.org/05qxq4371",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UDlFR0dHOUE5R0c"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohammed Mahdi Salih Altufaili",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Techniques Engineering, College of Technical Engineering, University of Alkafeel, Al-Najaf, Iraq"
+            ]
+          }
+        ],
+        "cited_by_count": 63,
+        "topics": [
+          {
+            "id": "YTg3Q0ZE",
+            "display_name": "Robotic Path Planning Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.998,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Rjk3",
+            "display_name": "Fuzzy Logic and Control Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9978,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Open-loop controller",
+            "id": "cmw1M3Z5a3ovdndsdS1zdnZ3LWp2dTB5dnNzbHk",
+            "keyword": null,
+            "score": 0.5067819
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.7891352
+          },
+          {
+            "id": "SkNGOERE",
+            "wikidata": "https://www.wikidata.org/wiki/Q224821",
+            "display_name": "Fuzzy logic",
+            "level": 2,
+            "score": 0.7729113
+          },
+          {
+            "id": "Sjk3QUJFR0c5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+            "display_name": "Controller (irrigation)",
+            "level": 2,
+            "score": 0.67612517
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.6201023
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5538392
+          },
+          {
+            "id": "SjhHQ0dFQ0VCRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1475705",
+            "display_name": "Fuzzy control system",
+            "level": 3,
+            "score": 0.53796905
+          },
+          {
+            "id": "Sjg4RUE4OUJHQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2035437",
+            "display_name": "Multivariable calculus",
+            "level": 2,
+            "score": 0.52827746
+          },
+          {
+            "id": "SjhEOEFEOUVBRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2301555",
+            "display_name": "Open-loop controller",
+            "level": 3,
+            "score": 0.5067819
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.48947322
+          },
+          {
+            "id": "SkFCQjhBODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q170978",
+            "display_name": "Robotics",
+            "level": 3,
+            "score": 0.47971743
+          },
+          {
+            "id": "SjhDRkQ5OUdBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q660848",
+            "display_name": "Nonlinear system",
+            "level": 2,
+            "score": 0.45600024
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.33271617
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.27235743
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.23873475
+          },
+          {
+            "id": "SkE3OEc5QzhGODg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5135346",
+            "display_name": "Closed loop",
+            "level": 2,
+            "score": 0.094998956
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The achievement of non-linear models has been quite a complex challenge. Order to simplify assumptions are also used to achieve simpler forms. The purpose of this paper is to provide an outline and discuss about the advantages and disadvantages of the fuzzy controls in the robotics manipulator and presents an approach to design a controller for multivariable nonlinear system using Fuzzy Logic Controller \"FLC\" approach as controller. The Robot Manipulator performance may not be satisfied when the conventional controller is used. The performance of a system is regulated by input of Fuzzy which represented by the error and error change. The suggested controller has been simulating the behaviour of a three serial rotational links. The fuzzy controller uses a variable input-output information to control robot's joints velocity and position.",
+        "cite_info": {
+          "GB/T 7714": "Abdul-Sadah A M, Raheem K M H, Altufaili M M S. A fuzzy logic controller for a three links robotic manipulator[J]. AIP conference proceedings, 2022.",
+          "MLA": "Abdul-Sadah, A M, Kamal M. H. Raheem, and Mohammed Mahdi Salih Altufaili. \"A fuzzy logic controller for a three links robotic manipulator.\" AIP conference proceedings (2022).",
+          "APA": "Abdul-Sadah, A. M., Raheem, K. M. H.,  & Altufaili, M. M. S. (2022). A fuzzy logic controller for a three links robotic manipulator. AIP conference proceedings.",
+          "BibTeX": "@article{10.1063/5.0066871,\n  title={A fuzzy logic controller for a three links robotic manipulator},\n  author={Abdul-Sadah, Ali Muhssen and Raheem, Kamal M. H. and Altufaili, Mohammed Mahdi Salih},\n  journal={AIP conference proceedings},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 16
+      },
+      {
+        "id": "ZEE4R0FHN0NFOUQ",
+        "title": "Adaptive Prescribed Performance Control of A Flexible-Joint Robotic Manipulator With Dynamic Uncertainties",
+        "doi": "10.1109/tcyb.2021.3091531",
+        "display_name": "Adaptive Prescribed Performance Control of A Flexible-Joint Robotic Manipulator With Dynamic Uncertainties",
+        "publication_year": 2021,
+        "publication_date": "2021-08-16",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tcyb.2021.3091531",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4Rzg3Qjg",
+            "display_name": "IEEE Transactions on Cybernetics",
+            "issn_l": "2168-2267",
+            "issn": [
+              "2168-2267",
+              "2168-2275"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RENCOEY4R0U",
+              "display_name": "Hui Ma",
+              "orcid": "https://orcid.org/0000-0003-1188-9303"
+            },
+            "institutions": [
+              {
+                "id": "UDhBRzc5QkU4QQ",
+                "display_name": "Guangdong University of Technology",
+                "ror": "https://ror.org/04azbjn80",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRzc5QkU4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hui Ma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Automation and Guangdong Province Key Laboratory of Intelligent Decision and Cooperative Control, Guangdong University of Technology, Guangzhou, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFRjlGRUE",
+              "display_name": "Qi Zhou",
+              "orcid": "https://orcid.org/0000-0001-7237-4659"
+            },
+            "institutions": [
+              {
+                "id": "UDhBRzc5QkU4QQ",
+                "display_name": "Guangdong University of Technology",
+                "ror": "https://ror.org/04azbjn80",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRzc5QkU4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Qi Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Automation and Guangdong Province Key Laboratory of Intelligent Decision and Cooperative Control, Guangdong University of Technology, Guangzhou, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCOEFER0U",
+              "display_name": "Hongyi Li",
+              "orcid": "https://orcid.org/0000-0002-7590-7411"
+            },
+            "institutions": [
+              {
+                "id": "UDhBRzc5QkU4QQ",
+                "display_name": "Guangdong University of Technology",
+                "ror": "https://ror.org/04azbjn80",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRzc5QkU4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hongyi Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Automation and Guangdong Province Key Laboratory of Intelligent Decision and Cooperative Control, Guangdong University of Technology, Guangzhou, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODdCN0E3R0Q",
+              "display_name": "Renquan Lu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBRzc5QkU4QQ",
+                "display_name": "Guangdong University of Technology",
+                "ror": "https://ror.org/04azbjn80",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBRzc5QkU4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Renquan Lu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Automation and Guangdong Province Key Laboratory of Intelligent Decision and Cooperative Control, Guangdong University of Technology, Guangzhou, China"
+            ]
+          }
+        ],
+        "cited_by_count": 213,
+        "topics": [
+          {
+            "id": "YTg3N0I3",
+            "display_name": "Adaptive Control of Nonlinear Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QUJF",
+            "display_name": "Neural Networks Stability and Synchronization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0JE",
+            "display_name": "Stability and Control of Uncertain Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.998,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Transient (computer programming)",
+            "id": "cmw1M3Z5a3ovMHlodXpwbHUw",
+            "keyword": null,
+            "score": 0.47986716
+          },
+          {
+            "display_name": "Tracking error",
+            "id": "cmw1M3Z5a3ovMHloanJwdW4tbHl5dnk",
+            "keyword": null,
+            "score": 0.46619835
+          },
+          {
+            "display_name": "Lyapunov stability",
+            "id": "cmw1M3Z5a3ovczVodzF1djItejBoaXBzcDA1",
+            "keyword": null,
+            "score": 0.4463102
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkU5OThGRkVH",
+            "wikidata": "https://www.wikidata.org/wiki/Q4839759",
+            "display_name": "Backstepping",
+            "level": 4,
+            "score": 0.8816625
+          },
+          {
+            "id": "SkJFQkJEN0VB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+            "display_name": "Control theory (sociology)",
+            "level": 3,
+            "score": 0.82894635
+          },
+          {
+            "id": "SkNGOERE",
+            "wikidata": "https://www.wikidata.org/wiki/Q224821",
+            "display_name": "Fuzzy logic",
+            "level": 2,
+            "score": 0.62198675
+          },
+          {
+            "id": "Sjk3QUJFR0c5RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+            "display_name": "Controller (irrigation)",
+            "level": 2,
+            "score": 0.59681576
+          },
+          {
+            "id": "SkQ3REI3RUJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q2337858",
+            "display_name": "Lyapunov function",
+            "level": 3,
+            "score": 0.54618484
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.53267986
+          },
+          {
+            "id": "SjhBQUVBODdDRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+            "display_name": "Control engineering",
+            "level": 1,
+            "score": 0.49577436
+          },
+          {
+            "id": "SjhDRkQ5OUdBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q660848",
+            "display_name": "Nonlinear system",
+            "level": 2,
+            "score": 0.49570644
+          },
+          {
+            "id": "SjlFRjdFR0dERTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q17087362",
+            "display_name": "Transient (computer programming)",
+            "level": 2,
+            "score": 0.47986716
+          },
+          {
+            "id": "SjhGQUFDREdFRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1779213",
+            "display_name": "Tracking error",
+            "level": 3,
+            "score": 0.46619835
+          },
+          {
+            "id": "SjlFRURGOUc5RkI",
+            "wikidata": "https://www.wikidata.org/wiki/Q1341651",
+            "display_name": "Lyapunov stability",
+            "level": 3,
+            "score": 0.4463102
+          },
+          {
+            "id": "Sjg3RUJEQkVBOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q235781",
+            "display_name": "Adaptive control",
+            "level": 3,
+            "score": 0.4064319
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.32662207
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.30834663
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.078348905
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkRDQ0VCQkM",
+            "wikidata": "https://www.wikidata.org/wiki/Q173113",
+            "display_name": "Agronomy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "An adaptive fuzzy control strategy is proposed for a single-link flexible-joint robotic manipulator (SFRM) with prescribed performance, in which the unknown nonlinearity is identified by adopting the fuzzy-logic system. By designing a performance function, the transient performance of the control system is guaranteed. To stabilize the SFRM, a dynamic signal is applied to handle the unmodeled dynamics. To cut down the communication load of the channel, the event-triggered control law is developed based on the switching threshold strategy. The Lyapunov stability theory and backstepping technique are applied coordinately to design the control strategy. The semiglobally ultimately uniformly boundedness can be ensured for all signals in the closed-loop system. The designed control method can also guarantee that the tracking error can converge to a small neighborhood of zero within the prescribed performance boundaries. At the end of the article, two illustrative examples are shown to validate the designed event-triggered controller.",
+        "cite_info": {
+          "GB/T 7714": "Ma H, Zhou Q, Li H, et al. Adaptive Prescribed Performance Control of A Flexible-Joint Robotic Manipulator With Dynamic Uncertainties[J]. IEEE Transactions on Cybernetics, 2021, 52(12): 12905-12915.",
+          "MLA": "Ma, H, et al. \"Adaptive Prescribed Performance Control of A Flexible-Joint Robotic Manipulator With Dynamic Uncertainties.\" IEEE Transactions on Cybernetics 52.12 (2021): 12905-12915.",
+          "APA": "Ma, H., Zhou, Q., Li, H.,  & Lu, R. (2021). Adaptive Prescribed Performance Control of A Flexible-Joint Robotic Manipulator With Dynamic Uncertainties. IEEE Transactions on Cybernetics, 52(12), 12905-12915.",
+          "BibTeX": "@article{10.1109/tcyb.2021.3091531,\n  title={Adaptive Prescribed Performance Control of A Flexible-Joint Robotic Manipulator With Dynamic Uncertainties},\n  author={Ma, Hui and Zhou, Qi and Li, Hongyi and Lu, Renquan},\n  journal={IEEE Transactions on Cybernetics},\n  volume={52},\n  issue={12},\n  pages={12905--12915},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "52",
+          "issue": "12",
+          "first_page": "12905",
+          "last_page": "12915"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 53
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

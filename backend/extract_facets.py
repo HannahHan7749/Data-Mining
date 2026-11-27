@@ -8,6 +8,7 @@ from pathlib import Path
 from backend.domains import ROOT
 from backend.repository import get_papers
 from backend.domains import DOMAINS
+from backend.file_lock import exclusive_lock
 
 PATH = ROOT / "data/open_project/facets.json"
 SCHEMA = {"type": "object", "properties": {
@@ -83,6 +84,32 @@ def model_extract(paper, provider, model):
     return result
 
 
+def extract_saved_paper(domain_id, paper_id, *, provider="api", model="deepseek-flash", force=False):
+    """Extract one saved paper and reuse an existing result from the same model."""
+    if domain_id not in DOMAINS:
+        raise ValueError("未知研究领域")
+    paper = next((item for item in get_papers(domain_id) if item["paper_id"] == paper_id), None)
+    if paper is None:
+        raise ValueError("论文不在当前领域的已保存数据中")
+    if not paper.get("has_abstract"):
+        raise ValueError("这篇论文没有摘要，暂时无法抽取问题、方法和应用场景")
+    if provider not in {"api", "ollama", "heuristic"}:
+        raise ValueError("无效的分面抽取方式")
+    source = "heuristic" if provider == "heuristic" else f"{provider}:{model}"
+    PATH.parent.mkdir(parents=True, exist_ok=True)
+    with exclusive_lock(PATH.with_suffix(".lock")):
+        records = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else {}
+        if not force and records.get(paper_id, {}).get("status") == "ready" \
+                and records[paper_id].get("source") == source:
+            return records[paper_id], True
+        record = heuristic(paper) if provider == "heuristic" else model_extract(paper, provider, model)
+        records[paper_id] = record
+        temporary = PATH.with_suffix(".tmp")
+        temporary.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(PATH)
+        return record, False
+
+
 def main():
     parser = argparse.ArgumentParser(description="Extract and save paper facets")
     parser.add_argument("--domain", choices=DOMAINS, default="reinforcement_learning")
@@ -98,7 +125,6 @@ def main():
             parser.error("API 模式需要 MODEL_API_KEY 环境变量")
     elif args.provider == "ollama" and not args.model:
         parser.error("Ollama 模式需要 --model 指定本机已有模型")
-    records = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else {}
     papers = [p for p in get_papers(args.domain) if p["has_abstract"]]
     if args.paper_id:
         papers = [p for p in papers if p["paper_id"] == args.paper_id]
@@ -107,19 +133,19 @@ def main():
     if args.limit: papers = papers[:args.limit]
     succeeded = skipped = failed = 0
     for index, p in enumerate(papers, 1):
-        if not args.force and records.get(p["paper_id"], {}).get("source") == ("heuristic" if args.provider == "heuristic" else args.provider + ":" + args.model):
-            skipped += 1
-            continue
         try:
             print(f"正在抽取 [{index}/{len(papers)}] {p['title']}", flush=True)
-            record = heuristic(p) if args.provider == "heuristic" else model_extract(p, args.provider, args.model)
-            records[p["paper_id"]] = record
+            _, cached = extract_saved_paper(args.domain, p["paper_id"], provider=args.provider,
+                                            model=args.model, force=args.force)
         except Exception as exc:
             failed += 1
             print("failed", p["paper_id"], str(exc), flush=True)
             continue
-        succeeded += 1
-        PATH.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if cached:
+            skipped += 1
+        else:
+            succeeded += 1
+    records = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else {}
     print(f"本次成功 {succeeded}，已处理跳过 {skipped}，失败 {failed}；"
           f"文件现有 {len(records)} 条记录：{PATH}")
 

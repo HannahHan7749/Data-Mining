@@ -1,0 +1,3353 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=actor-critic+algorithms&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "actor-critic algorithms",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-27T13:47:10.576836+00:00",
+  "response_sha256": "e114b1b36c496950ea55c7f86d0060b164f642e4175bfd9993e9135828f44193",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlHN0I5QkQ3R0Q",
+        "title": "Soft Actor-Critic Algorithms and Applications",
+        "doi": "10.48550/arxiv.1812.05905",
+        "display_name": "Soft Actor-Critic Algorithms and Applications",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1812.05905",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1812.05905",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QTc3RUFGRDg",
+              "display_name": "Tuomas Haarnoja",
+              "orcid": "https://orcid.org/0009-0007-2973-9246"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Tuomas Haarnoja",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTdBR0dDRkU",
+              "display_name": "Aurick Zhou",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Aurick Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUZCOEdEOUc",
+              "display_name": "Kristian Hartikainen",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kristian Hartikainen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkY3QTk5RTk",
+              "display_name": "George Tucker",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "George Tucker",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REJDRjhCQzk",
+              "display_name": "Sehoon Ha",
+              "orcid": "https://orcid.org/0000-0002-1972-328X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sehoon Ha",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0E5Qjg3RkQ",
+              "display_name": "Jie Tan",
+              "orcid": "https://orcid.org/0000-0002-7947-0333"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jie Tan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhDRjlBOTg",
+              "display_name": "Vikash Kumar",
+              "orcid": "https://orcid.org/0000-0003-0284-0823"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Vikash Kumar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0dGR0dDQUI",
+              "display_name": "Henry Zhu",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Henry Zhu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEVHN0RCQUc",
+              "display_name": "Abhishek Gupta",
+              "orcid": "https://orcid.org/0000-0003-1117-325X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Abhishek Gupta",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdBQkc4Q0I",
+              "display_name": "Pieter Abbeel",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Pieter Abbeel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OURBOTk5Nzc",
+              "display_name": "Sergey Levine",
+              "orcid": "https://orcid.org/0000-0001-6764-2743"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sergey Levine",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 1667,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9969,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Q0VC",
+            "display_name": "Artificial Intelligence in Games",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9835,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9351,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5386114
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.4514916
+          }
+        ],
+        "abstract": "Model-free deep reinforcement learning (RL) algorithms have been successfully applied to a range of challenging sequential decision making and control tasks. However, these methods typically suffer from two major challenges: high sample complexity and brittleness to hyperparameters. Both of these challenges limit the applicability of such methods to real-world domains. In this paper, we describe Soft Actor-Critic (SAC), our recently introduced off-policy actor-critic algorithm based on the maximum entropy RL framework. In this framework, the actor aims to simultaneously maximize expected return and entropy. That is, to succeed at the task while acting as randomly as possible. We extend SAC to incorporate a number of modifications that accelerate training and improve stability with respect to the hyperparameters, including a constrained formulation that automatically tunes the temperature hyperparameter. We systematically evaluate SAC on a range of benchmark tasks, as well as real-world challenging tasks such as locomotion for a quadrupedal robot and robotic manipulation with a dexterous hand. With these improvements, SAC achieves state-of-the-art performance, outperforming prior on-policy and off-policy methods in sample-efficiency and asymptotic performance. Furthermore, we demonstrate that, in contrast to other off-policy algorithms, our approach is very stable, achieving similar performance across different random seeds. These results suggest that SAC is a promising candidate for learning in real-world robotics tasks.",
+        "cite_info": {
+          "GB/T 7714": "Haarnoja T, Zhou A, Hartikainen K, et al. Soft Actor-Critic Algorithms and Applications[A]. arXiv (Cornell University), 2018.",
+          "MLA": "Haarnoja, T, et al. \"Soft Actor-Critic Algorithms and Applications.\" arXiv (Cornell University) (2018).",
+          "APA": "Haarnoja, T., Zhou, A., Hartikainen, K., Tucker, G., Ha, S., Tan, J., ... & Levine, S. (2018). Soft Actor-Critic Algorithms and Applications. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1812.05905,\n  title={Soft Actor-Critic Algorithms and Applications},\n  author={Haarnoja, Tuomas and Zhou, Aurick and Hartikainen, Kristian and Tucker, George and Ha, Sehoon and Tan, Jie and Kumar, Vikash and Zhu, Henry and Gupta, Abhishek and Abbeel, Pieter and Levine, Sergey},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 44
+      },
+      {
+        "id": "ZDk4Q0RFQUU5QUM",
+        "title": "Actor-critic algorithms",
+        "doi": null,
+        "display_name": "Actor-critic algorithms",
+        "publication_year": 2002,
+        "publication_date": "2002-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://papers.nips.cc/paper/1786-actor-critic-algorithms.pdf",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUJHRTk4QkE",
+              "display_name": "Vijay R. Konda",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Vijay R. Konda",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Massachusetts Institute Of Technology#TAB#"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0ZDOUFCOTk",
+              "display_name": "John N. Tsitsiklis",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "John N. Tsitsiklis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 1909,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUc4",
+            "display_name": "Advanced Control Systems Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.998,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUdC",
+            "display_name": "Adaptive Dynamic Programming Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9962,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Stochastic control",
+            "id": "cmw1M3Z5a3ovejB2am9oejBwai1qdnUweXZz",
+            "keyword": null,
+            "score": 0.5458815
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3RDhGR0FHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q176789",
+            "display_name": "Markov decision process",
+            "level": 3,
+            "score": 0.76491034
+          },
+          {
+            "id": "SjhCREJEQjdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1430750",
+            "display_name": "Bellman equation",
+            "level": 2,
+            "score": 0.7598987
+          },
+          {
+            "id": "SkFFQjdCRThD",
+            "wikidata": "https://www.wikidata.org/wiki/Q380679",
+            "display_name": "Dynamic programming",
+            "level": 2,
+            "score": 0.6492127
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.6068971
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.5893178
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5782363
+          },
+          {
+            "id": "SjhFNzhBOEFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7617811",
+            "display_name": "Stochastic control",
+            "level": 3,
+            "score": 0.5458815
+          },
+          {
+            "id": "Skc4Q0VDOEI5",
+            "wikidata": "https://www.wikidata.org/wiki/Q1971426",
+            "display_name": "Optimal control",
+            "level": 2,
+            "score": 0.54225993
+          },
+          {
+            "id": "SjhEQ0JEQkJBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1570441",
+            "display_name": "Parameterized complexity",
+            "level": 2,
+            "score": 0.52743846
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.51172924
+          },
+          {
+            "id": "SkU5QkFCQUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q230930",
+            "display_name": "State space",
+            "level": 2,
+            "score": 0.44096032
+          },
+          {
+            "id": "SjlFRjdGOThGOEM",
+            "wikidata": "https://www.wikidata.org/wiki/Q5340806",
+            "display_name": "Portfolio",
+            "level": 2,
+            "score": 0.43761954
+          },
+          {
+            "id": "SkJDQUVCQ0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q12525525",
+            "display_name": "Computation",
+            "level": 2,
+            "score": 0.43205613
+          },
+          {
+            "id": "SjhDR0ZGRDhCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov process",
+            "level": 2,
+            "score": 0.280803
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.24912763
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.24247164
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.23985845
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.11771235
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3RDhDR0U5Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2294553",
+            "display_name": "Financial economics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Many complex decision making problems like scheduling in manufacturing systems, portfolio management in finance, admission control in communication networks etc., with clear and precise objectives, can be formulated as stochastic dynamic programming problems in which the objective of decision making is to maximize a single “overall” reward. In these formulations, finding an optimal decision policy involves computing a certain “value function” which assigns to each state the optimal reward one would obtain if the system was started from that state. This function then naturally prescribes the optimal policy, which is to take decisions that drive the system to states with maximum value. \r\nFor many practical problems, the computation of the exact value function is intractable, analytically and numerically, due to the enormous size of the state space. Therefore one has to resort to one of the following approximation methods to find a good sub-optimal policy: (1) Approximate the value function. (2) Restrict the search for a good policy to a smaller family of policies. \r\nIn this thesis, we propose and study actor-critic algorithms which combine the above two approaches with simulation to find the best policy among a parameterized class of policies. Actor-critic algorithms have two learning units: an actor and a critic. An actor is a decision maker with a tunable parameter. A critic is a function approximator. The critic tries to approximate the value function of the policy used by the actor, and the actor in turn tries to improve its policy based on the current approximation provided by the critic. Furthermore, the critic evolves on a faster time-scale than the actor. \r\nWe propose several variants of actor-critic algorithms. In all the variants, the critic uses Temporal Difference (TD) learning with linear function approximation. Some of the variants are inspired by a new geometric interpretation of the formula for the gradient of the overall reward with respect to the actor parameters. This interpretation suggests a natural set of basis functions for the critic, determined by the family of policies parameterized by the actor's parameters. We concentrate on the average expected reward criterion but we also show how the algorithms can be modified for other objective criteria. We prove convergence of the algorithms for problems with general (finite, countable, or continuous) state and decision spaces. \r\nTo compute the rate of convergence (ROC) of our algorithms, we develop a general theory of the ROC of two-time-scale algorithms and we apply it to study our algorithms. In the process, we study the ROC of TD learning and compare it with related methods such as Least Squares TD (LSTD). We study the effect of the basis functions used for linear function approximation on the ROC of TD. We also show that the ROC of actor-critic algorithms does not depend on the actual basis functions used in the critic but depends only on the subspace spanned by them and study this dependence. \r\nFinally, we compare the performance of our algorithms with other algorithms that optimize over a parameterized family of policies. We show that when only the “natural” basis functions are used for the critic, the rate of convergence of the actor critic algorithms is the same as that of certain stochastic gradient descent algorithms. However, with appropriate additional basis functions for the critic, we show that our algorithms outperform the existing ones in terms of ROC. (Copies available exclusively from MIT Libraries, Rm. 14-0551, Cambridge, MA 02139-4307. Ph. 617-253-5668; Fax 617-253-1690.)",
+        "cite_info": {
+          "GB/T 7714": "Konda V R, Tsitsiklis J N. Actor-critic algorithms[Z]. , 2002.",
+          "MLA": "Konda, V R, and John N. Tsitsiklis. \"Actor-critic algorithms.\"  (2002).",
+          "APA": "Konda, V. R.,  & Tsitsiklis, J. N. (2002). Actor-critic algorithms. .",
+          "BibTeX": "@article{None,\n  title={Actor-critic algorithms},\n  author={Konda, Vijay R. and Tsitsiklis, John N.},\n  journal={},\n  pages={},\n  year={2002},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [],
+        "referenced_works_count": 17
+      },
+      {
+        "id": "ZDk3R0JBRkVFOUc",
+        "title": "Natural actor–critic algorithms",
+        "doi": "10.1016/j.automatica.2009.07.008",
+        "display_name": "Natural actor–critic algorithms",
+        "publication_year": 2009,
+        "publication_date": "2009-08-28",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.automatica.2009.07.008",
+          "pdf_url": null,
+          "source": {
+            "id": "WkM4QUQ3R0Y5",
+            "display_name": "Automatica",
+            "issn_l": "0005-1098",
+            "issn": [
+              "0005-1098",
+              "1873-2836"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://inria.hal.science/hal-00840470/document",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUY4REFBR0Y",
+              "display_name": "Shalabh Bhatnagar",
+              "orcid": "https://orcid.org/0000-0001-7644-3914"
+            },
+            "institutions": [
+              {
+                "id": "UENHOUU3QjhC",
+                "display_name": "Indian Institute of Science Bangalore",
+                "ror": "https://ror.org/04dese585",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UENHOUU3QjhC"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shalabh Bhatnagar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Automation Indian Institute of Science, Bangalore - 560 012, India"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0ZCR0ZBQkI",
+              "display_name": "Richard Sutton",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDQkI5QzdCRQ",
+                "display_name": "University of Alberta",
+                "ror": "https://ror.org/0160cpw27",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQkI5QzdCRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Richard S. Sutton",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The RLAI Laboratory, Department of Computing Science, University of Alberta, Edmonton, Alberta, Canada T6G 2E8"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEFGQkFFRUY",
+              "display_name": "Mohammad Ghavamzadeh",
+              "orcid": "https://orcid.org/0000-0003-0930-8688"
+            },
+            "institutions": [
+              {
+                "id": "UDhBOURCR0Y5RkE",
+                "display_name": "Institut national de recherche en sciences et technologies du numérique",
+                "ror": "https://ror.org/02kvxyf05",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDhBOURCR0Y5RkE"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohammad Ghavamzadeh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "INRIA Lille - Nord Europe, Team SequeL, FRANCE."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdEOTc3Rjk",
+              "display_name": "Mark Lee",
+              "orcid": "https://orcid.org/0000-0003-1262-2045"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQkI5QzdCRQ",
+                "display_name": "University of Alberta",
+                "ror": "https://ror.org/0160cpw27",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQkI5QzdCRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mark Lee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The RLAI Laboratory, Department of Computing Science, University of Alberta, Edmonton, Alberta, Canada T6G 2E8"
+            ]
+          }
+        ],
+        "cited_by_count": 569,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUdC",
+            "display_name": "Adaptive Dynamic Programming Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9975,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5ODc4",
+            "display_name": "Advanced Bandit Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9636,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Temporal difference learning",
+            "id": "cmw1M3Z5a3ovMGx0d3Z5aHMta3BtbWx5bHVqbC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.77761155
+          },
+          {
+            "display_name": "Function Approximation",
+            "id": "cmw1M3Z5a3ovbTF1ajBwdnUtaHd3eXY0cHRoMHB2dQ",
+            "keyword": null,
+            "score": 0.52783495
+          },
+          {
+            "display_name": "Stochastic Gradient Descent",
+            "id": "cmw1M3Z5a3ovejB2am9oejBwai1ueWhrcGx1MC1rbHpqbHUw",
+            "keyword": null,
+            "score": 0.44804063
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHREFCN0VERw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7698910",
+            "display_name": "Temporal difference learning",
+            "level": 3,
+            "score": 0.77761155
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.77442515
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5531232
+          },
+          {
+            "id": "Skc4RkVBRTlD",
+            "wikidata": "https://www.wikidata.org/wiki/Q3445816",
+            "display_name": "Function approximation",
+            "level": 3,
+            "score": 0.52783495
+          },
+          {
+            "id": "SjlFRUVBN0FCN0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q759757",
+            "display_name": "Convergence (economics)",
+            "level": 2,
+            "score": 0.52385736
+          },
+          {
+            "id": "SjhCREJEQjdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1430750",
+            "display_name": "Bellman equation",
+            "level": 2,
+            "score": 0.5198648
+          },
+          {
+            "id": "Sjg3RkU4Nzk4OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q11538",
+            "display_name": "Mathematical proof",
+            "level": 2,
+            "score": 0.48817378
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.47041276
+          },
+          {
+            "id": "Sjk3RERGRjlHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7617819",
+            "display_name": "Stochastic gradient descent",
+            "level": 3,
+            "score": 0.44804063
+          },
+          {
+            "id": "SjhHRDdGQUc5OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7915758",
+            "display_name": "Variance (accounting)",
+            "level": 2,
+            "score": 0.43679705
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.3988344
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.37594473
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.37337744
+          },
+          {
+            "id": "SjlGRjlENzdE",
+            "wikidata": "https://www.wikidata.org/wiki/Q33521",
+            "display_name": "Applied mathematics",
+            "level": 1,
+            "score": 0.36006594
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.35428384
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.21127838
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEdDQ0RBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+            "display_name": "Accounting",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Bhatnagar S, Sutton R, Ghavamzadeh M, et al. Natural actor–critic algorithms[J]. Automatica, 2009, 45(11): 2471-2482.",
+          "MLA": "Bhatnagar, S, et al. \"Natural actor–critic algorithms.\" Automatica 45.11 (2009): 2471-2482.",
+          "APA": "Bhatnagar, S., Sutton, R., Ghavamzadeh, M.,  & Lee, M. (2009). Natural actor–critic algorithms. Automatica, 45(11), 2471-2482.",
+          "BibTeX": "@article{10.1016/j.automatica.2009.07.008,\n  title={Natural actor–critic algorithms},\n  author={Bhatnagar, Shalabh and Sutton, Richard and Ghavamzadeh, Mohammad and Lee, Mark},\n  journal={Automatica},\n  volume={45},\n  issue={11},\n  pages={2471--2482},\n  year={2009},\n}"
+        },
+        "biblio": {
+          "volume": "45",
+          "issue": "11",
+          "first_page": "2471",
+          "last_page": "2482"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 91
+      },
+      {
+        "id": "ZEE4RkQ3QUM4QkY",
+        "title": "A Robust Approach for Continuous Interactive Actor-Critic Algorithms",
+        "doi": "10.1109/access.2021.3099071",
+        "display_name": "A Robust Approach for Continuous Interactive Actor-Critic Algorithms",
+        "publication_year": 2021,
+        "publication_date": "2021-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2021.3099071",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09493212.pdf",
+          "source": {
+            "id": "WjlCRkNDQUVCOEM",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09493212.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QkVDQkJHOEQ",
+              "display_name": "Cristian Millán-Arias",
+              "orcid": "https://orcid.org/0000-0002-5286-3751"
+            },
+            "institutions": [
+              {
+                "id": "UEU4QkFFQ0RG",
+                "display_name": "Universidade de Pernambuco",
+                "ror": "https://ror.org/00gtcbp88",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UEU4QkFFQ0RG"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Cristian C. Millan-Arias",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Escola Politécnica de Pernambuco, Universidade de Pernambuco, Recife, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0dFQUdEODg",
+              "display_name": "Bruno Fernandes",
+              "orcid": "https://orcid.org/0000-0002-6001-3925"
+            },
+            "institutions": [
+              {
+                "id": "UEU4QkFFQ0RG",
+                "display_name": "Universidade de Pernambuco",
+                "ror": "https://ror.org/00gtcbp88",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UEU4QkFFQ0RG"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bruno J. T. Fernandes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Escola Politécnica de Pernambuco, Universidade de Pernambuco, Recife, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkI3R0ZERUE",
+              "display_name": "Francisco Cruz",
+              "orcid": "https://orcid.org/0000-0002-1131-3382"
+            },
+            "institutions": [
+              {
+                "id": "UDhCR0U3QkNBRw",
+                "display_name": "Deakin University",
+                "ror": "https://ror.org/02czsnj07",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhCR0U3QkNBRw"
+                ]
+              },
+              {
+                "id": "UEI5ODc4Q0Q3OUE",
+                "display_name": "Universidad Central de Chile",
+                "ror": "https://ror.org/0577avk88",
+                "country_code": "CL",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4Q0Q3OUE"
+                ]
+              }
+            ],
+            "countries": [
+              "AU",
+              "CL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Francisco Cruz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Escuela de Ingeniería, Universidad Central de Chile, Santiago, Chile",
+              "School of Information Technology, Deakin University, Geelong, VIC, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlFQkc5OTk",
+              "display_name": "Richard Dazeley",
+              "orcid": "https://orcid.org/0000-0002-6199-9685"
+            },
+            "institutions": [
+              {
+                "id": "UDhCR0U3QkNBRw",
+                "display_name": "Deakin University",
+                "ror": "https://ror.org/02czsnj07",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhCR0U3QkNBRw"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Richard Dazeley",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Information Technology, Deakin University, Geelong, VIC, Australia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzlHQjg3OUU",
+              "display_name": "Sérgio Fernandes",
+              "orcid": "https://orcid.org/0000-0002-5922-4119"
+            },
+            "institutions": [
+              {
+                "id": "UEU4QkFFQ0RG",
+                "display_name": "Universidade de Pernambuco",
+                "ror": "https://ror.org/00gtcbp88",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UEU4QkFFQ0RG"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sergio Fernandes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Escola Politécnica de Pernambuco, Universidade de Pernambuco, Recife, Brazil"
+            ]
+          }
+        ],
+        "cited_by_count": 20,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0VD",
+            "display_name": "Evolutionary Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9628,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RENB",
+            "display_name": "Robot Manipulation and Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9508,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Advice (programming)",
+            "id": "cmw1M3Z5a3ovaGsycGps",
+            "keyword": null,
+            "score": 0.4539194
+          },
+          {
+            "display_name": "Error-driven learning",
+            "id": "cmw1M3Z5a3ovbHl5dnkta3lwMmx1LXNsaHl1cHVu",
+            "keyword": null,
+            "score": 0.414725
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.9222319
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8429229
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.77572656
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.5139317
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.501313
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.49831414
+          },
+          {
+            "id": "Skc3QzdHOUVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q11012",
+            "display_name": "Robot",
+            "level": 2,
+            "score": 0.45452937
+          },
+          {
+            "id": "SjlFRUdHQ0M3QUM",
+            "wikidata": "https://www.wikidata.org/wiki/Q4686785",
+            "display_name": "Advice (programming)",
+            "level": 2,
+            "score": 0.4539194
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.43308353
+          },
+          {
+            "id": "SkJGODdBQkFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q599031",
+            "display_name": "State (computer science)",
+            "level": 2,
+            "score": 0.4170315
+          },
+          {
+            "id": "SkJFR0E5QzdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q5395689",
+            "display_name": "Error-driven learning",
+            "level": 3,
+            "score": 0.414725
+          },
+          {
+            "id": "Sjk3RURGQ0VCRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2088941",
+            "display_name": "Domain knowledge",
+            "level": 2,
+            "score": 0.4130683
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.34785593
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.103973955
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRUVBRDdFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+            "display_name": "Management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Reinforcement learning refers to a machine learning paradigm in which an agent interacts with the environment to learn how to perform a task. The characteristics of the environment may change over time or be affected by disturbances not controlled, avoiding the agent finding a proper policy. Some approaches attempt to address these problems, as interactive reinforcement learning, where an external entity helps the agent learn through advice. Other approaches, such as robust reinforcement learning, allow the agent to learn the task, acting in a disturbed environment. In this paper, we propose an approach that addresses interactive reinforcement learning problems in a dynamic environment, where advice provides information on the task and the dynamics of the environment. Thus, an agent learns a policy in a disturbed environment while receiving advice. We implement our approach in the dynamic version of the cart-pole balancing task and a simulated robotic arm dynamic environment to organize objects. Our results show that the proposed approach allows an agent to complete the task satisfactorily in a dynamic, continuous state-action domain. Moreover, experimental results suggest agents trained with our approach are less sensitive to changes in the characteristics of the environment than interactive reinforcement learning agents.",
+        "cite_info": {
+          "GB/T 7714": "Millán-Arias C, Fernandes B, Cruz F, et al. A Robust Approach for Continuous Interactive Actor-Critic Algorithms[J]. IEEE Access, 2021, 9: 104242-104260.",
+          "MLA": "Millán-Arias, C, et al. \"A Robust Approach for Continuous Interactive Actor-Critic Algorithms.\" IEEE Access 9 (2021): 104242-104260.",
+          "APA": "Millán-Arias, C., Fernandes, B., Cruz, F., Dazeley, R.,  & Fernandes, S. (2021). A Robust Approach for Continuous Interactive Actor-Critic Algorithms. IEEE Access, 9, 104242-104260.",
+          "BibTeX": "@article{10.1109/access.2021.3099071,\n  title={A Robust Approach for Continuous Interactive Actor-Critic Algorithms},\n  author={Millán-Arias, Cristian and Fernandes, Bruno and Cruz, Francisco and Dazeley, Richard and Fernandes, Sérgio},\n  journal={IEEE Access},\n  volume={9},\n  pages={104242--104260},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "9",
+          "issue": null,
+          "first_page": "104242",
+          "last_page": "104260"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 65
+      },
+      {
+        "id": "ZDlFRjhFOUREOUQ",
+        "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+        "doi": "10.48550/arxiv.1801.01290",
+        "display_name": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1801.01290",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1801.01290",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QTc3RUFGRDg",
+              "display_name": "Tuomas Haarnoja",
+              "orcid": "https://orcid.org/0009-0007-2973-9246"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Tuomas Haarnoja",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTdBR0dDRkU",
+              "display_name": "Aurick Zhou",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Aurick Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdBQkc4Q0I",
+              "display_name": "Pieter Abbeel",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Pieter Abbeel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OURBOTk5Nzc",
+              "display_name": "Sergey Levine",
+              "orcid": "https://orcid.org/0000-0001-6764-2743"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sergey Levine",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 2994,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0Y4",
+            "display_name": "Neural dynamics and brain function",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9763,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3Qzc5",
+            "display_name": "Advanced Memory and Neural Computing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9535,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Policy learning",
+            "id": "cmw1M3Z5a3ovd3ZzcGo1LXNsaHl1cHVu",
+            "keyword": null,
+            "score": 0.4135729
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.758953
+          },
+          {
+            "id": "SkdERUc3OEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1417473",
+            "display_name": "Principle of maximum entropy",
+            "level": 2,
+            "score": 0.6033648
+          },
+          {
+            "id": "SjlFRUdCQURCQTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q30672407",
+            "display_name": "Policy learning",
+            "level": 2,
+            "score": 0.4135729
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.395654
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.380039
+          },
+          {
+            "id": "SjhCQjlBRUVFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q747534",
+            "display_name": "Mathematical economics",
+            "level": 1,
+            "score": 0.36248225
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.34316868
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.16174069
+          }
+        ],
+        "abstract": "Model-free deep reinforcement learning (RL) algorithms have been demonstrated on a range of challenging decision making and control tasks. However, these methods typically suffer from two major challenges: very high sample complexity and brittle convergence properties, which necessitate meticulous hyperparameter tuning. Both of these challenges severely limit the applicability of such methods to complex, real-world domains. In this paper, we propose soft actor-critic, an off-policy actor-critic deep RL algorithm based on the maximum entropy reinforcement learning framework. In this framework, the actor aims to maximize expected reward while also maximizing entropy. That is, to succeed at the task while acting as randomly as possible. Prior deep RL methods based on this framework have been formulated as Q-learning methods. By combining off-policy updates with a stable stochastic actor-critic formulation, our method achieves state-of-the-art performance on a range of continuous control benchmark tasks, outperforming prior on-policy and off-policy methods. Furthermore, we demonstrate that, in contrast to other off-policy algorithms, our approach is very stable, achieving very similar performance across different random seeds.",
+        "cite_info": {
+          "GB/T 7714": "Haarnoja T, Zhou A, Abbeel P, et al. Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor[A]. arXiv (Cornell University), 2018.",
+          "MLA": "Haarnoja, T, et al. \"Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor.\" arXiv (Cornell University) (2018).",
+          "APA": "Haarnoja, T., Zhou, A., Abbeel, P.,  & Levine, S. (2018). Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1801.01290,\n  title={Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor},\n  author={Haarnoja, Tuomas and Zhou, Aurick and Abbeel, Pieter and Levine, Sergey},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 34
+      },
+      {
+        "id": "ZDlFRkVHQUZEQjk",
+        "title": "Addressing Function Approximation Error in Actor-Critic Methods",
+        "doi": "10.48550/arxiv.1802.09477",
+        "display_name": "Addressing Function Approximation Error in Actor-Critic Methods",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1802.09477",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1802.09477",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEVDRUY4OTg",
+              "display_name": "Scott Fujimoto",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Scott Fujimoto",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0U5RUVEN0c",
+              "display_name": "Herke van Hoof",
+              "orcid": "https://orcid.org/0000-0002-1583-3692"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Herke van Hoof",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0dCR0Q5REI",
+              "display_name": "David Meger",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "David Meger",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 1966,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Value (mathematics)",
+            "id": "cmw1M3Z5a3ovMmhzMWw",
+            "keyword": null,
+            "score": 0.58925986
+          },
+          {
+            "display_name": "Function Approximation",
+            "id": "cmw1M3Z5a3ovbTF1ajBwdnUtaHd3eXY0cHRoMHB2dQ",
+            "keyword": null,
+            "score": 0.46738067
+          },
+          {
+            "display_name": "Temporal difference learning",
+            "id": "cmw1M3Z5a3ovMGx0d3Z5aHMta3BtbWx5bHVqbC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.43741253
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8714505
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6707393
+          },
+          {
+            "id": "SjhCREJEQjdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1430750",
+            "display_name": "Bellman equation",
+            "level": 2,
+            "score": 0.65658283
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.611746
+          },
+          {
+            "id": "SkVHQ0Y4QkdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1367530",
+            "display_name": "Suite",
+            "level": 2,
+            "score": 0.6076714
+          },
+          {
+            "id": "SjlFRUQ5RzhEQjc",
+            "wikidata": "https://www.wikidata.org/wiki/Q2912517",
+            "display_name": "Value (mathematics)",
+            "level": 2,
+            "score": 0.58925986
+          },
+          {
+            "id": "SjhDODk3OEM5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q177239",
+            "display_name": "Limit (mathematics)",
+            "level": 2,
+            "score": 0.5635025
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5083968
+          },
+          {
+            "id": "Skc4RkVBRTlD",
+            "wikidata": "https://www.wikidata.org/wiki/Q3445816",
+            "display_name": "Function approximation",
+            "level": 3,
+            "score": 0.46738067
+          },
+          {
+            "id": "SjhBQUNDRkVB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2920850",
+            "display_name": "Connection (principal bundle)",
+            "level": 2,
+            "score": 0.45435914
+          },
+          {
+            "id": "SjhHREFCN0VERw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7698910",
+            "display_name": "Temporal difference learning",
+            "level": 3,
+            "score": 0.43741253
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.40277678
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.386197
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.21059343
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.18513325
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.073072135
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In value-based reinforcement learning methods such as deep Q-learning, function approximation errors are known to lead to overestimated value estimates and suboptimal policies. We show that this problem persists in an actor-critic setting and propose novel mechanisms to minimize its effects on both the actor and the critic. Our algorithm builds on Double Q-learning, by taking the minimum value between a pair of critics to limit overestimation. We draw the connection between target networks and overestimation bias, and suggest delaying policy updates to reduce per-update error and further improve performance. We evaluate our method on the suite of OpenAI gym tasks, outperforming the state of the art in every environment tested.",
+        "cite_info": {
+          "GB/T 7714": "Fujimoto S, Hoof H v, Meger D. Addressing Function Approximation Error in Actor-Critic Methods[A]. arXiv (Cornell University), 2018.",
+          "MLA": "Fujimoto, S, Herke van Hoof, and David Meger. \"Addressing Function Approximation Error in Actor-Critic Methods.\" arXiv (Cornell University) (2018).",
+          "APA": "Fujimoto, S., Hoof, H. v.,  & Meger, D. (2018). Addressing Function Approximation Error in Actor-Critic Methods. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1802.09477,\n  title={Addressing Function Approximation Error in Actor-Critic Methods},\n  author={Fujimoto, Scott and Hoof, Herke van and Meger, David},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 39
+      },
+      {
+        "id": "ZEJBRjhHRjlGQ0Q",
+        "title": "Distillation and Ordinary Federated Learning Actor-Critic Algorithms in Heterogeneous UAV-Aided Networks",
+        "doi": "10.1109/access.2023.3273123",
+        "display_name": "Distillation and Ordinary Federated Learning Actor-Critic Algorithms in Heterogeneous UAV-Aided Networks",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2023.3273123",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10115415.pdf",
+          "source": {
+            "id": "WjlCRkNDQUVCOEM",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10115415.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RjhFRkdHN0I",
+              "display_name": "Maedeh Nasr-Azadani",
+              "orcid": "https://orcid.org/0009-0003-6793-2865"
+            },
+            "institutions": [
+              {
+                "id": "UDg4OUNBREFERw",
+                "display_name": "Yazd University",
+                "ror": "https://ror.org/02x99ac45",
+                "country_code": "IR",
+                "type": "funder",
+                "lineage": [
+                  "UDg4OUNBREFERw"
+                ]
+              }
+            ],
+            "countries": [
+              "IR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Maedeh Nasr-Azadani",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical Engineering, Yazd University, Yazd, Iran"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEFGQkI4RUQ",
+              "display_name": "Jamshid Abouei",
+              "orcid": "https://orcid.org/0000-0002-2608-6100"
+            },
+            "institutions": [
+              {
+                "id": "UDg4OUNBREFERw",
+                "display_name": "Yazd University",
+                "ror": "https://ror.org/02x99ac45",
+                "country_code": "IR",
+                "type": "funder",
+                "lineage": [
+                  "UDg4OUNBREFERw"
+                ]
+              },
+              {
+                "id": "UDhGQzlEOEVDNw",
+                "display_name": "University of Toronto",
+                "ror": "https://ror.org/03dbr7087",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzlEOEVDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA",
+              "IR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jamshid Abouei",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical Engineering, Yazd University, Yazd, Iran",
+              "Department of Electrical and Computer Engineering, University of Toronto, Toronto, ON, Canada (on leave)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0c4QzlBRzk",
+              "display_name": "Konstantinos N. Plataniotis",
+              "orcid": "https://orcid.org/0000-0003-3647-5473"
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzlEOEVDNw",
+                "display_name": "University of Toronto",
+                "ror": "https://ror.org/03dbr7087",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzlEOEVDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Konstantinos N. Plataniotis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "The Edward S. Rogers Sr. Department of Electrical and Computer Engineering, University of Toronto, Toronto, ON, Canada"
+            ]
+          }
+        ],
+        "cited_by_count": 11,
+        "topics": [
+          {
+            "id": "YTg4OEFB",
+            "display_name": "UAV Applications and Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUQ4",
+            "display_name": "Vehicular Ad Hoc Networks (VANETs)",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9823,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUJH",
+            "display_name": "Distributed Control Multi-Agent Systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9774,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.86219424
+          },
+          {
+            "id": "SkM4OEdFOTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q220501",
+            "display_name": "Quality of service",
+            "level": 2,
+            "score": 0.65196335
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.5326079
+          },
+          {
+            "id": "SkRGREJHOEVC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1379116",
+            "display_name": "Base station",
+            "level": 2,
+            "score": 0.4588251
+          },
+          {
+            "id": "SjhBREQ5Rzg3",
+            "wikidata": "https://www.wikidata.org/wiki/Q193139",
+            "display_name": "Trajectory",
+            "level": 2,
+            "score": 0.4557192
+          },
+          {
+            "id": "SkVFRDhGOUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1155772",
+            "display_name": "Scheme (mathematics)",
+            "level": 2,
+            "score": 0.43384677
+          },
+          {
+            "id": "SkNDQ0dCQkFGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q249",
+            "display_name": "Wireless",
+            "level": 2,
+            "score": 0.4278379
+          },
+          {
+            "id": "SkE4OUNGRzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+            "display_name": "Computer network",
+            "level": 1,
+            "score": 0.42082852
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.35255808
+          },
+          {
+            "id": "Sjg5N0E4QkdGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q180634",
+            "display_name": "Distributed computing",
+            "level": 1,
+            "score": 0.34921235
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.29355556
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.15913329
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RURHQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q333",
+            "display_name": "Astronomy",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In recent years, there has been growing enthusiasm for employing Unmanned Aerial Vehicles (UAVs) as an innovative technology with significant potential for the next generation of wireless networks. Hence, the Quality of Service (QoS) of clients within the Internet of Things (IoT) infrastructure can be considerably enhanced by integrating UAVs into wireless systems. However, maximizing QoS and ensuring user information security poses significant challenges in determining the trajectory of UAVs, as they need to account for the mobility and density of users. This article addresses this issue and considers a heterogeneous UAV-assisted network in which UAVs as Base Stations (BSs) have the role of finding the best trajectory based on the movement and density of Ground Users (GUs) in a way that the enhancement of the security of the covered users' information and QoS is guaranteed. To achieve these objectives, we first introduce the Actor-Critic (AC) scheme for the optimal trajectory of UAVs due to the use of a continuous environment with a large number of states and actions. In addition, the accuracy and learning speed of the agent in AC algorithms is higher than in other Reinforcement Learning (RL) schemes. Then, the combination of ordinary Federated Learning (FL) and Distillation Federated Learning (DFL) algorithms with AC is presented to increase the security of users' data, the learning speed of UAVs, and improve the QoS of GUs. In the FL scheme, access to the principal information of users is limited, but it cannot prevent reverse engineering techniques to attain users' data. To intercept such incidents, we use the DFL scheme. Due to the dynamic nature of weight updating in the neural network, this method is associated with a low hacking probability. Simulation results demonstrate that utilizing FL- and DFL-AC algorithms can significantly enhance the learning speed of the proposed schemes, while increasing the downlink rate of users by approximately 1.1% and 1.5%, respectively, compared to the AC method.",
+        "cite_info": {
+          "GB/T 7714": "Nasr-Azadani M, Abouei J, Plataniotis K N. Distillation and Ordinary Federated Learning Actor-Critic Algorithms in Heterogeneous UAV-Aided Networks[J]. IEEE Access, 2023, 11: 44205-44220.",
+          "MLA": "Nasr-Azadani, M, Jamshid Abouei, and Konstantinos N. Plataniotis. \"Distillation and Ordinary Federated Learning Actor-Critic Algorithms in Heterogeneous UAV-Aided Networks.\" IEEE Access 11 (2023): 44205-44220.",
+          "APA": "Nasr-Azadani, M., Abouei, J.,  & Plataniotis, K. N. (2023). Distillation and Ordinary Federated Learning Actor-Critic Algorithms in Heterogeneous UAV-Aided Networks. IEEE Access, 11, 44205-44220.",
+          "BibTeX": "@article{10.1109/access.2023.3273123,\n  title={Distillation and Ordinary Federated Learning Actor-Critic Algorithms in Heterogeneous UAV-Aided Networks},\n  author={Nasr-Azadani, Maedeh and Abouei, Jamshid and Plataniotis, Konstantinos N.},\n  journal={IEEE Access},\n  volume={11},\n  pages={44205--44220},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": "11",
+          "issue": null,
+          "first_page": "44205",
+          "last_page": "44220"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 35
+      },
+      {
+        "id": "ZDlHREFGQ0Q4R0c",
+        "title": "Variance-constrained actor-critic algorithms for discounted and average reward MDPs",
+        "doi": "10.1007/s10994-016-5569-5",
+        "display_name": "Variance-constrained actor-critic algorithms for discounted and average reward MDPs",
+        "publication_year": 2016,
+        "publication_date": "2016-08-05",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s10994-016-5569-5",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10994-016-5569-5.pdf",
+          "source": {
+            "id": "WkQ5OEJGREM3",
+            "display_name": "Machine Learning",
+            "issn_l": "0885-6125",
+            "issn": [
+              "0885-6125",
+              "1573-0565"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/s10994-016-5569-5.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REZBRUdDREU",
+              "display_name": "L. A. Prashanth",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UERER0JEOEE5",
+                "display_name": "University of Maryland, College Park",
+                "ror": "https://ror.org/047s2c258",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERER0JEOEE5"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "L. A. Prashanth",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute for Systems Research, University of Maryland, College Park, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEFGQkFFRUY",
+              "display_name": "Mohammad Ghavamzadeh",
+              "orcid": "https://orcid.org/0000-0003-0930-8688"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0RCN0dGQUE",
+                "display_name": "Adobe Systems (United States)",
+                "ror": "https://ror.org/059tvcg64",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0RCN0dGQUE"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohammad Ghavamzadeh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Adobe Research, California, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 61,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5ODc4",
+            "display_name": "Advanced Bandit Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9971,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg3RUc4",
+            "display_name": "Advanced Control Systems Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9895,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhHRDdGQUc5OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7915758",
+            "display_name": "Variance (accounting)",
+            "level": 2,
+            "score": 0.6755223
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.59701675
+          },
+          {
+            "id": "Sjg3RDhGR0FHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q176789",
+            "display_name": "Markov decision process",
+            "level": 3,
+            "score": 0.592265
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5800308
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.5245809
+          },
+          {
+            "id": "SjlFRUVBN0FCN0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q759757",
+            "display_name": "Convergence (economics)",
+            "level": 2,
+            "score": 0.4759288
+          },
+          {
+            "id": "SjlFRjc3N0dFQ0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q6804172",
+            "display_name": "Measure (data warehouse)",
+            "level": 2,
+            "score": 0.47095853
+          },
+          {
+            "id": "SjhFRUc4Rjk4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q803623",
+            "display_name": "Perturbation (astronomy)",
+            "level": 2,
+            "score": 0.46458986
+          },
+          {
+            "id": "SkVBREZCRzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q598870",
+            "display_name": "Lagrange multiplier",
+            "level": 2,
+            "score": 0.42657888
+          },
+          {
+            "id": "SjhDQTlDRkJCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1199743",
+            "display_name": "Gradient descent",
+            "level": 3,
+            "score": 0.41982633
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.35052016
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.32632723
+          },
+          {
+            "id": "SjhDR0ZGRDhCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q176645",
+            "display_name": "Markov process",
+            "level": 2,
+            "score": 0.22754377
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.15933147
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.120544225
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.11781031
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.10414484
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.09543866
+          },
+          {
+            "id": "Sjg5OEdDQ0RBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+            "display_name": "Accounting",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Prashanth L A, Ghavamzadeh M. Variance-constrained actor-critic algorithms for discounted and average reward MDPs[J]. Machine Learning, 2016, 105(3): 367-417.",
+          "MLA": "Prashanth, L A, and Mohammad Ghavamzadeh. \"Variance-constrained actor-critic algorithms for discounted and average reward MDPs.\" Machine Learning 105.3 (2016): 367-417.",
+          "APA": "Prashanth, L. A.,  & Ghavamzadeh, M. (2016). Variance-constrained actor-critic algorithms for discounted and average reward MDPs. Machine Learning, 105(3), 367-417.",
+          "BibTeX": "@article{10.1007/s10994-016-5569-5,\n  title={Variance-constrained actor-critic algorithms for discounted and average reward MDPs},\n  author={Prashanth, L. A. and Ghavamzadeh, Mohammad},\n  journal={Machine Learning},\n  volume={105},\n  issue={3},\n  pages={367--417},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": "105",
+          "issue": "3",
+          "first_page": "367",
+          "last_page": "417"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 83
+      },
+      {
+        "id": "ZEE5N0FHQTdHQkc",
+        "title": "Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms",
+        "doi": "10.1609/aaai.v36i8.20908",
+        "display_name": "Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms",
+        "publication_year": 2022,
+        "publication_date": "2022-06-28",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/aaai.v36i8.20908",
+          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/20908/20667",
+          "source": {
+            "id": "WkI5ODc4RzhCQ0Y",
+            "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+            "issn_l": "2159-5399",
+            "issn": [
+              "2159-5399",
+              "2374-3468"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3Q0Y",
+            "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3Q0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for the Advancement of Artificial Intelligence"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/20908/20667",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODhCQUQ4QUI",
+              "display_name": "Liyuan Zheng",
+              "orcid": "https://orcid.org/0000-0002-7478-8860"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Liyuan Zheng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Washington"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RENDN0ZEQkI",
+              "display_name": "Tanner Fiez",
+              "orcid": "https://orcid.org/0000-0003-0005-3009"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tanner Fiez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Washington"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUdBQUVBN0c",
+              "display_name": "Zane Alumbaugh",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzg3QUU4Nw",
+                "display_name": "University of California, Santa Cruz",
+                "ror": "https://ror.org/03s65by71",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzg3QUU4Nw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zane Alumbaugh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of California, Santa Cruz"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzdGRUFGREQ",
+              "display_name": "Benjamin J. Chasnov",
+              "orcid": "https://orcid.org/0000-0003-3484-2997"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Benjamin Chasnov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Washington"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0Y4RDg5R0Q",
+              "display_name": "Lillian J. Ratliff",
+              "orcid": "https://orcid.org/0000-0001-8936-0229"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEJCRkU3OA",
+                "display_name": "University of Washington",
+                "ror": "https://ror.org/00cvxb145",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEJCRkU3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lillian J. Ratliff",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Washington"
+            ]
+          }
+        ],
+        "cited_by_count": 21,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUdC",
+            "display_name": "Adaptive Dynamic Programming Control",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9961,
+            "subfield": {
+              "display_name": "Computational Theory and Mathematics",
+              "id": "ejFpbXBsc2t6LzhFN0E"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OTdE",
+            "display_name": "Model Reduction and Neural Networks",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9868,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Stackelberg competition",
+            "id": "cmw1M3Z5a3ovejBoanJsc2lseW4tanZ0d2wwcDBwdnU",
+            "keyword": null,
+            "score": 0.9477091
+          },
+          {
+            "display_name": "Abstraction",
+            "id": "cmw1M3Z5a3ovaGl6MHloajBwdnU",
+            "keyword": null,
+            "score": 0.46977395
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhHR0M4N0FHOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1184602",
+            "display_name": "Stackelberg competition",
+            "level": 2,
+            "score": 0.9477091
+          },
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.72865534
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6505232
+          },
+          {
+            "id": "SjlFRUVBN0FCN0I",
+            "wikidata": "https://www.wikidata.org/wiki/Q759757",
+            "display_name": "Convergence (economics)",
+            "level": 2,
+            "score": 0.5546999
+          },
+          {
+            "id": "Sjg5RDlDQzk5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q141495",
+            "display_name": "Mathematical optimization",
+            "level": 1,
+            "score": 0.52157277
+          },
+          {
+            "id": "SjhFRThCOUZBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q44455",
+            "display_name": "Game theory",
+            "level": 2,
+            "score": 0.49001518
+          },
+          {
+            "id": "Sjg5QkE3QkFEQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q673661",
+            "display_name": "Abstraction",
+            "level": 2,
+            "score": 0.46977395
+          },
+          {
+            "id": "SjhCQjlBRUVFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q747534",
+            "display_name": "Mathematical economics",
+            "level": 1,
+            "score": 0.3998803
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.33691224
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.2286138
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.12199479
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The hierarchical interaction between the actor and critic in actor-critic based reinforcement learning algorithms naturally lends itself to a game-theoretic interpretation. We adopt this viewpoint and model the actor and critic interaction as a two-player general-sum game with a leader-follower structure known as a Stackelberg game. Given this abstraction, we propose a meta-framework for Stackelberg actor-critic algorithms where the leader player follows the total derivative of its objective instead of the usual individual gradient. From a theoretical standpoint, we develop a policy gradient theorem for the refined update and provide a local convergence guarantee for the Stackelberg actor-critic algorithms to a local Stackelberg equilibrium. From an empirical standpoint, we demonstrate via simple examples that the learning dynamics we study mitigate cycling and accelerate convergence compared to the usual gradient dynamics given cost structures induced by actor-critic formulations. Finally, extensive experiments on OpenAI gym environments show that Stackelberg actor-critic algorithms always perform at least as well and often significantly outperform the standard actor-critic algorithm counterparts.",
+        "cite_info": {
+          "GB/T 7714": "Zheng L, Fiez T, Alumbaugh Z, et al. Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2022, 36(8): 9217-9224.",
+          "MLA": "Zheng, L, et al. \"Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms.\" Proceedings of the AAAI Conference on Artificial Intelligence. 2022.",
+          "APA": "Zheng, L., Fiez, T., Alumbaugh, Z., Chasnov, B. J.,  & Ratliff, L. J. (2022). Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms. Proceedings of the AAAI Conference on Artificial Intelligence, 36(8) (pp. 9217-9224).",
+          "BibTeX": "@inproceedings{10.1609/aaai.v36i8.20908,\n  title={Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms},\n  author={Zheng, Liyuan and Fiez, Tanner and Alumbaugh, Zane and Chasnov, Benjamin J. and Ratliff, Lillian J.},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  pages={9217--9224},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "36",
+          "issue": "8",
+          "first_page": "9217",
+          "last_page": "9224"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 49
+      },
+      {
+        "id": "ZEI5R0dGNzlFR0U",
+        "title": "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments",
+        "doi": "10.48550/arxiv.1706.02275",
+        "display_name": "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments",
+        "publication_year": 2017,
+        "publication_date": "2017-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1706.02275",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1706.02275",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUZGRjlDRkY",
+              "display_name": "Ryan Lowe",
+              "orcid": "https://orcid.org/0000-0002-7080-8406"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lowe, Ryan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdEREY4N0E",
+              "display_name": "Yi Wu",
+              "orcid": "https://orcid.org/0000-0001-9057-5817"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wu, Yi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTdER0c5RkY",
+              "display_name": "Aviv Tamar",
+              "orcid": "https://orcid.org/0000-0002-1972-854X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Tamar, Aviv",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODlGRDg5RUE",
+              "display_name": "Jean Harb",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Harb, Jean",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdBQkc4Q0I",
+              "display_name": "Pieter Abbeel",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Abbeel, Pieter",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEI4R0FBOUM",
+              "display_name": "Igor Mordatch",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mordatch, Igor",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 1861,
+        "topics": [
+          {
+            "id": "YTg3QkQ5",
+            "display_name": "Reinforcement Learning in Robotics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.972,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.81960964
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.70697737
+          },
+          {
+            "id": "SjhBR0Y3RTdDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q352374",
+            "display_name": "Adaptation (eye)",
+            "level": 2,
+            "score": 0.62340575
+          },
+          {
+            "id": "SjhHRDdGQUc5OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7915758",
+            "display_name": "Variance (accounting)",
+            "level": 2,
+            "score": 0.5718175
+          },
+          {
+            "id": "SjlFRjdFRzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q846785",
+            "display_name": "Action (physics)",
+            "level": 2,
+            "score": 0.5018184
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.49868464
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.46013087
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3319087
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.1193566
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.07614213
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEdDQ0RBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+            "display_name": "Accounting",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhER0VEN0NCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q207011",
+            "display_name": "Neuroscience",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We explore deep reinforcement learning methods for multi-agent domains. We begin by analyzing the difficulty of traditional algorithms in the multi-agent case: Q-learning is challenged by an inherent non-stationarity of the environment, while policy gradient suffers from a variance that increases as the number of agents grows. We then present an adaptation of actor-critic methods that considers action policies of other agents and is able to successfully learn policies that require complex multi-agent coordination. Additionally, we introduce a training regimen utilizing an ensemble of policies for each agent that leads to more robust multi-agent policies. We show the strength of our approach compared to existing methods in cooperative as well as competitive scenarios, where agent populations are able to discover various physical and informational coordination strategies.",
+        "cite_info": {
+          "GB/T 7714": "Lowe R, Wu Y, Tamar A, et al. Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments[A]. arXiv (Cornell University), 2017.",
+          "MLA": "Lowe, R, et al. \"Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments.\" arXiv (Cornell University) (2017).",
+          "APA": "Lowe, R., Wu, Y., Tamar, A., Harb, J., Abbeel, P.,  & Mordatch, I. (2017). Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1706.02275,\n  title={Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments},\n  author={Lowe, Ryan and Wu, Yi and Tamar, Aviv and Harb, Jean and Abbeel, Pieter and Mordatch, Igor},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      }
+    ],
+    "meta": {
+      "count": 2834,
+      "page": 1,
+      "size": 10,
+      "total_pages": 284,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}
