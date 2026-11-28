@@ -7,7 +7,7 @@
     <link rel="preload" href="/assets/fonts/noto-serif-sc-title-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/noto-serif-sc-headings-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/dm-serif-display-title-italic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/styles.css?v=24" />
+    <link rel="stylesheet" href="/styles.css?v=28" />
   </head>
   <body>
     <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -17,66 +17,86 @@
       <symbol id="icon-paper" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
       <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
     </svg>
-    <header>
-      <div class="hero">
-        <p class="eyebrow">给科研新手的第一张地图 · YOUR FIRST MAP INTO RESEARCH</p>
-        <h1>论文研究<em>地图</em><span lang="en">Research Atlas</span></h1>
-        <p class="hero-mission">看清研究方向，比较问题与方法，找到值得先读的论文。</p>
-        <p class="hero-mission-en" lang="en">Map the field. Compare approaches. Find your next paper.</p>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="project-brand">
+          <span class="brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-map"/></svg></span>
+          <h1>论文研究地图<span lang="en">Research Atlas</span></h1>
+        </div>
+        <nav class="page-nav" aria-label="页面导航">
+          <a href="#explore-map">研究地图</a>
+          <a href="#facet-panel">比较解法</a>
+          <a href="#coverage-panel">阅读清单</a>
+          <a href="#library-heading">论文库</a>
+        </nav>
       </div>
-      <nav class="feature-strip" aria-label="三种探索方式">
-        <a href="#explore-map"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-map"/></svg></span><span><strong>看清方向<span lang="en">Map the field</span></strong><small>研究地图：从概念与论文出发，找到方向</small><small lang="en">Find your bearings among topics and papers.</small></span></a>
-        <a href="#facet-panel"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-branches"/></svg></span><span><strong>比较解法<span lang="en">Compare approaches</span></strong><small>分面探索：同一问题，还能怎么解决？</small><small lang="en">One problem, different methods. One method, new uses.</small></span></a>
-        <a href="#coverage-panel"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg></span><span><strong>开始阅读<span lang="en">Build a reading path</span></strong><small>覆盖式清单：读得有方向，也读得不重复</small><small lang="en">A relevant, varied starting point for your reading.</small></span></a>
-      </nav>
     </header>
     <main>
-      <section class="toolbar">
-        <label for="domain">领域 / Field</label>
-        <select id="domain" disabled></select>
-        <label for="search-mode" class="sr-only">检索方式 / Search mode</label>
-        <select id="search-mode" disabled><option value="topic">探索主题 / Topic</option><option value="paper">查找论文 / Paper</option></select>
-        <label for="query" id="query-label" class="sr-only">主题关键词 / Topic keywords</label>
-        <input id="query" type="search" placeholder="主题关键词 / e.g. q-learning" disabled />
-        <button id="filter" disabled>探索主题 / Explore</button>
-        <button id="clear-query" disabled>清除关键词 / Clear</button>
-        <button id="collect" disabled>在线查找 / Find online</button>
+      <section class="panel search-panel" aria-label="领域与检索">
+        <div class="toolbar">
+          <label for="domain">领域 / Field</label>
+          <select id="domain" disabled></select>
+          <label for="search-mode" class="sr-only">检索方式 / Search mode</label>
+          <select id="search-mode" disabled><option value="topic">探索主题 / Topic</option><option value="paper">查找论文 / Paper</option></select>
+          <label for="query" id="query-label" class="sr-only">主题关键词 / Topic keywords</label>
+          <input id="query" type="search" placeholder="主题关键词 / e.g. q-learning" disabled />
+          <button id="filter" disabled>探索主题 / Explore</button>
+          <button id="clear-query" disabled>清除关键词 / Clear</button>
+          <button id="collect" disabled>在线查找 / Find online</button>
+        </div>
+        <div class="search-utilities">
+          <details class="domain-tools">
+            <summary>创建新领域</summary>
+            <div class="toolbar new-domain-toolbar">
+              <label for="new-domain-query" class="sr-only">CSO 英文概念</label>
+              <input id="new-domain-query" type="search" placeholder="输入 CSO 英文概念，如 information retrieval" />
+              <button id="find-domain">查找 CSO 概念</button>
+              <select id="domain-candidates" aria-label="选择匹配的 CSO 概念" hidden></select>
+              <button id="create-domain" hidden>创建领域并在线获取论文</button>
+            </div>
+            <p id="domain-notice" class="help" role="status">从 CSO 确认概念后，可以在线获取首批论文。</p>
+          </details>
+          <details class="usage-guide">
+            <summary>使用说明</summary>
+            <ol>
+              <li>选择已有领域，或打开“创建新领域”，确认一个 CSO 英文概念。</li>
+              <li>“探索主题”筛选已保存的论文。“查找论文”支持标题、DOI 或作者。需要补充论文时，使用“在线查找”或概念导航里的采集按钮。</li>
+              <li>点地图上的论文可查看摘要并运行推荐。阅读清单从当前 CSO 话题选出最多 10 篇论文。</li>
+            </ol>
+          </details>
+        </div>
+        <p id="expansion" role="status"></p>
+        <p id="notice" role="status">正在加载……</p>
+        <p id="server-warning" class="server-warning" role="alert" hidden></p>
+        <button id="retry" hidden>重新加载 / Retry</button>
       </section>
-      <section class="toolbar new-domain-toolbar" aria-label="创建 CSO 研究领域">
-        <label for="new-domain-query">新领域 / New field</label>
-        <input id="new-domain-query" type="search" placeholder="输入 CSO 英文概念，如 information retrieval" />
-        <button id="find-domain">查找 CSO 概念</button>
-        <select id="domain-candidates" aria-label="选择匹配的 CSO 概念" hidden></select>
-        <button id="create-domain" hidden>创建领域并在线获取论文</button>
-      </section>
-      <p id="domain-notice" class="help" role="status">新领域将按领域主词、等价名称和多个 CSO 下位话题获取候选论文；分面需另行抽取。</p>
-      <details class="usage-guide"><summary>第一次使用？查看完整搜索流程</summary><ol><li>在“新领域”输入英文方向，查找并确认 CSO 概念，再点“创建领域并在线获取论文”；已有领域直接在“领域”中选择。</li><li>想扩充整个方向，点地图上方“扩充领域论文池”；想找特定方向，在“主题关键词”输入词后点“在线查找”，或在 CSO 话题树选择下位话题后点“在线补充”。补充后仍停留在所选话题。</li><li>地图和右侧“论文库”展示当前话题内已保存的候选。点击一个点或论文，查看摘要；“探索主题”只筛选已保存论文，不会联网。</li><li>选中论文后试“整体相近”等推荐；需要问题和方法的详细分析时，按需点击 DeepSeek 按钮。</li><li>想先读几篇，就点“生成覆盖式清单”：它只从当前 CSO 话题的论文中选最多 10 篇。有下位话题时兼顾分支覆盖；叶子话题按相关性排序。清单不会增加论文库数量。</li></ol></details>
-      <p id="search-help" class="help">探索主题，或切换“查找论文”输入标题、DOI、作者。 / Explore a topic, or find a paper by title, DOI or author.</p>
-      <p id="expansion" role="status"></p>
-      <p id="notice" role="status">正在加载……</p>
-      <p id="server-warning" class="server-warning" role="alert" hidden></p>
-      <button id="retry" hidden>重新加载 / Retry</button>
       <div class="explorer-grid">
         <section id="explore-map" class="panel map-workspace">
-          <div class="section-heading"><span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-map"/></svg></span><h2>研究地图 <small lang="en">Research map</small></h2><span class="section-caption">选点 → 查看论文 → 探索关联</span></div>
+          <div class="section-heading map-heading">
+            <span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-map"/></svg></span>
+            <h2>研究地图 <small lang="en">Research map</small></h2>
+            <button id="open-topic-picker" type="button">查看概念</button>
+          </div>
           <p id="map-scope" class="scope-label" aria-live="polite">当前范围：正在加载……</p>
-          <div class="map-intro">
-            <div class="map-legend" aria-label="地图颜色说明"><span><i class="legend-blue"></i>已保存论文</span><span><i class="legend-orange"></i>当前选中的论文</span><span><i class="legend-green"></i>推荐或阅读清单</span></div>
-            <button id="collect-domain" type="button" disabled>扩充领域论文池</button>
-            <button id="open-topic-picker" type="button">按 CSO 话题补充论文</button>
+          <div id="map">正在生成地图……</div>
+          <div class="map-legend" aria-label="地图颜色说明"><span><i class="legend-blue"></i>论文</span><span><i class="legend-orange"></i>当前论文</span><span><i class="legend-green"></i>推荐或阅读清单</span></div>
+          <a id="selected-paper-link" href="#seed" hidden>查看当前论文、证据与推荐</a>
+        </section>
+        <section class="panel concept-panel" aria-labelledby="concept-heading">
+          <div class="section-heading">
+            <span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-branches"/></svg></span>
+            <h2 id="concept-heading">概念导航 <small lang="en">CSO topics</small></h2>
           </div>
           <p id="collection-status" class="help" role="status" hidden></p>
-          <details id="topic-picker" class="topic-picker">
-            <summary>按 CSO 研究话题探索</summary>
+          <details id="topic-picker" class="topic-picker" open>
+            <summary>领域与下位话题</summary>
             <nav id="topic-path" aria-label="当前概念路径"></nav>
             <div id="topic-children" class="topic-children"></div>
-            <div class="topic-collection">
-              <button id="collect-topic" disabled>在线补充当前话题的论文</button>
-              <span class="help">先选一个下位话题；新论文会加入同一领域，获取后地图继续停留在当前话题。可点路径中的上级话题返回。</span>
-            </div>
           </details>
-          <div id="map">正在生成地图……</div>
-          <a id="selected-paper-link" href="#seed" hidden>查看当前论文、证据与推荐</a>
+          <div class="topic-collection">
+            <button id="collect-topic" disabled>在线补充当前话题</button>
+            <button id="collect-domain" type="button" disabled>扩充领域论文池</button>
+          </div>
         </section>
         <aside class="panel inspector">
           <p class="eyebrow selected-paper-label"><svg class="ui-icon" aria-hidden="true"><use href="#icon-paper"/></svg>当前论文 · SELECTED PAPER</p>
@@ -130,6 +150,6 @@
         <div id="pilot-result"></div>
       </details>
     </main>
-    <script type="module" src="/app.js?v=25"></script>
+    <script type="module" src="/app.js?v=26"></script>
   </body>
 </html>

@@ -1,5 +1,5 @@
 import {api} from './api.js?v=9';
-import {renderMap} from './components/map.js?v=7';
+import {renderMap} from './components/map.js?v=8';
 import {renderPapers} from './components/papers.js?v=8';
 import {paperSource} from './components/paper-source.js';
 import {renderFacets} from './components/facets.js?v=4';

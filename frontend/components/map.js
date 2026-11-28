@@ -78,6 +78,22 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
   };
   const xy = point => [50 + point.x * 900, 40 + point.y * 520];
   const seed = byPoint.get(selectedId);
+  const preview = document.createElement('div');
+  preview.className = 'map-preview';
+  const previewType = document.createElement('span');
+  const previewTitle = document.createElement('strong');
+  preview.append(previewType, previewTitle);
+  let hoveredId, focusedId;
+  function showPreview() {
+    const id = hoveredId || focusedId || seed?.paper_id;
+    const paper = byId.get(id);
+    const role = id === selectedId ? 'seed' : highlighted.has(id) ? 'recommended' : 'paper';
+    preview.dataset.role = role;
+    previewType.textContent = role === 'seed' ? '当前论文' : role === 'recommended' ? '推荐论文' : '论文标题';
+    previewTitle.textContent = paper?.title || '指向论文点或用方向键查看标题';
+    previewTitle.title = paper?.title || '';
+  }
+  showPreview();
   let edges = 0;
   if (seed && modeLabels[mode]) {
     const [x1, y1] = xy(seed);
@@ -96,14 +112,18 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
     const [cx, cy] = xy(point);
     const group = create('g', {'data-paper-id': point.paper_id, tabindex: '-1', role: 'button',
       'aria-label': paper.title, 'aria-pressed': String(isSeed), class: 'map-node'});
-    create('title', {}, group).textContent = `${paper.title}\n${paper.year || '年份未知'}`;
-    create('circle', {cx, cy, r: isSeed ? 12 : isRecommended ? 10 : 7,
-      class: isSeed ? 'seed-node' : isRecommended ? 'recommended-node' : 'paper-node',
-      'vector-effect': 'non-scaling-stroke'}, group);
-    if (isSeed || isRecommended) {
-      const label = create('text', {x: cx + 16, y: cy + 4, class: 'map-label'}, group);
-      label.textContent = paper.title.length > 46 ? paper.title.slice(0, 44) + '…' : paper.title;
+    if (isSeed) create('circle', {cx, cy, r: 18, class: 'seed-halo'}, group);
+    if (isRecommended && !isSeed) {
+      create('path', {d: `M ${cx} ${cy - 13} l 13 13 -13 13 -13 -13 Z`,
+        class: 'map-marker recommended-node', 'vector-effect': 'non-scaling-stroke'}, group);
+    } else {
+      create('circle', {cx, cy, r: isSeed ? 10 : 6.5, class: `map-marker ${isSeed ? 'seed-node' : 'paper-node'}`,
+        'vector-effect': 'non-scaling-stroke'}, group);
     }
+    group.addEventListener('pointerenter', () => { hoveredId = point.paper_id; showPreview(); });
+    group.addEventListener('pointerleave', () => { hoveredId = undefined; showPreview(); });
+    group.addEventListener('focus', () => { focusedId = point.paper_id; showPreview(); });
+    group.addEventListener('blur', () => { focusedId = undefined; showPreview(); });
     group.addEventListener('keydown', event => {
       if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onSelect(point.paper_id); }
     });
@@ -184,6 +204,6 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
       : mode === 'coverage' ? '覆盖式阅读清单，不绘制种子连线' : '选择论文并运行推荐后显示关系连线');
   const method = document.createElement('small'); method.className = 'map-method';
   method.textContent = data.method || '二维位置仅供浏览';
-  element.append(toolbar, canvas, caption, method); update();
+  element.append(toolbar, canvas, preview, caption, method); update();
   active?.focus({preventScroll: true});
 }
