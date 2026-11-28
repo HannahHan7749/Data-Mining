@@ -2,6 +2,7 @@
 import argparse
 import json
 import mimetypes
+import os
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
@@ -10,7 +11,7 @@ from algorithms.map_layout import build_map
 from algorithms.ranking import recommend_coverage
 from backend.domains import DOMAINS, domain_candidates, register_domain, expansion, topic_tree
 from backend.facet_search import recommend_facets
-from backend.repository import get_concepts, get_facets, get_papers
+from backend.repository import domain_path, get_concepts, get_facets, get_papers
 from backend.author_hops import recommend_author_hops
 from backend.search_enhancements import compare_pilot
 from backend.paper_search import search_papers
@@ -42,10 +43,15 @@ class Handler(BaseHTTPRequestHandler):
             if domain_id not in DOMAINS:
                 raise ValueError("未知研究领域")
             if request.path == "/api/health":
-                self.send_json({"status": "ok", "stage": "working", "api_version": "topic-coverage-v2"})
+                self.send_json({"status": "ok", "stage": "working", "api_version": "topic-coverage-v2",
+                                "facet_extraction_available": bool(os.getenv("MODEL_API_KEY"))})
             elif request.path == "/api/domains":
-                self.send_json({"domains": [{"id": key, **data, "papers": len(get_papers(key))}
-                                            for key, data in DOMAINS.items()]})
+                domains = []
+                for key, data in DOMAINS.items():
+                    path = domain_path(key)
+                    total = len(json.loads(path.read_text(encoding="utf-8"))) if path.is_file() else 0
+                    domains.append({"id": key, **data, "papers": total})
+                self.send_json({"domains": domains})
             elif request.path == "/api/domain_candidates":
                 self.send_json({"candidates": domain_candidates(value("query"))})
             elif request.path == "/api/papers":

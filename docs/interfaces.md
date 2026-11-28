@@ -4,7 +4,7 @@
 
 | 接口 | 用途 |
 | --- | --- |
-| `GET /api/health`、`GET /api/domains` | 服务状态、领域及当前论文数 |
+| `GET /api/health`、`GET /api/domains` | 服务状态、领域及当前论文数。服务状态含 `facet_extraction_available`，表示服务进程是否配置了模型密钥 |
 | `GET /api/domain_candidates?query=...` | 在 CSO 计算机领域概念中查找候选，返回 URI、名称和别名 |
 | `POST /api/domains` | JSON 请求体 `{ "concept_id": "CSO URI" }`；注册或复用领域，保存到 `domains.json` |
 | `GET /api/papers?domain=...` | 论文列表、总数和有摘要数 |

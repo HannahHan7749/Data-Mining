@@ -21,7 +21,7 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
   const byId = new Map(papers.map(p => [p.paper_id, p]));
   const highlighted = new Set(highlightedIds);
   const points = data.points.filter(p => byId.has(p.paper_id) &&
-    (!visibleIds || visibleIds.has(p.paper_id) || highlighted.has(p.paper_id)));
+    (!visibleIds || visibleIds.has(p.paper_id) || highlighted.has(p.paper_id) || p.paper_id === selectedId));
   if (!points.length) {
     element.classList.remove('map-expanded');
     element.textContent = '当前筛选范围没有可显示的论文。';
@@ -70,7 +70,7 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
   }, {signal});
   toolbar.append(status);
   const hint = document.createElement('span'); hint.className = 'map-hint';
-  hint.textContent = '拖动平移 · 滚轮 / 双指缩放 · 点击选论文'; toolbar.append(hint);
+  hint.textContent = '拖动平移 · Ctrl + 滚轮缩放 · 展开后可双指缩放'; toolbar.append(hint);
   const create = (tag, attributes, parent = svg) => {
     const node = document.createElementNS(NS, tag);
     for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
@@ -97,11 +97,11 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
     const group = create('g', {'data-paper-id': point.paper_id, tabindex: '-1', role: 'button',
       'aria-label': paper.title, 'aria-pressed': String(isSeed), class: 'map-node'});
     create('title', {}, group).textContent = `${paper.title}\n${paper.year || '年份未知'}`;
-    create('circle', {cx, cy, r: isSeed ? 9 : isRecommended ? 7 : 4.5,
+    create('circle', {cx, cy, r: isSeed ? 12 : isRecommended ? 10 : 7,
       class: isSeed ? 'seed-node' : isRecommended ? 'recommended-node' : 'paper-node',
       'vector-effect': 'non-scaling-stroke'}, group);
     if (isSeed || isRecommended) {
-      const label = create('text', {x: cx + 12, y: cy + 4, class: 'map-label'}, group);
+      const label = create('text', {x: cx + 16, y: cy + 4, class: 'map-label'}, group);
       label.textContent = paper.title.length > 46 ? paper.title.slice(0, 44) + '…' : paper.title;
     }
     group.addEventListener('keydown', event => {
@@ -170,12 +170,16 @@ export function renderMap(element, data, {onSelect, papers = [], selectedId = ''
   svg.addEventListener('pointerup', release);
   svg.addEventListener('pointercancel', release);
   svg.addEventListener('wheel', event => {
+    if (!event.ctrlKey && !event.metaKey) return;
     event.preventDefault(); zoom(Math.exp(-Math.max(-100, Math.min(100, event.deltaY)) * .003), event.clientX, event.clientY);
   }, {passive: false});
   const caption = document.createElement('small');
-  const outside = visibleIds ? points.filter(point => !visibleIds.has(point.paper_id)).length : 0;
-  caption.textContent = `筛选结果 ${points.length - outside} / ${data.points.length} 篇` +
-    (outside ? `，另标出范围外推荐 ${outside} 篇` : '') + ' · 橙色：当前论文 · 绿色：推荐论文 · ' +
+  const outside = visibleIds ? points.filter(point => !visibleIds.has(point.paper_id)) : [];
+  const outsideSeed = outside.some(point => point.paper_id === selectedId);
+  const outsideRecommendations = outside.length - Number(outsideSeed);
+  caption.textContent = `筛选结果 ${points.length - outside.length} / ${data.points.length} 篇` +
+    (outsideSeed ? ' · 当前论文在筛选范围外' : '') +
+    (outsideRecommendations ? ` · 另标出范围外推荐 ${outsideRecommendations} 篇` : '') + ' · ' +
     (modeLabels[mode] ? `${edges} 条“${modeLabels[mode]}”推荐连线`
       : mode === 'coverage' ? '覆盖式阅读清单，不绘制种子连线' : '选择论文并运行推荐后显示关系连线');
   const method = document.createElement('small'); method.className = 'map-method';

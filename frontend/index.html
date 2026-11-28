@@ -7,7 +7,7 @@
     <link rel="preload" href="/assets/fonts/noto-serif-sc-title-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/noto-serif-sc-headings-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/dm-serif-display-title-italic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/styles.css?v=23" />
+    <link rel="stylesheet" href="/styles.css?v=24" />
   </head>
   <body>
     <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -65,6 +65,7 @@
             <button id="collect-domain" type="button" disabled>扩充领域论文池</button>
             <button id="open-topic-picker" type="button">按 CSO 话题补充论文</button>
           </div>
+          <p id="collection-status" class="help" role="status" hidden></p>
           <details id="topic-picker" class="topic-picker">
             <summary>按 CSO 研究话题探索</summary>
             <nav id="topic-path" aria-label="当前概念路径"></nav>
@@ -75,10 +76,11 @@
             </div>
           </details>
           <div id="map">正在生成地图……</div>
+          <a id="selected-paper-link" href="#seed" hidden>查看当前论文、证据与推荐</a>
         </section>
         <aside class="panel inspector">
           <p class="eyebrow selected-paper-label"><svg class="ui-icon" aria-hidden="true"><use href="#icon-paper"/></svg>当前论文 · SELECTED PAPER</p>
-          <h2 id="seed">选择一篇论文</h2>
+          <h2 id="seed" tabindex="-1">选择一篇论文</h2>
           <div id="paper-details" class="paper-details">点击地图或论文列表，查看作者、摘要与来源。</div>
           <section id="facet-panel">
             <div class="section-heading"><span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-branches"/></svg></span><h2>问题—方法探索</h2></div>
@@ -106,7 +108,7 @@
       <div class="bottom-grid">
         <section id="coverage-panel" class="panel coverage-panel">
           <div class="section-heading"><span class="section-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg></span><h2>覆盖式阅读清单 <small lang="en">Reading path</small></h2></div>
-          <p class="help"><strong>论文库</strong>是当前范围内已保存的候选；<strong>覆盖式清单</strong>从当前 CSO 话题选最多 10 篇。话题有下位分支时兼顾相关性、少重复与概念覆盖；叶子话题按相关性排列。清单不会获取新论文，入选论文会在地图中标绿。</p>
+          <p class="help">从当前 CSO 话题选出最多 10 篇，优先使用已应用的主题关键词。有下位话题时兼顾分支覆盖，叶子话题按相关性排列。入选论文会在地图中标绿。</p>
           <p id="coverage-scope" class="scope-label">当前阅读范围：正在加载……</p>
           <div class="coverage-controls"><button id="coverage" disabled>生成覆盖式清单 / Build a reading path</button><span id="coverage-summary" role="status">从当前领域选出最多 10 篇论文</span></div>
           <div id="coverage-list" class="result-list">在上方输入主题，或直接生成当前领域的阅读清单。</div>
@@ -114,7 +116,7 @@
         <section class="panel library-panel">
           <h2 id="library-heading"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg><span>论文库<small lang="en">Paper library</small></span><span id="list-count"></span></h2>
           <p id="library-scope" class="scope-label">当前范围：正在加载……</p>
-          <p class="help">这里按采集保存顺序显示 Acemap 候选论文，尚未逐篇核验领域相关性；选择论文后可在上方查看摘要并按需提取分面。</p>
+          <p class="help">浏览时沿用采集顺序；查找论文时按标题、DOI 或作者匹配排序。点“选为种子”可打开摘要、证据和推荐。</p>
           <label class="library-search" for="library-query"><svg class="ui-icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="sr-only">筛选地图和论文库 / Filter map and library</span><input id="library-query" type="search" placeholder="按标题筛选地图和论文库 / Filter by title" autocomplete="off" disabled /></label>
           <div id="papers" tabindex="0" role="region" aria-label="当前筛选的论文"></div>
         </section>
@@ -128,6 +130,6 @@
         <div id="pilot-result"></div>
       </details>
     </main>
-    <script type="module" src="/app.js?v=24"></script>
+    <script type="module" src="/app.js?v=25"></script>
   </body>
 </html>
