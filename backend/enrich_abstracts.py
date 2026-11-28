@@ -13,7 +13,7 @@ from difflib import SequenceMatcher
 from html import unescape
 from html.parser import HTMLParser
 
-from backend.domains import ROOT
+from backend.domains import ROOT, DOMAINS
 from backend.repository import domain_path, save_papers
 
 CACHE = ROOT / "outputs/abstract_enrichment"
@@ -49,10 +49,10 @@ def landing_url(paper):
     return url
 
 
-def fetch(url, payload=None):
+def fetch(url, payload=None, *, refresh=False):
     key = hashlib.sha256((url + json.dumps(payload, sort_keys=True)).encode()).hexdigest()
     path = CACHE / (key + ".json")
-    if path.exists():
+    if path.exists() and not refresh:
         return json.loads(path.read_text(encoding="utf-8"))
     req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload else None,
                                  headers=HEADERS | ({"Content-Type": "application/json"} if payload else {}))
@@ -139,11 +139,11 @@ def source_record(text, provider, url):
             "retrieved_at": datetime.now(timezone.utc).isoformat()}
 
 
-def crossref(paper):
+def crossref(paper, *, refresh=False):
     doi = normalized_doi(paper.get("doi"))
     if not doi: return None, None
     url = "https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="")
-    response = json.loads(fetch(url)["body"])["message"]
+    response = json.loads(fetch(url, refresh=refresh)["body"])["message"]
     if normalized_doi(response.get("DOI")) != doi or not any(title_matches(paper["title"], title) for title in response.get("title", [])):
         return None, None
     text = plain(response.get("abstract"))
@@ -151,14 +151,14 @@ def crossref(paper):
     return (source_record(text, "Crossref", url) if len(text) >= 150 else None), landing
 
 
-def run(apply=False):
+def run(apply=False, *, refresh=False):
     CACHE.mkdir(parents=True, exist_ok=True)
     domains = {domain: json.loads(domain_path(domain).read_text(encoding="utf-8"))
-               for domain in ("reinforcement_learning", "data_mining")}
+               for domain in DOMAINS if domain_path(domain).exists()}
     missing = {p["paper_id"]: p for papers in domains.values() for p in papers if not (p.get("abstract") or "").strip()}
     found, errors, landings = {}, {}, {}
     def check(paper):
-        try: return paper["paper_id"], *crossref(paper), None
+        try: return paper["paper_id"], *crossref(paper, refresh=refresh), None
         except Exception as exc: return paper["paper_id"], None, None, str(exc)
     with ThreadPoolExecutor(max_workers=4) as pool:
         for index, job in enumerate(as_completed([pool.submit(check, p) for p in missing.values()]), 1):
@@ -173,7 +173,7 @@ def run(apply=False):
         try:
             query = urllib.parse.urlencode({"filter": "doi:" + "|".join(normalized_doi(p["doi"]) for p in batch),
                                             "per-page": 50, "select": "id,doi,title,abstract_inverted_index"})
-            response = json.loads(fetch("https://api.openalex.org/works?" + query)["body"])
+            response = json.loads(fetch("https://api.openalex.org/works?" + query, refresh=refresh)["body"])
             by_doi = {normalized_doi(p["doi"]): p for p in batch}
             for item in response["results"]:
                 paper = by_doi.get(normalized_doi(item.get("doi")))
@@ -186,7 +186,7 @@ def run(apply=False):
     if unresolved:
         try:
             url = "https://api.semanticscholar.org/graph/v1/paper/batch?fields=title,abstract,externalIds,url"
-            items = json.loads(fetch(url, {"ids": ["DOI:" + normalized_doi(p["doi"]) for p in unresolved]})["body"])
+            items = json.loads(fetch(url, {"ids": ["DOI:" + normalized_doi(p["doi"]) for p in unresolved]}, refresh=refresh)["body"])
             for paper, item in zip(unresolved, items):
                 if not item: continue
                 text = item.get("abstract") or ""
@@ -198,7 +198,7 @@ def run(apply=False):
         url = landings.get(paper["paper_id"]) or landing_url(paper)
         if not url: return paper["paper_id"], None, "No source URL"
         try:
-            response = fetch(url)
+            response = fetch(url, refresh=refresh)
             if "pdf" in response["content_type"]: return paper["paper_id"], None, "Source is PDF"
             text = page_abstract(response["body"], paper)
             return paper["paper_id"], source_record(text, "Paper landing page", response["url"]) if text else None, "No matched abstract section" if not text else None
@@ -274,6 +274,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apply", action="store_true", help="Save verified candidates into domain snapshots")
     parser.add_argument("--apply-cached", action="store_true", help="Apply staged candidates without network requests")
+    parser.add_argument("--refresh", action="store_true", help="Fetch fresh responses instead of reusing HTTP cache")
     args = parser.parse_args()
     if args.apply_cached: apply_cached()
-    else: run(args.apply)
+    else: run(args.apply, refresh=args.refresh)

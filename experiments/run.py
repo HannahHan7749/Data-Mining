@@ -14,7 +14,8 @@ from pathlib import Path
 from algorithms.embeddings import Encoder, cosine
 from algorithms.ranking import recommend_coverage
 from backend.acemap_search import Client, fuse
-from backend.domains import ROOT, domain_graph, map_paper, norm
+from backend.domains import ROOT, DOMAINS as DOMAIN_CONFIG, domain_graph, map_paper, norm, topic_tree
+from backend.topic_scope import scoped_papers, child_groups
 from backend.facet_search import FIELDS, facet_comparisons, recommend_facets
 from backend.graph_search import Graph
 from backend.search_enhancements import precision_rerank
@@ -117,26 +118,64 @@ def facet_experiment(papers, facets, domain, seed_count):
     return rows, cases, [p["paper_id"] for p in seeds]
 
 
-def coverage_experiment(papers, domain):
+COVERAGE_VARIANTS = {
+    "relevance_only": (0, 0, 0), "no_coverage": (.25, 0, .15),
+    "no_diversity": (0, .1, .15), "no_branch": (.25, .1, 0), "full": (.25, .1, .15),
+}
+
+
+def coverage_experiment(papers, domain, *, topic_id=None, queries=None):
+    topic_id = topic_id or topic_tree(domain)["root"]
+    papers, topic, scope = scoped_papers(papers, domain, topic_id)
+    strategy = "diverse" if topic["children"] else "relevance"
+    groups = child_groups(papers, domain, topic_id) if strategy == "diverse" else {}
     pool = [p for p in papers if p.get("has_abstract")]
     texts = [p["title"] + " " + p["abstract"] for p in pool]
     encoder = Encoder(texts)
     vectors = dict(zip((p["paper_id"] for p in pool), encoder.encode_texts(texts)))
     by_id = {p["paper_id"]:p for p in pool}
-    variants = {"relevance_only":(0,0), "no_coverage":(.25,0), "no_diversity":(0,.1), "full":(.25,.1)}
     rows = []
-    for query in QUERIES[domain]:
+    for requested_query in (QUERIES[domain] if queries is None else queries):
+        names = [name for name in DOMAIN_CONFIG[domain].get("aliases", []) if " " in name]
+        domain_query = min(names, key=len) if names else DOMAIN_CONFIG[domain]["root"]
+        query = requested_query or (domain_query if scope == "domain" else topic["label"])
         qv = encoder.encode(query)
-        for variant, (diversity, coverage) in variants.items():
-            result = recommend_coverage(papers, query=query, limit=10, diversity_weight=diversity, coverage_weight=coverage)
+        for variant, (diversity, coverage, branch) in COVERAGE_VARIANTS.items():
+            result = recommend_coverage(papers, query=query, limit=10, diversity_weight=diversity,
+                coverage_weight=coverage, branch_weight=branch, groups_by_paper=groups,
+                strategy=strategy, include_zero_relevance=not requested_query)
             ids = [x["paper_id"] for x in result["items"]]
             mapped = set(c for key in ids for c in by_id[key].get("concept_ids", []))
-            rows.append({"domain":domain, "query":query, "variant":variant, "pool_size":len(pool),
+            covered = set(group for key in ids for group in groups.get(key, []))
+            rows.append({"domain":domain, "topic_id":topic_id, "topic_label":topic["label"],
+                "scope":scope, "strategy":strategy, "query_source":"user" if requested_query else scope,
+                "query":query, "variant":variant, "pool_size":len(pool),
                 "returned_at10":len(ids), "mapped_concept_count":len(mapped),
+                "covered_branch_count":len(covered), "available_branch_count":len(set(g for gs in groups.values() for g in gs)),
                 "mean_relevance":mean([cosine(qv, vectors[key]) for key in ids]),
                 "mean_pair_similarity":mean([cosine(vectors[a], vectors[b]) for a,b in itertools.combinations(ids,2)]),
                 "top_ids":json.dumps(ids)})
     return rows
+
+
+def topic_coverage_experiment(papers, domain):
+    """Bounded, deterministic populated branch/leaf cases using the page's default query."""
+    tree = topic_tree(domain)
+    selected = [tree["root"]]
+    for is_branch in (True, False):
+        candidates = sorted((node for node in tree["nodes"] if node["id"] != tree["root"]
+                             and bool(node["children"]) == is_branch), key=lambda node: node["id"])
+        count = 0
+        for node in candidates:
+            pool, _, _ = scoped_papers(papers, domain, node["id"])
+            if not any(p.get("has_abstract") for p in pool):
+                continue
+            selected.append(node["id"])
+            count += 1
+            if count == 3:
+                break
+    return [row for topic_id in selected
+            for row in coverage_experiment(papers, domain, topic_id=topic_id, queries=[""])]
 
 
 def summarize(rows, field, variants, complete_only=False):
@@ -173,7 +212,7 @@ def run(output, snapshot=None, seed_count=12):
     config, facets = inputs["config.json"], inputs["facets.json"]
     print("Running cached graph search ablations", flush=True)
     search_rows, used = search_experiment(config)
-    facet_rows, coverage_rows, cases, seed_ids, counts = [], [], [], {}, {}
+    facet_rows, coverage_rows, topic_rows, cases, seed_ids, counts = [], [], [], [], {}, {}
     for domain in DOMAINS:
         papers = inputs[domain+".json"]
         for paper in papers:
@@ -185,12 +224,14 @@ def run(output, snapshot=None, seed_count=12):
         rows, examples, seeds = facet_experiment(papers, facets, domain, seed_count)
         facet_rows.extend(rows); cases.extend(examples); seed_ids[domain] = seeds
         coverage_rows.extend(coverage_experiment(papers, domain))
+        topic_rows.extend(topic_coverage_experiment(papers, domain))
     write_csv(output/"search_ablation.csv", search_rows)
     write_csv(output/"facet_ablation.csv", facet_rows)
     write_csv(output/"coverage_ablation.csv", coverage_rows)
+    write_csv(output/"topic_coverage_ablation.csv", topic_rows)
     write_json(output/"cases.json", cases)
     source_files = ["backend/facet_search.py", "backend/acemap_search.py", "backend/graph_search.py", "backend/search_enhancements.py",
-                    "backend/domains.py", "algorithms/embeddings.py", "algorithms/ranking.py", "config.json", "experiments/run.py",
+                    "backend/domains.py", "backend/topic_scope.py", "backend/server.py", "algorithms/embeddings.py", "algorithms/ranking.py", "config.json", "experiments/run.py",
                     "data/CSO.3.5.csv.zip", "data/rl_subgraph.json"]
     source_files.extend(sorted(used))
     manifest = {"generated_at":datetime.now(timezone.utc).isoformat(), "input_sha256":hashes, "data_counts":counts,
@@ -203,7 +244,7 @@ def run(output, snapshot=None, seed_count=12):
     write_json(output/"manifest.json", manifest)
     sv = ["keyword_only", "aliases_only", "children_only", "expansion_no_rerank", "full"]
     fv = ["whole_text", "target_only", "difference_score_only", "full"]
-    cv = ["relevance_only", "no_coverage", "no_diversity", "full"]
+    cv = list(COVERAGE_VARIANTS)
     summary = {"search_concept_hit":summarize(search_rows,"concept_hit_fraction_at10",sv,True),
         "facet_alternative_similarity":summarize(facet_rows,"mean_alternative_similarity",fv),
         "facet_target_similarity":summarize(facet_rows,"mean_target_similarity",fv),
@@ -211,14 +252,17 @@ def run(output, snapshot=None, seed_count=12):
         "coverage_concepts":summarize(coverage_rows,"mapped_concept_count",cv),
         "coverage_redundancy":summarize(coverage_rows,"mean_pair_similarity",cv),
         "coverage_relevance":summarize(coverage_rows,"mean_relevance",cv)}
+    branch_rows = [row for row in topic_rows if row["strategy"] == "diverse"]
+    summary["topic_branch_coverage"] = summarize(branch_rows, "covered_branch_count", cv)
     write_json(output/"summary.json", summary)
     figure(output/"poster_search.svg", "Graph-search ablation", "Mean top-10 CSO concept-hit fraction; complete cache runs only", summary["search_concept_hit"])
     figure(output/"poster_facets.svg", "Facet recommendation ablation", "Mean alternative-facet text similarity; lower means less similar wording", summary["facet_alternative_similarity"])
     figure(output/"poster_coverage.svg", "Reading-path ablation", "Mean mapped CSO concepts in top 10, across 12 fixed queries", summary["coverage_concepts"])
+    figure(output/"poster_topic_coverage.svg", "Topic reading-path ablation", "Mean direct child branches covered; populated branch cases only", summary["topic_branch_coverage"])
     lines = ["# A：对照与消融实验结果", "", "本次实验全部离线运行，没有调用模型或论文 API。输入数据副本、哈希、种子与参数见 snapshot/ 和 manifest.json。", "",
              "## 数据", "", "| 领域 | 论文 | 有摘要 | 已有模型分面 |", "|---|---:|---:|---:|"]
     for domain, count in counts.items(): lines.append(f'| {domain} | {count["papers"]} | {count["abstracts"]} | {count["model_facets"]} |')
-    lines += ["", "## 实验设置", "", "1. 检索：5 个固定缓存查询；各消融使用完整方案的同一请求预算，删掉的扩词请求用原词后续页补足。比较原词、仅等价词、仅下位词、扩词无重排、完整方案。", "2. 分面：每领域取 SHA256(paper_id) 排序前 N 篇三分面完整论文作种子；所有变体在同一完整分面候选池内运行。比较全文、仅目标分面、差异打分、差异打分加排除规则。", "3. 清单：两个领域各 6 个固定查询；同一论文池、同一 K=10，分别去掉去重复项、概念覆盖项，以及同时去掉两项。", "",
+    lines += ["", "## 实验设置", "", "1. 检索：5 个固定缓存查询；各消融使用完整方案的同一请求预算，删掉的扩词请求用原词后续页补足。比较原词、仅等价词、仅下位词、扩词无重排、完整方案。", "2. 分面：每领域取 SHA256(paper_id) 排序前 N 篇三分面完整论文作种子；所有变体在同一完整分面候选池内运行。比较全文、仅目标分面、差异打分、差异打分加排除规则。", "3. 清单：两个领域各 6 个固定查询；根话题使用与页面相同的分支映射。比较纯相关性、去掉概念覆盖、去掉去重复、去掉分支覆盖和完整方案；固定候选池和 K=10。另在根话题及最多各 3 个有摘要的分支／叶子话题上使用页面默认查询，记录范围、策略、分支覆盖数；叶子话题的各变体均按相关性排序。", "",
               "## 均值汇总", "", "| 指标 | 变体 | 均值 |", "|---|---|---:|"]
     for metric, values in summary.items():
         for variant,value in values.items(): lines.append(f"| {metric} | {variant} | {value} |")
@@ -230,10 +274,11 @@ def run(output, snapshot=None, seed_count=12):
         + f"{mean([int(r['new_vs_keyword_at10']) for r in search_rows if r['variant'] == 'full']):g} 篇关键词检索遗漏的下位主题论文；概念重排把前 10 名概念命中率从 {summary['search_concept_hit']['keyword_only']:g} 提高到 {summary['search_concept_hit']['full']:g}。仅等价词扩词时命中率降至 {summary['search_concept_hit']['aliases_only']:g}，说明缩写／复数形式的扩词以精度为代价换覆盖，重排是恢复精度的关键步骤。",
         "2. 分面：分面约束把目标分面相似度从 "
         + f"{summary['facet_target_similarity']['whole_text']:.3f} 提高到 {summary['facet_target_similarity']['full']:.3f}，同时把另一分面相似度从 {summary['facet_alternative_similarity']['whole_text']:.3f} 压低到 {summary['facet_alternative_similarity']['full']:.3f}；标准化后的相同方法／应用条目数为 0。返回数量从固定 5 篇降到约 {summary['facet_return_count']['full']:.2f} 篇，是差异约束淘汰不满足条件候选的直接结果。",
-        "3. 清单：概念覆盖与去重使前 10 名覆盖的 CSO 概念数从 "
-        + f"{summary['coverage_concepts']['relevance_only']:.1f} 提高到 {summary['coverage_concepts']['full']:.1f}，论文间平均相似度从 {summary['coverage_redundancy']['relevance_only']:.3f} 降到 {summary['coverage_redundancy']['full']:.3f}；相关性从 {summary['coverage_relevance']['relevance_only']:.3f} 降到 {summary['coverage_relevance']['full']:.3f}，是以相关性为代价换覆盖与多样性的明确权衡。", "",
+        "3. 清单：纯相关性与完整方案覆盖的平均 CSO 概念数分别为 "
+        + f"{summary['coverage_concepts']['relevance_only']:.1f}、{summary['coverage_concepts']['full']:.1f}；平均论文间相似度分别为 {summary['coverage_redundancy']['relevance_only']:.3f}、{summary['coverage_redundancy']['full']:.3f}；平均相关性分别为 {summary['coverage_relevance']['relevance_only']:.3f}、{summary['coverage_relevance']['full']:.3f}。这些数值需要结合阅读，不预设覆盖一定增加或重复一定减少。",
+        "4. 话题清单：topic_coverage_ablation.csv 单列当前页面策略的默认查询案例；no_branch 用于隔离直接子话题覆盖奖励。叶子话题没有子分支奖励，各消融排序应相同。分支汇总只统计有下位分支的案例；不与叶子案例混合平均。", "",
         "## 结果怎么解释", "", "- 这些结果衡量实际候选、排序和标签行为。没有独立人工相关性标注，不能据此宣称 Precision、Recall 或 nDCG 提升。", "- 目标相似度、另一分面相似度与图谱命中率使用了算法本身的表示／标签，是内部诊断量，不是独立效果评价。", "- 相同标签过滤后的零违规是功能约束检查；不同措辞仍可能表示相同方法，近似规则也可能排除有细微差别的方法。", "- 覆盖数是 CSO 短语映射计数，可能包含层级重复；必须连同相关性和论文间相似度一起看，不能只挑覆盖数。", "- 短摘要、概念词歧义、跨领域噪声、缺失分面会影响结果。cases.json 保留可追查的种子、推荐、标签和原文证据。", "",
-        "## Poster 可用材料", "", "- poster_search.svg：扩词与重排的机制对照图。", "- poster_facets.svg：分面消融图；建议结合 cases.json 的具体问题／方法变化案例。", "- poster_coverage.svg：清单消融图；同时报告 coverage_ablation.csv 的相关性、去重复量。", "- 建议标题使用‘系统行为对照与消融 / System behavior and ablations’，不写‘准确率提升’。", "",
+        "## Poster 可用材料", "", "- poster_search.svg：扩词与重排的机制对照图。", "- poster_facets.svg：分面消融图；建议结合 cases.json 的具体问题／方法变化案例。", "- poster_coverage.svg：清单消融图；同时报告 coverage_ablation.csv 的相关性、去重复量。", "- poster_topic_coverage.svg：当前话题下的直接子分支覆盖对照；逐话题结果见 topic_coverage_ablation.csv。", "- 建议标题使用‘系统行为对照与消融 / System behavior and ablations’，不写‘准确率提升’。", "",
         "## 复跑", "", "```sh", "python -m experiments.run", "# 使用已冻结的同一批输入复跑", "python -m experiments.run --snapshot experiments/results/snapshot --output outputs/reproduced", "```", ""]
     (output/"A_REPORT.md").write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)

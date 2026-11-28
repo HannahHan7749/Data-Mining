@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-27T03:15:36.517063+00:00",
+  "updated_at": "2026-11-28T14:11:53.933386+00:00",
   "applied": true,
   "domains": {
     "reinforcement_learning": {
-      "total": 273,
-      "added": 45,
-      "with_abstract": 244,
+      "total": 313,
+      "added": 3,
+      "with_abstract": 276,
       "remaining": [
         {
           "paper_id": "doi:10.1016/j.ejor.2023.05.022",
@@ -100,6 +100,7 @@
           "title": "A reactive power optimization partially observable Markov decision process with data uncertainty using multi-agent actor-attention-critic algorithm",
           "url": "https://doi.org/10.1016/j.ijepes.2022.108848",
           "reasons": [
+            "Crossref: HTTP Error 429: Too Many Requests",
             "Landing page: No matched abstract section"
           ]
         },
@@ -238,419 +239,105 @@
           "reasons": [
             "Landing page: No matched abstract section"
           ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.cell.2018.04.019",
+          "title": "The Striatum Organizes 3D Behavior via Moment-to-Moment Action Selection",
+          "url": "https://doi.org/10.1016/j.cell.2018.04.019",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.brainres.2018.10.009",
+          "title": "A competitive model for striatal action selection",
+          "url": "https://doi.org/10.1016/j.brainres.2018.10.009",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/bs.plm.2021.02.004",
+          "title": "Policy compression: An information bottleneck in action selection",
+          "url": "https://doi.org/10.1016/bs.plm.2021.02.004",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.neuron.2017.02.029",
+          "title": "Dynamic Nigrostriatal Dopamine Biases Action Selection",
+          "url": "https://doi.org/10.1016/j.neuron.2017.02.029",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.neuron.2020.12.025",
+          "title": "Distinct roles of dorsal and ventral subthalamic neurons in action selection and cancellation",
+          "url": "https://doi.org/10.1016/j.neuron.2020.12.025",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.automatica.2009.07.008",
+          "title": "Natural actor–critic algorithms",
+          "url": "https://doi.org/10.1016/j.automatica.2009.07.008",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.neunet.2023.10.023",
+          "title": "Adaptive bias-variance trade-off in advantage estimator for actor–critic algorithms",
+          "url": "https://doi.org/10.1016/j.neunet.2023.10.023",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.neucom.2007.11.026",
+          "title": "Natural Actor-Critic",
+          "url": "https://doi.org/10.1016/j.neucom.2007.11.026",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
         }
       ],
       "added_papers": [
         {
-          "paper_id": "doi:10.1007/978-3-642-27645-3_12",
-          "title": "Partially Observable Markov Decision Processes",
+          "paper_id": "doi:10.1038/nature14297",
+          "title": "A multilevel multimodal circuit enhances action selection in Drosophila",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/chapter/10.1007/978-3-642-27645-3_12?error=cookies_not_supported&code=a1e87bad-e31e-4487-9665-1b0b637cc5b9",
-            "retrieved_at": "2026-11-27T03:11:06.918329+00:00"
+            "url": "https://www.nature.com/articles/nature14297?error=cookies_not_supported&code=370232d4-40f6-418a-a0f5-b0995497ea3f",
+            "retrieved_at": "2026-11-28T14:10:08.059360+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1007/s12559-022-10030-6",
-          "title": "Spiking Memory Policy with Population-encoding for Partially Observable Markov Decision Process Problems",
+          "paper_id": "doi:10.1038/nn.3741",
+          "title": "A spike-timing mechanism for action selection",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s12559-022-10030-6?error=cookies_not_supported&code=a4e6bf75-6a45-430b-b41f-077398378765",
-            "retrieved_at": "2026-11-27T03:11:08.493363+00:00"
+            "url": "https://www.nature.com/articles/nn.3741?error=cookies_not_supported&code=3e6351b4-9c03-4fa8-a0b0-93550f09e3c9",
+            "retrieved_at": "2026-11-28T14:10:08.928473+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1016/j.ejor.2019.08.046",
-          "title": "Stratified breast cancer follow-up using a continuous state partially observable Markov decision process",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/63270face3b14bff1927fe3341498a1467fb28d8",
-            "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.jss.2020.110518",
-          "title": "Partially observable Markov decision process to generate policies in software defect management",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/fcc73e8f56e71d222c6373a392dd172c6f496b9b",
-            "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.jet.2018.08.006",
-          "title": "Ambiguous partially observable Markov decision processes: Structural results and applications",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/8eb1f25984dd8fd98b7e5330a1c753eb3ee73a31",
-            "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1038/s42256-021-00433-9",
-          "title": "Intelligent problem-solving as integrated hierarchical reinforcement learning",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/31656c8e07e3ec76e349bc61fdcf6a8fb1bef5e8",
-            "retrieved_at": "2026-11-27T03:10:59.280791+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/bf00992698",
-          "title": "Q-learning",
+          "paper_id": "doi:10.1007/s10994-016-5569-5",
+          "title": "Variance-constrained actor-critic algorithms for discounted and average reward MDPs",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/BF00992698?error=cookies_not_supported&code=8fcb1473-c40e-447e-b2d0-e1ccd83e31b7",
-            "retrieved_at": "2026-11-27T03:11:09.969292+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.18653/v1/2024.findings-acl.775",
-          "title": "Aligning Large Multimodal Models with Factually Augmented RLHF",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W4402670859",
-            "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1109/cvpr52733.2024.01310",
-          "title": "RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-Grained Correctional Human Feedback",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W4402727405",
-            "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.18653/v1/2024.acl-long.748",
-          "title": "Prototypical Reward Network for Data-Efficient RLHF",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W4402684145",
-            "retrieved_at": "2026-11-27T03:10:52.381856+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.18653/v1/2024.naacl-short.59",
-          "title": "Removing RLHF Protections in GPT-4 via Fine-Tuning",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W4401042550",
-            "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1631/fitee.1900533",
-          "title": "Deep reinforcement learning: a survey",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W3093426589",
-            "retrieved_at": "2026-11-27T03:10:52.380936+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1038/s41586-019-1724-z",
-          "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://www.nature.com/articles/s41586-019-1724-z?error=cookies_not_supported&code=73cd7087-566d-45d2-ab1e-3e36f578fbd5",
-            "retrieved_at": "2026-11-27T03:11:13.079756+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/978-3-030-60990-0_12",
-          "title": "Multi-Agent Reinforcement Learning: A Selective Overview of Theories and Algorithms",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://link.springer.com/chapter/10.1007/978-3-030-60990-0_12?error=cookies_not_supported&code=f77435ff-46e0-4728-898a-ffc90ebf0c11",
-            "retrieved_at": "2026-11-27T03:11:17.548145+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/978-3-642-14435-6_7",
-          "title": "Multi-agent Reinforcement Learning: An Overview",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://link.springer.com/chapter/10.1007/978-3-642-14435-6_7?error=cookies_not_supported&code=3d6dc668-b8b9-4e11-966c-327b35d2bc47",
-            "retrieved_at": "2026-11-27T03:11:17.335798+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1038/s42256-020-00272-0",
-          "title": "Automating turbulence modelling by multi-agent reinforcement learning",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://www.nature.com/articles/s42256-020-00272-0?error=cookies_not_supported&code=0598b617-92a8-4e88-8e66-00d67557c028",
-            "retrieved_at": "2026-11-27T03:11:20.232450+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s10458-012-9200-2",
-          "title": "A survey of point-based POMDP solvers",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s10458-012-9200-2?error=cookies_not_supported&code=0d659257-520c-43fe-b32a-e82c2b79afbc",
-            "retrieved_at": "2026-11-27T03:11:30.083635+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1038/nature14236",
-          "title": "Human-level control through deep reinforcement learning",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://www.nature.com/articles/nature14236?error=cookies_not_supported&code=2e24425d-0725-40f3-bf2c-7bf29e28ed51",
-            "retrieved_at": "2026-11-27T03:11:27.052960+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1109/icra57147.2024.10610878",
-          "title": "Reinforcement Learning with Human Feedback for Realistic Traffic Simulation",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W4401416425",
-            "retrieved_at": "2026-11-27T03:10:53.993352+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s12239-021-0029-z",
-          "title": "Improved Responsibility-Sensitive Safety Algorithm through a Partially Observable Markov Decision Process Framework for Automated Driving Behavior at Non-Signalized Intersection",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s12239-021-0029-z?error=cookies_not_supported&code=3e50286f-c27e-46f1-9c9e-1c55f630e868",
-            "retrieved_at": "2026-11-27T03:11:32.838509+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s10626-009-0071-x",
-          "title": "Partially Observable Markov Decision Process Approximations for Adaptive Sensing",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s10626-009-0071-x?error=cookies_not_supported&code=7705f8a4-80d2-4fed-ad3e-dc39c5122a20",
-            "retrieved_at": "2026-11-27T03:11:31.307151+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s10489-020-01748-7",
-          "title": "Asynchronous framework with Reptile+ algorithm to meta learn partially observable Markov decision process",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s10489-020-01748-7?error=cookies_not_supported&code=b711e190-9912-4981-9c39-525439b3b61d",
-            "retrieved_at": "2026-11-27T03:11:35.057133+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/978-3-319-56991-8_32",
-          "title": "Deep Reinforcement Learning: An Overview",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/b4740fed87386751606ba684e298f5b4be86d92c",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.enconman.2019.05.038",
-          "title": "Energy management of hybrid electric bus based on deep reinforcement learning in continuous state and action space",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/5ef040c290977b498813dad539f286bf1fb03d65",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/978-981-15-1576-7_1",
-          "title": "Continuous-State Branching Processes with Immigration",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/f8b7a548a0918e20c696d990d34a3d809dff93eb",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.matt.2019.08.017",
-          "title": "Inverse Design of Solid-State Materials via a Continuous Representation",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/0a7528b6dccd40830b5980f5e02862727af0f81d",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.ejor.2020.05.001",
-          "title": "Planning station capacity and fleet size of one-way electric carsharing systems with continuous state of charge functions",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/d52a2668a5b6d5f1c1c73ef3e56236e495b5f327",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "id:ZEE4NzhHQjc3Q0U",
-          "title": "A Theoretical Analysis of Deep Q-Learning",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://proceedings.mlr.press/v120/yang20a.html",
-            "retrieved_at": "2026-11-27T03:11:38.917917+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.isatra.2023.07.043",
-          "title": "Q-learning based fault estimation and fault tolerant iterative learning control for MIMO systems",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/6076c1d6add8ef5f9990f61c81245cfec3633b0d",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s42979-021-00592-x",
-          "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/7872f34e2a164c5cf3c34a7a7433dc3342b6c7ea",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.neucom.2020.07.061",
-          "title": "On hyperparameter optimization of machine learning algorithms: Theory and practice",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/2e5d2f2dc01b150dffc163a9f457848e9b5b5c38",
-            "retrieved_at": "2026-11-27T03:10:59.282284+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.fct.2018.09.054",
-          "title": "Presence of mycotoxins in ready-to-eat food and subsequent risk assessment",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/30adfcdb33b7b19fa3aaf63a3e7f9ef8ad427bce",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.2139/ssrn.4975357",
-          "title": "Ready to Eat Food Perception, Food Preferences and Food Choice: A Theoretical Discussion",
-          "source": {
-            "source": "Crossref",
-            "url": "https://api.crossref.org/works/10.2139%2Fssrn.4975357",
-            "retrieved_at": "2026-11-27T03:10:29.911977+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.38212/2224-6614.2512",
-          "title": "Microbiological quality of ready-to-eat food products in southern Taiwan",
-          "source": {
-            "source": "Crossref",
-            "url": "https://api.crossref.org/works/10.38212%2F2224-6614.2512",
-            "retrieved_at": "2026-11-27T03:10:31.320577+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.ijfoodmicro.2021.109397",
-          "title": "Genetic diversity of Listeria monocytogenes isolated from ready-to-eat food products in retail in Poland",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/25d76d8b367c73bb505e0577cc4412b3052583a2",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.appet.2018.11.006",
-          "title": "Children eat more food when they prepare it themselves",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/4e770f9034909d4f9661fffe66645551f0e3a4c8",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.2307/1912538",
-          "title": "Tobin's Marginal q and Average q: A Neoclassical Interpretation",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W1977240483",
-            "retrieved_at": "2026-11-27T03:10:54.954077+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.jfineco.2016.03.011",
-          "title": "Intangible capital and the investment-q relation",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/edacc439358def46b5431c5b6ebba59dcb000866",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.swevo.2023.101236",
-          "title": "RL-GA: A Reinforcement Learning-based Genetic Algorithm for Electromagnetic Detection Satellite Scheduling Problem",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/18664ce85cda6820e6e700a72da8a111d2158360",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.artmed.2012.12.003",
-          "title": "Artificial intelligence framework for simulating clinical decision-making: A Markov decision process approach",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/cacfb6df4937059a166c0c59b2ad152c9b67c42c",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s12205-021-1272-6",
-          "title": "A Markov Decision Process Workflow for Automating Interior Design",
-          "source": {
-            "source": "OpenAlex",
-            "url": "https://openalex.org/W3171796542",
-            "retrieved_at": "2026-11-27T03:10:54.955148+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.trb.2021.06.014",
-          "title": "A mean-field Markov decision process model for spatial-temporal subsidies in ride-sourcing markets",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/c84bc54bb1ce842d5946ba0c8b4cba1ce659d0fd",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.trb.2018.12.013",
-          "title": "A Markov decision process approach to vacant taxi routing with e-hailing",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/9918deb5feba3d3e372deddaffca99399ef2528c",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.ejor.2021.07.007",
-          "title": "A numerical study of Markov decision process algorithms for multi-component replacement problems",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/b81d52726a592e422f5ef4ec2c1c43523db77838",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s11336-017-9570-0",
-          "title": "Markov Decision Process Measurement Model",
-          "source": {
-            "source": "Crossref",
-            "url": "https://api.crossref.org/works/10.1007%2Fs11336-017-9570-0",
-            "retrieved_at": "2026-11-27T03:10:35.520513+00:00"
+            "url": "https://link.springer.com/article/10.1007/s10994-016-5569-5?error=cookies_not_supported&code=3af811c1-5367-4468-b321-37cf051e2847",
+            "retrieved_at": "2026-11-28T14:10:18.266674+00:00"
           }
         }
       ]
     },
     "data_mining": {
       "total": 132,
-      "added": 16,
+      "added": 0,
       "with_abstract": 115,
       "remaining": [
         {
@@ -720,9 +407,9 @@
         {
           "paper_id": "id:ZEE3R0ZDOUY3Qjc",
           "title": "Learning from Failure: De-biasing Classifier from Biased Classifier",
-          "url": "https://papers.nips.cc/paper/2020/file/eddc3427c5d77843c2253f1e799fe933-Paper.pdf",
+          "url": "https://proceedings.neurips.cc/paper/2020/hash/eddc3427c5d77843c2253f1e799fe933-Abstract.html",
           "reasons": [
-            "Landing page: Source is PDF"
+            "Landing page: No matched abstract section"
           ]
         },
         {
@@ -762,6 +449,7 @@
           "title": "Classification Technique and its Combination with Clustering and Association Rule Mining in Educational Data Mining — A survey",
           "url": "https://doi.org/10.1016/j.engappai.2023.106071",
           "reasons": [
+            "Crossref: HTTP Error 429: Too Many Requests",
             "Landing page: No matched abstract section"
           ]
         },
@@ -790,149 +478,983 @@
           ]
         }
       ],
+      "added_papers": []
+    },
+    "nlp_b07f5ea3": {
+      "total": 87,
+      "added": 10,
+      "with_abstract": 71,
+      "remaining": [
+        {
+          "paper_id": "doi:10.1007/978-3-030-14596-5",
+          "title": "Deep Learning for NLP and Speech Recognition",
+          "url": "https://doi.org/10.1007/978-3-030-14596-5",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.jbi.2017.07.012",
+          "title": "Natural language processing systems for capturing and standardizing unstructured clinical information: A systematic review",
+          "url": "https://doi.org/10.1016/j.jbi.2017.07.012",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.inffus.2016.10.004",
+          "title": "A review of natural language processing techniques for opinion mining systems",
+          "url": "https://doi.org/10.1016/j.inffus.2016.10.004",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.2307/40323202",
+          "title": "Indexing and Abstracting in Theory and Practice",
+          "url": "https://doi.org/10.2307/40323202",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "id:ZEE5OEFBQTdGQQ",
+          "title": "Abstracting And Indexing.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16016839",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/0306-4573(91)90092-z",
+          "title": "Introduction to indexing and abstracting",
+          "url": "https://doi.org/10.1016/0306-4573(91)90092-z",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.jfineco.2016.02.008",
+          "title": "Indexing and active fund management: International evidence",
+          "url": "https://doi.org/10.1016/j.jfineco.2016.02.008",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "id:ZEE4OUY4QzhFRkU",
+          "title": "Achieving, abstracting and indexing",
+          "url": "https://seprm.com/achieving-abstracting-and-indexing/",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.patcog.2019.01.034",
+          "title": "Grid-based DBSCAN: Indexing and inference",
+          "url": "https://doi.org/10.1016/j.patcog.2019.01.034",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "id:ZDlHQkZHNzc4OUQ",
+          "title": "LibGuides: Indexing and Abstracting: Indexing and Abstracting",
+          "url": "https://library.iimb.ac.in/ia",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1038/205236a0",
+          "title": "Medical Subject Headings",
+          "url": "https://doi.org/10.1038/205236a0",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.sapharm.2020.07.005",
+          "title": "Standardization of pharmacy practice terminology and the Medical Subject Headings (MeSH)",
+          "url": "https://doi.org/10.1016/j.sapharm.2020.07.005",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.ipm.2017.03.004",
+          "title": "Evaluating the impact of MeSH (Medical Subject Headings) terms on different types of searchers",
+          "url": "https://doi.org/10.1016/j.ipm.2017.03.004",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.eswa.2019.04.054",
+          "title": "Word n-gram attention models for sentence similarity and inference",
+          "url": "https://doi.org/10.1016/j.eswa.2019.04.054",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.eswa.2018.03.004",
+          "title": "Senti-N-Gram : An n -gram lexicon for sentiment analysis",
+          "url": "https://doi.org/10.1016/j.eswa.2018.03.004",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.jss.2016.06.063",
+          "title": "Stepwise API usage assistance using n -gram language models",
+          "url": "https://doi.org/10.1016/j.jss.2016.06.063",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        }
+      ],
       "added_papers": [
         {
-          "paper_id": "doi:10.1111/j.1467-985x.2010.00646_6.x",
-          "title": "The Elements of Statistical Learning: Data Mining, Inference, and Prediction",
+          "paper_id": "doi:10.1007/978-81-322-3972-7_19",
+          "title": "Natural Language Processing",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/chapter/10.1007/978-81-322-3972-7_19?error=cookies_not_supported&code=f3707f88-377f-4fad-9a27-9d34e194d430",
+            "retrieved_at": "2026-11-28T14:10:32.200753+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s11042-022-13428-4",
+          "title": "Natural language processing: state of the art, current trends and challenges",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s11042-022-13428-4?error=cookies_not_supported&code=08105c82-272b-4788-a5ab-630a6533c0d1",
+            "retrieved_at": "2026-11-28T14:10:30.704130+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s11192-021-03896-0",
+          "title": "Authors’ perception on abstracting and indexing databases in different subject domains",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s11192-021-03896-0?error=cookies_not_supported&code=0140e360-79ff-445c-8811-70b15a34b872",
+            "retrieved_at": "2026-11-28T14:10:34.815934+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.7860/jcdr/2017/28051.10770",
+          "title": "A Review of Abstracting and Indexing Services for Biomedical Journals",
           "source": {
             "source": "OpenAlex",
-            "url": "https://openalex.org/W2171033594",
-            "retrieved_at": "2026-11-27T03:10:54.954077+00:00"
+            "url": "https://openalex.org/W2769566259",
+            "retrieved_at": "2026-11-28T14:09:45.546087+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1007/s10115-007-0114-2",
-          "title": "Top 10 algorithms in data mining",
+          "paper_id": "doi:10.1038/s41592-021-01153-z",
+          "title": "Ultra-high-throughput single-cell RNA sequencing and perturbation screening with combinatorial fluidic indexing",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s10115-007-0114-2?error=cookies_not_supported&code=141487a2-a52d-4988-afe6-1d7565b60f4a",
-            "retrieved_at": "2026-11-27T03:11:52.423693+00:00"
+            "url": "https://www.nature.com/articles/s41592-021-01153-z?error=cookies_not_supported&code=1b3eaecf-199c-4a2c-b697-b5488ad4e6c2",
+            "retrieved_at": "2026-11-28T14:10:41.012372+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1016/j.eswa.2020.114060",
-          "title": "Machine learning and data mining in manufacturing",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/430f3c265935abb45bc84f3ae81c570ef778aac0",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1038/nmeth.4463",
-          "title": "SCENIC: single-cell regulatory network inference and clustering",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/469203c63af18c9c25789e4aa127132c2caa99e4",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s11222-007-9033-z",
-          "title": "A tutorial on spectral clustering",
+          "paper_id": "doi:10.1038/s41593-019-0484-2",
+          "title": "Functions of adult-born neurons in hippocampal memory interference and indexing",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s11222-007-9033-z?error=cookies_not_supported&code=12242710-93f0-41cf-9847-606d56f22bcb",
-            "retrieved_at": "2026-11-27T03:12:05.124681+00:00"
+            "url": "https://www.nature.com/articles/s41593-019-0484-2?error=cookies_not_supported&code=0b9321d7-5242-42d7-885a-776d1ea0e732",
+            "retrieved_at": "2026-11-28T14:10:42.520660+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1201/9781315139470",
-          "title": "Classification And Regression Trees",
+          "paper_id": "doi:10.4103/0019-5413.139827",
+          "title": "Medical subject headings (MeSH) terms",
           "source": {
             "source": "OpenAlex",
-            "url": "https://openalex.org/W4297957988",
-            "retrieved_at": "2026-11-27T03:10:56.644627+00:00"
+            "url": "https://openalex.org/W2023361805",
+            "retrieved_at": "2026-11-28T14:09:45.546087+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1016/j.neuroimage.2019.05.026",
-          "title": "ICLabel: An automated electroencephalographic independent component classifier, dataset, and website",
+          "paper_id": "doi:10.1016/j.rcsop.2022.100172",
+          "title": "Use of ‘Pharmaceutical services’ Medical Subject Headings (MeSH) in articles assessing pharmacists' interventions",
           "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/378402081d617c6c0ffb5cd3337d04b91cd74de4",
-            "retrieved_at": "2026-11-27T03:10:59.282734+00:00"
+            "source": "OpenAlex",
+            "url": "https://openalex.org/W4292805486",
+            "retrieved_at": "2026-11-28T14:09:45.546087+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1007/978-981-16-2102-4_36",
-          "title": "Anomaly Detection: A Survey",
-          "source": {
-            "source": "Paper landing page",
-            "url": "https://link.springer.com/chapter/10.1007/978-981-16-2102-4_36?error=cookies_not_supported&code=a9ec242a-6e57-4ae0-8fe4-147884a26ab3",
-            "retrieved_at": "2026-11-27T03:12:05.909746+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.ins.2020.02.073",
-          "title": "A survey of evolutionary computation for association rule mining",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/1ed08f0c5657f47ad49a4966fa86809655d2a342",
-            "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1016/j.compbiomed.2021.104249",
-          "title": "Discovering symptom patterns of COVID-19 patients using association rule mining",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/8c8f89b754cd4ab170b180dfc8735552e717111b",
-            "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/s41870-023-01353-0",
-          "title": "Association rule learning for threat analysis using traffic analysis and packet filtering approach",
+          "paper_id": "doi:10.1007/978-1-4471-6308-4_6",
+          "title": "n-Gram Models",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s41870-023-01353-0?error=cookies_not_supported&code=0bfc79b5-149d-4705-ac68-207bb967db9c",
-            "retrieved_at": "2026-11-27T03:12:11.402901+00:00"
+            "url": "https://link.springer.com/chapter/10.1007/978-1-4471-6308-4_6?error=cookies_not_supported&code=672eb1e8-b180-4cf8-af2d-12f787014f08",
+            "retrieved_at": "2026-11-28T14:10:49.060558+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1016/j.ins.2020.07.067",
-          "title": "EARC: Evidential association rule-based classification",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/508d48c9c29c5a869e1d4ceda0bd1011fadb7414",
-            "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
-          }
-        },
-        {
-          "paper_id": "doi:10.1007/978-3-030-20893-6_39",
-          "title": "GANomaly: Semi-supervised Anomaly Detection via Adversarial Training",
+          "paper_id": "doi:10.1007/978-3-319-69155-8_9",
+          "title": "Detection of Online Fake News Using N-Gram Analysis and Machine Learning Techniques",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/chapter/10.1007/978-3-030-20893-6_39?error=cookies_not_supported&code=2145650d-648e-4370-9c3a-46fa27658771",
-            "retrieved_at": "2026-11-27T03:12:16.433112+00:00"
+            "url": "https://link.springer.com/chapter/10.1007/978-3-319-69155-8_9?error=cookies_not_supported&code=47f59c4f-225e-4c38-98cf-64d5e1279c42",
+            "retrieved_at": "2026-11-28T14:10:49.401635+00:00"
           }
+        }
+      ]
+    },
+    "computer_vision_a4d47d15": {
+      "total": 130,
+      "added": 7,
+      "with_abstract": 98,
+      "remaining": [
+        {
+          "paper_id": "doi:10.1007/978-3-030-34372-9",
+          "title": "Computer Vision",
+          "url": "https://doi.org/10.1007/978-3-030-34372-9",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
         },
         {
-          "paper_id": "doi:10.1016/j.patcog.2020.107706",
-          "title": "Reconstruction by inpainting for visual anomaly detection",
-          "source": {
-            "source": "Semantic Scholar",
-            "url": "https://www.semanticscholar.org/paper/2c89b183df320c3ef698989bdc5d1d4731c4d65d",
-            "retrieved_at": "2026-11-27T03:10:59.283247+00:00"
-          }
+          "paper_id": "doi:10.1109/iccv.1995.466933",
+          "title": "Proceedings of IEEE International Conference on Computer Vision",
+          "url": "https://doi.org/10.1109/iccv.1995.466933",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
         },
         {
-          "paper_id": "doi:10.1007/s42979-021-00725-2",
-          "title": "A Systematic Assessment of Numerical Association Rule Mining Methods",
+          "paper_id": "doi:10.1109/cvpr40276.2018",
+          "title": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+          "url": "https://doi.org/10.1109/cvpr40276.2018",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/cvpr.1993",
+          "title": "Proceedings of IEEE Conference on Computer Vision and Pattern Recognition",
+          "url": "https://doi.org/10.1109/cvpr.1993",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/iccv19984.2013",
+          "title": "2013 IEEE International Conference on Computer Vision",
+          "url": "https://doi.org/10.1109/iccv19984.2013",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "id:ZDk4RkQ5OTk3N0E",
+          "title": "Proceedings European Conference on Computer Vision 2002",
+          "url": "",
+          "reasons": [
+            "Landing page: No source URL"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/cvpr.1993.341010",
+          "title": "Proceedings of IEEE Conference on Computer Vision and Pattern Recognition",
+          "url": "https://doi.org/10.1109/cvpr.1993.341010",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/cvpr14067.2009",
+          "title": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+          "url": "https://doi.org/10.1109/cvpr14067.2009",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/iccv37128.2017",
+          "title": "2017 IEEE International Conference on Computer Vision (ICCV)",
+          "url": "https://doi.org/10.1109/iccv37128.2017",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/cvpr35066.2017",
+          "title": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+          "url": "https://doi.org/10.1109/cvpr35066.2017",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/iccv17851.2011",
+          "title": "2011 International Conference on Computer Vision",
+          "url": "https://doi.org/10.1109/iccv17851.2011",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1007/978-1-84882-935-0",
+          "title": "Computer Vision",
+          "url": "https://doi.org/10.1007/978-1-84882-935-0",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1109/cvpr41558.2019",
+          "title": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+          "url": "https://doi.org/10.1109/cvpr41558.2019",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.ins.2021.01.077",
+          "title": "Deep reinforcement learning based moving object grasping",
+          "url": "https://doi.org/10.1016/j.ins.2021.01.077",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.image.2019.115751",
+          "title": "Probabilistic Kalman filter for moving object tracking",
+          "url": "https://doi.org/10.1016/j.image.2019.115751",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.cviu.2020.102907",
+          "title": "UA-DETRAC: A new benchmark and protocol for multi-object detection and tracking",
+          "url": "https://doi.org/10.1016/j.cviu.2020.102907",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.trc.2019.01.007",
+          "title": "Detection and tracking of pedestrians and vehicles using roadside LiDAR sensors",
+          "url": "https://doi.org/10.1016/j.trc.2019.01.007",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.neucom.2018.01.092",
+          "title": "Computer vision and deep learning techniques for pedestrian detection and tracking: A survey",
+          "url": "https://doi.org/10.1016/j.neucom.2018.01.092",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.compag.2019.05.021",
+          "title": "Automatic activity tracking of goats using drone camera",
+          "url": "https://doi.org/10.1016/j.compag.2019.05.021",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.robot.2013.05.007",
+          "title": "Human-aware robot navigation: A survey",
+          "url": "https://doi.org/10.1016/j.robot.2013.05.007",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.compag.2022.107085",
+          "title": "Applications of machine vision in agricultural robot navigation: A review",
+          "url": "https://doi.org/10.1016/j.compag.2022.107085",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.robot.2021.103837",
+          "title": "A survey on human-aware robot navigation",
+          "url": "https://doi.org/10.1016/j.robot.2021.103837",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.patcog.2021.107822",
+          "title": "Visual SLAM for robot navigation in healthcare facility",
+          "url": "https://doi.org/10.1016/j.patcog.2021.107822",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.neunet.2021.05.010",
+          "title": "Robot navigation as hierarchical active inference",
+          "url": "https://doi.org/10.1016/j.neunet.2021.05.010",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.apor.2019.06.002",
+          "title": "Survey of underwater robot positioning navigation",
+          "url": "https://doi.org/10.1016/j.apor.2019.06.002",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.trf.2016.10.013",
+          "title": "Users’ resistance towards radical innovations: The case of the self-driving car",
+          "url": "https://doi.org/10.1016/j.trf.2016.10.013",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.clsr.2021.105555",
+          "title": "China's self-driving car legislation study",
+          "url": "https://doi.org/10.1016/j.clsr.2021.105555",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.trc.2019.12.008",
+          "title": "Shared autonomous vehicle services: A comprehensive review",
+          "url": "https://doi.org/10.1016/j.trc.2019.12.008",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.trc.2018.02.012",
+          "title": "Autonomous vehicle perception: The technology of today and tomorrow",
+          "url": "https://doi.org/10.1016/j.trc.2018.02.012",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.tranpol.2019.01.003",
+          "title": "The autonomous vehicle parking problem",
+          "url": "https://doi.org/10.1016/j.tranpol.2019.01.003",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.trc.2017.01.010",
+          "title": "User preferences regarding autonomous vehicles",
+          "url": "https://doi.org/10.1016/j.trc.2017.01.010",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.trc.2016.06.015",
+          "title": "Preferences for shared autonomous vehicles",
+          "url": "https://doi.org/10.1016/j.trc.2016.06.015",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        }
+      ],
+      "added_papers": [
+        {
+          "paper_id": "doi:10.1007/978-3-030-17795-9_10",
+          "title": "Deep Learning vs. Traditional Computer Vision",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s42979-021-00725-2?error=cookies_not_supported&code=1cdb8aef-ed54-4cc7-846a-4b6b3eb7b116",
-            "retrieved_at": "2026-11-27T03:12:13.728470+00:00"
+            "url": "https://link.springer.com/chapter/10.1007/978-3-030-17795-9_10?error=cookies_not_supported&code=1d300655-7304-456c-acfe-36f06490120d",
+            "retrieved_at": "2026-11-28T14:10:56.840666+00:00"
           }
         },
         {
-          "paper_id": "doi:10.1007/s11227-021-04066-y",
-          "title": "An optimized FP-growth algorithm for discovery of association rules",
+          "paper_id": "doi:10.1007/s10462-016-9477-7",
+          "title": "A review of moving object trajectory clustering algorithms",
           "source": {
             "source": "Paper landing page",
-            "url": "https://link.springer.com/article/10.1007/s11227-021-04066-y?error=cookies_not_supported&code=5133d0cb-058b-41fc-941d-35dc2961790d",
-            "retrieved_at": "2026-11-27T03:12:20.676201+00:00"
+            "url": "https://link.springer.com/article/10.1007/s10462-016-9477-7?error=cookies_not_supported&code=8d2c755f-c4c0-4865-99a6-86cc8d22e20f",
+            "retrieved_at": "2026-11-28T14:11:03.085563+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/978-3-030-01249-6_23",
+          "title": "The Unmanned Aerial Vehicle Benchmark: Object Detection and Tracking",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/chapter/10.1007/978-3-030-01249-6_23?error=cookies_not_supported&code=a803f1a5-b628-4842-9803-f1ad3d3f4d73",
+            "retrieved_at": "2026-11-28T14:11:04.312066+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s10489-021-02293-7",
+          "title": "Deep learning in multi-object detection and tracking: state of the art",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s10489-021-02293-7?error=cookies_not_supported&code=5452742f-53de-4cce-8480-68f73d7b7fc4",
+            "retrieved_at": "2026-11-28T14:11:06.036206+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s10514-022-10039-8",
+          "title": "Motion planning and control for mobile robot navigation using machine learning: a survey",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s10514-022-10039-8?error=cookies_not_supported&code=5a9c5322-f9cb-44b6-aed8-d722276ff623",
+            "retrieved_at": "2026-11-28T14:11:12.368354+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.37200/ijpr/v24i5/pr201704",
+          "title": "Self Driving Car",
+          "source": {
+            "source": "OpenAlex",
+            "url": "https://openalex.org/W3015495033",
+            "retrieved_at": "2026-11-28T14:09:47.409752+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/978-3-319-67361-5_40",
+          "title": "AirSim: High-Fidelity Visual and Physical Simulation for Autonomous Vehicles",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/chapter/10.1007/978-3-319-67361-5_40?error=cookies_not_supported&code=bf62d719-eba1-4d86-b244-1af2a4865c86",
+            "retrieved_at": "2026-11-28T14:11:17.875490+00:00"
+          }
+        }
+      ]
+    },
+    "robot_89e2e17e": {
+      "total": 175,
+      "added": 15,
+      "with_abstract": 140,
+      "remaining": [
+        {
+          "paper_id": "doi:10.1016/j.rcim.2021.102231",
+          "title": "A Survey of Robot Learning Strategies for Human-Robot Collaboration in Industrial Settings",
+          "url": "https://doi.org/10.1016/j.rcim.2021.102231",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.cirp.2019.05.002",
+          "title": "Symbiotic human-robot collaborative assembly",
+          "url": "https://doi.org/10.1016/j.cirp.2019.05.002",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1007/978-3-319-96235-1",
+          "title": "Robot Rules",
+          "url": "https://doi.org/10.1007/978-3-319-96235-1",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "id:ZDlHNzg4QURFQUE",
+          "title": "ROS: an open-source Robot Operating System",
+          "url": "http://ci.nii.ac.jp/naid/10030771702",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.ijhm.2019.01.005",
+          "title": "Developing and validating a service robot integration willingness scale",
+          "url": "https://doi.org/10.1016/j.ijhm.2019.01.005",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.mechmachtheory.2018.09.022",
+          "title": "Inverse kinematics of mobile manipulator using bidirectional particle swarm optimization by manipulator decoupling",
+          "url": "https://doi.org/10.1016/j.mechmachtheory.2018.09.022",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "id:ZEE4N0E4RjdGODc",
+          "title": "A Text Book of Machine Design",
+          "url": "http://digitallab.wldu.edu.et/handle/123456789/604",
+          "reasons": [
+            "Landing page: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'digitallab.wldu.edu.et'. (_ssl.c:1000)>"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.actamat.2019.03.010",
+          "title": "Machine learning assisted design of high entropy alloys with desired property",
+          "url": "https://doi.org/10.1016/j.actamat.2019.03.010",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.techsoc.2022.102034",
+          "title": "Carbon emission reduction effects of industrial robot applications: Heterogeneity characteristics and influencing mechanisms",
+          "url": "https://doi.org/10.1016/j.techsoc.2022.102034",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.eswa.2021.114660",
+          "title": "Trajectory planning for multi-robot systems: Methods and applications",
+          "url": "https://doi.org/10.1016/j.eswa.2021.114660",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.eiar.2023.107297",
+          "title": "Nonlinear effect of industrial robot applications on carbon emissions: Evidence from China",
+          "url": "https://doi.org/10.1016/j.eiar.2023.107297",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.techfore.2022.121550",
+          "title": "Emotion and service quality of anthropomorphic robots",
+          "url": "https://doi.org/10.1016/j.techfore.2022.121550",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.apergo.2021.103420",
+          "title": "The effect of facial features on facial anthropomorphic trustworthiness in social robots",
+          "url": "https://doi.org/10.1016/j.apergo.2021.103420",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.jretconser.2024.103825",
+          "title": "Embracing digital companions: Unveiling customer engagement with anthropomorphic AI service robots in cross-cultural context",
+          "url": "https://doi.org/10.1016/j.jretconser.2024.103825",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.chb.2015.12.034",
+          "title": "Non-anthropomorphic robots as social entities on a neurophysiological level",
+          "url": "https://doi.org/10.1016/j.chb.2015.12.034",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.robot.2013.09.004",
+          "title": "A survey on coverage path planning for robotics",
+          "url": "https://doi.org/10.1016/j.robot.2013.09.004",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.comcom.2019.10.014",
+          "title": "Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges",
+          "url": "https://doi.org/10.1016/j.comcom.2019.10.014",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.4324/9781003463108-19",
+          "title": "Automation and Remote Control",
+          "url": "https://doi.org/10.4324/9781003463108-19",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.rcim.2020.101956",
+          "title": "Web-based digital twin modeling and remote control of cyber-physical production systems",
+          "url": "https://doi.org/10.1016/j.rcim.2020.101956",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1007/978-3-642-83006-8",
+          "title": "Biped Locomotion",
+          "url": "https://doi.org/10.1007/978-3-642-83006-8",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.robot.2021.103900",
+          "title": "Robust biped locomotion using deep reinforcement learning on top of an analytical control approach",
+          "url": "https://doi.org/10.1016/j.robot.2021.103900",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.mechmachtheory.2020.104138",
+          "title": "Leg design for biped locomotion with mono-articular and bi-articular linear actuation",
+          "url": "https://doi.org/10.1016/j.mechmachtheory.2020.104138",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.engappai.2022.105246",
+          "title": "A learning-based model predictive control scheme and its application in biped locomotion",
+          "url": "https://doi.org/10.1016/j.engappai.2022.105246",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1002/9781119575016",
+          "title": "Handbook of Marine Craft Hydrodynamics and Motion Control",
+          "url": "https://doi.org/10.1002/9781119575016",
+          "reasons": [
+            "Landing page: HTTP Error 403: Forbidden"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.autcon.2023.104911",
+          "title": "BIM-based scan planning for scanning with a quadruped walking robot",
+          "url": "https://doi.org/10.1016/j.autcon.2023.104911",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.mechmachtheory.2021.104292",
+          "title": "Gait cycles of passive walking biped robot model with flexible legs",
+          "url": "https://doi.org/10.1016/j.mechmachtheory.2021.104292",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.oceaneng.2016.02.028",
+          "title": "Development of arm and leg for seabed walking robot CRABSTER200",
+          "url": "https://doi.org/10.1016/j.oceaneng.2016.02.028",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.robot.2019.03.008",
+          "title": "Adaptive locomotion control of hexapod walking robot for traversing rough terrains with position feedback only",
+          "url": "https://doi.org/10.1016/j.robot.2019.03.008",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.sna.2019.111707",
+          "title": "Magnetically actuated miniature walking soft robot based on chained magnetic microparticles-embedded elastomer",
+          "url": "https://doi.org/10.1016/j.sna.2019.111707",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.automatica.2020.108841",
+          "title": "Local stability of PD controlled bipedal walking robots",
+          "url": "https://doi.org/10.1016/j.automatica.2020.108841",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.nantod.2022.101419",
+          "title": "Bioinspired light-fueled water-walking soft robots based on liquid crystal network actuators with polymerizable miniaturized gold nanorods",
+          "url": "https://doi.org/10.1016/j.nantod.2022.101419",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.compag.2019.104881",
+          "title": "An anthropometric study for the anthropomorphic design of tomato-harvesting robots",
+          "url": "https://doi.org/10.1016/j.compag.2019.104881",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.chb.2021.106841",
+          "title": "The personality of anthropomorphism: How the need for cognition and the need for closure define attitudes and anthropomorphic attributions toward robots",
+          "url": "https://doi.org/10.1016/j.chb.2021.106841",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.autcon.2022.104218",
+          "title": "Anthropomorphic soft robotic end-effector for use with collaborative robots in the construction industry",
+          "url": "https://doi.org/10.1016/j.autcon.2022.104218",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        },
+        {
+          "paper_id": "doi:10.1016/j.jocs.2018.12.005",
+          "title": "Biped robot stability based on an A–C parametric Whale Optimization Algorithm",
+          "url": "https://doi.org/10.1016/j.jocs.2018.12.005",
+          "reasons": [
+            "Landing page: No matched abstract section"
+          ]
+        }
+      ],
+      "added_papers": [
+        {
+          "paper_id": "doi:10.1007/s12555-016-0462-3",
+          "title": "Soft robot review",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s12555-016-0462-3?error=cookies_not_supported&code=a7b2287d-c20b-44ea-9017-8a5ec6b5b747",
+            "retrieved_at": "2026-11-28T14:11:16.578410+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1038/nature25443",
+          "title": "Small-scale soft-bodied robot with multimodal locomotion",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://www.nature.com/articles/nature25443?error=cookies_not_supported&code=0b59e2b1-f4d6-4d73-983b-b823b500aede",
+            "retrieved_at": "2026-11-28T14:11:15.752357+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1038/s41586-020-03153-z",
+          "title": "Self-powered soft robot in the Mariana Trench",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://www.nature.com/articles/s41586-020-03153-z?error=cookies_not_supported&code=041a72ed-09c2-4dc7-a737-1c49b819b47e",
+            "retrieved_at": "2026-11-28T14:11:17.806426+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1038/nature14543",
+          "title": "Design, fabrication and control of soft robots",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://www.nature.com/articles/nature14543?error=cookies_not_supported&code=7227b3f5-3cb2-4b92-b511-8c1f6a43359b",
+            "retrieved_at": "2026-11-28T14:11:24.967394+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1038/s42256-020-0203-4",
+          "title": "Origami-inspired miniature manipulator for teleoperated microsurgery",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://www.nature.com/articles/s42256-020-0203-4?error=cookies_not_supported&code=65e453ad-9ce4-4dee-8197-525860de712b",
+            "retrieved_at": "2026-11-28T14:11:24.275555+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1038/s41566-018-0138-z",
+          "title": "Segmented terahertz electron accelerator and manipulator (STEAM)",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://www.nature.com/articles/s41566-018-0138-z?error=cookies_not_supported&code=cf8985bf-a917-41eb-b684-c5e0012e3c15",
+            "retrieved_at": "2026-11-28T14:11:24.994849+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s00500-023-07923-5",
+          "title": "Jerk-bounded trajectory planning for rotary flexible joint manipulator: an experimental approach",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s00500-023-07923-5?error=cookies_not_supported&code=79f5606f-9bbd-4bbc-9edb-21bdcf4d25ce",
+            "retrieved_at": "2026-11-28T14:11:30.129149+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1002/9781119352181",
+          "title": "Introduction to AC Machine Design",
+          "source": {
+            "source": "OpenAlex",
+            "url": "https://openalex.org/W1490404182",
+            "retrieved_at": "2026-11-28T14:09:48.654812+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s10845-020-01715-6",
+          "title": "Machine learning integrated design for additive manufacturing",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s10845-020-01715-6?error=cookies_not_supported&code=b5891de0-3c1e-4cd4-9753-8667cc45ee96",
+            "retrieved_at": "2026-11-28T14:11:31.471613+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s12369-016-0338-y",
+          "title": "Blurring Human–Machine Distinctions: Anthropomorphic Appearance in Social Robots as a Threat to Human Distinctiveness",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s12369-016-0338-y?error=cookies_not_supported&code=cedf2941-38c5-4c54-b512-90023a1aa2a4",
+            "retrieved_at": "2026-11-28T14:11:37.944808+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s12369-019-00597-w",
+          "title": "A Hybrid Joint/Cartesian DMP-Based Approach for Obstacle Avoidance of Anthropomorphic Assistive Robots",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s12369-019-00597-w?error=cookies_not_supported&code=f4ee5ae9-19ef-49d0-a520-03e64acc178c",
+            "retrieved_at": "2026-11-28T14:11:41.561547+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1038/s41566-021-00918-4",
+          "title": "Attosecond electron motion control in dielectric",
+          "source": {
+            "source": "OpenAlex",
+            "url": "https://openalex.org/W4200076678",
+            "retrieved_at": "2026-11-28T14:09:48.654812+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s42235-018-0048-2",
+          "title": "Motion Control and Motion Coordination of Bionic Robotic Fish: A Review",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/article/10.1007/s42235-018-0048-2?error=cookies_not_supported&code=02af196e-ce65-41ac-86b5-7536c981d748",
+            "retrieved_at": "2026-11-28T14:11:47.446236+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/978-3-319-95282-6_34",
+          "title": "Intelligent Oil Field Approach Using Virtual Reality and Mobile Anthropomorphic Robots",
+          "source": {
+            "source": "Paper landing page",
+            "url": "https://link.springer.com/chapter/10.1007/978-3-319-95282-6_34?error=cookies_not_supported&code=9cd033cd-c646-4b27-bc4f-5adb39591ee7",
+            "retrieved_at": "2026-11-28T14:11:53.932427+00:00"
+          }
+        },
+        {
+          "paper_id": "doi:10.1007/s11071-022-07600-6",
+          "title": "Passive walking biped robot model with flexible viscoelastic legs",
+          "source": {
+            "source": "OpenAlex",
+            "url": "https://openalex.org/W4283169974",
+            "retrieved_at": "2026-11-28T14:09:49.646095+00:00"
           }
         }
       ]

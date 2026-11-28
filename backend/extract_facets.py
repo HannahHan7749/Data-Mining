@@ -1,5 +1,6 @@
 """Batch facet extraction. Saved output drives the UI without repeat API calls."""
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -97,16 +98,21 @@ def extract_saved_paper(domain_id, paper_id, *, provider="api", model="deepseek-
         raise ValueError("无效的分面抽取方式")
     source = "heuristic" if provider == "heuristic" else f"{provider}:{model}"
     PATH.parent.mkdir(parents=True, exist_ok=True)
-    with exclusive_lock(PATH.with_suffix(".lock")):
+    paper_lock = PATH.parent / ("facet-" + hashlib.sha256(paper_id.encode()).hexdigest() + ".lock")
+    # Guard duplicate requests for this paper across threads and CLI processes.
+    # Network work must not hold the shared facets-file write lock.
+    with exclusive_lock(paper_lock):
         records = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else {}
         if not force and records.get(paper_id, {}).get("status") == "ready" \
                 and records[paper_id].get("source") == source:
             return records[paper_id], True
         record = heuristic(paper) if provider == "heuristic" else model_extract(paper, provider, model)
-        records[paper_id] = record
-        temporary = PATH.with_suffix(".tmp")
-        temporary.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        temporary.replace(PATH)
+        with exclusive_lock(PATH.with_suffix(".lock")):
+            records = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else {}
+            records[paper_id] = record
+            temporary = PATH.with_suffix(".tmp")
+            temporary.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            temporary.replace(PATH)
         return record, False
 
 

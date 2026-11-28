@@ -38,7 +38,22 @@ def save_papers(domain_id, papers):
     with exclusive_lock(lock_path):
         current = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
         by_id = {p["paper_id"]: p for p in current}
-        by_id.update({p["paper_id"]: p for p in papers})
+        for paper in papers:
+            previous = by_id.get(paper["paper_id"], {})
+            merged = {**previous, **paper}
+            # A collector may have started before another writer filled this abstract.
+            if previous.get("abstract") and not (paper.get("abstract") or "").strip():
+                merged["abstract"] = previous["abstract"]
+            if "abstract" in merged:
+                merged["has_abstract"] = bool((merged["abstract"] or "").strip())
+            for field in ("cache_sources", "retrieval_hits"):
+                if field in previous or field in paper:
+                    combined = list(previous.get(field) or [])
+                    for value in paper.get(field) or []:
+                        if value not in combined:
+                            combined.append(value)
+                    merged[field] = combined
+            by_id[paper["paper_id"]] = merged
         tmp = path.with_suffix(".tmp")
         tmp.write_text(json.dumps(list(by_id.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         tmp.replace(path)

@@ -6706,16 +6706,21 @@
       "Albert Cardona",
       "Marta Zlatic"
     ],
-    "abstract": "",
+    "abstract": "Natural events present multiple types of sensory cues, each detected by a specialized sensory modality. Combining information from several modalities is essential for the selection of appropriate actions. Key to understanding multimodal computations is determining the structural patterns of multimodal convergence and how these patterns contribute to behaviour. Modalities could converge early, late or at multiple levels in the sensory processing hierarchy. Here we show that combining mechanosensory and nociceptive cues synergistically enhances the selection of the fastest mode of escape locomotion in Drosophila larvae. In an electron microscopy volume that spans the entire insect nervous system, we reconstructed the multisensory circuit supporting the synergy, spanning multiple levels of the sensory processing hierarchy. The wiring diagram revealed a complex multilevel multimodal convergence architecture. Using behavioural and physiological studies, we identified functionally connected circuit nodes that trigger the fastest locomotor mode, and others that facilitate it, and we provide evidence that multiple levels of multimodal integration contribute to escape mode selection. We propose that the multilevel multimodal convergence architecture may be a general feature of multisensory circuits enabling complex input–output functions and selective tuning to ecologically relevant combinations of cues. Combining neural manipulation in freely behaving animals, physiological studies and electron microscopy reconstruction in the Drosophila larva identifies a complex multilsensory circuit involved in the selection of larval escape modes that exhibits a multilevel multimodal convergence architecture. When making decisions, animals must integrate diverse sensory stimuli but whether multi-modal sensory information is combined early or late during information processing is largely unknown. Using neural manipulation in freely behaving animals, combined with physiological studies and electron microscopy reconstruction, Marta Zlatic and colleagues have tracked all 138 neurons — among many thousands — that allow the Drosophila larva to escape mechanical or nociceptive stimuli. They map full functional connectivity at single-synapse resolution. The resulting connectome reveals a complex multilevel convergence architecture in which the two signalling pathways converge and interact at every stage, from sensory neurons to interneurons and motor neurons, which increases both the sensitivity of the system and the richness of its input–output functions. The availability of this multisensory circuit in a genetically tractable model system provides a resource for investigating multiple brain and nerve cord pathway interactions.",
     "paper_id": "doi:10.1038/nature14297",
     "source_id": "ZDk3RkVDQkE4QUU",
     "cache_sources": [
       "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/action_selection"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/nature14297?error=cookies_not_supported&code=370232d4-40f6-418a-a0f5-b0995497ea3f",
+      "retrieved_at": "2026-11-28T14:10:08.059360+00:00"
+    }
   },
   {
     "title": "Cortical mechanisms of action selection: the affordance competition hypothesis",
@@ -6795,16 +6800,21 @@
       "Anthony Leonardo",
       "Gwyneth M Card"
     ],
-    "abstract": "",
+    "abstract": "In Drosophila melanogaster, descending interneurons known as giant fibers (GFs) are associated with escape behavior. The authors demonstrate that a synthetic looming predator stimulus can trigger GF-mediated short escape and parallel circuit–mediated long escape modes, and the relative spike timing between these circuits determines which escape mode is elicited. We discovered a bimodal behavior in the genetically tractable organism Drosophila melanogaster that allowed us to directly probe the neural mechanisms of an action selection process. When confronted by a predator-mimicking looming stimulus, a fly responds with either a long-duration escape behavior sequence that initiates stable flight or a distinct, short-duration sequence that sacrifices flight stability for speed. Intracellular recording of the descending giant fiber (GF) interneuron during head-fixed escape revealed that GF spike timing relative to parallel circuits for escape actions determined which of the two behavioral responses was elicited. The process was well described by a simple model in which the GF circuit has a higher activation threshold than the parallel circuits, but can override ongoing behavior to force a short takeoff. Our findings suggest a neural mechanism for action selection in which relative activation timing of parallel circuits creates the appropriate motor output.",
     "paper_id": "doi:10.1038/nn.3741",
     "source_id": "ZDhHRUVERUNDREc",
     "cache_sources": [
       "data/acemap_cache/b2277e08e50e1cc4f06c63f59fb49b7bbbb6ff538549604258f6af9af125d82b.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/action_selection"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/nn.3741?error=cookies_not_supported&code=3e6351b4-9c03-4fa8-a0b0-93550f09e3c9",
+      "retrieved_at": "2026-11-28T14:10:08.928473+00:00"
+    }
   },
   {
     "title": "The Anterior Cingulate Cortex Predicts Future States to Mediate Model-Based Action Selection",
@@ -7283,13 +7293,18 @@
       "L. A. Prashanth",
       "Mohammad Ghavamzadeh"
     ],
-    "abstract": "",
+    "abstract": "In many sequential decision-making problems we may want to manage risk by minimizing some measure of variability in rewards in addition to maximizing a standard criterion. Variance related risk measures are among the most common risk-sensitive criteria in finance and operations research. However, optimizing many such criteria is known to be a hard problem. In this paper, we consider both discounted and average reward Markov decision processes. For each formulation, we first define a measure of variability for a policy, which in turn gives us a set of risk-sensitive criteria to optimize. For each of these criteria, we derive a formula for computing its gradient. We then devise actor-critic algorithms that operate on three timescales—a TD critic on the fastest timescale, a policy gradient (actor) on the intermediate timescale, and a dual ascent for Lagrange multipliers on the slowest timescale. In the discounted setting, we point out the difficulty in estimating the gradient of the variance of the return and incorporate simultaneous perturbation approaches to alleviate this. The average setting, on the other hand, allows for an actor update using compatible features to estimate the gradient of the variance. We establish the convergence of our algorithms to locally risk-sensitive optimal policies. Finally, we demonstrate the usefulness of our algorithms in a traffic signal control application.",
     "paper_id": "doi:10.1007/s10994-016-5569-5",
     "source_id": "ZDlHREFGQ0Q4R0c",
     "cache_sources": [
       "data/acemap_cache/40b512b98a2ed1918fc1537e7e91cd6022ffba6a205477701723d97972b5d5c0.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10994-016-5569-5?error=cookies_not_supported&code=3af811c1-5367-4468-b321-37cf051e2847",
+      "retrieved_at": "2026-11-28T14:10:18.266674+00:00"
+    }
   },
   {
     "title": "Stackelberg Actor-Critic: Game-Theoretic Reinforcement Learning Algorithms",

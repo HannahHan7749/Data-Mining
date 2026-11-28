@@ -9,7 +9,7 @@ def _fetch_plan(domain_id, query, requests, *, online=False, proxy=None):
     """Keep every Acemap candidate and record which query brought it in."""
     client = Client(mode="online" if online else "cache", proxy=proxy)
     records = {p["paper_id"]: p for p in get_papers(domain_id)}
-    count, errors, completed, changed = 0, [], [], False
+    count, errors, completed, updated = 0, [], [], set()
     for request in requests:
         term, page = request["term"], request["page"]
         try:
@@ -36,14 +36,14 @@ def _fetch_plan(domain_id, query, requests, *, online=False, proxy=None):
                 records[key] = {**(previous or {}), **item, "cache_sources": sources,
                                 "retrieval_hits": hits}
                 count += 1
-                changed = True
+                updated.add(key)
             elif len(sources) != len(previous.get("cache_sources", [])) or len(hits) != len(previous.get("retrieval_hits", [])):
                 records[key] = {**previous, "cache_sources": sources, "retrieval_hits": hits}
-                changed = True
+                updated.add(key)
     if not completed and not records:
         raise RuntimeError("Acemap 未返回可保存论文：" + "; ".join(x["error"] for x in errors[:2]))
-    if changed:
-        save_papers(domain_id, list(records.values()))
+    if updated:
+        save_papers(domain_id, [records[key] for key in updated])
     return {"domain_id": domain_id, "query": query, "new_papers": count,
             "total": len(records), "planned_requests": requests, "completed_requests": completed,
             "errors": errors, "message": "领域快照已保存；已有论文按稳定 ID 去重"}

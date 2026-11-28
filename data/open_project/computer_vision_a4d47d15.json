@@ -279,16 +279,21 @@
       "Daniel Riordan",
       "J. L. Walsh"
     ],
-    "abstract": "",
+    "abstract": "Deep Learning has pushed the limits of what was possible in the domain of Digital Image Processing. However, that is not to say that the traditional computer vision techniques which had been undergoing progressive development in years prior to the rise of DL have become obsolete. This paper will analyse the benefits and drawbacks of each approach. The aim of this paper is to promote a discussion on whether knowledge of classical computer vision techniques should be maintained. The paper will also explore how the two sides of computer vision can be combined. Several recent hybrid methodologies are reviewed which have demonstrated the ability to improve computer vision performance and to tackle problems not suited to Deep Learning. For example, combining traditional computer vision techniques with Deep Learning has been popular in emerging domains such as Panoramic Vision and 3D vision for which Deep Learning models have not yet been fully optimised.",
     "paper_id": "doi:10.1007/978-3-030-17795-9_10",
     "source_id": "ZDlHQjdEODlBR0c",
     "cache_sources": [
       "data/acemap_cache/154c8f48f28fafe62eca2a9d03203186615c97d968b939f9fdbf93944d3fc8e7.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/computer_vision"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17795-9_10?error=cookies_not_supported&code=1d300655-7304-456c-acfe-36f06490120d",
+      "retrieved_at": "2026-11-28T14:10:56.840666+00:00"
+    }
   },
   {
     "title": "2017 IEEE International Conference on Computer Vision (ICCV)",
@@ -479,16 +484,21 @@
       "Daxing Li",
       "Canwei Wang"
     ],
-    "abstract": "",
+    "abstract": "Clustering is an efficient way to group data into different classes on basis of the internal and previously unknown schemes inherent of the data. With the development of the location based positioning devices, more and more moving objects are traced and their trajectories are recorded. Therefore, moving object trajectory clustering undoubtedly becomes the focus of the study in moving object data mining. To provide an overview, we survey and summarize the development and trend of moving object clustering and analyze typical moving object clustering algorithms presented in recent years. In this paper, we firstly summarize the strategies and implement processes of classical moving object clustering algorithms. Secondly, the measures which can determine the similarity/dissimilarity between two trajectories are discussed. Thirdly, the validation criteria are analyzed for evaluating the performance and efficiency of clustering algorithms. Finally, some application scenarios are point out for the potential application in future. It is hope that this research will serve as the steppingstone for those interested in advancing moving object mining.",
     "paper_id": "doi:10.1007/s10462-016-9477-7",
     "source_id": "ZDlBOTlHRzdCRjc",
     "cache_sources": [
       "data/acemap_cache/e8e464ea084920a1f0d8429669190bae4df09eebbc7b7e57f4fdb5494b0a3343.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/moving_object"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10462-016-9477-7?error=cookies_not_supported&code=8d2c755f-c4c0-4865-99a6-86cc8d22e20f",
+      "retrieved_at": "2026-11-28T14:11:03.085563+00:00"
+    }
   },
   {
     "title": "Unsupervised Moving Object Detection via Contextual Information Separation",
@@ -948,16 +958,21 @@
       "Qingming Huang",
       "Qi Tian"
     ],
-    "abstract": "",
+    "abstract": "With the advantage of high mobility, Unmanned Aerial Vehicles (UAVs) are used to fuel numerous important applications in computer vision, delivering more efficiency and convenience than surveillance cameras with fixed camera angle, scale and view. However, very limited UAV datasets are proposed, and they focus only on a specific task such as visual tracking or object detection in relatively constrained scenarios. Consequently, it is of great importance to develop an unconstrained UAV benchmark to boost related researches. In this paper, we construct a new UAV benchmark focusing on complex scenarios with new level challenges. Selected from 10 hours raw videos, about 80, 000 representative frames are fully annotated with bounding boxes as well as up to 14 kinds of attributes ( e.g. , weather condition, flying altitude, camera view, vehicle category, and occlusion) for three fundamental computer vision tasks: object detection, single object tracking, and multiple object tracking. Then, a detailed quantitative study is performed using most recent state-of-the-art algorithms for each task. Experimental results show that the current state-of-the-art methods perform relative worse on our dataset, due to the new challenges appeared in UAV based real scenes, e.g. , high density, small object, and camera motion. To our knowledge, our work is the first time to explore such issues in unconstrained scenes comprehensively. The dataset and all the experimental results are available in https://sites.google.com/site/daviddo0323/ .",
     "paper_id": "doi:10.1007/978-3-030-01249-6_23",
     "source_id": "ZDlHRDlFRUU5N0E",
     "cache_sources": [
       "data/acemap_cache/1cc50f50245fce50095ff2939010d70408105f9c8a8185f060892a95f731315f.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/detection_and_tracking"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-01249-6_23?error=cookies_not_supported&code=a803f1a5-b628-4842-9803-f1ad3d3f4d73",
+      "retrieved_at": "2026-11-28T14:11:04.312066+00:00"
+    }
   },
   {
     "title": "Vision-Based Anti-UAV Detection and Tracking",
@@ -1092,16 +1107,21 @@
       "J. Maiti",
       "Pabitra Mitra"
     ],
-    "abstract": "",
+    "abstract": "Object detection and tracking is one of the most important and challenging branches in computer vision, and have been widely applied in various fields, such as health-care monitoring, autonomous driving, anomaly detection, and so on. With the rapid development of deep learning (DL) networks and GPU’s computing power, the performance of object detectors and trackers has been greatly improved. To understand the main development status of object detection and tracking pipeline thoroughly, in this survey, we have critically analyzed the existing DL network-based methods of object detection and tracking and described various benchmark datasets. This includes the recent development in granulated DL models. Primarily, we have provided a comprehensive overview of a variety of both generic object detection and specific object detection models. We have enlisted various comparative results for obtaining the best detector, tracker, and their combination. Moreover, we have listed the traditional and new applications of object detection and tracking showing its developmental trends. Finally, challenging issues, including the relevance of granular computing, in the said domain are elaborated as a future scope of research, together with some concerns. An extensive bibliography is also provided.",
     "paper_id": "doi:10.1007/s10489-021-02293-7",
     "source_id": "ZEE4Q0JDRThHOEU",
     "cache_sources": [
       "data/acemap_cache/1cc50f50245fce50095ff2939010d70408105f9c8a8185f060892a95f731315f.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/detection_and_tracking"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10489-021-02293-7?error=cookies_not_supported&code=5452742f-53de-4cce-8480-68f73d7b7fc4",
+      "retrieved_at": "2026-11-28T14:11:06.036206+00:00"
+    }
   },
   {
     "title": "Detection and tracking of pedestrians and vehicles using roadside LiDAR sensors",
@@ -1930,16 +1950,21 @@
       "Garrett Warnell",
       "Peter Stone"
     ],
-    "abstract": "",
+    "abstract": "Moving in complex environments is an essential capability of intelligent mobile robots. Decades of research and engineering have been dedicated to developing sophisticated navigation systems to move mobile robots from one point to another. Despite their overall success, a recently emerging research thrust is devoted to developing machine learning techniques to address the same problem, based in large part on the success of deep learning. However, to date, there has not been much direct comparison between the classical and emerging paradigms to this problem. In this article, we survey recent works that apply machine learning for motion planning and control in mobile robot navigation, within the context of classical navigation systems. The surveyed works are classified into different categories, which delineate the relationship of the learning approaches to classical methods. Based on this classification, we identify common challenges and promising future directions.",
     "paper_id": "doi:10.1007/s10514-022-10039-8",
     "source_id": "ZEI5OTdGQjdFQUM",
     "cache_sources": [
       "data/acemap_cache/437b678f21bbd861f6ce42209d41e4c8e48d56d1a5faf0116cbfbf661b63ae4c.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/robot_navigation"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10514-022-10039-8?error=cookies_not_supported&code=5a9c5322-f9cb-44b6-aed8-d722276ff623",
+      "retrieved_at": "2026-11-28T14:11:12.368354+00:00"
+    }
   },
   {
     "title": "Socially compliant mobile robot navigation via inverse reinforcement learning",
@@ -2353,13 +2378,18 @@
     "authors": [
       "M T"
     ],
-    "abstract": "",
+    "abstract": "Self-Driving car, a car capable of sensing its surrounding and moving on its own through traffic and other obstacles with minimum or no human input. This is the current upcoming technology in the automobile industry and even though it has been discussed and worked on for a long time, it was successfully manufactured by TESLA. In recent years, these cars began to roll out in foreign markets as private and public vehicles(taxis etc.). Many companies like Waymo, UBER, Nissan, Nvidia are involved in this product development. With this type of car, the whole automotive transportation’s safety, security, efficiency is increased and the human errors can be eradicated whilst the drive is made to its best. This project has infused the idea of traffic signal responsing which is absent in the current models and the above mentioned advantages can be achieved with much more ease and at a low cost. This type of system can bring a revolution in transporting for differently abled people and also help blind people travel independently.",
     "paper_id": "doi:10.37200/ijpr/v24i5/pr201704",
     "source_id": "ZEE3OENCR0M3QUE",
     "cache_sources": [
       "data/acemap_cache/ff4d713d835268b391a49b53b4146471a374f18d30cec11a0fb3603d4860c8cd.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W3015495033",
+      "retrieved_at": "2026-11-28T14:09:47.409752+00:00"
+    }
   },
   {
     "title": "Vision Based Lane Detection for Self-Driving Car",
@@ -2720,13 +2750,18 @@
       "Chris Lovett",
       "Ashish Kapoor"
     ],
-    "abstract": "",
+    "abstract": "Developing and testing algorithms for autonomous vehicles in real world is an expensive and time consuming process. Also, in order to utilize recent advances in machine intelligence and deep learning we need to collect a large amount of annotated training data in a variety of conditions and environments. We present a new simulator built on Unreal Engine that offers physically and visually realistic simulations for both of these goals. Our simulator includes a physics engine that can operate at a high frequency for real-time hardware-in-the-loop (HITL) simulations with support for popular protocols (e.g. MavLink). The simulator is designed from the ground up to be extensible to accommodate new types of vehicles, hardware platforms and software protocols. In addition, the modular design enables various components to be easily usable independently in other projects. We demonstrate the simulator by first implementing a quadrotor as an autonomous vehicle and then experimentally comparing the software components with real-world flights.",
     "paper_id": "doi:10.1007/978-3-319-67361-5_40",
     "source_id": "ZDlEOENDQkVGREI",
     "cache_sources": [
       "data/acemap_cache/7bd73b6ef04ad17a51f694607683a56145fe8e5dddf8ce56423414a15dee03cb.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-67361-5_40?error=cookies_not_supported&code=bf62d719-eba1-4d86-b244-1af2a4865c86",
+      "retrieved_at": "2026-11-28T14:11:17.875490+00:00"
+    }
   },
   {
     "title": "Sensor and Sensor Fusion Technology in Autonomous Vehicles: A Review",
