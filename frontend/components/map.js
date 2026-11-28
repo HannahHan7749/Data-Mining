@@ -1,7 +1,7 @@
 const views = new WeakMap();
 const NS = 'http://www.w3.org/2000/svg';
-const modeLabels = {overall: '整体相近', other_methods: '同问题的其他解法',
-  other_applications: '同方法的其他应用', author_hops: '同作者及合作者的工作'};
+const modeLabels = {overall: '整体相近', other_methods: '相近问题的不同方法',
+  other_applications: '相近方法的其他应用', author_hops: '同作者及合作者的工作'};
 
 export function renderMap(element, data, {onSelect, papers = [], selectedId = '', highlightedIds = [],
   visibleIds = null, mode = ''} = {}) {

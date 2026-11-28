@@ -1,0 +1,3385 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=clustering+algorithms&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "clustering algorithms",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-28T13:21:59.126505+00:00",
+  "response_sha256": "beaeecfa06ee2530ca24e56602f8b7fc84d14b7fc3dda60dac67a1cf4ca278af",
+  "response": {
+    "results": [
+      {
+        "id": "ZDk4Q0E5QUE3RUU",
+        "title": "Survey of Clustering Algorithms",
+        "doi": "10.1109/tnn.2005.845141",
+        "display_name": "Survey of Clustering Algorithms",
+        "publication_year": 2005,
+        "publication_date": "2005-05-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/tnn.2005.845141",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5N0Y3R0JH",
+            "display_name": "IEEE Transactions on Neural Networks",
+            "issn_l": "1045-9227",
+            "issn": [
+              "1045-9227",
+              "1941-0093"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://axon.cs.byu.edu/Dan/678/papers/Cluster/Xu.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdFQkNBQzc",
+              "display_name": "Rui Xu",
+              "orcid": "https://orcid.org/0000-0003-0516-3629"
+            },
+            "institutions": [
+              {
+                "id": "UDk3QUY5RkU3",
+                "display_name": "Missouri University of Science and Technology",
+                "ror": "https://ror.org/00scwqd12",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QUY5RkU3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "R. Xu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, University of Missouri, Rolla, Rolla, MO, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3R0ZDR0JHRkE",
+              "display_name": "D. WunschII",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk3QUY5RkU3",
+                "display_name": "Missouri University of Science and Technology",
+                "ror": "https://ror.org/00scwqd12",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QUY5RkU3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "D. WunschII",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical and Computer Engineering, University of Missouri, Rolla, Rolla, MO, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 6002,
+        "topics": [
+          {
+            "id": "YTg4OURH",
+            "display_name": "Algorithms and Data Compression",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9994,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0NF",
+            "display_name": "Face and Expression Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9963,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Confusion",
+            "id": "cmw1M3Z5a3ovanZ1bTF6cHZ1",
+            "keyword": null,
+            "score": 0.6067843
+          },
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.60557014
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.79077137
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7476811
+          },
+          {
+            "id": "SjhFQ0ZDRzdHNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q322212",
+            "display_name": "Travelling salesman problem",
+            "level": 2,
+            "score": 0.68860644
+          },
+          {
+            "id": "SjlFRjg4Qjc3RkQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q557945",
+            "display_name": "Confusion",
+            "level": 2,
+            "score": 0.6067843
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.60557014
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.57965815
+          },
+          {
+            "id": "SjhBRDhHRUJEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1729295",
+            "display_name": "Variety (cybernetics)",
+            "level": 2,
+            "score": 0.56201595
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.47817498
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.44419792
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.42429876
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.42198002
+          },
+          {
+            "id": "SjhEQkZERENBRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q367351",
+            "display_name": "Cluster (spacecraft)",
+            "level": 2,
+            "score": 0.41155332
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.3096007
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.14708221
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEU4Q0JB",
+            "wikidata": "https://www.wikidata.org/wiki/Q41630",
+            "display_name": "Psychoanalysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Data analysis plays an indispensable role for understanding various phenomena. Cluster analysis, primitive exploration with little or no prior knowledge, consists of research developed across a wide variety of communities. The diversity, on one hand, equips us with many tools. On the other hand, the profusion of options causes confusion. We survey clustering algorithms for data sets appearing in statistics, computer science, and machine learning, and illustrate their applications in some benchmark data sets, the traveling salesman problem, and bioinformatics, a new field attracting intensive efforts. Several tightly related topics, proximity measure, and cluster validation, are also discussed.",
+        "cite_info": {
+          "GB/T 7714": "Xu R, WunschII D. Survey of Clustering Algorithms[J]. IEEE Transactions on Neural Networks, 2005, 16(3): 645-678.",
+          "MLA": "Xu, R, and D. WunschII. \"Survey of Clustering Algorithms.\" IEEE Transactions on Neural Networks 16.3 (2005): 645-678.",
+          "APA": "Xu, R.,  & WunschII, D. (2005). Survey of Clustering Algorithms. IEEE Transactions on Neural Networks, 16(3), 645-678.",
+          "BibTeX": "@article{10.1109/tnn.2005.845141,\n  title={Survey of Clustering Algorithms},\n  author={Xu, Rui and WunschII, D.},\n  journal={IEEE Transactions on Neural Networks},\n  volume={16},\n  issue={3},\n  pages={645--678},\n  year={2005},\n}"
+        },
+        "biblio": {
+          "volume": "16",
+          "issue": "3",
+          "first_page": "645",
+          "last_page": "678"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 312
+      },
+      {
+        "id": "ZDg4OUZGN0dERjk",
+        "title": "A Comprehensive Survey of Clustering Algorithms",
+        "doi": "10.1007/s40745-015-0040-1",
+        "display_name": "A Comprehensive Survey of Clustering Algorithms",
+        "publication_year": 2015,
+        "publication_date": "2015-06-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s40745-015-0040-1",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007%2Fs40745-015-0040-1.pdf",
+          "source": {
+            "id": "WjlFREM3REFCQUQ",
+            "display_name": "Annals of Data Science",
+            "issn_l": "2198-5804",
+            "issn": [
+              "2198-5804",
+              "2198-5812"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs40745-015-0040-1.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REZCQUFERzc",
+              "display_name": "Dongkuan Xu",
+              "orcid": "https://orcid.org/0000-0002-1456-9658"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4REM3QUY",
+                "display_name": "University of Chinese Academy of Sciences",
+                "ror": "https://ror.org/05qbk4x57",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRjk3QURE",
+                  "UEI5ODc4REM3QUY"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dongkuan Xu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Mathematical Sciences, University of Chinese Academy of Sciences, Beijing, 100049, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QTlGRDhBN0c",
+              "display_name": "Yingjie Tian",
+              "orcid": "https://orcid.org/0000-0002-4675-0398"
+            },
+            "institutions": [
+              {
+                "id": "UDhHRjk3QURE",
+                "display_name": "Chinese Academy of Sciences",
+                "ror": "https://ror.org/034t30j35",
+                "country_code": "CN",
+                "type": "government",
+                "lineage": [
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yingjie Tian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Research Center on Fictitious Economy & Data Science, Chinese Academy of Sciences, Beijing, 100190, China"
+            ]
+          }
+        ],
+        "cited_by_count": 1720,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0RC",
+            "display_name": "Complex Network Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9978,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Q0M3",
+            "display_name": "Text and Document Classification Technologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9929,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.90973115
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6417958
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.56235766
+          },
+          {
+            "id": "SjhFOTg5NzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q5511111",
+            "display_name": "Fuzzy clustering",
+            "level": 3,
+            "score": 0.4954492
+          },
+          {
+            "id": "SkRCQ0JBOEJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q162942",
+            "display_name": "Intersection (aeronautics)",
+            "level": 2,
+            "score": 0.47111323
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.43707064
+          },
+          {
+            "id": "SkFBRTdCRDdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q5014717",
+            "display_name": "CURE data clustering algorithm",
+            "level": 4,
+            "score": 0.4107967
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.33764425
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.31837898
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.09577757
+          },
+          {
+            "id": "SjhCREdFRkJDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3798668",
+            "display_name": "Aerospace engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Xu D, Tian Y. A Comprehensive Survey of Clustering Algorithms[J]. Annals of Data Science, 2015, 2(2): 165-193.",
+          "MLA": "Xu, D, and Yingjie Tian. \"A Comprehensive Survey of Clustering Algorithms.\" Annals of Data Science 2.2 (2015): 165-193.",
+          "APA": "Xu, D.,  & Tian, Y. (2015). A Comprehensive Survey of Clustering Algorithms. Annals of Data Science, 2(2), 165-193.",
+          "BibTeX": "@article{10.1007/s40745-015-0040-1,\n  title={A Comprehensive Survey of Clustering Algorithms},\n  author={Xu, Dongkuan and Tian, Yingjie},\n  journal={Annals of Data Science},\n  volume={2},\n  issue={2},\n  pages={165--193},\n  year={2015},\n}"
+        },
+        "biblio": {
+          "volume": "2",
+          "issue": "2",
+          "first_page": "165",
+          "last_page": "193"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 145
+      },
+      {
+        "id": "ZDlHREE4RUJDQkQ",
+        "title": "Clustering algorithms: A comparative approach",
+        "doi": "10.1371/journal.pone.0210236",
+        "display_name": "Clustering algorithms: A comparative approach",
+        "publication_year": 2019,
+        "publication_date": "2019-01-15",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1371/journal.pone.0210236",
+          "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0210236&type=printable",
+          "source": {
+            "id": "Wjk3OUFGOERHRg",
+            "display_name": "PLoS ONE",
+            "issn_l": "1932-6203",
+            "issn": [
+              "1932-6203"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOENFN0Q",
+            "host_organization_name": "Public Library of Science",
+            "host_organization_lineage": [
+              "V0JBODdBOENFN0Q"
+            ],
+            "host_organization_lineage_names": [
+              "Public Library of Science"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0210236&type=printable",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUJERUc3OEY",
+              "display_name": "Mayra Z. Rodriguez",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Mayra Z. Rodriguez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Mathematics and Computer Science, University of São Paulo, São Carlos, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RURDOUY3Q0U",
+              "display_name": "César H. Comin",
+              "orcid": "https://orcid.org/0000-0003-1207-4982"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUc3Rzc5OA",
+                "display_name": "Universidade Federal de São Carlos",
+                "ror": "https://ror.org/00qdc6m37",
+                "country_code": "BR",
+                "type": "education",
+                "lineage": [
+                  "UDhFRUc3Rzc5OA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Cesar H. Comin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Federal University of São Carlos, São Carlos, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJCQ0E3N0I",
+              "display_name": "Dalcimar Casanova",
+              "orcid": "https://orcid.org/0000-0002-1905-4602"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RkFEOEE4Rjk",
+                "display_name": "Universidade Tecnológica Federal do Paraná",
+                "ror": "https://ror.org/002v2kq79",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RkFEOEE4Rjk"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Dalcimar Casanova",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Federal University of Technology, Paraná, Paraná, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUI5OEFCRkQ",
+              "display_name": "Odemir Martinez Bruno",
+              "orcid": "https://orcid.org/0000-0002-2945-1556"
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Odemir M. Bruno",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "São Carlos Institute of Physics, University of São Paulo, São Carlos, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUI5REFBR0U",
+              "display_name": "Diego R. Amancio",
+              "orcid": "https://orcid.org/0000-0002-3422-5166"
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Diego R. Amancio",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Mathematics and Computer Science, University of São Paulo, São Carlos, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0I5OUZFRkQ",
+              "display_name": "Luciano da Fontoura Costa",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Luciano da F. Costa",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "São Carlos Institute of Physics, University of São Paulo, São Carlos, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDhGQzhDQUc",
+              "display_name": "Francisco A. Rodrigues",
+              "orcid": "https://orcid.org/0000-0002-0145-5571"
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Francisco A. Rodrigues",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Mathematics and Computer Science, University of São Paulo, São Carlos, São Paulo, Brazil"
+            ]
+          }
+        ],
+        "cited_by_count": 552,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9959,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Rzc4",
+            "display_name": "Bayesian Methods and Mixture Models",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Implementation",
+            "id": "cmw1M3Z5a3ovcHR3c2x0bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.4342385
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.8451985
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.79306936
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.5546938
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.515724
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5136044
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4412716
+          },
+          {
+            "id": "SjlERThBN0ND",
+            "wikidata": "https://www.wikidata.org/wiki/Q245962",
+            "display_name": "Implementation",
+            "level": 2,
+            "score": 0.4342385
+          },
+          {
+            "id": "SkY4RzhFOEdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q628760",
+            "display_name": "Selection (genetic algorithm)",
+            "level": 2,
+            "score": 0.43156314
+          },
+          {
+            "id": "Sjk4OTc3Q0NH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7451068",
+            "display_name": "Sensitivity (control systems)",
+            "level": 2,
+            "score": 0.42888898
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.4267044
+          },
+          {
+            "id": "SjhERzlDRjdFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q245748",
+            "display_name": "Random forest",
+            "level": 2,
+            "score": 0.41438222
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlCQTlEOUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q126095",
+            "display_name": "Electronic engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Many real-world systems can be studied in terms of pattern recognition tasks, so that proper use (and understanding) of machine learning methods in practical applications becomes essential. While many classification methods have been proposed, there is no consensus on which methods are more suitable for a given dataset. As a consequence, it is important to comprehensively compare methods in many possible scenarios. In this context, we performed a systematic comparison of 9 well-known clustering methods available in the R language assuming normally distributed data. In order to account for the many possible variations of data, we considered artificial datasets with several tunable properties (number of classes, separation between classes, etc). In addition, we also evaluated the sensitivity of the clustering methods with regard to their parameters configuration. The results revealed that, when considering the default configurations of the adopted methods, the spectral approach tended to present particularly good performance. We also found that the default configuration of the adopted implementations was not always accurate. In these cases, a simple approach based on random selection of parameters values proved to be a good alternative to improve the performance. All in all, the reported approach provides subsidies guiding the choice of clustering algorithms.",
+        "cite_info": {
+          "GB/T 7714": "Rodriguez M Z, Comin C H, Casanova D, et al. Clustering algorithms: A comparative approach[J]. PLoS ONE, 2019, 14(1): e0210236-e0210236.",
+          "MLA": "Rodriguez, M Z, et al. \"Clustering algorithms: A comparative approach.\" PLoS ONE 14.1 (2019): e0210236-e0210236.",
+          "APA": "Rodriguez, M. Z., Comin, C. H., Casanova, D., Bruno, O. M., Amancio, D. R., Costa, L. d. F.,  & Rodrigues, F. A. (2019). Clustering algorithms: A comparative approach. PLoS ONE, 14(1), e0210236-e0210236.",
+          "BibTeX": "@article{10.1371/journal.pone.0210236,\n  title={Clustering algorithms: A comparative approach},\n  author={Rodriguez, Mayra Z. and Comin, César H. and Casanova, Dalcimar and Bruno, Odemir Martinez and Amancio, Diego R. and Costa, Luciano da Fontoura and Rodrigues, Francisco A.},\n  journal={PLoS ONE},\n  volume={14},\n  issue={1},\n  pages={e0210236--e0210236},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "14",
+          "issue": "1",
+          "first_page": "e0210236",
+          "last_page": "e0210236"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj",
+          "pubmed"
+        ],
+        "referenced_works_count": 113
+      },
+      {
+        "id": "ZEI5QzlDOTg5QUE",
+        "title": "Clustering Algorithms.",
+        "doi": "10.2307/2286880",
+        "display_name": "Clustering Algorithms.",
+        "publication_year": 1976,
+        "publication_date": "1976-12-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.2307/2286880",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBR0JFQUREQUY",
+            "display_name": "Journal of the American Statistical Association",
+            "issn_l": "0162-1459",
+            "issn": [
+              "0162-1459",
+              "1537-274X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RThBQ0c5RUc",
+              "display_name": "A. D. Gordon",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "A. D. Gordon",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzlFQjk3RUQ",
+              "display_name": "J. A. Hartigan",
+              "orcid": "https://orcid.org/0000-0001-9126-9555"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "John A. Hartigan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 2641,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.7098,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.6159089
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5143748
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.42489758
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3083271
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Gordon A D, Hartigan J A. Clustering Algorithms.[J]. Journal of the American Statistical Association, 1976, 71(356): 1000-1000.",
+          "MLA": "Gordon, A D, and J. A. Hartigan. \"Clustering Algorithms..\" Journal of the American Statistical Association 71.356 (1976): 1000-1000.",
+          "APA": "Gordon, A. D.,  & Hartigan, J. A. (1976). Clustering Algorithms.. Journal of the American Statistical Association, 71(356), 1000-1000.",
+          "BibTeX": "@article{10.2307/2286880,\n  title={Clustering Algorithms.},\n  author={Gordon, A. D. and Hartigan, J. A.},\n  journal={Journal of the American Statistical Association},\n  volume={71},\n  issue={356},\n  pages={1000--1000},\n  year={1976},\n}"
+        },
+        "biblio": {
+          "volume": "71",
+          "issue": "356",
+          "first_page": "1000",
+          "last_page": "1000"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEE3RzdDQjc4OUU",
+        "title": "A survey of density based clustering algorithms",
+        "doi": "10.1007/s11704-019-9059-3",
+        "display_name": "A survey of density based clustering algorithms",
+        "publication_year": 2020,
+        "publication_date": "2020-09-29",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s11704-019-9059-3",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc5QThCN0I",
+            "display_name": "Frontiers of Computer Science",
+            "issn_l": "2095-2228",
+            "issn": [
+              "2095-2228",
+              "2095-2236"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBODhGRkc",
+            "host_organization_name": "Higher Education Press",
+            "host_organization_lineage": [
+              "V0JBODdBODhGRkc"
+            ],
+            "host_organization_lineage_names": [
+              "Higher Education Press"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUJGQTk4Qzg",
+              "display_name": "Panthadeep Bhattacharjee",
+              "orcid": "https://orcid.org/0000-0002-2849-2161"
+            },
+            "institutions": [
+              {
+                "id": "UDhBOEVEOTg3RDc",
+                "display_name": "Indian Institute of Technology Guwahati",
+                "ror": "https://ror.org/0022nd079",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBOEVEOTg3RDc"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Panthadeep Bhattacharjee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Indian Institute of Technology, Guwahati, 781039, India"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkNCOTdHQTc",
+              "display_name": "Pinaki Mitra",
+              "orcid": "https://orcid.org/0000-0002-8254-8234"
+            },
+            "institutions": [
+              {
+                "id": "UDhBOEVEOTg3RDc",
+                "display_name": "Indian Institute of Technology Guwahati",
+                "ror": "https://ror.org/0022nd079",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBOEVEOTg3RDc"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Pinaki Mitra",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering, Indian Institute of Technology, Guwahati, 781039, India"
+            ]
+          }
+        ],
+        "cited_by_count": 195,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0RC",
+            "display_name": "Complex Network Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9941,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4ODdE",
+            "display_name": "Data Management and Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9898,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7523183
+          },
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.7436146
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.5336113
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.5148953
+          },
+          {
+            "id": "SjhBRDhHRUJEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1729295",
+            "display_name": "Variety (cybernetics)",
+            "level": 2,
+            "score": 0.5064608
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.43707368
+          },
+          {
+            "id": "SjlFRUZGN0NDODg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1713",
+            "display_name": "Citation",
+            "level": 2,
+            "score": 0.43510392
+          },
+          {
+            "id": "SkNGREI5OUFB",
+            "wikidata": "https://www.wikidata.org/wiki/Q8269924",
+            "display_name": "Taxonomy (biology)",
+            "level": 2,
+            "score": 0.41099498
+          },
+          {
+            "id": "SjlFRjdCOUY5OEc",
+            "wikidata": "https://www.wikidata.org/wiki/Q16952335",
+            "display_name": "Cover (algebra)",
+            "level": 2,
+            "score": 0.41047078
+          },
+          {
+            "id": "SjlBODlBOTk3",
+            "wikidata": "https://www.wikidata.org/wiki/Q816826",
+            "display_name": "Information retrieval",
+            "level": 1,
+            "score": 0.41027302
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.36842656
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.34786978
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.234076
+          },
+          {
+            "id": "SjhBREVEQjc5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q466",
+            "display_name": "World Wide Web",
+            "level": 1,
+            "score": 0.10616547
+          },
+          {
+            "id": "SjhGRzdBOUdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7150",
+            "display_name": "Ecology",
+            "level": 1,
+            "score": 0.07108039
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Bhattacharjee P, Mitra P. A survey of density based clustering algorithms[J]. Frontiers of Computer Science, 2020, 15(1).",
+          "MLA": "Bhattacharjee, P, and Pinaki Mitra. \"A survey of density based clustering algorithms.\" Frontiers of Computer Science 15.1 (2020).",
+          "APA": "Bhattacharjee, P.,  & Mitra, P. (2020). A survey of density based clustering algorithms. Frontiers of Computer Science, 15(1).",
+          "BibTeX": "@article{10.1007/s11704-019-9059-3,\n  title={A survey of density based clustering algorithms},\n  author={Bhattacharjee, Panthadeep and Mitra, Pinaki},\n  journal={Frontiers of Computer Science},\n  volume={15},\n  issue={1},\n  pages={},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "15",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 86
+      },
+      {
+        "id": "ZEJBODdCR0I3Q0Y",
+        "title": "K-means clustering algorithms: A comprehensive review, variants analysis, and advances in the era of big data",
+        "doi": "10.1016/j.ins.2022.11.139",
+        "display_name": "K-means clustering algorithms: A comprehensive review, variants analysis, and advances in the era of big data",
+        "publication_year": 2022,
+        "publication_date": "2022-12-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.ins.2022.11.139",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhHOURDNzg3OA",
+            "display_name": "Information Sciences",
+            "issn_l": "0020-0255",
+            "issn": [
+              "0020-0255",
+              "1872-6291"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkNEODlHRTc",
+              "display_name": "Abiodun M. Ikotun",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEdDNzlBQkFC",
+                "display_name": "University of KwaZulu-Natal",
+                "ror": "https://ror.org/04qzfn040",
+                "country_code": "ZA",
+                "type": "funder",
+                "lineage": [
+                  "UEdDNzlBQkFC"
+                ]
+              }
+            ],
+            "countries": [
+              "ZA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Abiodun M. Ikotun",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, University of KwaZulu-Natal, Pietermaritzburg, KwaZulu-Natal, South Africa"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdGRUFHQjc",
+              "display_name": "Absalom E. Ezugwu",
+              "orcid": "https://orcid.org/0000-0002-3721-3400"
+            },
+            "institutions": [
+              {
+                "id": "UDlFRURDRzdD",
+                "display_name": "North-West University",
+                "ror": "https://ror.org/010f1sq29",
+                "country_code": "ZA",
+                "type": "funder",
+                "lineage": [
+                  "UDlFRURDRzdD"
+                ]
+              },
+              {
+                "id": "UEdDNzlBQkFC",
+                "display_name": "University of KwaZulu-Natal",
+                "ror": "https://ror.org/04qzfn040",
+                "country_code": "ZA",
+                "type": "funder",
+                "lineage": [
+                  "UEdDNzlBQkFC"
+                ]
+              }
+            ],
+            "countries": [
+              "ZA"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Absalom E. Ezugwu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, University of KwaZulu-Natal, Pietermaritzburg, KwaZulu-Natal, South Africa",
+              "Unit for Data Science and Computing, North-West University, Potchefstroom, 1 Hoffman Street Potchefstroom, 2520, South Africa"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUFCN0FDQ0Q",
+              "display_name": "Laith Abualigah",
+              "orcid": "https://orcid.org/0000-0002-2203-4549"
+            },
+            "institutions": [
+              {
+                "id": "UEE4N0VHQTg3",
+                "display_name": "Al al-Bayt University",
+                "ror": "https://ror.org/028jh2126",
+                "country_code": "JO",
+                "type": "education",
+                "lineage": [
+                  "UEE4N0VHQTg3"
+                ]
+              },
+              {
+                "id": "UDhCREFERUdFRQ",
+                "display_name": "Applied Science Private University",
+                "ror": "https://ror.org/01ah6nb52",
+                "country_code": "JO",
+                "type": "funder",
+                "lineage": [
+                  "UDhCREFERUdFRQ"
+                ]
+              },
+              {
+                "id": "UEc4REFBQkNH",
+                "display_name": "Middle East University",
+                "ror": "https://ror.org/059bgad73",
+                "country_code": "JO",
+                "type": "education",
+                "lineage": [
+                  "UEc4REFBQkNH"
+                ]
+              },
+              {
+                "id": "UDg3QkdCOEFDRw",
+                "display_name": "Al-Ahliyya Amman University",
+                "ror": "https://ror.org/00xddhq60",
+                "country_code": "JO",
+                "type": "funder",
+                "lineage": [
+                  "UDg3QkdCOEFDRw"
+                ]
+              },
+              {
+                "id": "UDhBR0E5OUJFOQ",
+                "display_name": "Universiti Sains Malaysia",
+                "ror": "https://ror.org/02rgb2k63",
+                "country_code": "MY",
+                "type": "funder",
+                "lineage": [
+                  "UDhBR0E5OUJFOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "JO",
+              "MY"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Laith Abualigah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Information Technology, Applied Science Private University, Amman 11931, Jordan",
+              "Faculty of Information Technology, Middle East University, Amman 11831, Jordan",
+              "Hourani Center for Applied Scientific Research, Al-Ahliyya Amman University, Amman 19328, Jordan",
+              "Prince Hussein Bin Abdullah College for Information Technology, Al Al-Bayt University, Mafraq 130040, Jordan",
+              "School of Computer Sciences, Universiti Sains Malaysia, Pulau Pinang 11800, Malaysia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUJFODg4R0E",
+              "display_name": "Belal Abuhaija",
+              "orcid": "https://orcid.org/0000-0002-7964-6327"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4Q0FEREY",
+                "display_name": "Wenzhou-Kean University",
+                "ror": "https://ror.org/05609xa16",
+                "country_code": "CN",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4Q0FEREY"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Belal Abuhaija",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Wenzhou-Kean University, Wenzhou, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0Q5Qjk5QkQ",
+              "display_name": "Heming Jia",
+              "orcid": "https://orcid.org/0000-0002-4339-8464"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QkdHRDk",
+                "display_name": "Sanming University",
+                "ror": "https://ror.org/044pany34",
+                "country_code": "CN",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4QkdHRDk"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jia Heming",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Information and Engineering, Sanming University, China"
+            ]
+          }
+        ],
+        "cited_by_count": 1288,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0NF",
+            "display_name": "Face and Expression Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.995,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0FG",
+            "display_name": "Data Mining Algorithms and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9946,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.6354228
+          },
+          {
+            "id": "SkVDREZCRUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q858810",
+            "display_name": "Big data",
+            "level": 2,
+            "score": 0.6264634
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.60871536
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.4716099
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.3430902
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.3379444
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.30377096
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Ikotun A M, Ezugwu A E, Abualigah L, et al. K-means clustering algorithms: A comprehensive review, variants analysis, and advances in the era of big data[J]. Information Sciences, 2022, 622: 178-210.",
+          "MLA": "Ikotun, A M, et al. \"K-means clustering algorithms: A comprehensive review, variants analysis, and advances in the era of big data.\" Information Sciences 622 (2022): 178-210.",
+          "APA": "Ikotun, A. M., Ezugwu, A. E., Abualigah, L., Abuhaija, B.,  & Jia, H. (2022). K-means clustering algorithms: A comprehensive review, variants analysis, and advances in the era of big data. Information Sciences, 622, 178-210.",
+          "BibTeX": "@article{10.1016/j.ins.2022.11.139,\n  title={K-means clustering algorithms: A comprehensive review, variants analysis, and advances in the era of big data},\n  author={Ikotun, Abiodun M. and Ezugwu, Absalom E. and Abualigah, Laith and Abuhaija, Belal and Jia, Heming},\n  journal={Information Sciences},\n  volume={622},\n  pages={178--210},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "622",
+          "issue": null,
+          "first_page": "178",
+          "last_page": "210"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 213
+      },
+      {
+        "id": "ZEI5R0NBN0RHRDk",
+        "title": "Modern hierarchical, agglomerative clustering algorithms",
+        "doi": "10.48550/arxiv.1109.2378",
+        "display_name": "Modern hierarchical, agglomerative clustering algorithms",
+        "publication_year": 2011,
+        "publication_date": "2011-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1109.2378",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1109.2378",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QThHQ0U4QUU",
+              "display_name": "Daniel Müllner",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": true,
+            "raw_author_name": "Müllner, Daniel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 363,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9994,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4ODdE",
+            "display_name": "Data Management and Algorithms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9961,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0RC",
+            "display_name": "Complex Network Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9917,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Hierarchical clustering",
+            "id": "cmw1M3Z5a3ovb3BseWh5am9wamhzLWpzMXowbHlwdW4",
+            "keyword": null,
+            "score": 0.77374274
+          },
+          {
+            "display_name": "Implementation",
+            "id": "cmw1M3Z5a3ovcHR3c2x0bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.4960588
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Skc5RkFDODlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1277447",
+            "display_name": "Hierarchical clustering",
+            "level": 3,
+            "score": 0.77374274
+          },
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.75891566
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6645392
+          },
+          {
+            "id": "SkNDQkFHRkZB",
+            "wikidata": "https://www.wikidata.org/wiki/Q360812",
+            "display_name": "Correctness",
+            "level": 2,
+            "score": 0.6557716
+          },
+          {
+            "id": "SkY5OUQ4QUdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q17038699",
+            "display_name": "Hierarchical clustering of networks",
+            "level": 5,
+            "score": 0.5088089
+          },
+          {
+            "id": "SjlERThBN0ND",
+            "wikidata": "https://www.wikidata.org/wiki/Q245962",
+            "display_name": "Implementation",
+            "level": 2,
+            "score": 0.4960588
+          },
+          {
+            "id": "SjhGQkZHRkFGRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1435712",
+            "display_name": "Pairwise comparison",
+            "level": 2,
+            "score": 0.49484462
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.4694906
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.46891508
+          },
+          {
+            "id": "SjlFRUVHN0JCODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q7397",
+            "display_name": "Software",
+            "level": 2,
+            "score": 0.464457
+          },
+          {
+            "id": "SjlGRThHN0dG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44946",
+            "display_name": "Point (geometry)",
+            "level": 2,
+            "score": 0.4495347
+          },
+          {
+            "id": "SkVFRDhGOUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1155772",
+            "display_name": "Scheme (mathematics)",
+            "level": 2,
+            "score": 0.44455606
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.3687253
+          },
+          {
+            "id": "Sjg3QjdCRUNGRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q5033439",
+            "display_name": "Canopy clustering algorithm",
+            "level": 4,
+            "score": 0.34656763
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.23929763
+          },
+          {
+            "id": "SkdCREI4QjlC",
+            "wikidata": "https://www.wikidata.org/wiki/Q5172845",
+            "display_name": "Correlation clustering",
+            "level": 3,
+            "score": 0.23717767
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.23577449
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This paper presents algorithms for hierarchical, agglomerative clustering which perform most efficiently in the general-purpose setup that is given in modern standard software. Requirements are: (1) the input data is given by pairwise dissimilarities between data points, but extensions to vector data are also discussed (2) the output is a \"stepwise dendrogram\", a data structure which is shared by all implementations in current standard software. We present algorithms (old and new) which perform clustering in this setting efficiently, both in an asymptotic worst-case analysis and from a practical point of view. The main contributions of this paper are: (1) We present a new algorithm which is suitable for any distance update scheme and performs significantly better than the existing algorithms. (2) We prove the correctness of two algorithms by Rohlf and Murtagh, which is necessary in each case for different reasons. (3) We give well-founded recommendations for the best current algorithms for the various agglomerative clustering schemes.",
+        "cite_info": {
+          "GB/T 7714": "Müllner D. Modern hierarchical, agglomerative clustering algorithms[A]. arXiv (Cornell University), 2011.",
+          "MLA": "Müllner, D. \"Modern hierarchical, agglomerative clustering algorithms.\" arXiv (Cornell University) (2011).",
+          "APA": "Müllner, D. (2011). Modern hierarchical, agglomerative clustering algorithms. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1109.2378,\n  title={Modern hierarchical, agglomerative clustering algorithms},\n  author={Müllner, Daniel},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2011},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDhHR0Q5RDlDODk",
+        "title": "Better jet clustering algorithms",
+        "doi": "10.1088/1126-6708/1997/08/001",
+        "display_name": "Better jet clustering algorithms",
+        "publication_year": 1997,
+        "publication_date": "1997-08-08",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1088/1126-6708/1997/08/001",
+          "pdf_url": "https://iopscience.iop.org/article/10.1088/1126-6708/1997/08/001/pdf",
+          "source": {
+            "id": "WjhGRUNGQzg3RQ",
+            "display_name": "Journal of High Energy Physics",
+            "issn_l": "1029-8479",
+            "issn": [
+              "1029-8479",
+              "1126-6708",
+              "1127-2236"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdHREM",
+            "host_organization_name": "Springer Nature",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://iopscience.iop.org/article/10.1088/1126-6708/1997/08/001/pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3NzhBRERGN0M",
+              "display_name": "Yuri L. Dokshitzer",
+              "orcid": "https://orcid.org/0000-0001-5479-0835"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QURFRUc",
+                "display_name": "Istituto Nazionale di Fisica Nucleare, Sezione di Milano",
+                "ror": "https://ror.org/04w4m6z96",
+                "country_code": "IT",
+                "type": "facility",
+                "lineage": [
+                  "UDhENzc4QUZDRg",
+                  "UEI5ODc4QURFRUc"
+                ]
+              }
+            ],
+            "countries": [
+              "IT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yu.L Dokshitzer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "INFN, Sezione di Milano, Via Celoria 16, 20133 Milan, Italy"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0FHQUNFR0U",
+              "display_name": "Garth Leder",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDlCOEVCRw",
+                "display_name": "University of Cambridge",
+                "ror": "https://ror.org/013meh722",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDlCOEVCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "G.D Leder",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Cavendish Laboratory, University of Cambridge, Madingley Road, Cambridge CB3 0HE U.K."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUJERURBR0E",
+              "display_name": "Stefano Moretti",
+              "orcid": "https://orcid.org/0000-0002-8601-7246"
+            },
+            "institutions": [
+              {
+                "id": "UDlCOEVCRw",
+                "display_name": "University of Cambridge",
+                "ror": "https://ror.org/013meh722",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDlCOEVCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "S Moretti",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Cavendish Laboratory, University of Cambridge, Madingley Road, Cambridge CB3 0HE U.K."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDlGRThHOEc",
+              "display_name": "B.R. Webber",
+              "orcid": "https://orcid.org/0000-0001-7474-0990"
+            },
+            "institutions": [
+              {
+                "id": "UDlCOEVCRw",
+                "display_name": "University of Cambridge",
+                "ror": "https://ror.org/013meh722",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDlCOEVCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "B.R Webber",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Cavendish Laboratory, University of Cambridge, Madingley Road, Cambridge CB3 0HE U.K."
+            ]
+          }
+        ],
+        "cited_by_count": 983,
+        "topics": [
+          {
+            "id": "YTg4NzdG",
+            "display_name": "Aerodynamics and Acoustics in Jet Flows",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9955,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QUQ3",
+            "display_name": "Fluid Dynamics and Turbulent Flows",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.99,
+            "subfield": {
+              "display_name": "Computational Mechanics",
+              "id": "ejFpbXBsc2t6Lzk5N0Q"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0NB",
+            "display_name": "Combustion and flame dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9887,
+            "subfield": {
+              "display_name": "Computational Mechanics",
+              "id": "ejFpbXBsc2t6Lzk5N0Q"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Substructure",
+            "id": "cmw1M3Z5a3ovejFpejB5MWowMXls",
+            "keyword": null,
+            "score": 0.7798012
+          },
+          {
+            "display_name": "Sequence (biology)",
+            "id": "cmw1M3Z5a3ovemx4MWx1amw",
+            "keyword": null,
+            "score": 0.4239091
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.85787946
+          },
+          {
+            "id": "SkdHREVHQjdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q56761637",
+            "display_name": "Substructure",
+            "level": 2,
+            "score": 0.7798012
+          },
+          {
+            "id": "Sjg4R0dCRUE4QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5596635",
+            "display_name": "Jet (fluid)",
+            "level": 2,
+            "score": 0.7325974
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.63106847
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4621867
+          },
+          {
+            "id": "SjhBRjlERkY5OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+            "display_name": "Resolution (logic)",
+            "level": 2,
+            "score": 0.45779353
+          },
+          {
+            "id": "SjlFRjdDRkRGRjk",
+            "wikidata": "https://www.wikidata.org/wiki/Q7520643",
+            "display_name": "Simple (philosophy)",
+            "level": 2,
+            "score": 0.4525586
+          },
+          {
+            "id": "SjlFRUY4ODlBREM",
+            "wikidata": "https://www.wikidata.org/wiki/Q3511065",
+            "display_name": "Sequence (biology)",
+            "level": 2,
+            "score": 0.4239091
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.41110694
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.2216551
+          },
+          {
+            "id": "SkNFRkVHN0RE",
+            "wikidata": "https://www.wikidata.org/wiki/Q41217",
+            "display_name": "Mechanics",
+            "level": 1,
+            "score": 0.12807992
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.08973032
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.08675593
+          },
+          {
+            "id": "SkRER0FGQUZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q633538",
+            "display_name": "Structural engineering",
+            "level": 1,
+            "score": 0.05774635
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Dokshitzer Y L, Leder G, Moretti S, et al. Better jet clustering algorithms[J]. Journal of High Energy Physics, 1997, 1997(08): 001-001.",
+          "MLA": "Dokshitzer, Y L, et al. \"Better jet clustering algorithms.\" Journal of High Energy Physics 1997.08 (1997): 001-001.",
+          "APA": "Dokshitzer, Y. L., Leder, G., Moretti, S.,  & Webber, B. (1997). Better jet clustering algorithms. Journal of High Energy Physics, 1997(08), 001-001.",
+          "BibTeX": "@article{10.1088/1126-6708/1997/08/001,\n  title={Better jet clustering algorithms},\n  author={Dokshitzer, Yuri L. and Leder, Garth and Moretti, Stefano and Webber, B.R.},\n  journal={Journal of High Energy Physics},\n  volume={1997},\n  issue={08},\n  pages={001--001},\n  year={1997},\n}"
+        },
+        "biblio": {
+          "volume": "1997",
+          "issue": "08",
+          "first_page": "001",
+          "last_page": "001"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 1
+      },
+      {
+        "id": "ZEE4ODdGR0NDREQ",
+        "title": "Fundamental clustering algorithms suite",
+        "doi": "10.1016/j.softx.2020.100642",
+        "display_name": "Fundamental clustering algorithms suite",
+        "publication_year": 2020,
+        "publication_date": "2020-12-11",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.softx.2020.100642",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlDN0Q3REU5Rjk",
+            "display_name": "SoftwareX",
+            "issn_l": "2352-7110",
+            "issn": [
+              "2352-7110"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://doi.org/10.1016/j.softx.2020.100642",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEZEN0RHN0E",
+              "display_name": "Michael C. Thrun",
+              "orcid": "https://orcid.org/0000-0001-9542-5543"
+            },
+            "institutions": [
+              {
+                "id": "UDhEODg3QUc5OQ",
+                "display_name": "Philipps University of Marburg",
+                "ror": "https://ror.org/01rdrb571",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhEODg3QUc5OQ"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Michael C. Thrun",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Databionics Research Group and Dept. of Hematology, Oncology and Immunology, Philipps University of Marburg, Hans-Meerwein-Straße 6, Marburg, 35043, Germany"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QTdGREU3QkE",
+              "display_name": "Quirin Stier",
+              "orcid": "https://orcid.org/0000-0002-7896-4737"
+            },
+            "institutions": [
+              {
+                "id": "UDhEODg3QUc5OQ",
+                "display_name": "Philipps University of Marburg",
+                "ror": "https://ror.org/01rdrb571",
+                "country_code": "DE",
+                "type": "funder",
+                "lineage": [
+                  "UDhEODg3QUc5OQ"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Quirin Stier",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Databionics Research Group and Dept. of Hematology, Oncology and Immunology, Philipps University of Marburg, Hans-Meerwein-Straße 6, Marburg, 35043, Germany"
+            ]
+          }
+        ],
+        "cited_by_count": 51,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Rzc4",
+            "display_name": "Bayesian Methods and Mixture Models",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9988,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9713,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Python",
+            "id": "cmw1M3Z5a3ovdzUwb3Z1",
+            "keyword": null,
+            "score": 0.7723899
+          },
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.64677095
+          },
+          {
+            "display_name": "Test suite",
+            "id": "cmw1M3Z5a3ovMGx6MC16MXAwbA",
+            "keyword": null,
+            "score": 0.4181947
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.8960446
+          },
+          {
+            "id": "SkVHQ0Y4QkdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1367530",
+            "display_name": "Suite",
+            "level": 2,
+            "score": 0.83266085
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8066977
+          },
+          {
+            "id": "SkM4R0dHOEJGRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q28865",
+            "display_name": "Python (programming language)",
+            "level": 2,
+            "score": 0.7723899
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.64677095
+          },
+          {
+            "id": "SjhEQkZERENBRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q367351",
+            "display_name": "Cluster (spacecraft)",
+            "level": 2,
+            "score": 0.59650546
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.52928525
+          },
+          {
+            "id": "SjlFRUVHN0JCODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q7397",
+            "display_name": "Software",
+            "level": 2,
+            "score": 0.5084283
+          },
+          {
+            "id": "SjhDOENDOTg3Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7705809",
+            "display_name": "Test suite",
+            "level": 4,
+            "score": 0.4181947
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.35847324
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.20896164
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.1888727
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.18757132
+          },
+          {
+            "id": "Sjg5RkdCOURCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1568346",
+            "display_name": "Test case",
+            "level": 3,
+            "score": 0.13480201
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEREdDRURCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q23498",
+            "display_name": "Archaeology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdDQkNFRTlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q309",
+            "display_name": "History",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDOUZFRUJEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q208042",
+            "display_name": "Regression analysis",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The article presents immediate access to over fifty fundamental clustering algorithms. Additionally, access to clustering benchmark datasets published priorly as \"Fundamental Clustering Problems Suite\" (FCPS) is provided. The software library is named \"FCPS\", available in R on CRAN and accessible within Python. The input and output of clustering algorithms are standardized to enable users a swift execution of cluster analysis. By combining mirrored-density plots (MD plots) with statistical testing, FCPS provides a tool to investigate the cluster-tendency quickly before the cluster analysis itself. Common clustering challenges can be generated with an arbitrary sample size. Additionally, FCPS sums up 26 indicators intending to estimate the number of clusters and provides an appropriate implementation of the clustering accuracy for more than two clusters.",
+        "cite_info": {
+          "GB/T 7714": "Thrun M C, Stier Q. Fundamental clustering algorithms suite[J]. SoftwareX, 2020, 13: 100642-100642.",
+          "MLA": "Thrun, M C, and Quirin Stier. \"Fundamental clustering algorithms suite.\" SoftwareX 13 (2020): 100642-100642.",
+          "APA": "Thrun, M. C.,  & Stier, Q. (2020). Fundamental clustering algorithms suite. SoftwareX, 13, 100642-100642.",
+          "BibTeX": "@article{10.1016/j.softx.2020.100642,\n  title={Fundamental clustering algorithms suite},\n  author={Thrun, Michael C. and Stier, Quirin},\n  journal={SoftwareX},\n  volume={13},\n  pages={100642--100642},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "13",
+          "issue": null,
+          "first_page": "100642",
+          "last_page": "100642"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 102
+      },
+      {
+        "id": "ZEJBODk5OTlERzc",
+        "title": "Comprehensive survey on hierarchical clustering algorithms and the recent developments",
+        "doi": "10.1007/s10462-022-10366-3",
+        "display_name": "Comprehensive survey on hierarchical clustering algorithms and the recent developments",
+        "publication_year": 2022,
+        "publication_date": "2022-12-26",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s10462-022-10366-3",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg5OUY4QkdHNw",
+            "display_name": "Artificial Intelligence Review",
+            "issn_l": "0269-2821",
+            "issn": [
+              "0269-2821",
+              "1573-7462"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0E3Rzg4ODg",
+              "display_name": "Xingcheng Ran",
+              "orcid": "https://orcid.org/0000-0003-4097-0709"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOThCOENB",
+                "display_name": "Lanzhou University",
+                "ror": "https://ror.org/01mkqqe32",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOThCOENB"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xingcheng Ran",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Information Science and Engineering, Lanzhou University, No. 222 South Tianshui Road, Lanzhou, 730000, Gansu, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQ0NDR0Y",
+              "display_name": "Yue Xi",
+              "orcid": "https://orcid.org/0000-0002-3689-1621"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOThCOENB",
+                "display_name": "Lanzhou University",
+                "ror": "https://ror.org/01mkqqe32",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOThCOENB"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yue Xi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Information Science and Engineering, Lanzhou University, No. 222 South Tianshui Road, Lanzhou, 730000, Gansu, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Rjk4QUFHRDc",
+              "display_name": "Yonggang Lu",
+              "orcid": "https://orcid.org/0000-0001-8926-2039"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOThCOENB",
+                "display_name": "Lanzhou University",
+                "ror": "https://ror.org/01mkqqe32",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOThCOENB"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yonggang Lu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Information Science and Engineering, Lanzhou University, No. 222 South Tianshui Road, Lanzhou, 730000, Gansu, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REZEOTdBNzk",
+              "display_name": "Xiangwen Wang",
+              "orcid": "https://orcid.org/0000-0002-4755-4639"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOThCOENB",
+                "display_name": "Lanzhou University",
+                "ror": "https://ror.org/01mkqqe32",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOThCOENB"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiangwen Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Information Science and Engineering, Lanzhou University, No. 222 South Tianshui Road, Lanzhou, 730000, Gansu, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzhCQ0U4RUE",
+              "display_name": "Zhenyu Lu",
+              "orcid": "https://orcid.org/0000-0003-4175-5402"
+            },
+            "institutions": [
+              {
+                "id": "UEVEOThCOENB",
+                "display_name": "Lanzhou University",
+                "ror": "https://ror.org/01mkqqe32",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEVEOThCOENB"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhenyu Lu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Information Science and Engineering, Lanzhou University, No. 222 South Tianshui Road, Lanzhou, 730000, Gansu, China"
+            ]
+          }
+        ],
+        "cited_by_count": 185,
+        "topics": [
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0RC",
+            "display_name": "Complex Network Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9989,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Q0M3",
+            "display_name": "Text and Document Classification Technologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9876,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Hierarchical clustering",
+            "id": "cmw1M3Z5a3ovb3BseWh5am9wamhzLWpzMXowbHlwdW4",
+            "keyword": null,
+            "score": 0.8592493
+          },
+          {
+            "display_name": "Single-linkage clustering",
+            "id": "cmw1M3Z5a3ovenB1bnNsLXNwdXJobmwtanMxejBseXB1bg",
+            "keyword": null,
+            "score": 0.7760521
+          },
+          {
+            "display_name": "Brown clustering",
+            "id": "cmw1M3Z5a3ovaXl2M3UtanMxejBseXB1bg",
+            "keyword": null,
+            "score": 0.62976813
+          },
+          {
+            "display_name": "Consensus clustering",
+            "id": "cmw1M3Z5a3ovanZ1emx1ejF6LWpzMXowbHlwdW4",
+            "keyword": null,
+            "score": 0.61039585
+          },
+          {
+            "display_name": "Similarity measure",
+            "id": "cmw1M3Z5a3ovenB0cHNoeXAwNS10bGh6MXls",
+            "keyword": null,
+            "score": 0.5393159
+          },
+          {
+            "display_name": "Complete-linkage clustering",
+            "id": "cmw1M3Z5a3ovanZ0d3NsMGwtc3B1cmhubC1qczF6MGx5cHVu",
+            "keyword": null,
+            "score": 0.4911122
+          },
+          {
+            "display_name": "Dendrogram",
+            "id": "cmw1M3Z5a3ova2x1a3l2bnlodA",
+            "keyword": null,
+            "score": 0.4731991
+          },
+          {
+            "display_name": "Similarity (geometry)",
+            "id": "cmw1M3Z5a3ovenB0cHNoeXAwNQ",
+            "keyword": null,
+            "score": 0.44310522
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Skc5RkFDODlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q1277447",
+            "display_name": "Hierarchical clustering",
+            "level": 3,
+            "score": 0.8592493
+          },
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.85060734
+          },
+          {
+            "id": "Sjk5REJGRTlE",
+            "wikidata": "https://www.wikidata.org/wiki/Q7523744",
+            "display_name": "Single-linkage clustering",
+            "level": 5,
+            "score": 0.7760521
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.697834
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.6452022
+          },
+          {
+            "id": "SjhERUdGQkM4OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q17003931",
+            "display_name": "Brown clustering",
+            "level": 5,
+            "score": 0.62976813
+          },
+          {
+            "id": "SkdCREI4QjlC",
+            "wikidata": "https://www.wikidata.org/wiki/Q5172845",
+            "display_name": "Correlation clustering",
+            "level": 3,
+            "score": 0.6128275
+          },
+          {
+            "id": "SjhGREVERUVGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5162841",
+            "display_name": "Consensus clustering",
+            "level": 5,
+            "score": 0.61039585
+          },
+          {
+            "id": "SjhFOTg5NzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q5511111",
+            "display_name": "Fuzzy clustering",
+            "level": 3,
+            "score": 0.57344747
+          },
+          {
+            "id": "SkFBRTdCRDdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q5014717",
+            "display_name": "CURE data clustering algorithm",
+            "level": 4,
+            "score": 0.56608063
+          },
+          {
+            "id": "SjlFRURDOEVBN0Q",
+            "wikidata": "https://www.wikidata.org/wiki/Q29017317",
+            "display_name": "Similarity measure",
+            "level": 2,
+            "score": 0.5393159
+          },
+          {
+            "id": "SkY5OUQ4QUdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q17038699",
+            "display_name": "Hierarchical clustering of networks",
+            "level": 5,
+            "score": 0.5341652
+          },
+          {
+            "id": "SjlBRjk5NzdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q5156437",
+            "display_name": "Complete-linkage clustering",
+            "level": 5,
+            "score": 0.4911122
+          },
+          {
+            "id": "SjhFOUE4OUdCQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1957903",
+            "display_name": "Dendrogram",
+            "level": 4,
+            "score": 0.4731991
+          },
+          {
+            "id": "Sjg3QTlFRkJHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q254465",
+            "display_name": "Similarity (geometry)",
+            "level": 3,
+            "score": 0.44310522
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.3887939
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.36827016
+          },
+          {
+            "id": "SjlHN0ZEQkVBQ0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+            "display_name": "Population",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCR0c5QUJBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q37732",
+            "display_name": "Demography",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCQjc5QkI3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q21201",
+            "display_name": "Sociology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkY4R0VFREU3",
+            "wikidata": "https://www.wikidata.org/wiki/Q585259",
+            "display_name": "Genetic diversity",
+            "level": 3,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Ran X, Xi Y, Lu Y, et al. Comprehensive survey on hierarchical clustering algorithms and the recent developments[J]. Artificial Intelligence Review, 2022, 56(8): 8219-8264.",
+          "MLA": "Ran, X, et al. \"Comprehensive survey on hierarchical clustering algorithms and the recent developments.\" Artificial Intelligence Review 56.8 (2022): 8219-8264.",
+          "APA": "Ran, X., Xi, Y., Lu, Y., Wang, X.,  & Lu, Z. (2022). Comprehensive survey on hierarchical clustering algorithms and the recent developments. Artificial Intelligence Review, 56(8), 8219-8264.",
+          "BibTeX": "@article{10.1007/s10462-022-10366-3,\n  title={Comprehensive survey on hierarchical clustering algorithms and the recent developments},\n  author={Ran, Xingcheng and Xi, Yue and Lu, Yonggang and Wang, Xiangwen and Lu, Zhenyu},\n  journal={Artificial Intelligence Review},\n  volume={56},\n  issue={8},\n  pages={8219--8264},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "56",
+          "issue": "8",
+          "first_page": "8219",
+          "last_page": "8264"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 152
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

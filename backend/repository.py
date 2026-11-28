@@ -1,10 +1,36 @@
 """Shared paper storage with per-domain snapshots."""
 import json
 from functools import lru_cache
+from pathlib import Path
 from backend.domains import ROOT, DOMAINS, concepts, map_paper
 from backend.file_lock import exclusive_lock
 
 DATA = ROOT / "data/open_project"
+
+
+def _cached_retrieval_hits(paper):
+    """Recover query/page/rank from legacy cache references without editing snapshots."""
+    hits = []
+    source_id = paper.get("source_id")
+    if not source_id:
+        return hits
+    for source in paper.get("cache_sources", []):
+        cache = DATA.parent / "acemap_cache" / Path(source).name
+        if not cache.is_file():
+            continue
+        try:
+            saved = json.loads(cache.read_text(encoding="utf-8"))
+            params = saved["params"]
+            results = saved["response"]["results"]
+            rank = next((i for i, item in enumerate(results, 1)
+                         if item.get("id") == source_id), None)
+            if rank is not None and params.get("keyword"):
+                hit = {"query": params["keyword"], "page": params.get("page", 1), "rank": rank}
+                if hit not in hits:
+                    hits.append(hit)
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    return hits
 
 
 def domain_path(domain_id):
@@ -18,6 +44,8 @@ def _get_papers(domain_id, version):
     path = domain_path(domain_id)
     papers = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     for paper in papers:
+        if not paper.get("retrieval_hits"):
+            paper["retrieval_hits"] = _cached_retrieval_hits(paper)
         paper["concept_ids"] = map_paper(paper, domain_id)
         paper["has_abstract"] = bool((paper.get("abstract") or "").strip())
     return papers

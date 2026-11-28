@@ -16,6 +16,17 @@ TREE = {"root": "robot", "nodes": [
 
 
 class TopicScopeTests(unittest.TestCase):
+    def test_diverse_guide_rejects_weak_keyword_overlap_even_with_branch_bonus(self):
+        papers = [
+            {"paper_id": "strong", "title": "Robot gait control", "abstract": "Robot gait control",
+             "has_abstract": True, "concept_ids": ["gait"]},
+            {"paper_id": "weak", "title": "Quantum cryptography", "abstract": "robot",
+             "has_abstract": True, "concept_ids": ["other"]},
+        ]
+        result = recommend_coverage(papers, query="robot gait", strategy="diverse",
+                                    groups_by_paper={"strong": ["gait"], "weak": ["other"]})
+        self.assertEqual([item["paper_id"] for item in result["items"]], ["strong"])
+
     def test_leaf_keeps_papers_fetched_by_topic_even_without_title_phrase(self):
         papers = [
             {"paper_id": "a", "title": "Locomotion control", "concept_ids": [],

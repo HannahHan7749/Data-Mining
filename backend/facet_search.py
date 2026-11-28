@@ -5,7 +5,9 @@ from algorithms.embeddings import Encoder, cosine
 
 FIELDS = {"other_methods": ("problems", "methods"), "other_applications": ("methods", "applications")}
 NAMES = {"problems": "研究问题", "methods": "方法", "applications": "应用场景"}
-MIN_TARGET_SIMILARITY = .20
+# TF-IDF overlap below this level can be caused by a generic term such as
+# "learning". This is a candidate filter, not proof of the same research problem.
+MIN_TARGET_SIMILARITY = .40
 MAX_DIFFERENCE_SIMILARITY = .80
 ALIASES = {
     "pomdp": "partially observable markov decision process", "mdp": "markov decision process",
@@ -56,6 +58,7 @@ def facet_comparisons(papers, facets, *, mode, seed_id):
         rows.append({"paper_id": paper["paper_id"], "target_similarity": round(target_score, 6),
             "difference_similarity": round(diff_score, 6), "identical_difference": identical,
             "target_field": target, "difference_field": difference,
+            "seed_source": seed.get("source", ""), "candidate_source": candidate.get("source", ""),
             "seed_target": seed[target], "candidate_target": candidate[target],
             "seed_difference": seed[difference], "candidate_difference": candidate[difference]})
     return rows
@@ -86,7 +89,7 @@ def recommend_facets(papers, facets, *, mode, seed_id, limit=5, use_difference=T
             score = .7 * same + .3 * (1-other) if use_difference else same
             original = facet_text(facets[seed_id], difference)
             alternative = facet_text(facets[comparison["paper_id"]], difference)
-            reason = f"{NAMES[target]}相近；{NAMES[difference]}：{original} → {alternative}"
+            reason = f"抽取的{NAMES[target]}文本相近；{NAMES[difference]}标签不同：{original} → {alternative}"
             items.append({"paper_id":comparison["paper_id"], "score":round(score, 6), "reason":reason, "comparison":comparison})
     items.sort(key=lambda x:(-x["score"], x["paper_id"]))
     items = items[:limit]

@@ -12,6 +12,20 @@ from backend.server import Handler
 
 
 class PortabilityTests(unittest.TestCase):
+    def test_legacy_acemap_cache_recovers_original_query_rank(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            data = root / "open_project"
+            cache = root / "acemap_cache"
+            data.mkdir(); cache.mkdir()
+            (cache / "response.json").write_text(json.dumps({
+                "params": {"keyword": "partially observable markov decision process", "page": 1},
+                "response": {"results": [{"id": "other"}, {"id": "target"}]}}), encoding="utf-8")
+            paper = {"source_id": "target", "cache_sources": ["response.json"]}
+            with patch.object(repository, "DATA", data):
+                self.assertEqual(repository._cached_retrieval_hits(paper), [{
+                    "query": "partially observable markov decision process", "page": 1, "rank": 2}])
+
     def test_concurrent_saves_preserve_unicode_and_merge_ids(self):
         with tempfile.TemporaryDirectory() as directory:
             data = Path(directory) / "中文论文"

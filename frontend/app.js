@@ -1,20 +1,24 @@
-import {api} from './api.js?v=9';
-import {renderMap} from './components/map.js?v=7';
-import {renderPapers} from './components/papers.js?v=8';
+import {api} from './api.js?v=12';
+import {renderMap} from './components/map.js?v=8';
+import {renderPapers} from './components/papers.js?v=11';
 import {paperSource} from './components/paper-source.js';
-import {renderFacets} from './components/facets.js?v=4';
+import {renderFacets} from './components/facets.js?v=5';
+import {renderResearchText} from './components/research-report.js?v=2';
 
 const $ = id => document.getElementById(id);
 const state = {domain: '', ready: false, papers: [], map: null, topics: new Map(),
-  path: [], selectedId: '', highlighted: [], query: '', recommendationRequest: 0, recommendationMode: '',
+  path: [], selectedId: '', paperHistory: [], highlighted: [], query: '', recommendationRequest: 0, recommendationMode: '',
   searchIds: null, searchReasons: {}, searchRequest: 0, domainRequest: 0, facetRequest: 0, pilotRequest: 0,
-  facetSource: '', facetLoading: false, canExtract: false, paperQuery: ''};
+  facetSource: '', facetLoading: false, canExtract: false, paperQuery: '',
+  libraryRankingKey: '', libraryRanking: null, libraryRankingError: '', libraryRankRequest: 0,
+  pendingLibraryScrollId: '', assistantRequest: 0, recentMinimumYear: 0};
 const modeButtons = [...document.querySelectorAll('[data-mode]')];
 let collecting = false;
 let extractingFacet = false;
 let candidateRequest = 0;
 
 function updateControls() {
+  $('intent-detect').disabled = !state.ready;
   for (const id of ['query', 'search-mode', 'filter', 'clear-query', 'library-query', 'coverage']) {
     $(id).disabled = !state.ready;
   }
@@ -23,6 +27,9 @@ function updateControls() {
   $('collect-topic').disabled = !state.ready || state.path.length < 2 || collecting;
   $('create-domain').disabled = collecting;
   $('pilot-run').disabled = !state.ready || state.pilotPending;
+  const previous = state.paperHistory.at(-1);
+  $('paper-back').disabled = !state.ready || !previous;
+  $('paper-back').title = previous ? `返回：${state.byPaper?.get(previous.paperId)?.title || '上一篇论文'}` : '';
   for (const button of modeButtons) button.disabled = !state.ready || !state.selectedId;
   const selected = state.byPaper?.get(state.selectedId);
   const modelReady = state.facetSource.startsWith('api:');
@@ -48,10 +55,11 @@ function clearRecommendations() {
   $('recommendation-heading').textContent = '推荐结果';
   $('recommendation-status').textContent = '';
   $('coverage-summary').textContent = '从当前话题选出最多 10 篇论文';
-  $('coverage-list').textContent = '输入主题，或直接生成当前话题的阅读清单。';
+  $('coverage-list').textContent = '点击生成，从右侧候选中选择少量论文。';
 }
 function clearPaper() {
   state.selectedId = '';
+  state.paperHistory = [];
   state.facetSource = '';
   state.facetLoading = false;
   state.facetRequest++;
@@ -119,10 +127,40 @@ function keywordPapers() {
   const papers = state.searchIds
     ? state.searchIds.map(id => state.byPaper.get(id)).filter(Boolean)
     : state.papers.filter(paper => !topicQuery || `${paper.title} ${paper.abstract || ''}`.toLowerCase().includes(topicQuery));
-  return papers.filter(paper => !titleQuery || paper.title.normalize('NFKC').toLowerCase().includes(titleQuery));
+  return papers.filter(paper => (!state.recentMinimumYear || Number(paper.year) >= state.recentMinimumYear) &&
+    (!titleQuery || paper.title.normalize('NFKC').toLowerCase().includes(titleQuery)));
 }
 function visiblePapers() {
   return topicPapers(keywordPapers(), state.path.at(-1));
+}
+async function loadLibraryRanking(key, topicId, query) {
+  const domain = state.domain;
+  const request = ++state.libraryRankRequest;
+  try {
+    const result = await api.libraryRanking(domain, topicId, query);
+    if (state.libraryRankingKey !== key || state.domain !== domain || request !== state.libraryRankRequest) return;
+    state.libraryRanking = Object.fromEntries(result.items.map(item => [item.paper_id, item]));
+    state.libraryRankingError = '';
+    showList();
+    if (state.pendingLibraryScrollId === state.selectedId) {
+      const id = state.pendingLibraryScrollId;
+      state.pendingLibraryScrollId = '';
+      requestAnimationFrame(() => scrollToLibraryPaper(id));
+    }
+  } catch (error) {
+    if (state.libraryRankingKey !== key || state.domain !== domain || request !== state.libraryRankRequest) return;
+    state.libraryRankingError = error.message;
+    showList();
+  }
+}
+function scrollToLibraryPaper(id) {
+  if (state.selectedId !== id) return;
+  const container = $('papers');
+  const card = [...container.querySelectorAll('[data-paper-id]')]
+    .find(node => node.dataset.paperId === id);
+  if (!card) return;
+  const parent = container.getBoundingClientRect(), target = card.getBoundingClientRect();
+  container.scrollTop += target.top - parent.top - (parent.height - target.height) / 2;
 }
 function showList(papers = visiblePapers()) {
   const path = state.path.map(id => state.topics.get(id)?.label).filter(Boolean);
@@ -130,12 +168,43 @@ function showList(papers = visiblePapers()) {
   const filter = state.query ? ` · 关键词筛选：“${state.query}”`
     : state.paperQuery ? ` · 查找论文：“${state.paperQuery}”` : '';
   const titleFilter = $('library-query').value.trim();
-  const current = `当前范围：${scope}${filter}${titleFilter ? ` · 标题筛选：“${titleFilter}”` : ''}`;
+  const current = `当前范围：${scope}${filter}${state.recentMinimumYear ? ` · ${state.recentMinimumYear} 年起` : ''}${titleFilter ? ` · 标题筛选：“${titleFilter}”` : ''}`;
   $('map-scope').textContent = current;
   $('library-scope').textContent = current;
-  $('coverage-scope').textContent = `当前阅读范围：${scope}（${state.topics.get(state.path.at(-1))?.children.length ? '覆盖不同下位话题' : '按本话题相关性排序'}）`;
+  const assistantPool = topicPapers(state.papers, state.path.at(-1));
+  $('assistant-scope').textContent = `当前问答范围 · ${scope} · ${assistantPool.length} 篇已保存候选`;
+  const hasChildren = Boolean(state.topics.get(state.path.at(-1))?.children.length);
+  $('coverage-heading').textContent = hasChildren ? '跨方向导览选读' : '本话题优先阅读';
+  $('coverage-description').textContent = hasChildren
+    ? '右侧按当前话题相关性排列全部候选；这里从同一论文池挑出少量有主题关联、覆盖不同 CSO 下位话题且尽量不重复的论文。入选顺序是算法选择顺序，不是必读顺序，也不代表评价更高。'
+    : '当前话题没有下位分支；这里从同一论文池按标题与摘要的主题相关性选出最多 10 篇，便于先读。';
+  $('coverage').textContent = hasChildren ? '生成跨方向导览 / Explore different branches' : '生成优先阅读 / Start with relevant papers';
+  $('coverage-scope').textContent = `当前选读范围：${scope}（${hasChildren ? '兼顾不同下位话题' : '按本话题相关性排序'}）`;
   $('list-count').textContent = `${papers.length} / ${state.papers.length} 篇`;
-  renderPapers($('papers'), papers, id => selectPaper(id, {openDetails: true}), state.selectedId, state.searchReasons);
+  if (!state.searchIds) {
+    const topicId = state.path.at(-1);
+    const query = state.path.length > 1 ? '' : state.query;
+    const key = JSON.stringify([state.domain, topicId, query]);
+    if (key !== state.libraryRankingKey) {
+      state.libraryRankingKey = key;
+      state.libraryRanking = null;
+      state.libraryRankingError = '';
+      loadLibraryRanking(key, topicId, query);
+    }
+    if (state.libraryRankingError) {
+      $('papers').textContent = `当前话题排序失败：${state.libraryRankingError}。请刷新页面或重新选择话题。`;
+      return;
+    }
+    if (!state.libraryRanking) {
+      $('papers').textContent = '正在按当前话题相关性排序……';
+      return;
+    }
+    papers = [...papers].sort((a, b) =>
+      (state.libraryRanking[a.paper_id]?.selection_rank ?? Infinity) -
+      (state.libraryRanking[b.paper_id]?.selection_rank ?? Infinity));
+  }
+  renderPapers($('papers'), papers, id => selectPaper(id, {openDetails: true}), state.selectedId,
+    state.searchReasons, {}, state.searchIds ? {} : state.libraryRanking);
   if (!papers.length) $('papers').textContent = state.papers.length
     ? '没有匹配论文。可清除关键词或返回上一级概念。'
     : '当前领域尚无已保存的论文。可使用在线查找补充。';
@@ -240,16 +309,23 @@ function showTopics() {
   if (!children.length) $('topic-children').textContent = '此话题没有下位主题';
 }
 function choosePath(path) {
+  state.assistantRequest++;
+  $('assistant-status').textContent = '已切换话题；此前的问答结果不再代表当前范围。';
+  $('assistant-answer').replaceChildren();
   state.path = path;
   refreshFilters();
   updateControls();
   $('topic-path').querySelector('[aria-current]').focus({preventScroll: true});
   $('notice').textContent = `当前话题匹配 ${visiblePapers().length} 篇已保存论文。`;
 }
-async function selectPaper(id, {fromMap = false, openDetails = false} = {}) {
+async function selectPaper(id, {fromMap = false, openDetails = false, recordHistory = true} = {}) {
   const paper = state.byPaper.get(id);
   if (!paper) return;
   const visible = visiblePapers().includes(paper);
+  if (recordHistory && state.selectedId && state.selectedId !== id) {
+    state.paperHistory.push({paperId: state.selectedId, mode: state.recommendationMode});
+    if (state.paperHistory.length > 20) state.paperHistory.shift();
+  }
   if (state.selectedId !== id && state.recommendationMode !== 'coverage') clearRecommendations();
   state.selectedId = id;
   state.facetSource = '';
@@ -264,16 +340,10 @@ async function selectPaper(id, {fromMap = false, openDetails = false} = {}) {
   updateControls();
   showList(); showMap();
   if (openDetails) $('seed').focus();
-  if (fromMap && visible) requestAnimationFrame(() => {
-    if (state.selectedId !== id) return;
-    const container = $('papers');
-    const card = [...container.querySelectorAll('[data-paper-id]')]
-      .find(node => node.dataset.paperId === id);
-    if (card) {
-      const parent = container.getBoundingClientRect(), target = card.getBoundingClientRect();
-      container.scrollTop += target.top - parent.top - (parent.height - target.height) / 2;
-    }
-  });
+  if (fromMap && visible) {
+    if (!state.searchIds && !state.libraryRanking) state.pendingLibraryScrollId = id;
+    else requestAnimationFrame(() => scrollToLibraryPaper(id));
+  }
   const request = ++state.facetRequest;
   try {
     const facets = await api.facets(state.domain, id);
@@ -298,6 +368,13 @@ async function selectPaper(id, {fromMap = false, openDetails = false} = {}) {
     }
   }
 }
+$('paper-back').addEventListener('click', async () => {
+  const previous = state.paperHistory.pop();
+  if (!previous) return;
+  updateControls();
+  await selectPaper(previous.paperId, {openDetails: true, recordHistory: false});
+  if (previous.mode && state.selectedId === previous.paperId) recommend(previous.mode);
+});
 $('extract-facet').addEventListener('click', async () => {
   const domain = state.domain;
   const paperId = state.selectedId;
@@ -330,12 +407,17 @@ function resetSearch() {
   state.searchIds = null;
   state.searchReasons = {};
   state.query = '';
+  state.recentMinimumYear = 0;
   state.paperQuery = '';
   $('query').value = '';
   $('library-query').value = '';
   $('expansion').textContent = '';
 }
 async function loadDomain({preserveFilters = false} = {}) {
+  state.assistantRequest++;
+  $('intent-plan').hidden = true;
+  $('assistant-answer').replaceChildren();
+  $('assistant-status').textContent = '';
   const request = ++state.domainRequest;
   const domain = $('domain').value;
   const path = preserveFilters ? state.path : [];
@@ -345,6 +427,8 @@ async function loadDomain({preserveFilters = false} = {}) {
   state.pilotRequest++;
   state.pilotPending = false;
   state.ready = false; state.domain = domain; state.map = null; state.path = [];
+  state.libraryRankRequest++; state.libraryRankingKey = ''; state.libraryRanking = null;
+  state.libraryRankingError = ''; state.pendingLibraryScrollId = '';
   $('retry').hidden = true;
   $('notice').textContent = '正在加载领域论文与概念……';
   if (!preserveFilters) $('collection-status').hidden = true;
@@ -424,7 +508,8 @@ async function recommend(mode) {
   state.highlighted = [];
   showMap();
   try {
-    const query = mode === 'coverage' && $('search-mode').value === 'topic' ? state.query : '';
+    const query = mode === 'coverage' && $('search-mode').value === 'topic' && state.path.length === 1
+      ? state.query : '';
     const topicId = state.path.at(-1);
     const result = await api.recommendations({domain: state.domain, mode,
       seed_id: state.selectedId, query, topic_id: topicId, limit: mode === 'coverage' ? 10 : 5});
@@ -444,12 +529,12 @@ async function recommend(mode) {
     if (mode === 'coverage') {
       const concepts = new Set(items.flatMap(p => p.concept_ids || []));
       const source = result.query_source === 'user' ? '输入主题' : '当前话题';
-      const strategy = result.strategy === 'relevance' ? '相关性排序' : '覆盖不同下位话题';
+      const strategy = result.strategy === 'relevance' ? '本话题精选' : '跨方向导览';
       const branches = result.strategy === 'diverse' ? ` · 覆盖 ${(result.covered_subtopic_ids || []).length} 个下位话题` : '';
       status.textContent = `${result.topic_label} · ${strategy} · ${items.length}/${result.scope_total} 篇 · ${concepts.size} 个已映射概念${branches} · ${source}：${result.effective_query}${mapNote}`;
       renderPapers($('coverage-list'), items, id => selectPaper(id, {openDetails: true}), state.selectedId, reasons, {}, ranking);
     } else {
-      const label = {overall:'整体相近', other_methods:'同问题的其他解法', other_applications:'同方法的其他应用', author_hops:'同作者及合作者的工作'}[mode];
+      const label = {overall:'整体相近', other_methods:'相近问题的不同方法', other_applications:'相近方法的其他应用', author_hops:'同作者及合作者的工作'}[mode];
       $('recommendation-heading').textContent = `${label} · ${items.length} 篇`;
       status.textContent = items.length
         ? (mode === 'overall' ? '按标题和摘要比较文本相似度' : result.message || '') + mapNote
@@ -503,6 +588,186 @@ async function runSearch() {
   }
 }
 $('filter').addEventListener('click', runSearch);
+async function detectSearchIntent() {
+  const query = $('intent-query').value.trim();
+  if (!query) { $('assistant-status').textContent = '请先输入要搜索或提问的内容。'; return; }
+  const request = ++state.assistantRequest, domain = state.domain;
+  $('assistant-status').textContent = '正在识别意图……';
+  $('intent-plan').hidden = true;
+  $('assistant-answer').replaceChildren();
+  try {
+    const result = await api.intent(domain, query);
+    if (request !== state.assistantRequest || domain !== state.domain) return;
+    $('intent-action').value = result.intent;
+    $('intent-action').dispatchEvent(new Event('change'));
+    $('intent-target').value = result.target || result.query;
+    $('intent-reason').textContent = `${result.label}：${result.reason} 请核对关键词和执行方式。`;
+    $('intent-plan').hidden = false;
+    $('assistant-status').textContent = '识别完成。';
+  } catch (error) {
+    if (request === state.assistantRequest) $('assistant-status').textContent = error.message;
+  }
+}
+async function executeSearchIntent() {
+  const action = $('intent-action').value;
+  const target = $('intent-target').value.trim();
+  if (!target && !['other_methods', 'other_applications'].includes(action)) {
+    $('assistant-status').textContent = '请填写关键词或问题。'; return;
+  }
+  $('assistant-answer').replaceChildren();
+  if (action === 'deep_research') {
+    const request = ++state.assistantRequest, domain = state.domain, topicId = state.path.at(-1);
+    $('assistant-status').textContent = '正在拆解问题、逐项检索并撰写带来源的概览；通常需要等待两次模型调用……';
+    try {
+      const result = await api.deepResearch(domain, target, topicId);
+      if (request !== state.assistantRequest || domain !== state.domain || topicId !== state.path.at(-1)) return;
+      renderAssistantResult(result, result.report, '分步骤研究概览');
+      $('assistant-status').textContent = result.generated
+        ? `报告基于当前话题的 ${result.scope_total} 篇已保存候选；请核查引用是否支持结论。`
+        : '当前论文证据不足，未生成研究报告。';
+    } catch (error) {
+      if (request === state.assistantRequest) $('assistant-status').textContent = `研究概览失败：${error.message}`;
+    }
+    return;
+  }
+  if (action === 'qa') {
+    if (state.query === target) { resetSearch(); refreshFilters(); }
+    const request = ++state.assistantRequest, domain = state.domain, topicId = state.path.at(-1);
+    $('assistant-status').textContent = '正在从当前话题的已保存论文中找证据并生成回答……';
+    try {
+      const result = await api.researchAnswer(domain, target, topicId, state.selectedId);
+      if (request !== state.assistantRequest || domain !== state.domain || topicId !== state.path.at(-1)) return;
+      renderAssistantResult(result, result.answer, '论文证据问答');
+      $('assistant-status').textContent = result.generated ? '回答已生成；请通过下方摘要与原论文核查。' : '当前没有足够的可用摘要。';
+    } catch (error) {
+      if (request === state.assistantRequest) $('assistant-status').textContent = `问答失败：${error.message}`;
+    }
+    return;
+  }
+  if (action === 'other_methods' || action === 'other_applications') {
+    if (!state.selectedId) { $('assistant-status').textContent = '请先从地图或论文库选择一篇种子论文。'; return; }
+    await recommend(action);
+    $('assistant-status').textContent = $('recommendation-status').textContent.startsWith('生成失败')
+      ? $('recommendation-status').textContent : '已在当前论文的“问题—方法探索”中显示推荐。';
+    $('facet-panel').scrollIntoView({behavior: 'smooth', block: 'start'});
+    return;
+  }
+  state.recentMinimumYear = action === 'recent' ? new Date().getFullYear() - 5 : 0;
+  $('query').value = target;
+  $('search-mode').value = action === 'paper' ? 'paper' : 'topic';
+  await runSearch();
+  if (action === 'coverage') {
+    await recommend('coverage');
+    $('coverage-panel').scrollIntoView({behavior: 'smooth', block: 'start'});
+    $('assistant-status').textContent = $('coverage-summary').textContent.startsWith('生成失败')
+      ? $('coverage-summary').textContent : '已根据当前主题生成跨方向导览。';
+  } else {
+    $('assistant-status').textContent = action === 'paper' ? '已按标题或 DOI 查找本地论文。' : action === 'recent'
+      ? `已筛选 ${state.recentMinimumYear} 年起的已保存论文。` : '已在当前领域探索主题；在线扩充请使用“在线查找”。';
+    (action === 'paper' ? $('papers') : $('explore-map')).scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+}
+function renderAssistantResult(result, body, label) {
+  const container = $('assistant-answer'); container.replaceChildren();
+  const sources = result.sources || [];
+  const jumpToSource = number => {
+    const card = document.getElementById(`assistant-source-${number}`);
+    if (!card) return;
+    card.open = true;
+    card.scrollIntoView({behavior: 'smooth', block: 'center'});
+    card.classList.add('source-focus');
+    setTimeout(() => card.classList.remove('source-focus'), 1800);
+  };
+  if (result.tasks?.length) {
+    const plan = document.createElement('section'); plan.className = 'assistant-steps';
+    const heading = document.createElement('h3'); heading.textContent = `研究路径 · ${result.tasks.length} 个子问题`;
+    const note = document.createElement('p'); note.className = 'help';
+    note.textContent = '每一步单独检索当前话题的论文；候选仍需核查。';
+    const grid = document.createElement('div'); grid.className = 'assistant-step-grid';
+    result.tasks.forEach((task, index) => {
+      const card = document.createElement('article'); card.className = 'assistant-step';
+      const number = document.createElement('span'); number.className = 'assistant-step-number';
+      number.textContent = String(index + 1).padStart(2, '0');
+      const title = document.createElement('h4'); title.textContent = task.question;
+      const terms = document.createElement('p'); terms.className = 'assistant-step-terms';
+      terms.textContent = `检索词 · ${task.search_terms.join(' · ')}`;
+      const matches = document.createElement('div'); matches.className = 'assistant-step-matches';
+      if (!task.candidates.length) matches.textContent = '当前论文池中未找到候选';
+      else {
+        const caption = document.createElement('span'); caption.textContent = '候选论文'; matches.append(caption);
+        task.candidates.forEach(item => {
+          const button = document.createElement('button'); button.type = 'button';
+          button.textContent = `[${item.source_number}]`;
+          button.addEventListener('click', () => jumpToSource(item.source_number));
+          matches.append(button);
+        });
+      }
+      card.append(number, title, terms, matches); grid.append(card);
+    });
+    plan.append(heading, note, grid); container.append(plan);
+  }
+  const workspace = document.createElement('div'); workspace.className = 'assistant-output-grid';
+  const report = document.createElement('article'); report.className = 'assistant-report';
+  const reportHeading = document.createElement('div'); reportHeading.className = 'assistant-result-heading';
+  const heading = document.createElement('h3'); heading.textContent = label;
+  const level = document.createElement('span'); level.textContent = '证据范围：论文标题与摘要';
+  reportHeading.append(heading, level);
+  const content = document.createElement('div'); content.className = 'research-prose';
+  renderResearchText(content, body, jumpToSource);
+  report.append(reportHeading, content); workspace.append(report);
+  if (sources.length) {
+    const evidence = document.createElement('aside'); evidence.className = 'assistant-evidence';
+    const title = document.createElement('h3'); title.textContent = `来源论文 · ${sources.length}`;
+    const help = document.createElement('p'); help.textContent = '点开摘要核对；点击报告中的编号可定位到这里。';
+    evidence.append(title, help);
+    sources.forEach((source, index) => {
+      const card = document.createElement('details'); card.className = 'assistant-source';
+      card.id = `assistant-source-${index + 1}`;
+      if (index === 0 && result.cited.includes(index + 1)) card.open = true;
+      const summary = document.createElement('summary');
+      const badge = document.createElement('span'); badge.className = 'assistant-source-number';
+      badge.textContent = `[${index + 1}]`;
+      const name = document.createElement('strong'); name.textContent = source.title;
+      summary.append(badge, name);
+      if (result.cited.includes(index + 1)) {
+        const used = document.createElement('span'); used.className = 'assistant-source-used';
+        used.textContent = '已引用'; summary.append(used);
+      }
+      const meta = document.createElement('p'); meta.className = 'assistant-source-meta';
+      meta.textContent = source.year ? `${source.year} · 当前论文池` : '当前论文池';
+      const excerpt = document.createElement('p'); excerpt.className = 'assistant-source-abstract';
+      excerpt.textContent = source.abstract;
+      const open = document.createElement('button'); open.type = 'button';
+      open.textContent = '在研究地图查看这篇论文 ↗';
+      open.addEventListener('click', () => {
+        selectPaper(source.paper_id, {openDetails: true});
+        $('explore-map').scrollIntoView({behavior: 'smooth', block: 'start'});
+      });
+      card.append(summary, meta, excerpt, open); evidence.append(card);
+    });
+    workspace.append(evidence);
+  }
+  container.append(workspace);
+}
+$('intent-action').addEventListener('change', () => {
+  const action = $('intent-action').value;
+  $('intent-action-help').textContent = action === 'deep_research'
+    ? '先拆解问题再生成报告，最多两次模型调用；只使用当前话题已保存论文。'
+    : action === 'qa' ? '回答需要一次模型调用，来源仅限当前话题的标题与摘要。'
+      : ['other_methods', 'other_applications'].includes(action)
+        ? '请先在地图或论文库选一篇种子论文。'
+        : '这个操作使用当前已保存的论文，不会自动在线获取新论文。';
+});
+$('intent-detect').addEventListener('click', detectSearchIntent);
+document.querySelectorAll('[data-assistant-example]').forEach(button => button.addEventListener('click', () => {
+  $('intent-query').value = button.dataset.assistantExample;
+  detectSearchIntent();
+  $('research-assistant').scrollIntoView({behavior: 'smooth', block: 'start'});
+}));
+$('intent-execute').addEventListener('click', executeSearchIntent);
+$('intent-query').addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !event.isComposing) detectSearchIntent();
+});
 $('search-mode').addEventListener('change', () => {
   resetSearch();
   const paper = $('search-mode').value === 'paper';
@@ -650,7 +915,7 @@ async function start() {
     const [data, health] = await Promise.all([api.domains(), api.health()]);
     state.canExtract = health.facet_extraction_available === true;
     const warning = $('server-warning');
-    warning.hidden = health.api_version === 'topic-coverage-v2';
+    warning.hidden = health.api_version === 'deep-research-v1';
     if (!warning.hidden) warning.textContent = '页面代码已更新，但本地服务仍在运行旧版程序。请在运行服务的终端按 Ctrl+C，重新运行 python3 run.py，再刷新页面。';
     if (!data.domains.length) throw new Error('服务尚未配置可用领域。');
     $('domain').replaceChildren();

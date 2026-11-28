@@ -19,10 +19,15 @@ def recommend_coverage(papers, *, query="", limit=10, diversity_weight=0.25, cov
     vectors = encoder.encode_texts(texts)
     qv = encoder.encode(query)
     relevance = [cosine(qv, v) if query else 1 for v in vectors]
-    eligible = ([i for i, score in enumerate(relevance)
-                 if score > 0 or (include_zero_relevance and
-                                  (strategy == "relevance" or groups_by_paper.get(pool[i]["paper_id"]))) ]
-                if query else list(range(len(pool))))
+    if query and strategy == "diverse":
+        # A topic bonus must not pull a nearly unrelated paper into the guide.
+        floor = 0.35 * max(relevance)
+        eligible = [i for i, score in enumerate(relevance) if score > 0 and score >= floor]
+    elif query:
+        eligible = [i for i, score in enumerate(relevance)
+                    if score > 0 or include_zero_relevance]
+    else:
+        eligible = list(range(len(pool)))
     if not eligible:
         return {"status": "ready", "mode": "coverage", "items": [], "strategy": strategy,
                 "message": "当前论文池没有匹配主题"}

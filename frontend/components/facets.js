@@ -25,7 +25,7 @@ export function renderFacets(element, data) {
       box.className = 'facet';
       box.open = true;
       const title = document.createElement('summary');
-      title.textContent = facet.evidence.trim().startsWith(facet.label.trim()) ? '原文证据' : facet.label;
+      title.textContent = facet.label;
       const evidence = document.createElement('blockquote');
       evidence.textContent = facet.evidence;
       box.append(title, evidence);

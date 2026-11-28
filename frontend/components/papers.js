@@ -25,6 +25,13 @@ export function renderPapers(element, papers, onSelect, selectedId = '', reasons
     const authors = (paper.authors || []).slice(0, 2).join('、');
     meta.textContent = [paper.year || '年份未提供', authors].filter(Boolean).join(' · ');
     card.append(title, meta);
+    const firstHit = paper.retrieval_hits?.[0];
+    if (firstHit) {
+      const origin = document.createElement('p');
+      origin.className = 'paper-origin';
+      origin.textContent = `采集来源：“${firstHit.query}”第 ${firstHit.page} 页第 ${firstHit.rank} 位${paper.retrieval_hits.length > 1 ? `（共 ${paper.retrieval_hits.length} 次命中）` : ''}`;
+      card.append(origin);
+    }
     const conceptDetails = document.createElement('details');
     conceptDetails.className = 'paper-explanation';
     const conceptSummary = document.createElement('summary');
@@ -44,26 +51,45 @@ export function renderPapers(element, papers, onSelect, selectedId = '', reasons
     const info = ranking[paper.paper_id];
     if (info?.selection) {
       const s = info.selection;
+      const contribution = document.createElement('p');
+      contribution.className = 'paper-contribution';
+      contribution.textContent = info.strategy === 'relevance'
+        ? `本话题优先阅读第 ${info.selection_rank} 篇 · 主题相关度 ${s.relevance.toFixed(3)}`
+        : `导览入选第 ${info.selection_rank} 篇 · 新增 ${s.new_subtopic_count} 个下位话题、${s.new_concept_count} 个概念` +
+          (s.new_subtopic_ids?.length ? `：${s.new_subtopic_ids.map(conceptLabel).join('、')}` : '');
+      card.append(contribution);
       rankBody.textContent = info.strategy === 'relevance'
-        ? `叶子话题阅读清单第 ${info.selection_rank} 位；仅按标题和摘要与当前话题的 TF-IDF 相似度排序，相似度 ${s.relevance.toFixed(3)}。若相似度为 0，该论文是由当前话题的在线检索带入的候选，仍需人工核验。`
-        : `阅读清单第 ${info.selection_rank} 位；选择分 ${s.selection_score.toFixed(3)} = 0.65 × 主题相似度 ${s.relevance.toFixed(3)} − 0.25 × 与已选论文最大相似度 ${s.redundancy.toFixed(3)} + 0.10 × min(新增概念 ${s.new_concept_count}, 2) + 0.15 × min(新增下位话题 ${s.new_subtopic_count}, 1)。` +
+        ? `本话题精选第 ${info.selection_rank} 位；按标题和摘要与当前话题的 TF-IDF 相似度排序，相似度 ${s.relevance.toFixed(3)}。若相似度为 0，该论文由当前话题的在线检索带入，仍需人工核验。`
+        : `导览入选第 ${info.selection_rank} 篇；只考虑主题相似度达到当前候选最高值 35% 的论文。选择分 ${s.selection_score.toFixed(3)} = 0.65 × 主题相似度 ${s.relevance.toFixed(3)} − 0.25 × 与已选论文最大相似度 ${s.redundancy.toFixed(3)} + 0.10 × min(新增概念 ${s.new_concept_count}, 2) + 0.15 × min(新增下位话题 ${s.new_subtopic_count}, 1)。` +
           (s.new_subtopic_ids?.length ? ` 新覆盖话题：${s.new_subtopic_ids.map(conceptLabel).join('、')}。` : ' 未新增下位话题。') +
           (s.new_concept_ids.length ? ` 新增概念：${s.new_concept_ids.map(conceptLabel).join('、')}。` : ' 没有新增已映射概念。');
+    } else if (info?.strategy === 'library_relevance') {
+      const relevance = document.createElement('p');
+      relevance.className = 'paper-relevance';
+      relevance.textContent = `当前话题第 ${info.selection_rank} 位 · 相关性 ${info.score.toFixed(3)}`;
+      card.append(relevance);
+      rankBody.textContent = `当前话题相关性第 ${info.selection_rank} 位；分数 ${info.score.toFixed(3)} = 0.55 × 标题相似度 ${info.title_similarity.toFixed(3)} + 0.35 × 摘要相似度 ${info.abstract_similarity.toFixed(3)} + CSO 加分 ${info.concept_bonus.toFixed(2)}（${info.concept_reason}）。这是对已保存候选的本地重排，不是 Acemap 原始名次，也未经过人工相关性核验。`;
     } else if (info) {
       rankBody.textContent = `推荐列表第 ${index + 1} 位；${info.reason || '按当前推荐方式计算'}。` +
         (Number.isFinite(info.score) ? ` 分数 ${info.score.toFixed(4)}。` : '');
     } else if (reasons[paper.paper_id]) {
       rankBody.textContent = `本地查找结果第 ${index + 1} 位：${reasons[paper.paper_id]}。按标题、DOI 或作者匹配规则排序，不使用 Pilot 图谱融合分数。`;
     } else {
-      rankBody.textContent = '论文库沿用 Acemap 候选写入快照的顺序；这里没有按相关性重新排序。';
+      rankBody.textContent = `论文库第 ${index + 1} 条按多次查询写入本地快照的先后显示；不是 Acemap 对当前领域词的原始排名，也未按领域相关性重新排序。`;
     }
     rankDetails.append(rankBody);
     card.append(conceptDetails, rankDetails);
     const comparison = comparisons[paper.paper_id];
     if (comparison) {
       const details = document.createElement('details'); details.className = 'comparison-evidence';
-      const summary = document.createElement('summary'); summary.textContent = '比较依据 / Comparison evidence';
+      const summary = document.createElement('summary');
+      const targetName = comparison.target_field === 'problems' ? '研究问题' : '方法';
+      const differenceName = comparison.difference_field === 'methods' ? '方法' : '应用场景';
+      summary.textContent = `比较依据：${targetName}文本相似度 ${comparison.target_similarity.toFixed(3)}，${differenceName}文本相似度 ${comparison.difference_similarity.toFixed(3)}`;
       details.append(summary);
+      const note = document.createElement('p');
+      note.textContent = `按标题和摘要抽取的标签计算 TF-IDF 文本相似度；相近项需达到 0.40，差异项需低于 0.80 且标签不能完全相同。这是候选推荐，不能证明两篇论文研究相同问题或使用相同方法。分面来源：原论文 ${comparison.seed_source || '未记录'}；推荐论文 ${comparison.candidate_source || '未记录'}。`;
+      details.append(note);
       const names = {problems:'研究问题 / Problem', methods:'方法 / Method', applications:'应用场景 / Application'};
       for (const [label, entries] of [
         [`原论文 · ${names[comparison.target_field]}`, comparison.seed_target],

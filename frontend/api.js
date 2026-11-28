@@ -30,7 +30,17 @@ export const api = {
     method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({domain, paper_id: paperId}),
   }),
   papers: (domain) => get('/api/papers', {domain}),
+  libraryRanking: (domain, topicId, query) => get('/api/library_ranking', {domain, topic_id: topicId, query}),
   search: (domain, query) => get('/api/search', {domain, query, limit:100}),
+  intent: (domain, query) => get('/api/intent', {domain, query}),
+  researchAnswer: (domain, question, topicId, seedId) => request('/api/research_answer', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({domain, question, topic_id: topicId, seed_id: seedId}),
+  }),
+  deepResearch: (domain, question, topicId) => request('/api/deep_research', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({domain, question, topic_id: topicId}),
+  }),
   facets: (domain, paperId) => get('/api/facets', {domain, paper_id: paperId}),
   map: (domain) => get('/api/map', {domain}),
   topics: (domain) => get('/api/topics', {domain}),

@@ -6,8 +6,9 @@
 - `acemap_search.py`、`graph_search.py`：Acemap 缓存、检索融合及可追溯的强化学习扩词逻辑，由原先导项目迁入，当前检索对照仍使用。
 - `repository.py`：读取和保存领域论文、分面记录。
 - `extract_facets.py`：用规则、DeepSeek 兼容 API 或可选 Ollama 从标题摘要抽取问题、方法、应用和证据；网页仅在用户点击单篇提取按钮时调用 API，并复用已保存结果。
-- `facet_search.py`：整体相似、同问题不同方法、同方法不同应用。
+- `facet_search.py`：整体相似、相近问题的不同方法、相近方法的其他应用候选推荐；分面比较是文本筛选线索，须核查证据。
 - `author_hops.py`：已保存论文内的一跳和两跳作者关系。
 - `search_enhancements.py`：Pilot 检索对照、CSO 概念重排与简单近期意图规则。
+- `library_ranking.py`：对当前 CSO 话题下的已保存候选按标题、摘要和概念命中做可解释的本地重排；不同于 Pilot 的 Acemap 融合对照。
 
 后续职责建议见 [分工文档](../docs/TEAM.md)，接口字段见 [接口约定](../docs/interfaces.md)。密钥只通过环境变量提供，不写入仓库。

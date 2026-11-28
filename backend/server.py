@@ -16,6 +16,10 @@ from backend.author_hops import recommend_author_hops
 from backend.search_enhancements import compare_pilot
 from backend.paper_search import search_papers
 from backend.topic_scope import child_groups, scoped_papers
+from backend.library_ranking import rank_library
+from backend.query_intent import detect_intent
+from backend.research_assistant import answer_question
+from backend.deep_research import run_deep_research
 
 ROOT = Path(__file__).resolve().parents[1]
 FRONTEND = ROOT / "frontend"
@@ -43,7 +47,7 @@ class Handler(BaseHTTPRequestHandler):
             if domain_id not in DOMAINS:
                 raise ValueError("未知研究领域")
             if request.path == "/api/health":
-                self.send_json({"status": "ok", "stage": "working", "api_version": "topic-coverage-v2",
+                self.send_json({"status": "ok", "stage": "working", "api_version": "deep-research-v1",
                                 "facet_extraction_available": bool(os.getenv("MODEL_API_KEY"))})
             elif request.path == "/api/domains":
                 domains = []
@@ -62,6 +66,16 @@ class Handler(BaseHTTPRequestHandler):
                 limit = int(value("limit", "50"))
                 if not 1 <= limit <= 100: raise ValueError("limit 应在 1 到 100 之间")
                 self.send_json(search_papers(get_papers(domain_id), value("query"), limit))
+            elif request.path == "/api/intent":
+                self.send_json(detect_intent(value("query")))
+            elif request.path == "/api/library_ranking":
+                topic_id = value("topic_id") or topic_tree(domain_id)["root"]
+                papers, topic, scope = scoped_papers(get_papers(domain_id), domain_id, topic_id)
+                aliases = DOMAINS[domain_id].get("aliases", [])
+                full_names = [name for name in aliases if " " in name]
+                default_query = (min(full_names, key=len) if full_names else DOMAINS[domain_id]["root"])
+                query = value("query").strip() or (default_query if scope == "domain" else topic["label"])
+                self.send_json(rank_library(papers, domain_id, topic_id, query))
             elif request.path == "/api/concepts":
                 self.send_json({"concepts": get_concepts(domain_id)})
             elif request.path == "/api/topics":
@@ -124,7 +138,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         path = urlsplit(self.path).path
-        if path not in {"/api/collect", "/api/domains", "/api/extract_facet"}:
+        if path not in {"/api/collect", "/api/domains", "/api/extract_facet", "/api/research_answer", "/api/deep_research"}:
             self.send_json({"error": "接口不存在"}, 404)
             return
         try:
@@ -144,6 +158,15 @@ class Handler(BaseHTTPRequestHandler):
                 from backend.extract_facets import extract_saved_paper
                 record, cached = extract_saved_paper(domain_id, str(body.get("paper_id", "")))
                 self.send_json({"facet": record, "cached": cached})
+                return
+            if path == "/api/research_answer":
+                self.send_json(answer_question(domain_id, str(body.get("question", "")),
+                                               str(body.get("topic_id", "")),
+                                               str(body.get("seed_id", ""))))
+                return
+            if path == "/api/deep_research":
+                self.send_json(run_deep_research(domain_id, str(body.get("question", "")),
+                                                 str(body.get("topic_id", ""))))
                 return
             from backend.prepare_domain import fetch_domain_initial, fetch_query
             if body.get("scope") == "domain":

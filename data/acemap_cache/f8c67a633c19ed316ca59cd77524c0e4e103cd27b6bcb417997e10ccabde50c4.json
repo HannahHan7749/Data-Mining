@@ -1,0 +1,3780 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=data+stream&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "data stream",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-28T13:18:16.690523+00:00",
+  "response_sha256": "03238f360a1af73d4ccf90f41cd9c1c2ce2f3f21935162c83a96fbbeaa2ad16c",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlDRkNDOUZHQkc",
+        "title": "Ensemble learning for data stream analysis: A survey",
+        "doi": "10.1016/j.inffus.2017.02.004",
+        "display_name": "Ensemble learning for data stream analysis: A survey",
+        "publication_year": 2017,
+        "publication_date": "2017-02-03",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.inffus.2017.02.004",
+          "pdf_url": null,
+          "source": {
+            "id": "WkVDRDdBRTg",
+            "display_name": "Information Fusion",
+            "issn_l": "1566-2535",
+            "issn": [
+              "1566-2535",
+              "1872-6305"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://figshare.com/articles/journal_contribution/Ensemble_learning_for_data_stream_analysis_a_survey/10194896/1/files/18370430.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0JGRUdBR0Q",
+              "display_name": "Bartosz Krawczyk",
+              "orcid": "https://orcid.org/0000-0002-9774-0106"
+            },
+            "institutions": [
+              {
+                "id": "UDhGQkZCN0ZCRA",
+                "display_name": "Virginia Commonwealth University",
+                "ror": "https://ror.org/02nkdxk79",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQkZCN0ZCRA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Bartosz Krawczyk",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Virginia Commonwealth University, Richmond, VA 23284, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REI3RkdHRDg",
+              "display_name": "Leandro L. Minku",
+              "orcid": "https://orcid.org/0000-0002-2639-0671"
+            },
+            "institutions": [
+              {
+                "id": "UDhDQURCRkFCRw",
+                "display_name": "University of Leicester",
+                "ror": "https://ror.org/04h699437",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDhDQURCRkFCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Leandro L. Minku",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of Leicester, Leicester, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4OEJBRURBOTg",
+              "display_name": "João Gama",
+              "orcid": "https://orcid.org/0000-0003-3357-1195"
+            },
+            "institutions": [
+              {
+                "id": "UDhGOUNBQjk4QQ",
+                "display_name": "Universidade do Porto",
+                "ror": "https://ror.org/043pwc612",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UDhGOUNBQjk4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "João Gama",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Laboratory of Artificial Intelligence and Decision Support, University of Porto, Porto, Portugal"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FBOENGR0Y",
+              "display_name": "Jerzy Stefanowski",
+              "orcid": "https://orcid.org/0000-0002-4949-8271"
+            },
+            "institutions": [
+              {
+                "id": "UEJEQ0dFRTlC",
+                "display_name": "Poznań University of Technology",
+                "ror": "https://ror.org/00p7p3302",
+                "country_code": "PL",
+                "type": "funder",
+                "lineage": [
+                  "UEJEQ0dFRTlC"
+                ]
+              }
+            ],
+            "countries": [
+              "PL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jerzy Stefanowski",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Computing Science, Poznań University of Technology, 60-965 Poznań, Poland"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDdHQUQ4OTg",
+              "display_name": "Michał Woźniak",
+              "orcid": "https://orcid.org/0000-0003-0146-4205"
+            },
+            "institutions": [
+              {
+                "id": "UDg4RzlBQUJD",
+                "display_name": "Wrocław University of Science and Technology",
+                "ror": "https://ror.org/008fyn775",
+                "country_code": "PL",
+                "type": "funder",
+                "lineage": [
+                  "UDg4RzlBQUJD"
+                ]
+              },
+              {
+                "id": "UERGRDc4Rw",
+                "display_name": "AGH University of Krakow",
+                "ror": "https://ror.org/00bas1c41",
+                "country_code": "PL",
+                "type": "funder",
+                "lineage": [
+                  "UERGRDc4Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "PL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michał Woźniak",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Systems and Computer Networks, Wrocław University of Science and Technology, Wyb. Wyspiańskiego 27, 50-370 Wrocław, Poland"
+            ]
+          }
+        ],
+        "cited_by_count": 973,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9933,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5OTdD",
+            "display_name": "Time Series Analysis and Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9852,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Novelty Detection",
+            "id": "cmw1M3Z5a3ovdXYybHMwNS1rbDBsajBwdnU",
+            "keyword": null,
+            "score": 0.6039186
+          },
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.58557105
+          },
+          {
+            "display_name": "Streaming Data",
+            "id": "cmw1M3Z5a3ovejB5bGh0cHVuLWtoMGg",
+            "keyword": null,
+            "score": 0.513156
+          },
+          {
+            "display_name": "Ensemble Learning",
+            "id": "cmw1M3Z5a3ovbHV6bHRpc2wtc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.5013459
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.9091431
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8623096
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.6737336
+          },
+          {
+            "id": "SjlFRUZFQUZEQzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q16546687",
+            "display_name": "Novelty",
+            "level": 2,
+            "score": 0.6718655
+          },
+          {
+            "id": "SjlFRUZHOUJGQUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q7064603",
+            "display_name": "Novelty detection",
+            "level": 3,
+            "score": 0.6039186
+          },
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.58557105
+          },
+          {
+            "id": "SkdGN0JDOEZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q205663",
+            "display_name": "Process (computing)",
+            "level": 2,
+            "score": 0.5439501
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.51655567
+          },
+          {
+            "id": "SjlFRUVEODhBOEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q39045282",
+            "display_name": "Streaming data",
+            "level": 2,
+            "score": 0.513156
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.5113632
+          },
+          {
+            "id": "SkJDR0I5Rjc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q245652",
+            "display_name": "Ensemble learning",
+            "level": 2,
+            "score": 0.5013459
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4577069
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFOTdEOTg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q34178",
+            "display_name": "Theology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Krawczyk B, Minku L L, Gama J, et al. Ensemble learning for data stream analysis: A survey[J]. Information Fusion, 2017, 37: 132-156.",
+          "MLA": "Krawczyk, B, et al. \"Ensemble learning for data stream analysis: A survey.\" Information Fusion 37 (2017): 132-156.",
+          "APA": "Krawczyk, B., Minku, L. L., Gama, J., Stefanowski, J.,  & Woźniak, M. (2017). Ensemble learning for data stream analysis: A survey. Information Fusion, 37, 132-156.",
+          "BibTeX": "@article{10.1016/j.inffus.2017.02.004,\n  title={Ensemble learning for data stream analysis: A survey},\n  author={Krawczyk, Bartosz and Minku, Leandro L. and Gama, João and Stefanowski, Jerzy and Woźniak, Michał},\n  journal={Information Fusion},\n  volume={37},\n  pages={132--156},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "37",
+          "issue": null,
+          "first_page": "132",
+          "last_page": "156"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 231
+      },
+      {
+        "id": "ZDlEOURCR0Y3Nzg",
+        "title": "Adaptive random forests for evolving data stream classification",
+        "doi": "10.1007/s10994-017-5642-8",
+        "display_name": "Adaptive random forests for evolving data stream classification",
+        "publication_year": 2017,
+        "publication_date": "2017-06-13",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s10994-017-5642-8",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10994-017-5642-8.pdf",
+          "source": {
+            "id": "WkQ5OEJGREM3",
+            "display_name": "Machine Learning",
+            "issn_l": "0885-6125",
+            "issn": [
+              "0885-6125",
+              "1573-0565"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/s10994-017-5642-8.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RThBRjc4R0Q",
+              "display_name": "Heitor Murilo Gomes",
+              "orcid": "https://orcid.org/0000-0002-5276-637X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Heitor M. Gomes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Data, Intelligence and Graphs",
+              "Département Informatique et Réseaux"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdHRTdDN0M",
+              "display_name": "Albert Bifet",
+              "orcid": "https://orcid.org/0000-0002-8339-7773"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREZBRjlDRA",
+                "display_name": "Pontifícia Universidade Católica do Paraná",
+                "ror": "https://ror.org/02x1vjk79",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREZBRjlDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Albert Bifet",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Pontifícia Universidade Católica do Paraná"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0NEREZEREY",
+              "display_name": "Jesse Read",
+              "orcid": "https://orcid.org/0000-0002-1013-6724"
+            },
+            "institutions": [
+              {
+                "id": "UEdHOUU3Rjg",
+                "display_name": "Aalto University",
+                "ror": "https://ror.org/020hwjq30",
+                "country_code": "FI",
+                "type": "funder",
+                "lineage": [
+                  "UEdHOUU3Rjg"
+                ]
+              },
+              {
+                "id": "UEI5ODc4QUdCRDg",
+                "display_name": "Laboratoire d'Informatique de l'École Polytechnique",
+                "ror": "https://ror.org/04afed728",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBOURCR0Y5RkE",
+                  "UDhCOUJFREJGQw",
+                  "UEI5ODc4QUdCRDg",
+                  "UEI5ODc4QkM4Nzk",
+                  "UEI5ODc4Q0c5QkM"
+                ]
+              }
+            ],
+            "countries": [
+              "FI",
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jesse Read",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Aalto University",
+              "Laboratoire d'informatique de l'École polytechnique [Palaiseau]"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTg5RkZFQkE",
+              "display_name": "Jean Paul Barddal",
+              "orcid": "https://orcid.org/0000-0001-9928-854X"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREZBRjlDRA",
+                "display_name": "Pontifícia Universidade Católica do Paraná",
+                "ror": "https://ror.org/02x1vjk79",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREZBRjlDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jean Paul Barddal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Pontifícia Universidade Católica do Paraná"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNCOUQ5Q0U",
+              "display_name": "Fabrício Enembreck",
+              "orcid": "https://orcid.org/0000-0002-1418-3245"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREZBRjlDRA",
+                "display_name": "Pontifícia Universidade Católica do Paraná",
+                "ror": "https://ror.org/02x1vjk79",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREZBRjlDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Fabrício Enembreck",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Pontifícia Universidade Católica do Paraná"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkQ5Q0Y3Rjg",
+              "display_name": "Bernhard Pfharinger",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEM5OEVHQUc3",
+                "display_name": "University of Waikato",
+                "ror": "https://ror.org/013fsnh78",
+                "country_code": "NZ",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OEVHQUc3"
+                ]
+              }
+            ],
+            "countries": [
+              "NZ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bernhard Pfharinger",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Waikato [Hamilton]"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REFDNzlGN0U",
+              "display_name": "Geoffrey Holmes",
+              "orcid": "https://orcid.org/0000-0003-0433-8925"
+            },
+            "institutions": [
+              {
+                "id": "UEM5OEVHQUc3",
+                "display_name": "University of Waikato",
+                "ror": "https://ror.org/013fsnh78",
+                "country_code": "NZ",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OEVHQUc3"
+                ]
+              }
+            ],
+            "countries": [
+              "NZ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Geoff Holmes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Waikato [Hamilton]"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUNCOUU4N0M",
+              "display_name": "Talel Abdessalem",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3R0I5QUc",
+                "display_name": "Image and Pervasive Access Laboratory",
+                "ror": "https://ror.org/00m3mb357",
+                "country_code": "SG",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UEI5ODc3R0I5QUc"
+                ]
+              }
+            ],
+            "countries": [
+              "SG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Talel Abdessalem",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Data, Intelligence and Graphs",
+              "Département Informatique et Réseaux",
+              "Image & Pervasive Access Lab"
+            ]
+          }
+        ],
+        "cited_by_count": 657,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5OTdD",
+            "display_name": "Time Series Analysis and Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9858,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.974,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Resampling",
+            "id": "cmw1M3Z5a3oveWx6aHR3c3B1bg",
+            "keyword": null,
+            "score": 0.7512057
+          },
+          {
+            "display_name": "Boosting",
+            "id": "cmw1M3Z5a3ovaXZ2ejBwdW4",
+            "keyword": null,
+            "score": 0.5975496
+          },
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.42644662
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhERzlDRjdFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q245748",
+            "display_name": "Random forest",
+            "level": 2,
+            "score": 0.79311585
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7581946
+          },
+          {
+            "id": "SjhDN0c5OEZCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1170431",
+            "display_name": "Resampling",
+            "level": 2,
+            "score": 0.7512057
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.6662877
+          },
+          {
+            "id": "SkJEREZEREVC",
+            "wikidata": "https://www.wikidata.org/wiki/Q466303",
+            "display_name": "Boosting (machine learning)",
+            "level": 2,
+            "score": 0.5975496
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5706685
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.55162066
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.48104218
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.46275637
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.4289016
+          },
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.42644662
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Gomes H M, Bifet A, Read J, et al. Adaptive random forests for evolving data stream classification[J]. Machine Learning, 2017, 106(9-10): 1469-1495.",
+          "MLA": "Gomes, H M, et al. \"Adaptive random forests for evolving data stream classification.\" Machine Learning 106.9-10 (2017): 1469-1495.",
+          "APA": "Gomes, H. M., Bifet, A., Read, J., Barddal, J. P., Enembreck, F., Pfharinger, B., ... & Abdessalem, T. (2017). Adaptive random forests for evolving data stream classification. Machine Learning, 106(9-10), 1469-1495.",
+          "BibTeX": "@article{10.1007/s10994-017-5642-8,\n  title={Adaptive random forests for evolving data stream classification},\n  author={Gomes, Heitor Murilo and Bifet, Albert and Read, Jesse and Barddal, Jean Paul and Enembreck, Fabrício and Pfharinger, Bernhard and Holmes, Geoffrey and Abdessalem, Talel},\n  journal={Machine Learning},\n  volume={106},\n  issue={9-10},\n  pages={1469--1495},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "106",
+          "issue": "9-10",
+          "first_page": "1469",
+          "last_page": "1495"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 47
+      },
+      {
+        "id": "ZEE4N0I3RkFBRkI",
+        "title": "Data stream clustering: a review",
+        "doi": "10.1007/s10462-020-09874-x",
+        "display_name": "Data stream clustering: a review",
+        "publication_year": 2020,
+        "publication_date": "2020-07-21",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s10462-020-09874-x",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg5OUY4QkdHNw",
+            "display_name": "Artificial Intelligence Review",
+            "issn_l": "0269-2821",
+            "issn": [
+              "0269-2821",
+              "1573-7462"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2007.10781",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUdDN0FBRkY",
+              "display_name": "Alaettin Zubaroğlu",
+              "orcid": "https://orcid.org/0000-0001-7198-4439"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEVHR0JHQw",
+                "display_name": "Middle East Technical University",
+                "ror": "https://ror.org/014weej12",
+                "country_code": "TR",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEVHR0JHQw"
+                ]
+              }
+            ],
+            "countries": [
+              "TR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alaettin Zubaroğlu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Engineering, Middle East Technical University, Dumlupınar Bulvarı No:1 06800, Çankaya, Ankara, Turkey"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QjlDOENDRkc",
+              "display_name": "Volkan Atalay",
+              "orcid": "https://orcid.org/0000-0001-7850-0601"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OEVHR0JHQw",
+                "display_name": "Middle East Technical University",
+                "ror": "https://ror.org/014weej12",
+                "country_code": "TR",
+                "type": "funder",
+                "lineage": [
+                  "UDk3OEVHR0JHQw"
+                ]
+              }
+            ],
+            "countries": [
+              "TR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Volkan Atalay",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Engineering, Middle East Technical University, Dumlupınar Bulvarı No:1 06800, Çankaya, Ankara, Turkey"
+            ]
+          }
+        ],
+        "cited_by_count": 130,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5OTdD",
+            "display_name": "Time Series Analysis and Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9965,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Data stream clustering",
+            "id": "cmw1M3Z5a3ova2gwaC16MHlsaHQtanMxejBseXB1bg",
+            "keyword": null,
+            "score": 0.836174
+          },
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.5026088
+          },
+          {
+            "display_name": "Stream Processing",
+            "id": "cmw1M3Z5a3ovejB5bGh0LXd5dmpsenpwdW4",
+            "keyword": null,
+            "score": 0.45466274
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8668558
+          },
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.86398935
+          },
+          {
+            "id": "SjhHQThCQUNBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q5227360",
+            "display_name": "Data stream clustering",
+            "level": 5,
+            "score": 0.836174
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.7473279
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.6622911
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.63454795
+          },
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.5026088
+          },
+          {
+            "id": "Sjg3RTc5RUdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2006448",
+            "display_name": "Stream processing",
+            "level": 2,
+            "score": 0.45466274
+          },
+          {
+            "id": "SkFBRTdCRDdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q5014717",
+            "display_name": "CURE data clustering algorithm",
+            "level": 4,
+            "score": 0.4484461
+          },
+          {
+            "id": "SkVHQUFFREJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q779824",
+            "display_name": "Outlier",
+            "level": 2,
+            "score": 0.44175062
+          },
+          {
+            "id": "SjhFOTg5NzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q5511111",
+            "display_name": "Fuzzy clustering",
+            "level": 3,
+            "score": 0.3719107
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.24389702
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.23922107
+          },
+          {
+            "id": "Sjg5N0E4QkdGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q180634",
+            "display_name": "Distributed computing",
+            "level": 1,
+            "score": 0.08172363
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Zubaroğlu A, Atalay V. Data stream clustering: a review[J]. Artificial Intelligence Review, 2020, 54(2): 1201-1236.",
+          "MLA": "Zubaroğlu, A, and Volkan Atalay. \"Data stream clustering: a review.\" Artificial Intelligence Review 54.2 (2020): 1201-1236.",
+          "APA": "Zubaroğlu, A.,  & Atalay, V. (2020). Data stream clustering: a review. Artificial Intelligence Review, 54(2), 1201-1236.",
+          "BibTeX": "@article{10.1007/s10462-020-09874-x,\n  title={Data stream clustering: a review},\n  author={Zubaroğlu, Alaettin and Atalay, Volkan},\n  journal={Artificial Intelligence Review},\n  volume={54},\n  issue={2},\n  pages={1201--1236},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": "54",
+          "issue": "2",
+          "first_page": "1201",
+          "last_page": "1236"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 88
+      },
+      {
+        "id": "ZDlENzlDOERBR0M",
+        "title": "A Survey on Ensemble Learning for Data Stream Classification",
+        "doi": "10.1145/3054925",
+        "display_name": "A Survey on Ensemble Learning for Data Stream Classification",
+        "publication_year": 2017,
+        "publication_date": "2017-03-27",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3054925",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhDRUc5OEJERg",
+            "display_name": "ACM Computing Surveys",
+            "issn_l": "0360-0300",
+            "issn": [
+              "0360-0300",
+              "1557-7341"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RThBRjc4R0Q",
+              "display_name": "Heitor Murilo Gomes",
+              "orcid": "https://orcid.org/0000-0002-5276-637X"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREZBRjlDRA",
+                "display_name": "Pontifícia Universidade Católica do Paraná",
+                "ror": "https://ror.org/02x1vjk79",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREZBRjlDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Heitor Murilo Gomes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Pontícia Universidade Católica do Paraná"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTg5RkZFQkE",
+              "display_name": "Jean Paul Barddal",
+              "orcid": "https://orcid.org/0000-0001-9928-854X"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREZBRjlDRA",
+                "display_name": "Pontifícia Universidade Católica do Paraná",
+                "ror": "https://ror.org/02x1vjk79",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREZBRjlDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jean Paul Barddal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Pontícia Universidade Católica do Paraná"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNCOUQ5Q0U",
+              "display_name": "Fabrício Enembreck",
+              "orcid": "https://orcid.org/0000-0002-1418-3245"
+            },
+            "institutions": [
+              {
+                "id": "UDhFREZBRjlDRA",
+                "display_name": "Pontifícia Universidade Católica do Paraná",
+                "ror": "https://ror.org/02x1vjk79",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFREZBRjlDRA"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Fabrício Enembreck",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "PPGIA [Curitiba]",
+              "Pontícia Universidade Católica do Paraná"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RjdHRTdDN0M",
+              "display_name": "Albert Bifet",
+              "orcid": "https://orcid.org/0000-0002-8339-7773"
+            },
+            "institutions": [
+              {
+                "id": "UDk3Q0U3QUFFRw",
+                "display_name": "Institut Mines-Télécom",
+                "ror": "https://ror.org/025vp2923",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDk3Q0U3QUFFRw"
+                ]
+              },
+              {
+                "id": "UEI5ODc4RENHODk",
+                "display_name": "Laboratoire Traitement et Communication de l’Information",
+                "ror": "https://ror.org/057er4c39",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5QUNERkU4",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4QkM4Nzk",
+                  "UEI5ODc4RENHODk"
+                ]
+              },
+              {
+                "id": "UDg5QUNERkU4",
+                "display_name": "Télécom Paris",
+                "ror": "https://ror.org/01naq7912",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QUNERkU4",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4QkM4Nzk"
+                ]
+              },
+              {
+                "id": "UDlFRURGRkdDQg",
+                "display_name": "Université Paris-Saclay",
+                "ror": "https://ror.org/03xjwb503",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDlFRURGRkdDQg"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Albert Bifet",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institut Mines-Télécom, Télécom ParisTech, Université Paris-Saclay, Paris, France",
+              "Laboratoire Traitement et Communication de l'Information"
+            ]
+          }
+        ],
+        "cited_by_count": 531,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5OTdD",
+            "display_name": "Time Series Analysis and Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9907,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9855,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.8699653
+          },
+          {
+            "display_name": "Ensemble Learning",
+            "id": "cmw1M3Z5a3ovbHV6bHRpc2wtc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.7478634
+          },
+          {
+            "display_name": "Popularity",
+            "id": "cmw1M3Z5a3ovd3Z3MXNoeXAwNQ",
+            "keyword": null,
+            "score": 0.46026212
+          },
+          {
+            "display_name": "Feature (linguistics)",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bA",
+            "keyword": null,
+            "score": 0.45040777
+          },
+          {
+            "display_name": "Streaming Data",
+            "id": "cmw1M3Z5a3ovejB5bGh0cHVuLWtoMGg",
+            "keyword": null,
+            "score": 0.41349867
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.8699653
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.80298483
+          },
+          {
+            "id": "SkJDR0I5Rjc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q245652",
+            "display_name": "Ensemble learning",
+            "level": 2,
+            "score": 0.7478634
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.71321726
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.6503289
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5328209
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.4833919
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.46751457
+          },
+          {
+            "id": "SjlFRjdDRkRHRTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1357284",
+            "display_name": "Popularity",
+            "level": 2,
+            "score": 0.46026212
+          },
+          {
+            "id": "SjlFRURCNzg4RUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+            "display_name": "Feature (linguistics)",
+            "level": 2,
+            "score": 0.45040777
+          },
+          {
+            "id": "SkVDREZCRUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q858810",
+            "display_name": "Big data",
+            "level": 2,
+            "score": 0.4144086
+          },
+          {
+            "id": "SjlFRUVEODhBOEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q39045282",
+            "display_name": "Streaming data",
+            "level": 2,
+            "score": 0.41349867
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Ensemble-based methods are among the most widely used techniques for data stream classification. Their popularity is attributable to their good performance in comparison to strong single learners while being relatively easy to deploy in real-world applications. Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers. This work proposes a taxonomy for data stream ensemble learning as derived from reviewing over 60 algorithms. Important aspects such as combination, diversity, and dynamic updates, are thoroughly discussed. Additional contributions include a listing of popular open-source tools and a discussion about current data stream research challenges and how they relate to ensemble learning (big data streams, concept evolution, feature drifts, temporal dependencies, and others).",
+        "cite_info": {
+          "GB/T 7714": "Gomes H M, Barddal J P, Enembreck F, et al. A Survey on Ensemble Learning for Data Stream Classification[J]. ACM Computing Surveys, 2017, 50(2): 1-36.",
+          "MLA": "Gomes, H M, et al. \"A Survey on Ensemble Learning for Data Stream Classification.\" ACM Computing Surveys 50.2 (2017): 1-36.",
+          "APA": "Gomes, H. M., Barddal, J. P., Enembreck, F.,  & Bifet, A. (2017). A Survey on Ensemble Learning for Data Stream Classification. ACM Computing Surveys, 50(2), 1-36.",
+          "BibTeX": "@article{10.1145/3054925,\n  title={A Survey on Ensemble Learning for Data Stream Classification},\n  author={Gomes, Heitor Murilo and Barddal, Jean Paul and Enembreck, Fabrício and Bifet, Albert},\n  journal={ACM Computing Surveys},\n  volume={50},\n  issue={2},\n  pages={1--36},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "50",
+          "issue": "2",
+          "first_page": "1",
+          "last_page": "36"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 180
+      },
+      {
+        "id": "ZDlHQkc3N0RGRUE",
+        "title": "Big data stream analysis: a systematic literature review",
+        "doi": "10.1186/s40537-019-0210-7",
+        "display_name": "Big data stream analysis: a systematic literature review",
+        "publication_year": 2019,
+        "publication_date": "2019-06-06",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1186/s40537-019-0210-7",
+          "pdf_url": "https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-019-0210-7",
+          "source": {
+            "id": "WjlFQUVHQ0M3Rzg",
+            "display_name": "Journal Of Big Data",
+            "issn_l": "2196-1115",
+            "issn": [
+              "2196-1115"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-019-0210-7",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0dFR0RGQkY",
+              "display_name": "Taiwo Kolajo",
+              "orcid": "https://orcid.org/0000-0001-6780-2495"
+            },
+            "institutions": [
+              {
+                "id": "UDhGREVFODhCQw",
+                "display_name": "Covenant University",
+                "ror": "https://ror.org/00frr1n84",
+                "country_code": "NG",
+                "type": "funder",
+                "lineage": [
+                  "UDhGREVFODhCQw"
+                ]
+              }
+            ],
+            "countries": [
+              "NG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Taiwo Kolajo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer and Information Sciences, Covenant University, Ota, Nigeria"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkJHOEI3QTg",
+              "display_name": "Olawande Daramola",
+              "orcid": "https://orcid.org/0000-0001-6340-078X"
+            },
+            "institutions": [
+              {
+                "id": "UDhDRzlDQUI5OA",
+                "display_name": "Cape Peninsula University of Technology",
+                "ror": "https://ror.org/056e9h402",
+                "country_code": "ZA",
+                "type": "funder",
+                "lineage": [
+                  "UDhDRzlDQUI5OA"
+                ]
+              }
+            ],
+            "countries": [
+              "ZA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Olawande Daramola",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Information Technology, Cape Peninsula University of Technology, Cape Town, South Africa"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3ODdBRENHRUM",
+              "display_name": "Ayodele A. Adebiyi",
+              "orcid": "https://orcid.org/0000-0002-3114-6315"
+            },
+            "institutions": [
+              {
+                "id": "UDhGREVFODhCQw",
+                "display_name": "Covenant University",
+                "ror": "https://ror.org/00frr1n84",
+                "country_code": "NG",
+                "type": "funder",
+                "lineage": [
+                  "UDhGREVFODhCQw"
+                ]
+              }
+            ],
+            "countries": [
+              "NG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ayodele Adebiyi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer and Information Sciences, Covenant University, Ota, Nigeria"
+            ]
+          }
+        ],
+        "cited_by_count": 234,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Rkc4",
+            "display_name": "Big Data and Business Intelligence",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9858,
+            "subfield": {
+              "display_name": "Management Information Systems",
+              "id": "ejFpbXBsc2t6LzhCN0I"
+            },
+            "field": {
+              "display_name": "Business, Management and Accounting",
+              "id": "bXBsc2t6LzhC"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9829,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Stream Processing",
+            "id": "cmw1M3Z5a3ovejB5bGh0LXd5dmpsenpwdW4",
+            "keyword": null,
+            "score": 0.42278412
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVDREZCRUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q858810",
+            "display_name": "Big data",
+            "level": 2,
+            "score": 0.89362675
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.85192394
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.736727
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.6574654
+          },
+          {
+            "id": "SkJGN0JCQ0VG",
+            "wikidata": "https://www.wikidata.org/wiki/Q727490",
+            "display_name": "Scalability",
+            "level": 2,
+            "score": 0.61352086
+          },
+          {
+            "id": "Sjg3RTc5RUdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2006448",
+            "display_name": "Stream processing",
+            "level": 2,
+            "score": 0.42278412
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.354149
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.24892929
+          },
+          {
+            "id": "Sjg5N0E4QkdGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q180634",
+            "display_name": "Distributed computing",
+            "level": 1,
+            "score": 0.10912168
+          }
+        ],
+        "abstract": "Recently, big data streams have become ubiquitous due to the fact that a number of applications generate a huge amount of data at a great velocity. This made it difficult for existing data mining tools, technologies, methods, and techniques to be applied directly on big data streams due to the inherent dynamic characteristics of big data. In this paper, a systematic review of big data streams analysis which employed a rigorous and methodical approach to look at the trends of big data stream tools and technologies as well as methods and techniques employed in analysing big data streams. It provides a global view of big data stream tools and technologies and its comparisons. Three major databases, Scopus, ScienceDirect and EBSCO, which indexes journals and conferences that are promoted by entities such as IEEE, ACM, SpringerLink, and Elsevier were explored as data sources. Out of the initial 2295 papers that resulted from the first search string, 47 papers were found to be relevant to our research questions after implementing the inclusion and exclusion criteria. The study found that scalability, privacy and load balancing issues as well as empirical analysis of big data streams and technologies are still open for further research efforts. We also found that although, significant research efforts have been directed to real-time analysis of big data stream not much attention has been given to the preprocessing stage of big data streams. Only a few big data streaming tools and technologies can do all of the batch, streaming, and iterative jobs; there seems to be no big data tool and technology that offers all the key features required for now and standard benchmark dataset for big data streaming analytics has not been widely adopted. In conclusion, it was recommended that research efforts should be geared towards developing scalable frameworks and algorithms that will accommodate data stream computing mode, effective resource allocation strategy and parallelization issues to cope with the ever-growing size and complexity of data.",
+        "cite_info": {
+          "GB/T 7714": "Kolajo T, Daramola O, Adebiyi A A. Big data stream analysis: a systematic literature review[J]. Journal Of Big Data, 2019, 6(1).",
+          "MLA": "Kolajo, T, Olawande Daramola, and Ayodele A. Adebiyi. \"Big data stream analysis: a systematic literature review.\" Journal Of Big Data 6.1 (2019).",
+          "APA": "Kolajo, T., Daramola, O.,  & Adebiyi, A. A. (2019). Big data stream analysis: a systematic literature review. Journal Of Big Data, 6(1).",
+          "BibTeX": "@article{10.1186/s40537-019-0210-7,\n  title={Big data stream analysis: a systematic literature review},\n  author={Kolajo, Taiwo and Daramola, Olawande and Adebiyi, Ayodele A.},\n  journal={Journal Of Big Data},\n  volume={6},\n  issue={1},\n  pages={},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "6",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 117
+      },
+      {
+        "id": "ZDk3RkZBQjc5OUM",
+        "title": "Data stream clustering",
+        "doi": "10.1145/2522968.2522981",
+        "display_name": "Data stream clustering",
+        "publication_year": 2013,
+        "publication_date": "2013-07-11",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/2522968.2522981",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhDRUc5OEJERg",
+            "display_name": "ACM Computing Surveys",
+            "issn_l": "0360-0300",
+            "issn": [
+              "0360-0300",
+              "1557-7341"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://repositorio.inesctec.pt/bitstreams/5cd9346a-c309-4fdb-b2b2-20148318a05c/download",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDlBRUVEQzg",
+              "display_name": "Jonathan de Andrade Silva",
+              "orcid": "https://orcid.org/0000-0002-8274-2707"
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jonathan A. Silva",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of São Paulo, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qjk4RUZHQ0Q",
+              "display_name": "Elaine R. Faria",
+              "orcid": "https://orcid.org/0000-0001-5242-9026"
+            },
+            "institutions": [
+              {
+                "id": "UEY3RkM3Q0Y4",
+                "display_name": "Universidade Federal de Uberlândia",
+                "ror": "https://ror.org/04x3wvr31",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UEY3RkM3Q0Y4"
+                ]
+              },
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Elaine R. Faria",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of São Paulo and Federal University of Uberlândia, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUdEOUdHOUc",
+              "display_name": "Rodrigo C. Barros",
+              "orcid": "https://orcid.org/0000-0002-0782-9482"
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Rodrigo C. Barros",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of São Paulo, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTg5RkFDRUc",
+              "display_name": "Eduardo R. Hruschka",
+              "orcid": "https://orcid.org/0000-0002-9529-8916"
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Eduardo R. Hruschka",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of São Paulo, São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUdCR0dDRkE",
+              "display_name": "André C. P. L. F. de Carvalho",
+              "orcid": "https://orcid.org/0000-0002-4765-6459"
+            },
+            "institutions": [
+              {
+                "id": "UDhFR0VCQUVC",
+                "display_name": "Universidade de São Paulo",
+                "ror": "https://ror.org/036rp1748",
+                "country_code": "BR",
+                "type": "funder",
+                "lineage": [
+                  "UDhFR0VCQUVC"
+                ]
+              }
+            ],
+            "countries": [
+              "BR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "André C. P. L. F. de Carvalho",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of São Paulo, Brazil"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4OEJBRURBOTg",
+              "display_name": "João Gama",
+              "orcid": "https://orcid.org/0000-0003-3357-1195"
+            },
+            "institutions": [
+              {
+                "id": "UDhGOUNBQjk4QQ",
+                "display_name": "Universidade do Porto",
+                "ror": "https://ror.org/043pwc612",
+                "country_code": "PT",
+                "type": "funder",
+                "lineage": [
+                  "UDhGOUNBQjk4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "PT"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "João Gama",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Porto , Portugal."
+            ]
+          }
+        ],
+        "cited_by_count": 487,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3REFF",
+            "display_name": "Advanced Clustering Algorithms Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9976,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.993,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Data stream clustering",
+            "id": "cmw1M3Z5a3ova2gwaC16MHlsaHQtanMxejBseXB1bg",
+            "keyword": null,
+            "score": 0.70205665
+          },
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.47449255
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.89051807
+          },
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.78227204
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.71618855
+          },
+          {
+            "id": "SjhHQThCQUNBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q5227360",
+            "display_name": "Data stream clustering",
+            "level": 5,
+            "score": 0.70205665
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.6007544
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.5977106
+          },
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.47449255
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.41346744
+          },
+          {
+            "id": "SkFDQzlDQjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q745881",
+            "display_name": "Intrusion detection system",
+            "level": 2,
+            "score": 0.4103455
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.38271672
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3085214
+          },
+          {
+            "id": "SjhFOTg5NzdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q5511111",
+            "display_name": "Fuzzy clustering",
+            "level": 3,
+            "score": 0.23542994
+          },
+          {
+            "id": "SkFBRTdCRDdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q5014717",
+            "display_name": "CURE data clustering algorithm",
+            "level": 4,
+            "score": 0.21672836
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Data stream mining is an active research area that has recently emerged to discover knowledge from large amounts of continuously generated data. In this context, several data stream clustering algorithms have been proposed to perform unsupervised learning. Nevertheless, data stream clustering imposes several challenges to be addressed, such as dealing with nonstationary, unbounded data that arrive in an online fashion. The intrinsic nature of stream data requires the development of algorithms capable of performing fast and incremental processing of data objects, suitably addressing time and memory limitations. In this article, we present a survey of data stream clustering algorithms, providing a thorough discussion of the main design components of state-of-the-art algorithms. In addition, this work addresses the temporal aspects involved in data stream clustering, and presents an overview of the usually employed experimental methodologies. A number of references are provided that describe applications of data stream clustering in different domains, such as network intrusion detection, sensor networks, and stock market analysis. Information regarding software packages and data repositories are also available for helping researchers and practitioners. Finally, some important issues and open questions that can be subject of future research are discussed.",
+        "cite_info": {
+          "GB/T 7714": "Silva J d A, Faria E R, Barros R C, et al. Data stream clustering[J]. ACM Computing Surveys, 2013, 46(1): 1-31.",
+          "MLA": "Silva, J d A, et al. \"Data stream clustering.\" ACM Computing Surveys 46.1 (2013): 1-31.",
+          "APA": "Silva, J. d. A., Faria, E. R., Barros, R. C., Hruschka, E. R., Carvalho, A. C. P. L. F. d.,  & Gama, J. (2013). Data stream clustering. ACM Computing Surveys, 46(1), 1-31.",
+          "BibTeX": "@article{10.1145/2522968.2522981,\n  title={Data stream clustering},\n  author={Silva, Jonathan de Andrade and Faria, Elaine R. and Barros, Rodrigo C. and Hruschka, Eduardo R. and Carvalho, André C. P. L. F. de and Gama, João},\n  journal={ACM Computing Surveys},\n  volume={46},\n  issue={1},\n  pages={1--31},\n  year={2013},\n}"
+        },
+        "biblio": {
+          "volume": "46",
+          "issue": "1",
+          "first_page": "1",
+          "last_page": "31"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 130
+      },
+      {
+        "id": "ZEI5Nzc5OEVFN0I",
+        "title": "Concept Drift Detection in Data Stream Mining : A literature review",
+        "doi": "10.1016/j.jksuci.2021.11.006",
+        "display_name": "Concept Drift Detection in Data Stream Mining : A literature review",
+        "publication_year": 2021,
+        "publication_date": "2021-12-03",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.jksuci.2021.11.006",
+          "pdf_url": null,
+          "source": {
+            "id": "WjlFREJHQ0NDQkQ",
+            "display_name": "Journal of King Saud University - Computer and Information Sciences",
+            "issn_l": "1319-1578",
+            "issn": [
+              "1319-1578",
+              "2213-1248"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://doi.org/10.1016/j.jksuci.2021.11.006",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUVGRDlEQkM",
+              "display_name": "Supriya Agrahari",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhDOUZER0VGRg",
+                "display_name": "Motilal Nehru National Institute of Technology",
+                "ror": "https://ror.org/04dp7tp96",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDOUZER0VGRg"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Supriya Agrahari",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Motilal Nehru National Institute of Technology Allahabad, Prayagraj, India"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QURCR0NDRjg",
+              "display_name": "Anil Kumar Singh",
+              "orcid": "https://orcid.org/0000-0002-5994-6007"
+            },
+            "institutions": [
+              {
+                "id": "UDhDOUZER0VGRg",
+                "display_name": "Motilal Nehru National Institute of Technology",
+                "ror": "https://ror.org/04dp7tp96",
+                "country_code": "IN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDOUZER0VGRg"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Anil Kumar Singh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Motilal Nehru National Institute of Technology Allahabad, Prayagraj, India"
+            ]
+          }
+        ],
+        "cited_by_count": 140,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.977,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9684,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.97256374
+          },
+          {
+            "display_name": "Streaming Data",
+            "id": "cmw1M3Z5a3ovejB5bGh0cHVuLWtoMGg",
+            "keyword": null,
+            "score": 0.54430443
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.97256374
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.8306917
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7730899
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.7197883
+          },
+          {
+            "id": "SkdCODlCQzlD",
+            "wikidata": "https://www.wikidata.org/wiki/Q912550",
+            "display_name": "Categorization",
+            "level": 2,
+            "score": 0.71766603
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.7104284
+          },
+          {
+            "id": "SjlFRUVEODhBOEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q39045282",
+            "display_name": "Streaming data",
+            "level": 2,
+            "score": 0.54430443
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.51410633
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.51013166
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.4731587
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.36967725
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In recent years, the availability of time series streaming information has been growing enormously. Learning from real-time data has been receiving increasingly more attention since the last decade. Online learning encounters the change in the distribution of data while extracting considerable information from data streams. Hidden data contexts, which are not known to the learning algorithms, are known as concept drift. Classifier classifies incoming instances using past training instances of the data stream. The accuracy of the classifier deteriorates because of the concept drift. The traditional classifiers are not expected to learn the patterns in a non-stationary distribution of data. For any real-time use, the classifier needs to detect the concept drift and adapts over time. In the real-time scenario, we have to deal with semi-supervised and unsupervised data, which provide no or fewer labeled data. The motivation behind this paper is to introduce a survey identified with a broad categorization of concept drift detectors with their key points, limitations, and advantages. Eventually, the article suggests research trends, research challenges, and future work. The adaptive mechanisms are also incorporated in this survey.",
+        "cite_info": {
+          "GB/T 7714": "Agrahari S, Singh A K. Concept Drift Detection in Data Stream Mining : A literature review[J]. Journal of King Saud University - Computer and Information Sciences, 2021, 34(10): 9523-9540.",
+          "MLA": "Agrahari, S, and Anil Kumar Singh. \"Concept Drift Detection in Data Stream Mining : A literature review.\" Journal of King Saud University - Computer and Information Sciences 34.10 (2021): 9523-9540.",
+          "APA": "Agrahari, S.,  & Singh, A. K. (2021). Concept Drift Detection in Data Stream Mining : A literature review. Journal of King Saud University - Computer and Information Sciences, 34(10), 9523-9540.",
+          "BibTeX": "@article{10.1016/j.jksuci.2021.11.006,\n  title={Concept Drift Detection in Data Stream Mining : A literature review},\n  author={Agrahari, Supriya and Singh, Anil Kumar},\n  journal={Journal of King Saud University - Computer and Information Sciences},\n  volume={34},\n  issue={10},\n  pages={9523--9540},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "34",
+          "issue": "10",
+          "first_page": "9523",
+          "last_page": "9540"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 68
+      },
+      {
+        "id": "ZDlHRUVCQThHQTc",
+        "title": "Kappa Updated Ensemble for drifting data stream mining",
+        "doi": "10.1007/s10994-019-05840-z",
+        "display_name": "Kappa Updated Ensemble for drifting data stream mining",
+        "publication_year": 2019,
+        "publication_date": "2019-10-02",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s10994-019-05840-z",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10994-019-05840-z.pdf",
+          "source": {
+            "id": "WkQ5OEJGREM3",
+            "display_name": "Machine Learning",
+            "issn_l": "0885-6125",
+            "issn": [
+              "0885-6125",
+              "1573-0565"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/s10994-019-05840-z.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0dBRUdBN0M",
+              "display_name": "Alberto Cano",
+              "orcid": "https://orcid.org/0000-0001-9027-298X"
+            },
+            "institutions": [
+              {
+                "id": "UDhGQkZCN0ZCRA",
+                "display_name": "Virginia Commonwealth University",
+                "ror": "https://ror.org/02nkdxk79",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQkZCN0ZCRA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alberto Cano",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Virginia Commonwealth University, 401 W. Main St. E4251, Richmond, VA, 23284, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0JGRUdBR0Q",
+              "display_name": "Bartosz Krawczyk",
+              "orcid": "https://orcid.org/0000-0002-9774-0106"
+            },
+            "institutions": [
+              {
+                "id": "UDhGQkZCN0ZCRA",
+                "display_name": "Virginia Commonwealth University",
+                "ror": "https://ror.org/02nkdxk79",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQkZCN0ZCRA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bartosz Krawczyk",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Virginia Commonwealth University, 401 W. Main St. E4251, Richmond, VA, 23284, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 165,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9759,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9677,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.7904861
+          },
+          {
+            "display_name": "Ensemble Learning",
+            "id": "cmw1M3Z5a3ovbHV6bHRpc2wtc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.61358297
+          },
+          {
+            "display_name": "Cohen's kappa",
+            "id": "cmw1M3Z5a3ovanZvbHV6LXJod3do",
+            "keyword": null,
+            "score": 0.43257993
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.7904861
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.6265471
+          },
+          {
+            "id": "SkJDR0I5Rjc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q245652",
+            "display_name": "Ensemble learning",
+            "level": 2,
+            "score": 0.61358297
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6045697
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.56356233
+          },
+          {
+            "id": "SjhGQTg4Q0FERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q856577",
+            "display_name": "Weighting",
+            "level": 2,
+            "score": 0.56297535
+          },
+          {
+            "id": "SkdDRDlBQkRC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+            "display_name": "Classifier (UML)",
+            "level": 2,
+            "score": 0.5465046
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5276555
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.52483374
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.49840164
+          },
+          {
+            "id": "Sjg3RDhBQ0dDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7291993",
+            "display_name": "Random subspace method",
+            "level": 3,
+            "score": 0.43511212
+          },
+          {
+            "id": "SjhEQUZEQjlERw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1107106",
+            "display_name": "Cohen's kappa",
+            "level": 2,
+            "score": 0.43257993
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5REZBRkc3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q77604",
+            "display_name": "Radiology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Cano A, Krawczyk B. Kappa Updated Ensemble for drifting data stream mining[J]. Machine Learning, 2019, 109(1): 175-218.",
+          "MLA": "Cano, A, and Bartosz Krawczyk. \"Kappa Updated Ensemble for drifting data stream mining.\" Machine Learning 109.1 (2019): 175-218.",
+          "APA": "Cano, A.,  & Krawczyk, B. (2019). Kappa Updated Ensemble for drifting data stream mining. Machine Learning, 109(1), 175-218.",
+          "BibTeX": "@article{10.1007/s10994-019-05840-z,\n  title={Kappa Updated Ensemble for drifting data stream mining},\n  author={Cano, Alberto and Krawczyk, Bartosz},\n  journal={Machine Learning},\n  volume={109},\n  issue={1},\n  pages={175--218},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "109",
+          "issue": "1",
+          "first_page": "175",
+          "last_page": "218"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 101
+      },
+      {
+        "id": "ZEE3N0FGN0JBRzc",
+        "title": "Streaming Random Patches for Evolving Data Stream Classification",
+        "doi": "10.1109/icdm.2019.00034",
+        "display_name": "Streaming Random Patches for Evolving Data Stream Classification",
+        "publication_year": 2019,
+        "publication_date": "2019-11-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/icdm.2019.00034",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0Y3RDg",
+            "display_name": "2021 IEEE International Conference on Data Mining (ICDM)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RThBRjc4R0Q",
+              "display_name": "Heitor Murilo Gomes",
+              "orcid": "https://orcid.org/0000-0002-5276-637X"
+            },
+            "institutions": [
+              {
+                "id": "UEM5OEVHQUc3",
+                "display_name": "University of Waikato",
+                "ror": "https://ror.org/013fsnh78",
+                "country_code": "NZ",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OEVHQUc3"
+                ]
+              }
+            ],
+            "countries": [
+              "NZ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Heitor Murilo Gomes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Waikato [Hamilton] (Hillcrest, Hamilton 3216 - New Zealand)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0NEREZEREY",
+              "display_name": "Jesse Read",
+              "orcid": "https://orcid.org/0000-0002-1013-6724"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QUdCRDg",
+                "display_name": "Laboratoire d'Informatique de l'École Polytechnique",
+                "ror": "https://ror.org/04afed728",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDg5R0JERThDRzc",
+                  "UDhBOURCR0Y5RkE",
+                  "UDhCOUJFREJGQw",
+                  "UEI5ODc4QUdCRDg",
+                  "UEI5ODc4QkM4Nzk",
+                  "UEI5ODc4Q0c5QkM"
+                ]
+              },
+              {
+                "id": "UDhCOUJFREJGQw",
+                "display_name": "École Polytechnique",
+                "ror": "https://ror.org/05hy3tk52",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOUJFREJGQw",
+                  "UEI5ODc4QkM4Nzk"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jesse Read",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "LIX - Laboratoire d'informatique de l'École polytechnique [Palaiseau] (1 Rue Honoré d’Estienne d’Orves, Bâtiment Alain Turing, 91120 Palaiseau - France)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RjdHRTdDN0M",
+              "display_name": "Albert Bifet",
+              "orcid": "https://orcid.org/0000-0002-8339-7773"
+            },
+            "institutions": [
+              {
+                "id": "UEM5OEVHQUc3",
+                "display_name": "University of Waikato",
+                "ror": "https://ror.org/013fsnh78",
+                "country_code": "NZ",
+                "type": "funder",
+                "lineage": [
+                  "UEM5OEVHQUc3"
+                ]
+              },
+              {
+                "id": "UDg5QUNERkU4",
+                "display_name": "Télécom Paris",
+                "ror": "https://ror.org/01naq7912",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UDg5QUNERkU4",
+                  "UDk3Q0U3QUFFRw",
+                  "UEI5ODc4QkM4Nzk"
+                ]
+              }
+            ],
+            "countries": [
+              "FR",
+              "NZ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Albert Bifet",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DIG - Data, Intelligence and Graphs (Télécom Paris 19 Place Marguerite Perey 91120 Palaiseau - France)",
+              "INFRES - Département Informatique et Réseaux (46, rue Barrault \r\n75013 Paris - France)",
+              "University of Waikato [Hamilton] (Hillcrest, Hamilton 3216 - New Zealand)"
+            ]
+          }
+        ],
+        "cited_by_count": 102,
+        "topics": [
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5Q0FD",
+            "display_name": "Machine Learning and Data Classification",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9878,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qkc3",
+            "display_name": "Hydrological Forecasting Using AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9623,
+            "subfield": {
+              "display_name": "Environmental Engineering",
+              "id": "ejFpbXBsc2t6LzlBN0M"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Ensemble Learning",
+            "id": "cmw1M3Z5a3ovbHV6bHRpc2wtc2xoeXVwdW4",
+            "keyword": null,
+            "score": 0.75734705
+          },
+          {
+            "display_name": "Tree (set theory)",
+            "id": "cmw1M3Z5a3ovMHlsbA",
+            "keyword": null,
+            "score": 0.50313634
+          },
+          {
+            "display_name": "Ensemble forecasting",
+            "id": "cmw1M3Z5a3ovbHV6bHRpc2wtbXZ5bGpoejBwdW4",
+            "keyword": null,
+            "score": 0.49422148
+          },
+          {
+            "display_name": "Concept Drift",
+            "id": "cmw1M3Z5a3ovanZ1amx3MC1reXBtMA",
+            "keyword": null,
+            "score": 0.48194003
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhERzlDRjdFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q245748",
+            "display_name": "Random forest",
+            "level": 2,
+            "score": 0.7679367
+          },
+          {
+            "id": "SkJDR0I5Rjc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q245652",
+            "display_name": "Ensemble learning",
+            "level": 2,
+            "score": 0.75734705
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.74381036
+          },
+          {
+            "id": "SkE5RkFCQ0Q4",
+            "wikidata": "https://www.wikidata.org/wiki/Q660730",
+            "display_name": "Subspace topology",
+            "level": 2,
+            "score": 0.6435152
+          },
+          {
+            "id": "Sjg5QUQ5OTg5",
+            "wikidata": "https://www.wikidata.org/wiki/Q728435",
+            "display_name": "Linear subspace",
+            "level": 2,
+            "score": 0.62243915
+          },
+          {
+            "id": "SjlFRUZCRkJBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q1172540",
+            "display_name": "Data stream",
+            "level": 2,
+            "score": 0.5683033
+          },
+          {
+            "id": "Sjg3RDhBQ0dDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7291993",
+            "display_name": "Random subspace method",
+            "level": 3,
+            "score": 0.53137064
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.507773
+          },
+          {
+            "id": "Sjg4QThFQkdCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2859736",
+            "display_name": "Tree (set theory)",
+            "level": 2,
+            "score": 0.50313634
+          },
+          {
+            "id": "Sjg4R0ZHRjdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3433888",
+            "display_name": "Ensemble forecasting",
+            "level": 2,
+            "score": 0.49422148
+          },
+          {
+            "id": "SkQ3RUVFQzg4",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045002",
+            "display_name": "Concept drift",
+            "level": 3,
+            "score": 0.48194003
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.46962312
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.4101138
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.35385677
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.18322209
+          },
+          {
+            "id": "SkVEOENDRUZD",
+            "wikidata": "https://www.wikidata.org/wiki/Q418",
+            "display_name": "Telecommunications",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Ensemble methods are a popular choice for learning from evolving data streams. This popularity is due to (i) the ability to simulate simple, yet, successful ensemble learning strategies, such as bagging and random forests; (ii) the possibility of incorporating drift detection and recovery in conjunction to the ensemble algorithm; (iii) the availability of efficient incremental base learners, such as Hoeffding Trees. In this work, we introduce the Streaming Random Patches (SRP) algorithm, an ensemble method specially adapted to stream classification which combines random subspaces and online bagging. We provide theoretical insights and empirical results illustrating different aspects of SRP. In particular, we explain how the widely adopted incremental Hoeffding trees are not, in fact, unstable learners, unlike their batch counterparts, and how this fact significantly influences ensemble methods design and performance. We compare SRP against state-of-the-art ensemble variants for streaming data in a multitude of datasets. The results show how SRP produce a high predictive performance for both real and synthetic datasets. Besides, we analyze the diversity over time and the average tree depth, which provides insights on the differences between local subspace randomization (as in random forest) and global subspace randomization (as in random subspaces).",
+        "cite_info": {
+          "GB/T 7714": "Gomes H M, Read J, Bifet A. Streaming Random Patches for Evolving Data Stream Classification[C]//2021 IEEE International Conference on Data Mining (ICDM). 2019: 240-249.",
+          "MLA": "Gomes, H M, Jesse Read, and Albert Bifet. \"Streaming Random Patches for Evolving Data Stream Classification.\" 2021 IEEE International Conference on Data Mining (ICDM). 2019.",
+          "APA": "Gomes, H. M., Read, J.,  & Bifet, A. (2019). Streaming Random Patches for Evolving Data Stream Classification. 2021 IEEE International Conference on Data Mining (ICDM) (pp. 240-249).",
+          "BibTeX": "@inproceedings{10.1109/icdm.2019.00034,\n  title={Streaming Random Patches for Evolving Data Stream Classification},\n  author={Gomes, Heitor Murilo and Read, Jesse and Bifet, Albert},\n  booktitle={2021 IEEE International Conference on Data Mining (ICDM)},\n  pages={240--249},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "240",
+          "last_page": "249"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 43
+      },
+      {
+        "id": "ZDlHRUdBOUNEOUQ",
+        "title": "A Survey of Distributed Data Stream Processing Frameworks",
+        "doi": "10.1109/access.2019.2946884",
+        "display_name": "A Survey of Distributed Data Stream Processing Frameworks",
+        "publication_year": 2019,
+        "publication_date": "2019-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2019.2946884",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08864052.pdf",
+          "source": {
+            "id": "WjlCRkNDQUVCOEM",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08864052.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Qjg3R0ZGQkM",
+              "display_name": "Haruna Isah",
+              "orcid": "https://orcid.org/0000-0002-3629-152X"
+            },
+            "institutions": [
+              {
+                "id": "UDk3QkU5OUQ3Rw",
+                "display_name": "Queen's University",
+                "ror": "https://ror.org/02y72wh86",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QkU5OUQ3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Haruna Isah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computing, Queen's University, Kingston, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkNDN0Y5OUE",
+              "display_name": "Tariq Abughofa",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk3QkU5OUQ3Rw",
+                "display_name": "Queen's University",
+                "ror": "https://ror.org/02y72wh86",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QkU5OUQ3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tariq Abughofa",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computing, Queen's University, Kingston, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTdEQkNHOUE",
+              "display_name": "Sazia Mahfuz",
+              "orcid": "https://orcid.org/0000-0003-4222-5702"
+            },
+            "institutions": [
+              {
+                "id": "UDk3QkU5OUQ3Rw",
+                "display_name": "Queen's University",
+                "ror": "https://ror.org/02y72wh86",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QkU5OUQ3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sazia Mahfuz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computing, Queen's University, Kingston, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUU4RUFEQUI",
+              "display_name": "Dharmitha Ajerla",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk3QkU5OUQ3Rw",
+                "display_name": "Queen's University",
+                "ror": "https://ror.org/02y72wh86",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QkU5OUQ3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dharmitha Ajerla",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computing, Queen's University, Kingston, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REFCRjc5RUU",
+              "display_name": "Farhana Zulkernine",
+              "orcid": "https://orcid.org/0000-0002-3326-0875"
+            },
+            "institutions": [
+              {
+                "id": "UDk3QkU5OUQ3Rw",
+                "display_name": "Queen's University",
+                "ror": "https://ror.org/02y72wh86",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QkU5OUQ3Rw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Farhana Zulkernine",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computing, Queen's University, Kingston, Canada"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzhGQThERUI",
+              "display_name": "Shahzad Khan",
+              "orcid": "https://orcid.org/0000-0003-3217-9028"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkdERDc",
+                "display_name": "Gnowit (Canada)",
+                "ror": "https://ror.org/008egk659",
+                "country_code": "CA",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc3RkdERDc"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shahzad Khan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Gnowit, Ottawa, Canada"
+            ]
+          }
+        ],
+        "cited_by_count": 141,
+        "topics": [
+          {
+            "id": "YTg3ODc4",
+            "display_name": "Cloud Computing and Resource Management",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RUQ4",
+            "display_name": "Data Stream Mining Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QThF",
+            "display_name": "Advanced Database Systems and Queries",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9975,
+            "subfield": {
+              "display_name": "Computer Networks and Communications",
+              "id": "ejFpbXBsc2t6LzhFN0M"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Stream Processing",
+            "id": "cmw1M3Z5a3ovejB5bGh0LXd5dmpsenpwdW4",
+            "keyword": null,
+            "score": 0.9110648
+          },
+          {
+            "display_name": "SPARK (programming language)",
+            "id": "cmw1M3Z5a3ovendoeXI",
+            "keyword": null,
+            "score": 0.66571367
+          },
+          {
+            "display_name": "IBM",
+            "id": "cmw1M3Z5a3ovcGl0",
+            "keyword": null,
+            "score": 0.5725349
+          },
+          {
+            "display_name": "Data Analysis",
+            "id": "cmw1M3Z5a3ova2gwaC1odWhzNXpweg",
+            "keyword": null,
+            "score": 0.4622476
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3RTc5RUdBQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2006448",
+            "display_name": "Stream processing",
+            "level": 2,
+            "score": 0.9110648
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8423984
+          },
+          {
+            "id": "SkVHOENGQjlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q485396",
+            "display_name": "Analytics",
+            "level": 2,
+            "score": 0.7335281
+          },
+          {
+            "id": "SjlFRjg5OENBOEE",
+            "wikidata": "https://www.wikidata.org/wiki/Q3493345",
+            "display_name": "SPARK (programming language)",
+            "level": 2,
+            "score": 0.66571367
+          },
+          {
+            "id": "SkZHOEdGRUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q3079880",
+            "display_name": "Data stream mining",
+            "level": 2,
+            "score": 0.62578565
+          },
+          {
+            "id": "SkU3QUZGOUU5",
+            "wikidata": "https://www.wikidata.org/wiki/Q5968558",
+            "display_name": "IBM",
+            "level": 2,
+            "score": 0.5725349
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.4874499
+          },
+          {
+            "id": "SkVDREZCRUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q858810",
+            "display_name": "Big data",
+            "level": 2,
+            "score": 0.4845566
+          },
+          {
+            "id": "SjhFQ0Y3OEFCOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1988917",
+            "display_name": "Data analysis",
+            "level": 2,
+            "score": 0.4622476
+          },
+          {
+            "id": "Sjg5N0E4QkdGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q180634",
+            "display_name": "Distributed computing",
+            "level": 1,
+            "score": 0.31238806
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.17739215
+          },
+          {
+            "id": "SjhHOUNEOUI3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q228736",
+            "display_name": "Materials science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFODlDN0E3Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q11468",
+            "display_name": "Nanotechnology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Big data processing systems are evolving to be more stream oriented where each data record is processed as it arrives by distributed and low-latency computational frameworks on a continuous basis. As the stream processing technology matures and more organizations invest in digital transformations, new applications of stream analytics will be identified and implemented across a wide spectrum of industries. One of the challenges in developing a streaming analytics infrastructure is the difficulty in selecting the right stream processing framework for the different use cases. With a view to addressing this issue, in this paper we present a taxonomy, a comparative study of distributed data stream processing and analytics frameworks, and a critical review of representative open source (Storm, Spark Streaming, Flink, Kafka Streams) and commercial (IBM Streams) distributed data stream processing frameworks. The study also reports our ongoing study on a multilevel streaming analytics architecture that can serve as a guide for organizations and individuals planning to implement a real-time data stream processing and analytics framework.",
+        "cite_info": {
+          "GB/T 7714": "Isah H, Abughofa T, Mahfuz S, et al. A Survey of Distributed Data Stream Processing Frameworks[J]. IEEE Access, 2019, 7: 154300-154316.",
+          "MLA": "Isah, H, et al. \"A Survey of Distributed Data Stream Processing Frameworks.\" IEEE Access 7 (2019): 154300-154316.",
+          "APA": "Isah, H., Abughofa, T., Mahfuz, S., Ajerla, D., Zulkernine, F.,  & Khan, S. (2019). A Survey of Distributed Data Stream Processing Frameworks. IEEE Access, 7, 154300-154316.",
+          "BibTeX": "@article{10.1109/access.2019.2946884,\n  title={A Survey of Distributed Data Stream Processing Frameworks},\n  author={Isah, Haruna and Abughofa, Tariq and Mahfuz, Sazia and Ajerla, Dharmitha and Zulkernine, Farhana and Khan, Shahzad},\n  journal={IEEE Access},\n  volume={7},\n  pages={154300--154316},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "7",
+          "issue": null,
+          "first_page": "154300",
+          "last_page": "154316"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 65
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}
