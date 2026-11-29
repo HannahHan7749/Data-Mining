@@ -5,7 +5,7 @@
 - `index.html` 与 `styles.css`：页面结构和样式。
 - `api.js`：本地 JSON 请求。
 - `app.js`：领域、关键词、当前论文、地图与推荐状态联动。
-- `components/map.js`：论文散点图和选点交互。
+- `components/map.js` 与 `components/map-regions.js`：CSO 话题分区、论文点布局和地图交互。
 - `components/papers.js`：论文列表及定位。
 - `components/facets.js`：问题、方法、应用和原文证据展示。
 - `components/research-report.js`：安全渲染研究回答中的标题、加粗、列表和可点击来源编号，不把模型文本当成 HTML 执行。

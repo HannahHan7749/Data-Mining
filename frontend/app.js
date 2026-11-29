@@ -1,5 +1,6 @@
 import {api} from './api.js?v=12';
-import {renderMap} from './components/map.js?v=8';
+import {renderMap} from './components/map.js?v=15';
+import {buildRegionLayout} from './components/map-regions.js?v=6';
 import {renderPapers} from './components/papers.js?v=11';
 import {paperSource} from './components/paper-source.js';
 import {renderFacets} from './components/facets.js?v=5';
@@ -7,12 +8,13 @@ import {renderResearchText} from './components/research-report.js?v=2';
 
 const $ = id => document.getElementById(id);
 const state = {domain: '', ready: false, papers: [], map: null, topics: new Map(),
-  path: [], selectedId: '', paperHistory: [], highlighted: [], query: '', recommendationRequest: 0, recommendationMode: '',
+  path: [], otherTopicsOpen: false, selectedId: '', paperHistory: [], highlighted: [], coveredBranches: [], query: '', recommendationRequest: 0, recommendationMode: '',
   searchIds: null, searchReasons: {}, searchRequest: 0, domainRequest: 0, facetRequest: 0, pilotRequest: 0,
   facetSource: '', facetLoading: false, canExtract: false, paperQuery: '',
   libraryRankingKey: '', libraryRanking: null, libraryRankingError: '', libraryRankRequest: 0,
   pendingLibraryScrollId: '', assistantRequest: 0, recentMinimumYear: 0};
 const modeButtons = [...document.querySelectorAll('[data-mode]')];
+const regionLayouts = new WeakMap();
 let collecting = false;
 let extractingFacet = false;
 let candidateRequest = 0;
@@ -50,6 +52,7 @@ function clearRecommendations() {
   state.recommendationRequest += 1;
   state.pendingRecommendation = null;
   state.highlighted = [];
+  state.coveredBranches = [];
   setActiveMode();
   $('recommendations').textContent = '选择上方推荐方式，探索相关论文。';
   $('recommendation-heading').textContent = '推荐结果';
@@ -273,9 +276,45 @@ async function runPilotCompare() {
 }
 function showMap(papers = visiblePapers()) {
   if (!state.map) return;
-  const visibleIds = new Set(papers.map(paper => paper.paper_id));
-  renderMap($('map'), state.map, {onSelect: id => selectPaper(id, {fromMap: true}), papers: state.papers,
-    selectedId: state.selectedId, highlightedIds: state.highlighted, visibleIds, mode: state.recommendationMode});
+  const topicId = state.path.at(-1), topic = state.topics.get(topicId);
+  if (!regionLayouts.has(state.map)) regionLayouts.set(state.map, new Map());
+  const layouts = regionLayouts.get(state.map);
+  if (!layouts.has(topicId)) {
+    const scope = topicPapers(state.papers, topicId);
+    const branches = topic.children.filter(id => !state.path.includes(id)).map(id => ({
+      id, label: state.topics.get(id).label, papers: topicPapers(scope, id),
+    }));
+    layouts.set(topicId, buildRegionLayout(state.map.points, scope, topic, branches));
+  }
+  const mainLayout = layouts.get(topicId);
+  const otherCount = mainLayout.otherBranches.length;
+  const inOtherTopics = state.otherTopicsOpen && otherCount > 0;
+  const groupId = `other:${topicId}`;
+  if (inOtherTopics && !layouts.has(groupId)) {
+    const group = mainLayout.regions.find(region => region.id === mainLayout.otherId);
+    const groupedPapers = state.papers.filter(paper => group.members.has(paper.paper_id));
+    layouts.set(groupId, buildRegionLayout(state.map.points, groupedPapers,
+      {id: groupId, label: group.label}, mainLayout.otherBranches, otherCount));
+  }
+  const layout = inOtherTopics ? layouts.get(groupId) : mainLayout;
+  const visibleIds = new Set(papers.map(paper => paper.paper_id).filter(id => !inOtherTopics || layout.positions.has(id)));
+  const map = $('map');
+  renderMap(map, state.map, {onSelect: id => selectPaper(id, {fromMap: true}),
+    onTopic: id => {
+      $('topic-picker').open = true;
+      choosePath([...state.path, id]);
+    }, onOtherTopics: () => {
+      state.otherTopicsOpen = true;
+      showMap();
+      map.querySelector('.map-back-to-topics')?.focus({preventScroll: true});
+    }, onBack: inOtherTopics ? () => {
+      state.otherTopicsOpen = false;
+      showMap();
+      map.querySelector(`[data-map-topic="${mainLayout.otherId}"]`)?.focus({preventScroll: true});
+    } : null, mapTitle: inOtherTopics ? `其他 ${otherCount} 个子话题` : '',
+    papers: state.papers, layout, selectedId: state.selectedId,
+    highlightedIds: state.highlighted, coveredBranches: state.coveredBranches, visibleIds,
+    mode: state.recommendationMode});
 }
 function showTopics() {
   const path = $('topic-path');
@@ -297,7 +336,7 @@ function showTopics() {
   }
   $('topic-children').replaceChildren();
   const children = state.topics.get(state.path.at(-1)).children.filter(id => !state.path.includes(id));
-  const pool = keywordPapers();
+  const pool = visiblePapers();
   for (const child of children) {
     const count = topicPapers(pool, child).length;
     const button = document.createElement('button');
@@ -313,6 +352,8 @@ function choosePath(path) {
   $('assistant-status').textContent = '已切换话题；此前的问答结果不再代表当前范围。';
   $('assistant-answer').replaceChildren();
   state.path = path;
+  state.otherTopicsOpen = false;
+  if (state.recommendationMode === 'coverage' || state.pendingRecommendation === $('coverage-summary')) clearRecommendations();
   refreshFilters();
   updateControls();
   $('topic-path').querySelector('[aria-current]').focus({preventScroll: true});
@@ -414,6 +455,7 @@ function resetSearch() {
   $('expansion').textContent = '';
 }
 async function loadDomain({preserveFilters = false} = {}) {
+  if (!preserveFilters) state.otherTopicsOpen = false;
   state.assistantRequest++;
   $('intent-plan').hidden = true;
   $('assistant-answer').replaceChildren();
@@ -506,6 +548,7 @@ async function recommend(mode) {
   list.replaceChildren();
   setActiveMode();
   state.highlighted = [];
+  state.coveredBranches = [];
   showMap();
   try {
     const query = mode === 'coverage' && $('search-mode').value === 'topic' && state.path.length === 1
@@ -519,7 +562,9 @@ async function recommend(mode) {
       throw new Error('本地服务仍在运行旧版程序。请在运行服务的终端按 Ctrl+C，重新运行 python3 run.py，再刷新页面。');
     }
     setActiveMode(mode);
-    state.highlighted = result.items.map(x => x.paper_id); showMap();
+    state.highlighted = result.items.map(x => x.paper_id);
+    state.coveredBranches = mode === 'coverage' ? result.covered_subtopic_ids || [] : [];
+    showMap();
     const reasons = Object.fromEntries(result.items.map(x => [x.paper_id, x.reason]));
     const ranking = Object.fromEntries(result.items.map(x => [x.paper_id, x]));
     const items = result.items.map(x => state.byPaper.get(x.paper_id)).filter(Boolean);

@@ -48,6 +48,28 @@ select { font: inherit; padding: 10px 12px; border: 1px solid #b8c7d8; border-ra
 .map-canvas { height: clamp(420px, 62vh, 760px); position: relative; background-color: #f1f7fa; background-image: radial-gradient(#c9d9e4 1px, transparent 1px); background-size: 24px 24px; border: 1px solid #dce6ed; border-radius: 10px; overflow: hidden; cursor: grab; }
 .map-canvas.is-dragging { cursor: grabbing; }
 .map-canvas svg { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; }
+.map-canvas--regions { background: radial-gradient(ellipse at 40% 32%, #f8fcfe, #e9f3f8); }
+.map-region { --island: #eef2f6; --shore: #c8d5de; }
+.map-region--mint { --island: #e3f1e9; --shore: #a9cdbb; }
+.map-region--blue { --island: #e3edf8; --shore: #afc6dd; }
+.map-region--lilac { --island: #eee9f7; --shore: #c8b9e0; }
+.map-region--sand { --island: #f5eddb; --shore: #d9c8a5; }
+.map-region--sage { --island: #ebf0df; --shore: #c4d0a9; }
+.map-region--rose { --island: #f7eae6; --shore: #dfbeb3; }
+.map-region--aqua { --island: #dff1f0; --shore: #a9ccc9; }
+.map-region--peach { --island: #f8e9dd; --shore: #dec0aa; }
+.map-region--periwinkle { --island: #e8ecfb; --shore: #bac7e5; }
+.map-region-land { fill: var(--island); stroke: var(--shore); stroke-width: 1.2px; stroke-linejoin: round; }
+.map-region[data-map-topic] { cursor: pointer; outline: none; }
+.map-region[data-map-topic]:hover .map-region-land, .map-region[data-map-topic]:focus-visible .map-region-land { stroke: #3d6d85; stroke-width: 2px; }
+.map-region--covered .map-region-land { stroke: #348b72; stroke-width: 2.6px; }
+.map-region--linked .map-region-land { stroke: #a65127; stroke-width: 2.5px; stroke-dasharray: 6 3; }
+.map-region--covered.map-region--linked .map-region-land { stroke: #28705c; }
+.map-region-name { fill: #284e55; fill-opacity: .36; font-weight: 700; }
+.map-region-count { fill: #506b78; fill-opacity: .75; font-size: 12px; font-weight: 550; }
+.map-region--covered .map-region-count { fill: #28705c; font-weight: 700; }
+.map-region-overflow { fill: #f7f9fb; stroke: #c7d5df; stroke-dasharray: 5 4; }
+.map-view-title { color: #315767; font-size: 13px; }
 .map-edge { stroke: #348b72; stroke-width: 1.6; stroke-opacity: .6; }
 .map-node { cursor: pointer; outline: none; }
 .map-node circle { stroke: #fff; stroke-width: 1.5; }
@@ -187,15 +209,15 @@ summary { cursor: pointer; font-size: 13px; font-weight: 600; color: #466783; }
 .toolbar #search-mode { min-width: 175px; }
 #search-help { margin: 8px 4px; font-size: 12px; }
 .actions button small { display: block; font-size: 10px; margin-top: 4px; opacity: .8; }
-/* Both desktop panels share exactly one row height; only their contents scroll. */
-.explorer-grid { height: clamp(650px, 78vh, 880px); align-items: stretch; }
-.explorer-grid .map-workspace { height: 100%; min-height: 0; display: flex; flex-direction: column; }
-.map-workspace > #map:not(.map-expanded) { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: stretch; }
-.map-workspace > #map:not(.map-expanded) .map-canvas { flex: 1; height: auto; min-height: 0; }
-.inspector { height: 100%; min-height: 0; max-height: none; position: static; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
-.topic-picker { flex-shrink: 0; }
-@media (max-width: 1000px) { .explorer-grid { height: auto; } .explorer-grid .map-workspace { height: 650px; } .inspector { height: 650px; } }
-@media (max-width: 650px) { .hero { padding: 24px 10px 18px; } .hero-mission { font-size: 13px; } .hero .eyebrow { line-height: 1.8; letter-spacing: .03em; } .toolbar input { min-width: 180px; } .explorer-grid .map-workspace { height: 600px; } }
+/* Opening the topic picker expands the panel while the canvas keeps its height. */
+.explorer-grid { align-items: stretch; }
+.explorer-grid .map-workspace { display: flex; flex-direction: column; }
+.map-workspace > #map:not(.map-expanded) { display: flex; flex-direction: column; align-items: stretch; }
+.map-workspace > #map:not(.map-expanded) .map-canvas { flex: none; }
+.inspector { min-height: 0; max-height: none; position: static; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+@media (min-width: 1001px) { .explorer-grid > .inspector { contain: size; } }
+@media (max-width: 1000px) { .inspector { height: 650px; } }
+@media (max-width: 650px) { .hero { padding: 24px 10px 18px; } .hero-mission { font-size: 13px; } .hero .eyebrow { line-height: 1.8; letter-spacing: .03em; } .toolbar input { min-width: 180px; } }
 h2, h3, .feature-strip strong { font-weight: 600; }
 .icon-defs { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
 .ui-icon { width: 22px; height: 22px; flex-shrink: 0; display: inline-block; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
@@ -232,9 +254,8 @@ h2, h3, .feature-strip strong { font-weight: 600; }
 #collection-status { margin: 0 0 6px; overflow-wrap: anywhere; }
 #map:not(.map-expanded) .map-canvas svg { touch-action: pan-y; }
 @media (max-width: 650px) {
-  .explorer-grid .map-workspace { height: auto; }
-  .map-workspace > #map:not(.map-expanded) .map-canvas { flex: none; height: auto; aspect-ratio: 5 / 3; }
-  .map-node .paper-node { r: 10px; }
+  .map-workspace > #map:not(.map-expanded) .map-canvas { height: auto; aspect-ratio: 5 / 3; }
+  .map-node .paper-node { r: 7px; }
   .map-node .seed-node, .map-node .recommended-node { r: 14px; }
 }
 
