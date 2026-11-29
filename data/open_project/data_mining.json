@@ -4139,10 +4139,10 @@
       "Matthew T. McCrudden",
       "Gregory Schraw"
     ],
-    "abstract": "",
+    "abstract": "This article reviews the role of relevance in text processing. It argues that relevance instructions provided by instructors and texts help readers identify text segments that are germane to a reading goal. A taxonomy of relevance instructions is presented and four basic types of relevance manipulations are considered (i.e., targeted segments, elaborative interrogation, perspective, and purpose). This article also describes a four-stage goal-focusing model to explain how relevance affects attention allocation and text understanding. Directions for future research and educational implications are also discussed.",
     "paper_id": "doi:10.1007/s10648-006-9010-7",
     "source_id": "ZDk3QUQ3QkFGQkY",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/c942acf16fbce4f61956bb540b3ca8f373bc2c3f983257287db60690c3682a78.json"
     ],
@@ -4155,7 +4155,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/text_processing"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10648-006-9010-7?error=cookies_not_supported&code=0523cdc2-8139-40f0-a092-6461fc09a7af",
+      "retrieved_at": "2026-11-29T07:21:58.555598+00:00"
+    }
   },
   {
     "title": "Extraction of emotions from multilingual text using intelligent text processing and computational linguistics",
@@ -4767,10 +4772,10 @@
       "Daniel Rückert",
       "Rickmer Braren"
     ],
-    "abstract": "",
+    "abstract": "The broad application of artificial intelligence techniques in medicine is currently hindered by limited dataset availability for algorithm training and validation, due to the absence of standardized electronic medical records, and strict legal and ethical requirements to protect patient privacy. In medical imaging, harmonized data exchange formats such as Digital Imaging and Communication in Medicine and electronic data storage are the standard, partially addressing the first issue, but the requirements for privacy preservation are equally strict. To prevent patient privacy compromise while promoting scientific research on large datasets that aims to improve patient care, the implementation of technical solutions to simultaneously address the demands for data protection and utilization is mandatory. Here we present an overview of current and next-generation methods for federated, secure and privacy-preserving artificial intelligence with a focus on medical imaging applications, alongside potential attack vectors and future prospects in medical imaging and beyond.",
     "paper_id": "doi:10.1038/s42256-020-0186-1",
     "source_id": "ZEE3QUFDODg3OEI",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/6cc4e99f4d621c2614fc45571eb66198943582112aaa1f9d2f3cfb4fc3bd187b.json"
     ],
@@ -4783,7 +4788,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/privacy-preserving"
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W3033511014",
+      "retrieved_at": "2026-11-29T07:21:43.456005+00:00"
+    }
   },
   {
     "title": "Privacy-Preserving Federated Brain Tumour Segmentation",
@@ -4803,10 +4813,10 @@
       "M. Jorge Cardoso",
       "Andrew Feng"
     ],
-    "abstract": "",
+    "abstract": "Due to medical data privacy regulations, it is often infeasible to collect and share patient data in a centralised data lake. This poses challenges for training machine learning algorithms, such as deep convolutional networks, which often require large numbers of diverse training examples. Federated learning sidesteps this difficulty by bringing code to the patient data owners and only sharing intermediate model training updates among them. Although a high-accuracy model could be achieved by appropriately aggregating these model updates, the model shared could indirectly leak the local training examples. In this paper, we investigate the feasibility of applying differential-privacy techniques to protect the patient data in a federated learning setup. We implement and evaluate practical federated learning systems for brain tumour segmentation on the BraTS dataset. The experimental results show that there is a trade-off between model performance and privacy protection costs.",
     "paper_id": "doi:10.1007/978-3-030-32692-0_16",
     "source_id": "ZDlHRUdEQUU4N0c",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/6cc4e99f4d621c2614fc45571eb66198943582112aaa1f9d2f3cfb4fc3bd187b.json"
     ],
@@ -4819,7 +4829,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/privacy-preserving"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-32692-0_16?error=cookies_not_supported&code=b0f16c58-a7e5-4a5b-b28c-7fd9ce8b2afa",
+      "retrieved_at": "2026-11-29T07:22:04.845318+00:00"
+    }
   },
   {
     "title": "A Decentralized Privacy-Preserving Healthcare Blockchain for IoT",
@@ -4925,10 +4940,10 @@
       "Geoffrey Holmes",
       "Talel Abdessalem"
     ],
-    "abstract": "",
+    "abstract": "Random forests is currently one of the most used machine learning algorithms in the non-streaming (batch) setting. This preference is attributable to its high learning performance and low demands with respect to input preparation and hyper-parameter tuning. However, in the challenging context of evolving data streams, there is no random forests algorithm that can be considered state-of-the-art in comparison to bagging and boosting based algorithms. In this work, we present the adaptive random forest (ARF) algorithm for classification of evolving data streams. In contrast to previous attempts of replicating random forests for data stream learning, ARF includes an effective resampling method and adaptive operators that can cope with different types of concept drifts without complex optimizations for different data sets. We present experiments with a parallel implementation of ARF which has no degradation in terms of classification performance in comparison to a serial implementation, since trees and adaptive operators are independent from one another. Finally, we compare ARF with state-of-the-art algorithms in a traditional test-then-train evaluation and a novel delayed labelling evaluation, and show that ARF is accurate and uses a feasible amount of resources.",
     "paper_id": "doi:10.1007/s10994-017-5642-8",
     "source_id": "ZDlEOURCR0Y3Nzg",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/f8c67a633c19ed316ca59cd77524c0e4e103cd27b6bcb417997e10ccabde50c4.json"
     ],
@@ -4943,7 +4958,12 @@
       "https://cso.kmi.open.ac.uk/topics/classification",
       "https://cso.kmi.open.ac.uk/topics/data_stream",
       "https://cso.kmi.open.ac.uk/topics/random_forest"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10994-017-5642-8?error=cookies_not_supported&code=28fd8298-8abb-40b8-80e7-579da6c098c9",
+      "retrieved_at": "2026-11-29T07:22:09.600636+00:00"
+    }
   },
   {
     "title": "Data stream clustering: a review",
@@ -4954,10 +4974,10 @@
       "Alaettin Zubaroğlu",
       "Volkan Atalay"
     ],
-    "abstract": "",
+    "abstract": "Number of connected devices is steadily increasing and these devices continuously generate data streams. Real-time processing of data streams is arousing interest despite many challenges. Clustering is one of the most suitable methods for real-time data stream processing, because it can be applied with less prior information about the data and it does not need labeled instances. However, data stream clustering differs from traditional clustering in many aspects and it has several challenging issues. Here, we provide information regarding the concepts and common characteristics of data streams, such as concept drift, data structures for data streams, time window models and outlier detection. We comprehensively review recent data stream clustering algorithms and analyze them in terms of the base clustering technique, computational complexity and clustering accuracy. A comparison of these algorithms is given along with still open problems. We indicate popular data stream repositories and datasets, stream processing tools and platforms. Open problems about data stream clustering are also discussed.",
     "paper_id": "doi:10.1007/s10462-020-09874-x",
     "source_id": "ZEE4N0I3RkFBRkI",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/f8c67a633c19ed316ca59cd77524c0e4e103cd27b6bcb417997e10ccabde50c4.json"
     ],
@@ -4971,7 +4991,12 @@
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/clustering",
       "https://cso.kmi.open.ac.uk/topics/data_stream"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10462-020-09874-x?error=cookies_not_supported&code=c286df47-2694-4f1f-b8cc-051903e48080",
+      "retrieved_at": "2026-11-29T07:22:09.413250+00:00"
+    }
   },
   {
     "title": "A Survey on Ensemble Learning for Data Stream Classification",
@@ -5111,10 +5136,10 @@
       "Alberto Cano",
       "Bartosz Krawczyk"
     ],
-    "abstract": "",
+    "abstract": "Learning from data streams in the presence of concept drift is among the biggest challenges of contemporary machine learning. Algorithms designed for such scenarios must take into an account the potentially unbounded size of data, its constantly changing nature, and the requirement for real-time processing. Ensemble approaches for data stream mining have gained significant popularity, due to their high predictive capabilities and effective mechanisms for alleviating concept drift. In this paper, we propose a new ensemble method named Kappa Updated Ensemble (KUE). It is a combination of online and block-based ensemble approaches that uses Kappa statistic for dynamic weighting and selection of base classifiers. In order to achieve a higher diversity among base learners, each of them is trained using a different subset of features and updated with new instances with given probability following a Poisson distribution. Furthermore, we update the ensemble with new classifiers only when they contribute positively to the improvement of the quality of the ensemble. Finally, each base classifier in KUE is capable of abstaining itself for taking a part in voting, thus increasing the overall robustness of KUE. An extensive experimental study shows that KUE is capable of outperforming state-of-the-art ensembles on standard and imbalanced drifting data streams while having a low computational complexity. Moreover, we analyze the use of Kappa versus accuracy to drive the criterion to select and update the classifiers, the contribution of the abstaining mechanism, the contribution of the diversification of classifiers, and the contribution of the hybrid architecture to update the classifiers in an online manner.",
     "paper_id": "doi:10.1007/s10994-019-05840-z",
     "source_id": "ZDlHRUVCQThHQTc",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/f8c67a633c19ed316ca59cd77524c0e4e103cd27b6bcb417997e10ccabde50c4.json"
     ],
@@ -5129,7 +5154,12 @@
       "https://cso.kmi.open.ac.uk/topics/data_stream",
       "https://cso.kmi.open.ac.uk/topics/data_stream_mining",
       "https://cso.kmi.open.ac.uk/topics/stream_mining"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10994-019-05840-z?error=cookies_not_supported&code=061ccd2c-8990-496e-8bec-d8421fb5bacf",
+      "retrieved_at": "2026-11-29T07:22:12.157095+00:00"
+    }
   },
   {
     "title": "Streaming Random Patches for Evolving Data Stream Classification",
@@ -5380,10 +5410,10 @@
       "Dongkuan Xu",
       "Yingjie Tian"
     ],
-    "abstract": "",
+    "abstract": "Data analysis is used as a common method in modern science research, which is across communication science, computer science and biology science. Clustering, as the basic composition of data analysis, plays a significant role. On one hand, many tools for cluster analysis have been created, along with the information increase and subject intersection. On the other hand, each clustering algorithm has its own strengths and weaknesses, due to the complexity of information. In this review paper, we begin at the definition of clustering, take the basic elements involved in the clustering process, such as the distance or similarity measurement and evaluation indicators, into consideration, and analyze the clustering algorithms from two perspectives, the traditional ones and the modern ones. All the discussed clustering algorithms will be compared in detail and comprehensively shown in Appendix Table 22 .",
     "paper_id": "doi:10.1007/s40745-015-0040-1",
     "source_id": "ZDg4OUZGN0dERjk",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/f66fb417bb4737a880b7639beb1d19b5a307726a59b0db495dd485c47afa15e1.json",
       "data/acemap_cache/e434b15f813e715dee949393ebc4585996e13820549475652c62e285735f49e7.json"
@@ -5399,7 +5429,12 @@
         "page": 1,
         "rank": 2
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s40745-015-0040-1?error=cookies_not_supported&code=afa28f68-0bef-4e3b-828a-933034335e23",
+      "retrieved_at": "2026-11-29T07:22:15.807359+00:00"
+    }
   },
   {
     "title": "The global k-means clustering algorithm",
@@ -5440,10 +5475,10 @@
     "authors": [
       "S. C. Johnson"
     ],
-    "abstract": "",
+    "abstract": "Techniques for partitioning objects into optimally homogeneous groups on the basis of empirical measures of similarity among those objects have received increasing attention in several different fields. This paper develops a useful correspondence between any hierarchical system of such clusters, and a particular type of distance measure. The correspondence gives rise to two methods of clustering that are computationally rapid and invariant under monotonic transformations of the data. In an explicitly defined sense, one method forms clusters that are optimally “connected,” while the other forms clusters that are optimally “compact.”",
     "paper_id": "doi:10.1007/bf02289588",
     "source_id": "ZDhHR0ZGRThER0c",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/f66fb417bb4737a880b7639beb1d19b5a307726a59b0db495dd485c47afa15e1.json"
     ],
@@ -5453,7 +5488,12 @@
         "page": 2,
         "rank": 10
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Crossref",
+      "url": "https://api.crossref.org/works/10.1007%2Fbf02289588",
+      "retrieved_at": "2026-11-29T07:21:33.734578+00:00"
+    }
   },
   {
     "title": "Image Segmentation Using K -means Clustering Algorithm and Subtractive Clustering Algorithm",
@@ -5691,10 +5731,10 @@
       "Panthadeep Bhattacharjee",
       "Pinaki Mitra"
     ],
-    "abstract": "",
+    "abstract": "Density based clustering algorithms (DBCLAs) rely on the notion of density to identify clusters of arbitrary shapes, sizes with varying densities. Existing surveys on DBCLAs cover only a selected set of algorithms. These surveys fail to provide an extensive information about a variety of DBCLAs proposed till date including a taxonomy of the algorithms. In this paper we present a comprehensive survey of various DBCLAs over last two decades along with their classification. We group the DBCLAs in each of the four categories: density definition, parameter sensitivity, execution mode and nature of data and further divide them into various classes under each of these categories. In addition, we compare the DBCLAs through their common features and variations in citation and conceptual dependencies. We identify various application areas of DBCLAs in domains such as astronomy, earth sciences, molecular biology, geography, multimedia. Our survey also identifies probable future directions of DBCLAs where involvement of density based methods may lead to favorable results.",
     "paper_id": "doi:10.1007/s11704-019-9059-3",
     "source_id": "ZEE3RzdDQjc4OUU",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/e434b15f813e715dee949393ebc4585996e13820549475652c62e285735f49e7.json"
     ],
@@ -5704,7 +5744,12 @@
         "page": 1,
         "rank": 5
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s11704-019-9059-3?error=cookies_not_supported&code=7653bf33-c1e7-40f6-9ec9-34813779b1b3",
+      "retrieved_at": "2026-11-29T07:22:16.691651+00:00"
+    }
   },
   {
     "title": "K-means clustering algorithms: A comprehensive review, variants analysis, and advances in the era of big data",
@@ -5767,10 +5812,10 @@
       "Stefano Moretti",
       "B.R. Webber"
     ],
-    "abstract": "",
+    "abstract": "1126-6708/1997/08/001 Abstract We investigate modifications to the k ⊥ -clustering jet algorithm which preserve the advantages of the original Durham algorithm while reducing non-perturbative corrections and providing better resolution of jet substructure. We find that a simple change in the sequence of clustering (combining smaller-angle pairs first), together with the `freezing' of soft resolved jets, has beneficial effects. Export citation and abstract BibTeX RIS",
     "paper_id": "doi:10.1088/1126-6708/1997/08/001",
     "source_id": "ZDhHR0Q5RDlDODk",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/e434b15f813e715dee949393ebc4585996e13820549475652c62e285735f49e7.json"
     ],
@@ -5780,7 +5825,12 @@
         "page": 1,
         "rank": 8
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://iopscience.iop.org/article/10.1088/1126-6708/1997/08/001",
+      "retrieved_at": "2026-11-29T07:22:16.080200+00:00"
+    }
   },
   {
     "title": "Fundamental clustering algorithms suite",
@@ -5818,10 +5868,10 @@
       "Xiangwen Wang",
       "Zhenyu Lu"
     ],
-    "abstract": "",
+    "abstract": "Data clustering is a commonly used data processing technique in many fields, which divides objects into different clusters in terms of some similarity measure between data points. Comparing to partitioning clustering methods which give a flat partition of the data, hierarchical clustering methods can give multiple consistent partitions of the data at different levels for the same data without rerunning clustering, it can be used to better analyze the complex structure of the data. There are usually two kinds of hierarchical clustering methods: divisive and agglomerative. For the divisive clustering, the key issue is how to select a cluster for the next splitting procedure according to dissimilarity and how to divide the selected cluster. For agglomerative hierarchical clustering, the key issue is the similarity measure that is used to select the two most similar clusters for the next merge. Although both types of the methods produce the dendrogram of the data as output, the clustering results may be very different depending on the dissimilarity or similarity measure used in the clustering, and different types of methods should be selected according to different types of the data and different application scenarios. So, we have reviewed various hierarchical clustering methods comprehensively, especially the most recently developed methods, in this work. The similarity measure plays a crucial role during hierarchical clustering process, we have reviewed different types of the similarity measure along with the hierarchical clustering. More specifically, different types of hierarchical clustering methods are comprehensively reviewed from six aspects, and their advantages and drawbacks are analyzed. The application of some methods in real life is also discussed. Furthermore, we have also included some recent works in combining deep learning techniques and hierarchical clustering, which is worth serious attention and may improve the hierarchical clustering significantly in the future.",
     "paper_id": "doi:10.1007/s10462-022-10366-3",
     "source_id": "ZEJBODk5OTlERzc",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/e434b15f813e715dee949393ebc4585996e13820549475652c62e285735f49e7.json"
     ],
@@ -5831,6 +5881,11 @@
         "page": 1,
         "rank": 10
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.1007/s10462-022-10366-3?error=cookies_not_supported&code=7d50cc24-1040-445e-9eb3-cd5af642251e",
+      "retrieved_at": "2026-11-29T07:22:19.415769+00:00"
+    }
   }
 ]

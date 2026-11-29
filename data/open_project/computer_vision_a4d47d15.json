@@ -4094,10 +4094,10 @@
     "doi": "10.1109/cvpr52729.2023",
     "url": "https://doi.org/10.1109/cvpr52729.2023",
     "authors": [],
-    "abstract": "",
+    "abstract": "Remote photoplethysmography (rPPG) is a technique that aims to remotely estimate the heart rate of an individual using an RGB camera. Although several studies use the rPPG methodology, it is usually applied in a laboratory in a controlled environment, where both the camera and the subject are static, and the illumination is ideal for the task. However, applying rPPG in a real-life scenario is much more demanding, since dynamic illumination issues arise. The work presented in this paper introduces a framework to estimate the heart rate of an individual in real-time using an RGB camera in a situation characterized by dynamic illumination. Such situations occur, for example, when either the camera or the subject is moving, and/or the face visibility is limited. The framework uses a face detection program to extract regions of interest on an individual’s face. These regions are combined and constitute the input to a convolutional neural network, which is trained to estimate the heart rate in real-time. The method is evaluated on three publicly available datasets, and an in-house dataset specifically collected for the purpose of this study, that includes motions and dynamic illumination. The method shows good performance on all four datasets, outperforming other methods.",
     "paper_id": "doi:10.1109/cvpr52729.2023",
     "source_id": "ZEJBRkQ3Q0dHRTk",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/87855cce6a1f6814bf6057ee29d506890f6a074b96e3754eca75149e864855ec.json"
     ],
@@ -4107,7 +4107,12 @@
         "page": 3,
         "rank": 10
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4386059972",
+      "retrieved_at": "2026-11-29T07:21:45.532777+00:00"
+    }
   },
   {
     "title": "Injectable antibacterial conductive nanocomposite cryogels with rapid shape recovery for noncompressible hemorrhage and wound healing",
@@ -4180,10 +4185,10 @@
       "T. Kanomata",
       "K. Ishida"
     ],
-    "abstract": "",
+    "abstract": "Large magnetic-field-induced strains 1 have been observed in Heusler alloys with a body-centred cubic ordered structure and have been explained by the rearrangement of martensite structural variants due to an external magnetic field 1 , 2 , 3 . These materials have attracted considerable attention as potential magnetic actuator materials. Here we report the magnetic-field-induced shape recovery of a compressively deformed NiCoMnIn alloy. Stresses of over 100 MPa are generated in the material on the application of a magnetic field of 70 kOe; such stress levels are approximately 50 times larger than that generated in a previous ferromagnetic shape-memory alloy 4 . We observed 3 per cent deformation and almost full recovery of the original shape of the alloy. We attribute this deformation behaviour to a reverse transformation from the antiferromagnetic (or paramagnetic) martensitic to the ferromagnetic parent phase at 298 K in the Ni 45 Co 5 Mn 36.7 In 13.3 single crystal.",
     "paper_id": "doi:10.1038/nature04493",
     "source_id": "ZDk3Q0VFREJHRzg",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/362a2214b9183cb4a106652268d3db2d6ca01a5f3fd30375ea128aeee64f1a7c.json"
     ],
@@ -4193,7 +4198,12 @@
         "page": 1,
         "rank": 3
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/nature04493?error=cookies_not_supported&code=9fe1806f-067e-4284-861a-4dfc17cadeab",
+      "retrieved_at": "2026-11-29T07:22:23.781654+00:00"
+    }
   },
   {
     "title": "Shape memory polymer with programmable recovery onset",
@@ -4223,10 +4233,10 @@
       "Qian Zhao",
       "Tao Xie"
     ],
-    "abstract": "",
+    "abstract": "Stimuli-responsive shape-shifting polymers1-3 have shown unique appeals in emerging applications including soft robotics4-7, medical devices8, aerospace structures9, and flexible electronics10. Their externally triggered shape-shifting behavior offers on-demand controllability essential for many device applications. Ironically, accessing external stimulation (e.g. heating or light) under realistic scenarios has become the biggest bottleneck for increasingly demanding applications such as implantable medical devices8. In contrast, autonomous shape-shifting polymers11,12 can operate in a trigger-free manner, but at the cost of losing the ability for active manipulation. Combining the attractive yet conflicting attributes (on-demand and autonomous) in one material is highly desirable. Here, we achieve this seemingly unrealistic goal with a 4D printable shape memory hydrogel that operates via spinodal decomposition, with its shape-shifting dominated by internal mass diffusion instead of thermal conduction for common shape memory polymers8-10,13. This allows the hydrogel to undergo fully autonomous shape transformation, critically with an on-demand programmable onset. The precisely controlled shape-shifting behavior without requiring any external stimulation markedly lowers the barrier for future device implementation.",
     "paper_id": "doi:10.1038/s41586-023-06520-8",
     "source_id": "ZEJBRkRFN0VFRUE",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/362a2214b9183cb4a106652268d3db2d6ca01a5f3fd30375ea128aeee64f1a7c.json"
     ],
@@ -4236,7 +4246,12 @@
         "page": 1,
         "rank": 4
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "OpenAlex",
+      "url": "https://openalex.org/W4386707773",
+      "retrieved_at": "2026-11-29T07:21:45.532777+00:00"
+    }
   },
   {
     "title": "Neural Reflectance for Shape Recovery with Shadow Handling",
@@ -4687,10 +4702,10 @@
       "Aday J. Molina‐Mendoza",
       "Thomas Mueller"
     ],
-    "abstract": "",
+    "abstract": "Machine vision technology has taken huge leaps in recent years, and is now becoming an integral part of various intelligent systems, including autonomous vehicles and robotics. Usually, visual information is captured by a frame-based camera, converted into a digital format and processed afterwards using a machine-learning algorithm such as an artificial neural network (ANN)1. The large amount of (mostly redundant) data passed through the entire signal chain, however, results in low frame rates and high power consumption. Various visual data preprocessing techniques have thus been developed2–7 to increase the efficiency of the subsequent signal processing in an ANN. Here we demonstrate that an image sensor can itself constitute an ANN that can simultaneously sense and process optical images without latency. Our device is based on a reconfigurable two-dimensional (2D) semiconductor8,9 photodiode10–12 array, and the synaptic weights of the network are stored in a continuously tunable photoresponsivity matrix. We demonstrate both supervised and unsupervised learning and train the sensor to classify and encode images that are optically projected onto the chip with a throughput of 20 million bins per second. A two-dimensional semiconductor photodiode array senses and processes optical images simultaneously without latency, and is trained to classify and encode images with high throughput, acting as an artificial neural network.",
     "paper_id": "doi:10.1038/s41586-020-2038-x",
     "source_id": "ZEE3N0dHR0JGQ0M",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/0c6686d3e743a19d493ab3a12e53e960a04e7ef5c2a03daf6edaa8c678d9840c.json"
     ],
@@ -4700,7 +4715,12 @@
         "page": 1,
         "rank": 2
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/s41586-020-2038-x?error=cookies_not_supported&code=7a98e1b3-8e75-4a97-80ec-3d340695e887",
+      "retrieved_at": "2026-11-29T07:22:26.454773+00:00"
+    }
   },
   {
     "title": "British Machine Vision Conference 2000",
@@ -4780,10 +4800,10 @@
     "authors": [
       "Yang Chai"
     ],
-    "abstract": "",
+    "abstract": "An image-sensor array has been developed that acts as its own artificial neural network to capture and identify optical images simultaneously, processing the information rapidly without needing to convert it to a digital format. An array of photosensors that acts as an artificial neural network.",
     "paper_id": "doi:10.1038/d41586-020-00592-6",
     "source_id": "ZEE3N0c4OEJBOUQ",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/0c6686d3e743a19d493ab3a12e53e960a04e7ef5c2a03daf6edaa8c678d9840c.json"
     ],
@@ -4793,7 +4813,12 @@
         "page": 1,
         "rank": 6
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://www.nature.com/articles/d41586-020-00592-6?error=cookies_not_supported&code=11676b0e-839b-4340-a3be-88998853f894",
+      "retrieved_at": "2026-11-29T07:22:28.426309+00:00"
+    }
   },
   {
     "title": "British Machine Vision Conference 1999",
@@ -4973,10 +4998,10 @@
       "Mohamed Elhoseiny",
       "Leonidas Guibas"
     ],
-    "abstract": "",
+    "abstract": "In this work we study the problem of using referential language to identify common objects in real-world 3D scenes. We focus on a challenging setup where the referred object belongs to a fine-grained object class and the underlying scene contains multiple object instances of that class. Due to the scarcity and unsuitability of existent 3D-oriented linguistic resources for this task, we first develop two large-scale and complementary visio-linguistic datasets: i) Sr3D , which contains 83.5 K template-based utterances leveraging spatial relations among fine-grained object classes to localize a referred object in a scene, and ii) Nr3D which contains 41.5K natural, free-form , utterances collected by deploying a 2-player object reference game in 3D scenes. Using utterances of either datasets, human listeners can recognize the referred object with high (>86%, 92% resp.) accuracy. By tapping on this data, we develop novel neural listeners that can comprehend object-centric natural language and identify the referred object directly in a 3D scene. Our key technical contribution is designing an approach for combining linguistic and geometric information (in the form of 3D point clouds) and creating multi-modal (3D) neural listeners . We also show that architectures which promote object-to-object communication via graph neural networks outperform less context-aware alternatives, and that fine-grained object classification is a bottleneck for language-assisted 3D object identification.",
     "paper_id": "doi:10.1007/978-3-030-58452-8_25",
     "source_id": "ZEE3R0NHRUJDQ0M",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/3ed4bbb337a9de9276d9467d74f60ac5afab8af2aa1f069ab874c330ec4cc2d5.json"
     ],
@@ -4986,7 +5011,12 @@
         "page": 1,
         "rank": 3
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-58452-8_25?error=cookies_not_supported&code=f65fe604-1555-46c6-b466-72add5a0091c",
+      "retrieved_at": "2026-11-29T07:22:32.441584+00:00"
+    }
   },
   {
     "title": "Encoded Feature Enhancement in Watermarking Network for Distortion in Real Scenes",
@@ -5102,10 +5132,10 @@
       "Y. Kuzmova",
       "A. M. Sherman"
     ],
-    "abstract": "",
+    "abstract": "How efficient is visual search in real scenes? In searches for targets among arrays of randomly placed distractors, efficiency is often indexed by the slope of the reaction time (RT) × Set Size function. However, it may be impossible to define set size for real scenes. As an approximation, we hand-labeled 100 indoor scenes and used the number of labeled regions as a surrogate for set size. In Experiment 1, observers searched for named objects (a chair, bowl, etc.). With set size defined as the number of labeled regions, search was very efficient (~5 ms/item). When we controlled for a possible guessing strategy in Experiment 2, slopes increased somewhat (~15 ms/item), but they were much shallower than search for a random object among other distinctive objects outside of a scene setting (Exp. 3: ~40 ms/item). In Experiments 4–6, observers searched repeatedly through the same scene for different objects. Increased familiarity with scenes had modest effects on RTs, while repetition of target items had large effects (>500 ms). We propose that visual search in scenes is efficient because scene-specific forms of attentional guidance can eliminate most regions from the “functional set size” of items that could possibly be the target.",
     "paper_id": "doi:10.3758/s13414-011-0153-3",
     "source_id": "ZDk3Q0ZCR0dHQkQ",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/3ed4bbb337a9de9276d9467d74f60ac5afab8af2aa1f069ab874c330ec4cc2d5.json"
     ],
@@ -5115,7 +5145,12 @@
         "page": 1,
         "rank": 8
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Paper landing page",
+      "url": "https://link.springer.com/article/10.3758/s13414-011-0153-3?error=cookies_not_supported&code=cf04ddf7-c85d-4e71-bd68-9b86df2af3a1",
+      "retrieved_at": "2026-11-29T07:22:34.047284+00:00"
+    }
   },
   {
     "title": "Shadow Generation for Composite Image in Real-World Scenes",
