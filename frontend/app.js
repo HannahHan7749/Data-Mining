@@ -1,5 +1,5 @@
 import {api} from './api.js?v=12';
-import {renderMap} from './components/map.js?v=15';
+import {renderMap} from './components/map.js?v=17';
 import {buildRegionLayout} from './components/map-regions.js?v=6';
 import {renderPapers} from './components/papers.js?v=11';
 import {paperSource} from './components/paper-source.js';
@@ -19,7 +19,28 @@ let collecting = false;
 let extractingFacet = false;
 let candidateRequest = 0;
 
+function updateWorkspaceNav() {
+  const section = ['#seed', '#facet-panel', '#paper-empty-state'].includes(location.hash)
+    ? '#explore-map' : location.hash;
+  document.querySelectorAll('.workspace-nav a').forEach(link => {
+    if (link.getAttribute('href') === section) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('hashchange', updateWorkspaceNav);
+updateWorkspaceNav();
+
 function updateControls() {
+  const hasPaper = Boolean(state.selectedId);
+  document.querySelector('.inspector').classList.toggle('inspector--empty', !hasPaper);
+  $('paper-empty-state').hidden = hasPaper;
+  document.querySelector('.selected-paper-label').hidden = !hasPaper;
+  $('paper-back').hidden = !hasPaper;
+  $('seed').hidden = !hasPaper;
+  $('paper-details').hidden = !hasPaper;
+  $('facet-panel').hidden = !hasPaper;
+  const facetLink = document.querySelector('.feature-strip a[href="#facet-panel"], .feature-strip a[href="#paper-empty-state"]');
+  if (facetLink) facetLink.href = hasPaper ? '#facet-panel' : '#paper-empty-state';
   $('intent-detect').disabled = !state.ready;
   for (const id of ['query', 'search-mode', 'filter', 'clear-query', 'library-query', 'coverage']) {
     $(id).disabled = !state.ready;
@@ -416,6 +437,11 @@ $('paper-back').addEventListener('click', async () => {
   await selectPaper(previous.paperId, {openDetails: true, recordHistory: false});
   if (previous.mode && state.selectedId === previous.paperId) recommend(previous.mode);
 });
+$('paper-empty-topic').addEventListener('click', () => {
+  $('topic-picker').open = true;
+  $('topic-picker').scrollIntoView({behavior: 'smooth', block: 'center'});
+  $('topic-picker').querySelector('summary').focus({preventScroll: true});
+});
 $('extract-facet').addEventListener('click', async () => {
   const domain = state.domain;
   const paperId = state.selectedId;
@@ -581,11 +607,19 @@ async function recommend(mode) {
     } else {
       const label = {overall:'整体相近', other_methods:'相近问题的不同方法', other_applications:'相近方法的其他应用', author_hops:'同作者及合作者的工作'}[mode];
       $('recommendation-heading').textContent = `${label} · ${items.length} 篇`;
+      const missingAbstract = mode !== 'author_hops' && !state.byPaper.get(state.selectedId)?.has_abstract;
+      const emptyMessage = missingAbstract
+        ? (mode === 'overall' ? '这篇论文没有摘要，无法比较标题与摘要的整体相似度。'
+          : '这篇论文没有摘要，无法抽取研究问题、方法和应用场景，因此无法判断哪些论文符合当前比较方式。')
+        : result.message || '暂无匹配结果。';
       status.textContent = items.length
         ? (mode === 'overall' ? '按标题和摘要比较文本相似度' : result.message || '') + mapNote
-        : result.message || '暂无匹配结果。';
+        : emptyMessage;
       const comparisons = Object.fromEntries(result.items.filter(x => x.comparison).map(x => [x.paper_id, x.comparison]));
       renderPapers($('recommendations'), items, id => selectPaper(id, {openDetails: true}), state.selectedId, reasons, comparisons, ranking);
+      if (!items.length && (result.status !== 'ready' || missingAbstract)) {
+        $('recommendations').textContent = emptyMessage;
+      }
     }
   } catch (error) {
     if (request === state.recommendationRequest) status.textContent = `生成失败：${error.message}`;

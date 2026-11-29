@@ -7,7 +7,7 @@
     <link rel="preload" href="/assets/fonts/noto-serif-sc-title-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/noto-serif-sc-headings-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/dm-serif-display-title-italic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/styles.css?v=43" />
+    <link rel="stylesheet" href="/styles.css?v=45" />
   </head>
   <body>
     <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -27,7 +27,7 @@
       <nav class="feature-strip" aria-label="四种探索方式">
         <a href="#research-assistant"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-search"/></svg></span><span><strong>研究问答<span lang="en">Research assistant</span></strong><small>拆解问题，阅读有来源的研究概览</small><small lang="en">Plan, retrieve, and inspect the evidence.</small></span></a>
         <a href="#explore-map"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-map"/></svg></span><span><strong>看清方向<span lang="en">Map the field</span></strong><small>研究地图：从概念与论文出发，找到方向</small><small lang="en">Find your bearings among topics and papers.</small></span></a>
-        <a href="#facet-panel"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-branches"/></svg></span><span><strong>比较解法<span lang="en">Compare approaches</span></strong><small>按问题找不同解法，按方法找其他应用。</small><small lang="en">One problem, different methods. One method, new uses.</small></span></a>
+        <a href="#paper-empty-state"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-branches"/></svg></span><span><strong>比较解法<span lang="en">Compare approaches</span></strong><small>按问题找不同解法，按方法找其他应用。</small><small lang="en">One problem, different methods. One method, new uses.</small></span></a>
         <a href="#coverage-panel"><span class="feature-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg></span><span><strong>开始阅读<span lang="en">Explore different topics</span></strong><small>跨方向导览：先看不同研究分支的代表论文</small><small lang="en">A varied starting point across research topics.</small></span></a>
       </nav>
     </header>
@@ -53,10 +53,17 @@
       <p id="domain-notice" class="help" role="status">新领域将按领域主词、等价名称和多个 CSO 下位话题获取候选论文；分面需另行抽取。</p>
       <details class="usage-guide"><summary>第一次使用？查看完整搜索流程</summary><ol><li>在“新领域”输入英文方向，查找并确认 CSO 概念，再点“创建领域并在线获取论文”；已有领域直接在“领域”中选择。</li><li>想扩充整个方向，点地图上方“扩充领域论文池”；想找特定方向，在“主题关键词”输入词后点“在线查找”，或在 CSO 话题树选择下位话题后点“在线补充”。补充后仍停留在所选话题。</li><li>地图和右侧“论文库”按当前话题相关性展示已保存候选，可展开核查分数与来源。点击一个点或论文，查看摘要；“探索主题”只筛选已保存论文，不会联网。</li><li>选中论文后试“整体相近”等推荐；需要问题和方法的详细分析时，按需点击 DeepSeek 按钮。</li><li>想了解该领域有哪些不同分支，就点“生成跨方向导览”：它从右侧同一论文池选最多 10 篇，兼顾相关性、分支覆盖和减少重复；叶子话题则提供相关论文精选。入选顺序不是必读顺序，也不会增加论文库数量。</li></ol></details>
       <p id="search-help" class="help">探索主题，或切换“查找论文”输入标题、DOI、作者。 / Explore a topic, or find a paper by title, DOI or author.</p>
+      <nav class="workspace-nav" aria-label="页面模块">
+        <span class="workspace-nav-label">研究工作台</span>
+        <a href="#research-assistant"><span>01</span> 智能问答</a>
+        <a href="#explore-map"><span>02</span> 研究地图</a>
+        <a href="#coverage-panel"><span>03</span> 跨方向选读</a>
+        <a href="#library-panel"><span>04</span> 论文库</a>
+      </nav>
       <section id="research-assistant" class="panel assistant-panel" aria-label="搜索意图与科研问答">
         <div class="module-heading">
           <div>
-            <p class="module-eyebrow" lang="en">SEARCH · ASK · RESEARCH</p>
+            <p class="module-eyebrow">01 <span lang="en">/ SEARCH · ASK · RESEARCH</span></p>
             <h2>智能检索与论文问答 <small lang="en">Research assistant</small></h2>
             <p class="help">从一句话出发，先确定要找什么，再查看回答、检索步骤与论文证据。</p>
           </div>
@@ -95,7 +102,7 @@
         <section id="explore-map" class="panel map-workspace">
           <div class="module-heading">
             <div>
-              <p class="module-eyebrow" lang="en">TOPICS · PAPERS · MAP</p>
+              <p class="module-eyebrow">02 <span lang="en">/ TOPICS · PAPERS · MAP</span></p>
               <h2>研究地图 <small lang="en">Research map</small></h2>
             </div>
             <span class="module-caption">选话题区 → 查看论文 → 探索关联</span>
@@ -120,11 +127,19 @@
           <a id="selected-paper-link" href="#seed" hidden>查看当前论文、证据与推荐</a>
         </section>
         <aside class="panel inspector">
-          <p class="eyebrow selected-paper-label"><svg class="ui-icon" aria-hidden="true"><use href="#icon-paper"/></svg>当前论文 · SELECTED PAPER</p>
-          <button id="paper-back" class="paper-back" type="button" disabled>← 返回上一篇论文</button>
-          <h2 id="seed" tabindex="-1">选择一篇论文</h2>
-          <div id="paper-details" class="paper-details">点击地图或论文列表，查看作者、摘要与来源。</div>
-          <section id="facet-panel">
+          <div id="paper-empty-state" class="paper-empty-state">
+            <div class="paper-empty-illustration" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="module-eyebrow" lang="en">A PAPER IS YOUR STARTING POINT</p>
+            <h2>从一篇论文，走进一个方向</h2>
+            <p>点击左侧彩色区域进入子话题，再选一篇论文；这里会显示摘要、研究问题、方法与关联工作。</p>
+            <ol><li>选一个感兴趣的话题</li><li>点选地图中的论文</li><li>比较方法，查看原文证据</li></ol>
+            <button id="paper-empty-topic" type="button">浏览 CSO 话题 <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="eyebrow selected-paper-label" hidden><svg class="ui-icon" aria-hidden="true"><use href="#icon-paper"/></svg>当前论文 · SELECTED PAPER</p>
+          <button id="paper-back" class="paper-back" type="button" disabled hidden>← 返回上一篇论文</button>
+          <h2 id="seed" tabindex="-1" hidden>选择一篇论文</h2>
+          <div id="paper-details" class="paper-details" hidden>点击地图或论文列表，查看作者、摘要与来源。</div>
+          <section id="facet-panel" hidden>
             <div class="module-heading">
               <div>
                 <p class="module-eyebrow" lang="en">PROBLEMS · METHODS · APPLICATIONS</p>
@@ -156,7 +171,7 @@
         <section id="coverage-panel" class="panel coverage-panel">
           <div class="module-heading">
             <div>
-              <p class="module-eyebrow" lang="en">RELEVANCE · DIVERSITY · COVERAGE</p>
+              <p class="module-eyebrow">03 <span lang="en">/ RELEVANCE · DIVERSITY · COVERAGE</span></p>
               <h2><span id="coverage-heading">跨方向导览选读</span> <small lang="en">Topic guide</small></h2>
               <p id="coverage-description" class="help">从右侧同一论文池选出少量主题相关、覆盖不同 CSO 下位话题且尽量不重复的论文。入选顺序是选择顺序，不是必读顺序。</p>
             </div>
@@ -165,7 +180,8 @@
           <div class="coverage-controls"><button id="coverage" disabled>生成跨方向导览 / Explore different branches</button><span id="coverage-summary" role="status">从当前领域选出最多 10 篇论文</span></div>
           <div id="coverage-list" class="result-list">点击生成，从右侧候选中选择少量论文。</div>
         </section>
-        <section class="panel library-panel">
+        <section id="library-panel" class="panel library-panel">
+          <p class="module-eyebrow">04 <span lang="en">/ PAPERS · SOURCES · RANKING</span></p>
           <h2 id="library-heading"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"/></svg><span>论文库<small lang="en">Paper library</small></span><span id="list-count"></span></h2>
           <p id="library-scope" class="scope-label">当前范围：正在加载……</p>
           <p class="help">按当前领域或 CSO 话题，对已保存候选的标题、摘要和概念命中重新排序；每篇可展开查看分数和采集来源。没有匹配证据的论文可能仍在列表末尾，需人工核验。切换“查找论文”后按标题、DOI 或作者匹配排序。</p>
@@ -182,6 +198,6 @@
         <div id="pilot-result"></div>
       </details>
     </main>
-    <script type="module" src="/app.js?v=42"></script>
+    <script type="module" src="/app.js?v=46"></script>
   </body>
 </html>

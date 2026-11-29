@@ -70,7 +70,10 @@ def recommend_facets(papers, facets, *, mode, seed_id, limit=5, use_difference=T
     if seed_id not in by_id: raise ValueError("请选择当前领域的有效种子论文")
     seed = by_id[seed_id]
     if not seed.get("has_abstract"):
-        return {"status":"ready", "mode":mode, "items":[], "message":"种子没有摘要"}
+        message = ("这篇论文没有摘要，无法比较标题与摘要的整体相似度。"
+                   if mode == "overall" else
+                   "这篇论文没有摘要，无法抽取研究问题、方法和应用场景，因此无法判断哪些论文符合当前比较方式。")
+        return {"status":"needs_abstract", "mode":mode, "items":[], "message":message}
     if mode == "overall":
         pool = [p for p in papers if p["paper_id"] != seed_id and p.get("has_abstract")]
         texts = [seed["title"] + " " + seed["abstract"]] + [p["title"] + " " + p["abstract"] for p in pool]

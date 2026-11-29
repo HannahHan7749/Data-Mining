@@ -77,8 +77,6 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
     if (event.key === 'Escape' && model.expanded) expand.click();
   }, {signal});
   toolbar.append(status);
-  const hint = document.createElement('span'); hint.className = 'map-hint';
-  hint.textContent = '拖动平移 · Ctrl + 滚轮缩放 · 展开后可双指缩放'; toolbar.append(hint);
   const create = (tag, attributes, parent = svg) => {
     const node = document.createElementNS(NS, tag);
     for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
@@ -94,6 +92,7 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
   const coverageIds = new Set(coveredBranches);
   const shownIds = new Set(points.filter(point => !visibleIds || visibleIds.has(point.paper_id)).map(point => point.paper_id));
   const activateTopic = id => id === layout.otherId ? onOtherTopics() : onTopic(id);
+  const regionLabels = [];
   for (const region of (layout?.regions || [])) {
     const {polygon, center: [x, y], labelWidth} = region;
     const covered = region.branchIds.some(id => coverageIds.has(id));
@@ -118,7 +117,7 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
     create('title', {}, group).textContent = label;
     create('path', {d: `M ${polygon.join(' L ')} Z`, class: 'map-region-land',
       'vector-effect': 'non-scaling-stroke'}, group);
-    const fontSize = Math.min(39, Math.max(19, labelWidth / 7.5));
+    const fontSize = Math.min(30, Math.max(17, labelWidth / 9));
     const lines = regionLabelLines(region.label, labelWidth, fontSize);
     const halfHeight = (lines.length - 1) * fontSize * .525;
     const title = create('text', {x, y: y - halfHeight,
@@ -126,9 +125,11 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
     for (const [line, text] of lines.entries()) {
       create('tspan', {x, dy: line ? fontSize * 1.05 : 0}, title).textContent = text;
     }
-    create('text', {x, y: y + halfHeight + 20,
-      'text-anchor': 'middle', class: 'map-region-count'}, group).textContent =
+    const countNode = create('text', {x, y: y + halfHeight + 20,
+      'text-anchor': 'middle', class: `map-region-count${covered ? ' map-region-count--covered' : ''}`}, group);
+    countNode.textContent =
       `${countLabel}${covered ? ' · 导览已覆盖' : ''}${region.id === layout.otherId ? ' · 进入地图 ›' : ''}`;
+    regionLabels.push(title, countNode);
   }
   if (outsideScope.length) {
     create('rect', {x: 20, y: 545, width: 960, height: 46, rx: 9, class: 'map-region-overflow'});
@@ -166,6 +167,8 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
       if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onSelect(point.paper_id); }
     });
   }
+  // Draw place names above ordinary paper dots, while keeping selected and recommended dots foremost.
+  regionLabels.forEach(label => svg.append(label));
   [...svg.querySelectorAll('.map-node')].filter(node => highlighted.has(node.dataset.paperId) || node.dataset.paperId === selectedId)
     .forEach(node => svg.append(node));
   const nodes = [...svg.querySelectorAll('.map-node')];
@@ -234,7 +237,8 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
     if (!event.ctrlKey && !event.metaKey) return;
     event.preventDefault(); zoom(Math.exp(-Math.max(-100, Math.min(100, event.deltaY)) * .003), event.clientX, event.clientY);
   }, {passive: false});
-  const caption = document.createElement('small');
+  const footer = document.createElement('div'); footer.className = 'map-footer';
+  const caption = document.createElement('span'); caption.className = 'map-summary';
   const outside = visibleIds ? points.filter(point => !visibleIds.has(point.paper_id)) : [];
   const outsideSeed = outside.some(point => point.paper_id === selectedId);
   const outsideRecommendations = outside.length - Number(outsideSeed);
@@ -243,11 +247,18 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
     (outsideRecommendations ? ` · 另标出范围外推荐 ${outsideRecommendations} 篇` : '') + ' · ' +
     (modeLabels[mode] ? `${edges} 条“${modeLabels[mode]}”推荐连线`
       : mode === 'coverage' ? '绿色描边为导览已覆盖的话题' : '点击彩色区域进入子话题');
-  const method = document.createElement('small'); method.className = 'map-method';
+  const explanation = document.createElement('details'); explanation.className = 'map-explainer';
+  const explanationSummary = document.createElement('summary');
+  explanationSummary.textContent = '地图操作与计数说明';
+  const hint = document.createElement('p'); hint.className = 'map-hint';
+  hint.textContent = '拖动平移 · Ctrl + 滚轮缩放 · 展开大图后可双指缩放。';
+  const method = document.createElement('p'); method.className = 'map-method';
   method.textContent = '当前范围内每篇论文画一个点。匹配数包含在其他区落点的论文，本区点数只数画在这里的点。' +
     (layout?.hasUnmatched ? '系统按标题、摘要和检索来源判断话题归属。暂未归入任何下位话题的论文放在「未匹配子话题」区，仍可点击查看。' : '') +
     (selectedBranches.length ? ` 当前论文匹配：${selectedBranches.map(branch => branch.label).join('、')}。` : '');
-  element.append(toolbar, canvas, caption, method); update();
+  explanation.append(explanationSummary, hint, method);
+  footer.append(caption, explanation);
+  element.append(toolbar, canvas, footer); update();
   active?.focus({preventScroll: true});
 }
 
@@ -255,7 +266,7 @@ function regionLabelLines(label, width, fontSize) {
   const limit = Math.max(5, Math.floor(width * .86 / (fontSize * .52)));
   const lines = [];
   let rest = label;
-  while (rest.length > limit && lines.length < 2) {
+  while (rest.length > limit && lines.length < 1) {
     const split = rest.lastIndexOf(' ', limit);
     const cut = split > 0 ? split : limit;
     lines.push(rest.slice(0, cut));
