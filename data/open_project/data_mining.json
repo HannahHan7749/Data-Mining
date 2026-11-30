@@ -3829,10 +3829,10 @@
       "Ian Foster",
       "Anubhav Jain"
     ],
-    "abstract": "",
+    "abstract": "Abstract As materials data sets grow in size and scope, the role of data mining and statistical learning methods to analyze these materials data sets and build predictive models is becoming more important. This manuscript introduces matminer, an open-source, Python-based software platform to facilitate data-driven methods of analyzing and predicting materials properties. Matminer provides modules for retrieving large data sets from external databases such as the Materials Project, Citrination, Materials Data Facility, and Materials Platform for Data Science. It also provides implementations for an extensive library of feature extraction routines developed by the materials community, with 47 featurization classes that can generate thousands of individual descriptors and combine them into mathematical functions. Finally, matminer provides a visualization module for producing interactive, shareable plots. These functions are designed in a way that integrates closely with machine learning and data analysis packages already developed and in use by the Python data science community. We explain the structure and logic of matminer, provide a description of its various modules, and showcase several examples of how matminer can be used to collect data, reproduce data mining studies reported in the literature, and test new methodologies.",
     "paper_id": "doi:10.1016/j.commatsci.2018.05.018",
     "source_id": "ZDlGN0JCQThBRkI",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/84ff6c161e05223b4527ed492634471e996ed95863215625b22de1301ed55cbd.json"
     ],
@@ -3845,7 +3845,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/data_mining"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/1e8b16cf1ade8e5a08eb517fee667a019f1dbb77",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Data Mining: Concepts and Techniques",
@@ -3996,10 +4001,10 @@
       "Mengshi Ge",
       "Erik Cambria"
     ],
-    "abstract": "",
+    "abstract": "Metaphor is a special linguistic phenomenon, challenging diverse natural language processing tasks. Previous works focused on either metaphor identification or domain-specific metaphor interpretation, e.g., interpreting metaphors with a specific part-of-speech, metaphors in a specific application scenario or metaphors with specific concepts. These methods cannot be used directly in everyday texts. In this paper, we propose a metaphor processing model, termed MetaPro, which integrates metaphor identification and interpretation modules for text pre-processing. To the best of our knowledge, this is the first end-to-end metaphor processing approach in the present field. MetaPro can identify metaphors in a sentence on token-level, paraphrasing the identified metaphors into their literal counterparts, and explaining metaphoric multi-word expressions. It achieves state-of-the-art performance in the evaluation of sub-tasks. Besides, the model can be used as a text pre-processing method to support downstream tasks. We examine the utility of MetaPro text pre-processing on a news headline sentiment analysis task. The experimental results show that the performance of sentiment analysis classifiers can be improved with the pre-processed texts.",
     "paper_id": "doi:10.1016/j.inffus.2022.06.002",
     "source_id": "ZEI5RkFDOEQ5REU",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/c942acf16fbce4f61956bb540b3ca8f373bc2c3f983257287db60690c3682a78.json"
     ],
@@ -4010,7 +4015,12 @@
         "rank": 2
       }
     ],
-    "concept_ids": []
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/0978d3fd06a04e3a77094ee5e0102a51654a6f9e",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Cross-lingual learning for text processing: A survey",
@@ -4022,10 +4032,10 @@
       "Marián Šimko",
       "Mária Bieliková"
     ],
-    "abstract": "",
+    "abstract": "Abstract Many intelligent systems in business, government or academy process natural language as an input for their inference or they might even communicate with users in natural language. The natural language processing within them is currently often done utilizing machine learning models. However, machine learning needs training data and such data are often absent for low-resource languages. The lack of data and resulting low performance of natural language processing can be solved with cross-lingual learning. Cross-lingual learning is a paradigm for transferring knowledge from one natural language to another. The transfer of knowledge can help us overcome the lack of data in the target languages and create intelligent systems and machine learning models for languages, where it was not possible previously. Despite its increasing popularity and potential, no comprehensive survey on cross-lingual learning was conducted. We survey 172 text processing cross-lingual learning papers and examine tasks, datasets and languages that were used. The most important contribution of our work is that we identify and analyze four types of cross-lingual transfer based on “what” is being transferred. Such insight might help other NLP researchers and practitioners to understand how to use cross-lingual learning for wide range of problems. In addition, we identify what we consider to be the most important research directions that might help the community to focus their future work in cross-lingual learning. We present a comprehensive table of all the surveyed papers with various data related to the cross-lingual learning techniques they use. The table can be used to find relevant papers and compare the approaches to cross-lingual learning. To our best knowledge, no survey of cross-lingual text processing techniques was done in this scope before.",
     "paper_id": "doi:10.1016/j.eswa.2020.113765",
     "source_id": "ZEE3QkRCRkJFOTk",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/c942acf16fbce4f61956bb540b3ca8f373bc2c3f983257287db60690c3682a78.json"
     ],
@@ -4038,7 +4048,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/text_processing"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/b0dd67bdb6090f575800126f997b5b1dbcee02f3",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Advanced NLP Framework for Text Processing",
@@ -4907,10 +4922,10 @@
       "Jerzy Stefanowski",
       "Michał Woźniak"
     ],
-    "abstract": "",
+    "abstract": "A comprehensive survey of ensemble approaches for data stream analysis.Taxonomy of ensemble algorithms for various data stream mining tasks.Discussion of open research problems and lines of future research. In many applications of information systems learning algorithms have to act in dynamic environments where data are collected in the form of transient data streams. Compared to static data mining, processing streams imposes new computational requirements for algorithms to incrementally process incoming examples while using limited memory and time. Furthermore, due to the non-stationary characteristics of streaming data, prediction models are often also required to adapt to concept drifts. Out of several new proposed stream algorithms, ensembles play an important role, in particular for non-stationary environments. This paper surveys research on ensembles for data stream classification as well as regression tasks. Besides presenting a comprehensive spectrum of ensemble approaches for data streams, we also discuss advanced learning concepts such as imbalanced data streams, novelty detection, active and semi-supervised learning, complex data representations and structured outputs. The paper concludes with a discussion of open research problems and lines of future research.",
     "paper_id": "doi:10.1016/j.inffus.2017.02.004",
     "source_id": "ZDlDRkNDOUZHQkc",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/f8c67a633c19ed316ca59cd77524c0e4e103cd27b6bcb417997e10ccabde50c4.json"
     ],
@@ -4923,7 +4938,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/data_stream"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/c760518b36c88f008dacea3684ea0bb60022ae7e",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Adaptive random forests for evolving data stream classification",

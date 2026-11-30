@@ -615,13 +615,13 @@
       "Pengzhan Chen",
       "LU Wei-qing"
     ],
-    "abstract": "",
+    "abstract": "Abstract Traditional grasping methods for locating unpredictable positions of moving objects under an unstructured environment cannot achieve good performance. This paper studies the utilization of deep reinforcement learning (DRL) with a Kinect depth sensor to resolve this challenging problem. The proposed grasping system integrates the DRL algorithm, Soft-Actor-Critic, and object detection techniques to implement an approaching-tracking-grasping scheme. Considering the state and action space for the high-degree-of-freedom manipulator, we employ an improved Soft-Actor-Critic algorithm to speed up the learning process. The proposed system can decouple object detection from the DRL control, which allows us to generalize the framework from a simulation environment to a real robot. Experimental results demonstrate that the developed system can autonomously grasp a moving object with different moving trajectories.",
     "paper_id": "doi:10.1016/j.ins.2021.01.077",
     "source_id": "ZEE4QThDQ0JBOUM",
     "cache_sources": [
       "data/acemap_cache/e8e464ea084920a1f0d8429669190bae4df09eebbc7b7e57f4fdb5494b0a3343.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/moving_object"
     ],
@@ -631,7 +631,12 @@
         "page": 1,
         "rank": 3
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/49eba739320af41b21ad7afcfcfe2b282b59e3fc",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "A review of moving object trajectory clustering algorithms",
@@ -770,13 +775,13 @@
       "Fahime Farahi",
       "Hadi Sadoghi Yazdi"
     ],
-    "abstract": "",
+    "abstract": "Abstract Kalman filter has been successfully applied to tracking moving objects in real-time situations. However, the filter cannot take into account the existing prior knowledge to improve its predictions. In the moving object tracking, the trajectories of multiple targets in the same environment could be available, which can be viewed as the prior knowledge for the tracking procedure. This paper presents the probabilistic Kalman filter (PKF) that is able to take into account the stored trajectories to improve tracking estimation. The PKF has an extra stage after two steps of the Kalman filter to refine the estimated position of the targets. The refinement is obtained by applying the Viterbi algorithm to a probabilistic graph, that is constructed based on the observed trajectories. The graph is built in the offline situation and could be adapted in the online tracking. The proposed tracker has higher accuracy compared to the standard Kalman filter and could handle widespread problems such as occlusion. Another significant achievement of the proposed tracker is to track an object with anomalous behaviors by drawing an inference based on the constructed probabilistic graph. The PKF was applied to several manually-built videos and several other video-bases containing severe occlusions, which demonstrates a significant performance in comparison with other state-of-the-art trackers.",
     "paper_id": "doi:10.1016/j.image.2019.115751",
     "source_id": "ZDlHR0NEQUFDQTk",
     "cache_sources": [
       "data/acemap_cache/e8e464ea084920a1f0d8429669190bae4df09eebbc7b7e57f4fdb5494b0a3343.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/moving_object",
       "https://cso.kmi.open.ac.uk/topics/moving_object_tracking"
@@ -787,7 +792,12 @@
         "page": 1,
         "rank": 8
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/b8c6685bdc4c19aefeeaa01d9f094169781fe008",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Analysis and Design of automatically generating for GPS Based Moving Object Tracking System",
@@ -1381,13 +1391,13 @@
       "Ming–Hsuan Yang",
       "Siwei Lyu"
     ],
-    "abstract": "",
+    "abstract": "In recent years, numerous effective multi-object tracking (MOT) methods are developed because of the wide range of applications. Existing performance evaluations of MOT methods usually separate the object tracking step from the object detection step by using the same fixed object detection results for comparisons. In this work, we perform a comprehensive quantitative study on the effects of object detection accuracy to the overall MOT performance, using the new large-scale University at Albany DETection and tRACking (UA-DETRAC) benchmark dataset. The UA-DETRAC benchmark dataset consists of 100 challenging video sequences captured from real-world traffic scenes (over 140,000 frames with rich annotations, including occlusion, weather, vehicle category, truncation, and vehicle bounding boxes) for object detection, object tracking and MOT system. We evaluate complete MOT systems constructed from combinations of state-of-the-art object detection and object tracking methods. Our analysis shows the complex effects of object detection accuracy on MOT system performance. Based on these observations, we propose new evaluation tools and metrics for MOT systems that consider both object detection and object tracking for comprehensive analysis.",
     "paper_id": "doi:10.1016/j.cviu.2020.102907",
     "source_id": "ZEE3N0FCRzc3R0Q",
     "cache_sources": [
       "data/acemap_cache/1cc50f50245fce50095ff2939010d70408105f9c8a8185f060892a95f731315f.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/detection_and_tracking"
     ],
@@ -1397,7 +1407,12 @@
         "page": 1,
         "rank": 7
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/8f97056221a9e0e8d5f9c7c25d193dac046080ca",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Joint Monocular 3D Vehicle Detection and Tracking",
@@ -1479,13 +1494,13 @@
       "Yichen Zheng",
       "Dayong Wu"
     ],
-    "abstract": "",
+    "abstract": "Abstract Light Detection and Ranging (LiDAR) is a remote sensing technology widely used in many areas ranging from making precise medical equipment to creating accurate elevation maps of farmlands. In transportation, although it has been used to assist some design and planning works, the application has been predominantly focused on autonomous vehicles, regardless of its great potential in precise detection and tracking of all road users if implemented in the field. This paper explores fundamental concepts, solution algorithms, and application guidance associated with using infrastructure-based LiDAR sensors to accurately detect and track pedestrians and vehicles at intersections. Based on LiDAR data collected in the field, investigations were conducted in the order of background filtering, object clustering, pedestrian and vehicle classification, and tracking. The results of the analysis include accurate and real-time information of the presence, position, velocity, and direction of pedestrians and vehicles. By studying the data from infrastructure-mounted LiDAR sensors at intersections, this paper offers insights into some critical techniques that are valuable to both researchers and practitioners toward field implementation of LiDAR sensors.",
     "paper_id": "doi:10.1016/j.trc.2019.01.007",
     "source_id": "ZDlHN0dFQkQ4OEI",
     "cache_sources": [
       "data/acemap_cache/1cc50f50245fce50095ff2939010d70408105f9c8a8185f060892a95f731315f.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/detection_and_tracking"
     ],
@@ -1495,7 +1510,12 @@
         "page": 1,
         "rank": 10
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/7cf2156c52377f566b1892bcf13c5d62ad80f549",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Vehicle Detection and Tracking using YOLO and DeepSORT",
@@ -1626,13 +1646,13 @@
       "Gianpaolo Francesco Trotta",
       "Vitoantonio Bevilacqua"
     ],
-    "abstract": "",
+    "abstract": "Abstract Pedestrian detection and tracking have become an important field in the computer vision research area. This growing interest, started in the last decades, might be explained by the multitude of potential applications that could use the results of this research field, e.g. robotics, entertainment, surveillance, care for the elderly and disabled, and content-based indexing. In this survey paper, vision-based pedestrian detection systems are analysed based on their field of application, acquisition technology, computer vision techniques and classification strategies. Three main application fields have been individuated and discussed: video surveillance, human-machine interaction and analysis. Due to the large variety of acquisition technologies, this paper discusses both the differences between 2D and 3D vision systems, and indoor and outdoor systems. The authors reserved a dedicated section for the analysis of the Deep Learning methodologies, including the Convolutional Neural Networks in pedestrian detection and tracking, considering their recent exploding adoption for such a kind systems. Finally, focusing on the classification point of view, different Machine Learning techniques have been analysed, basing the discussion on the classification performances on different benchmark datasets. The reported results highlight the importance of testing pedestrian detection systems on different datasets to evaluate the robustness of the computed groups of features used as input to classifiers.",
     "paper_id": "doi:10.1016/j.neucom.2018.01.092",
     "source_id": "ZDlFRzhER0VCQkI",
     "cache_sources": [
       "data/acemap_cache/82aac1aeb3e3c129928516ce38ee5d63c736675645fb6f2674dd48b7644aa97e.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/computer_vision",
       "https://cso.kmi.open.ac.uk/topics/detection_and_tracking"
@@ -1643,7 +1663,12 @@
         "page": 2,
         "rank": 5
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/aa1679e90d060ada522c91d3171f73f5037a5337",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "HYDRO-3D: Hybrid Object Detection and Tracking for Cooperative Perception Using 3D LiDAR",
@@ -2006,13 +2031,13 @@
       "Rémy Arquet",
       "Mathieu Bonneau"
     ],
-    "abstract": "",
+    "abstract": "Abstract Monitoring the position of animals in the outdoors can provide useful information in ecology and in agriculture. A common method is to use active sensors, such as GPS, to record their positions at constant intervals of time. But using active sensors can rapidly become expensive when several animals have to be monitored at the same time. Another method is to use a passive sensor to monitor the entire flock of animals. In this article, we propose a method to process images taken by a commercial drone in order to automate the tracking of animal activities. We developed a method that automatically detects goats from the images and tracks their activity using a combination of thresholding and supervised classification methods. We tested our method on 571 drone images taken over 11 days and found a sensitivity of 74% for animal detection and 78.3% for activity detection.",
     "paper_id": "doi:10.1016/j.compag.2019.05.021",
     "source_id": "ZDlHQkNBREZHQUE",
     "cache_sources": [
       "data/acemap_cache/69190eb6292c42c31b003e85ff2d001ff96f9d54580fce9ba620765fd60b8480.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [],
     "retrieval_hits": [
       {
@@ -2020,7 +2045,12 @@
         "page": 1,
         "rank": 7
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/2ad550b74c947644ce7f698bd56713c040f14f58",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "AutoTrack: Towards High-Performance Visual Tracking for UAV With Automatic Spatio-Temporal Regularization",
@@ -2407,13 +2437,13 @@
       "Zaijun Wang",
       "Junyang Wang"
     ],
-    "abstract": "",
+    "abstract": "The COVID-19 pandemic has affected many countries, posing a threat to human health and safety, and putting tremendous pressure on the medical system. This paper proposes a novel SLAM technology using RGB and depth images to improve hospital operation efficiency, reduce the risk of doctor-patient cross-infection, and curb the spread of the COVID-19. Most current visual SLAM researches assume that the environment is stationary, which makes handling real-world scenarios such as hospitals a challenge. This paper proposes a method that effectively deals with SLAM problems for scenarios with dynamic objects, e.g., people and movable objects, based on the semantic descriptor extracted from images with help of a knowledge graph. Specifically, our method leverages a knowledge graph to construct a priori movement relationship between entities and establishes high-level semantic information. Built upon this knowledge graph, a semantic descriptor is constructed to describe the semantic information around key points, which is rotation-invariant and robust to illumination. The seamless integration of the knowledge graph and semantic descriptor helps eliminate the dynamic objects and improves the accuracy of tracking and positioning of robots in dynamic environments. Experiments are conducted using data acquired from healthcare facilities, and semantic maps are established to meet the needs of robots for delivering medical services. In addition, to compare with the state-of-the-art methods, a publicly available dataset is used in our evaluation. Compared with the state-of-the-art methods, our proposed method demonstrated great improvement with respect to both accuracy and robustness in dynamic environments. The computational efficiency is also competitive.",
     "paper_id": "doi:10.1016/j.patcog.2021.107822",
     "source_id": "ZEE4OThEODg4QTk",
     "cache_sources": [
       "data/acemap_cache/437b678f21bbd861f6ce42209d41e4c8e48d56d1a5faf0116cbfbf661b63ae4c.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/robot_navigation"
     ],
@@ -2423,7 +2453,12 @@
         "page": 2,
         "rank": 1
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/8418445f0acd05cec87644721ba0639b2bffa960",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Robot navigation as hierarchical active inference",
@@ -2669,13 +2704,13 @@
       "Dong An",
       "Daoliang Li"
     ],
-    "abstract": "",
+    "abstract": "Abstract Underwater robot positioning and navigation achieve autonomous underwater robot movement based on the premise that positioning obtains the coordinates of the relative position of the underwater robot using a sensor, and navigation yields a known location to the destination path planning. Due to the location of an underwater robot and the complex and changing environment in which it operates, it is difficult to achieve precise positioning using the traditional positioning method. This paper systematically analyzes and summarizes several typical localization and navigation methods of underwater robots, such as multisensor information fusion technology, underwater acoustic localization and navigation methods, GPS buoy, underwater vision, SLAM and coordinate localization and navigation of multiple underwater robots. Multisensory information fusion technology integrates the advantages of the above methods, enhances the system stability and robustness, overcomes the disadvantages of traditional positioning and navigation, and enables the autonomous navigation and positioning of underwater robots. Underwater acoustics enable flexible and convenient positioning, whereas GPS can achieve high-precision and high-positioning navigation information, and visual positioning effectively overcomes the problem of error accumulation. Multirobot cooperative positioning resolves the problem of positioning failure caused by the collapse of a single system and completes complex tasks that cannot be completed by a single robot, thus enhancing the stability and robustness of the system. This paper systematically describes the realization of these methods, presents an actual analysis of their respective advantages and problems, and discusses the development of the field of research prospects and application prospects.",
     "paper_id": "doi:10.1016/j.apor.2019.06.002",
     "source_id": "ZDlHQzlBRjhCREM",
     "cache_sources": [
       "data/acemap_cache/437b678f21bbd861f6ce42209d41e4c8e48d56d1a5faf0116cbfbf661b63ae4c.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [],
     "retrieval_hits": [
       {
@@ -2683,7 +2718,12 @@
         "page": 2,
         "rank": 10
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/d9d44a9683f8f93ff5f5cbc64b1c68c1df052114",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "A Self-Driving Car Architecture in ROS2",
@@ -3047,13 +3087,13 @@
       "Ziyan Chen",
       "Shiguo Liu"
     ],
-    "abstract": "",
+    "abstract": "Abstract The ongoing developments of artificial intelligence have made the self-driving car industry enter the phase of extensive road testing in recent years. However, in China, research on self-driving car legislation is basically nonexistent. This paper focuses on comprehensively analyzing the self-driving car legislation and testing process based on the latest provisions in both China and the United States and conducts a comparative study. This study gives a detailed analysis of legislation trends in the legal field and provides practical suggestions for promoting the self-driving car industry in China as well as for that in other countries.",
     "paper_id": "doi:10.1016/j.clsr.2021.105555",
     "source_id": "ZEE4RENHQUZGQUE",
     "cache_sources": [
       "data/acemap_cache/ff4d713d835268b391a49b53b4146471a374f18d30cec11a0fb3603d4860c8cd.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "retrieval_hits": [
       {
         "query": "self-driving car",
@@ -3063,7 +3103,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/self-driving_car"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/45ea9d8adc9dbc2dfa75f0014e0f25fd158bb760",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "The Impact of Adverse Weather Conditions on Autonomous Vehicles: How Rain, Snow, Fog, and Hail Affect the Performance of a Self-Driving Car",
@@ -3276,13 +3321,13 @@
       "Emmanouil Chaniotakis",
       "Constantinos Antoniou"
     ],
-    "abstract": "",
+    "abstract": "Abstract The actions of autonomous vehicle manufacturers and related industrial partners, as well as the interest from policy makers and researchers, point towards the likely initial deployment of autonomous vehicles as shared autonomous mobility services. Numerous studies are lately being published regarding Shared Autonomous Vehicle (SAV) applications and hence, it is imperative to have a comprehensive outlook, consolidating the existing knowledge base. This work comprehensively consolidates studies in the rapidly emerging field of SAV. The primary focus is the comprehensive review of the foreseen impacts, which are categorised into seven groups, namely (i) Traffic & Safety, (ii) Travel behaviour, (iii) Economy, (iv) Transport supply, (v) Land–use, (vi) Environment & (vii) Governance. Pertinently, an SAV typology is presented and the components involved in modelling SAV services are described. Issues relating to the expected demand patterns and a required suitable policy framework are explicitly discussed.",
     "paper_id": "doi:10.1016/j.trc.2019.12.008",
     "source_id": "ZDlHR0ZDRTdHRUE",
     "cache_sources": [
       "data/acemap_cache/d2c633d1a3b3843ca889c6c8964a588185590e16b2531ab3647cb24bf981fa1d.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "retrieval_hits": [
       {
         "query": "autonomous vehicle",
@@ -3292,7 +3337,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/self-driving_car"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/483658748a3033f6642aca2b40845d4fd1988df1",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Autonomous Vehicle Safety: An Interdisciplinary Challenge",
@@ -3476,13 +3526,13 @@
     "authors": [
       "Adam Millard‐Ball"
     ],
-    "abstract": "",
+    "abstract": "Abstract Autonomous vehicles (AVs) have no need to park close to their destination, or even to park at all. Instead, AVs can seek out free on-street parking, return home, or cruise (circle around). Because cruising is less costly at lower speeds, a game theoretic framework shows that AVs also have the incentive to implicitly coordinate with each other in order to generate congestion. Using a traffic microsimulation model and data from downtown San Francisco, this paper suggests that AVs could more than double vehicle travel to, from and within dense, urban cores. New vehicle trips are generated by a 90% reduction in effective parking costs, while existing trips become longer because of driving to more distant parking spaces and cruising. One potential policy response—subsidized peripheral parking—would likely exacerbate congestion through further reducing the cost of driving. Instead, this paper argues that the rise of AVs provides the opportunity and the imperative to implement congestion pricing in urban centers. Because the ability of AVs to cruise blurs the boundary between parking and travel, congestion pricing programs should include two complementary prices—a time-based charge for occupying the public right-of-way, whether parked or in motion, and a distance- or energy-based charge that internalizes other externalities from driving.",
     "paper_id": "doi:10.1016/j.tranpol.2019.01.003",
     "source_id": "ZDlHN0dHRkVHR0I",
     "cache_sources": [
       "data/acemap_cache/d2c633d1a3b3843ca889c6c8964a588185590e16b2531ab3647cb24bf981fa1d.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "retrieval_hits": [
       {
         "query": "autonomous vehicle",
@@ -3492,7 +3542,12 @@
     ],
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/self-driving_car"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/495fb1daf92a8798f5eb3f79a0f9fdfb581a6a63",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Challenges in Autonomous Vehicle Testing and Validation",
@@ -4396,10 +4451,10 @@
       "Fabrizio Scarpa",
       "Yanyu Chen"
     ],
-    "abstract": "",
+    "abstract": "Abstract Inspired by the multiscale configuration of the microstructure of cork, the paper describes the design, 3D printing, and evaluation of a new type of multilayered cellular composite (MCC) structure composed of hard brittle and soft flexible phases. The mechanical behavior of 3D printed MCC structures have been investigated both experimentally and numerically. The experiments show that the MCC structure absorbs four times the amount of energy of a conventional cellular configuration under compressive strains up to 70 %. Finite element simulations and 2D digital image correlation (DIC) also show that the multilayered architecture provides a more uniform strain distribution and higher stress transfer efficiency, with a resulting progressive failure mode rather than a catastrophic one. Cyclic loading tests demonstrate that the MCC structure also possesses exceptional shape recoverability under compressive deformations up to 40 %. These remarkable performance characteristics result from synergies between the properties of the two constituent materials and the chosen multilayered cellular microstructure. The soft phase, in particular, plays a pivotal role in absorbing elastic energy during loading and then releasing the stored energy while unloading. The volume fraction of the soft phase is also essential to control energy absorption and the transition of failure modes. The deformation mechanisms demonstrated here are robust and applicable to other architected cellular materials across multiple length scales and suggest new ways to design lightweight and high-resilience structural materials.",
     "paper_id": "doi:10.1016/j.addma.2020.101430",
     "source_id": "ZEE3QUdERURHOUI",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/362a2214b9183cb4a106652268d3db2d6ca01a5f3fd30375ea128aeee64f1a7c.json"
     ],
@@ -4409,7 +4464,12 @@
         "page": 1,
         "rank": 10
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/33d8740d65e3d493df884bd09de72529537cebb1",
+      "retrieved_at": "2026-11-30T15:25:49.036433+00:00"
+    }
   },
   {
     "title": "Monocular Visual Traffic Surveillance: A Review",
@@ -5187,10 +5247,10 @@
       "Iris I. A. Groen",
       "Chris I. Baker"
     ],
-    "abstract": "",
+    "abstract": "To interact with the world, we have to make sense of the continuous sensory input conveying information about our environment. A recent surge of studies has investigated the processes enabling scene understanding, using increasingly complex stimuli and sophisticated analyses to highlight the visual features and brain regions involved. However, there are two major challenges to producing a comprehensive framework for scene understanding. First, scene perception is highly dynamic, subserving multiple behavioral goals. Second, a multitude of different visual properties co-occur across scenes and may be correlated or independent. We synthesize the recent literature and argue that for a complete view of scene understanding, it is necessary to account for both differing observer goals and the contribution of diverse scene properties.",
     "paper_id": "doi:10.1016/j.tics.2016.09.003",
     "source_id": "ZDlDQUY5QkE5OTg",
-    "has_abstract": false,
+    "has_abstract": true,
     "cache_sources": [
       "data/acemap_cache/3ed4bbb337a9de9276d9467d74f60ac5afab8af2aa1f069ab874c330ec4cc2d5.json"
     ],
@@ -5200,6 +5260,11 @@
         "page": 1,
         "rank": 10
       }
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/137167f76cc6f413d54355abc4f7672b5af31630",
+      "retrieved_at": "2026-11-30T15:25:49.036433+00:00"
+    }
   }
 ]

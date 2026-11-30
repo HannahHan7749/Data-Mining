@@ -772,16 +772,21 @@
       "Mark Walderhaug",
       "Taxiarchis Botsis"
     ],
-    "abstract": "",
+    "abstract": "We followed a systematic approach based on the Preferred Reporting Items for Systematic Reviews and Meta-Analyses to identify existing clinical natural language processing (NLP) systems that generate structured information from unstructured free text. Seven literature databases were searched with a query combining the concepts of natural language processing and structured data capture. Two reviewers screened all records for relevance during two screening phases, and information about clinical NLP systems was collected from the final set of papers. A total of 7149 records (after removing duplicates) were retrieved and screened, and 86 were determined to fit the review criteria. These papers contained information about 71 different clinical NLP systems, which were then analyzed. The NLP systems address a wide variety of important clinical and research tasks. Certain tasks are well addressed by the existing systems, while others remain as open challenges that only a small number of systems attempt, such as extraction of temporal information or normalization of concepts to standard terminologies. This review has identified many NLP systems capable of processing clinical free text and generating structured output, and the information collected and evaluated here will be important for prioritizing development of new approaches for clinical NLP.",
     "paper_id": "doi:10.1016/j.jbi.2017.07.012",
     "source_id": "ZDlFQUNDRjdBQjg",
     "cache_sources": [
       "data/acemap_cache/50afcca98b27ef4ea32c545c9900ad4b4a2d37149a18be0da5f2a1446b1517b4.json"
     ],
-    "has_abstract": false,
+    "has_abstract": true,
     "concept_ids": [
       "https://cso.kmi.open.ac.uk/topics/nlp"
-    ]
+    ],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/6b2f329c08fb6ff7dd4da1a3386269b9f29474d7",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Reliability Testing for Natural Language Processing Systems",
@@ -1213,14 +1218,19 @@
       "Fuzhen Zhuang",
       "Qing He"
     ],
-    "abstract": "",
+    "abstract": "Abstract DBSCAN is one of clustering algorithms which can report arbitrarily-shaped clusters and noises without requiring the number of clusters as a parameter (unlike the other clustering algorithms, k-means, for example). Because the running time of DBSCAN has quadratic order of growth, i.e. O(n2), research studies on improving its performance have been received a considerable amount of attention for decades. Grid-based DBSCAN is a well-developed algorithm whose complexity is improved to O(nlog n) in 2D space, while requiring Ω(n4/3) to solve when dimension  ≥ 3. However, we find that Grid-based DBSCAN suffers from two problems: neighbour explosion and redundancies in merging, which make the algorithms infeasible in high dimensional space. In this paper we first propose a novel algorithm called GDCF which utilizes bitmap indexing to support efficient neighbour grid queries. Second, based on the concept of union-find algorithm we devise a forest-like structure, called cluster forest, to alleviate the redundancies in the merging. Moreover, we find that running the cluster forest in different orders can lead to a different number of merging operations needed to perform in the merging step. We propose to perform the merging step in a uniform random order to optimize the number of merging operations. However, for high-density database, a bottleneck could be occurred, we further propose a low-density-first order to alleviate this bottleneck. The experiments resulted on both real-world and synthetic datasets demonstrate that the proposed algorithm outperforms the state-of-the-art exact/approximate DBSCAN and suggests a good scalability.",
     "paper_id": "doi:10.1016/j.patcog.2019.01.034",
     "source_id": "ZDlHODlCQ0RFN0I",
     "cache_sources": [
       "data/acemap_cache/b90fec84030aa8b7051ecfcf899e157fa028a5c5f1ed6338d2a2083df1e40b97.json"
     ],
-    "has_abstract": false,
-    "concept_ids": []
+    "has_abstract": true,
+    "concept_ids": [],
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/c5d9740a08d817ed962ef0e7168462449e9a867c",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Diversity and PAPR Enhancement in OTFS using Indexing",
@@ -1624,13 +1634,18 @@
       "Mamata Jenamani",
       "Jitesh J. Thakkar"
     ],
-    "abstract": "",
+    "abstract": "Abstract Sentiment analysis helps evaluating the performance of products or services from user generated contents. Lexicon based sentiment analysis approaches are preferred over learning based ones when training data is not adequate. Existing lexicons contain only unigrams along with their sentiment scores. It is observed that sentiment n-grams formed by combining unigrams with intensifiers or negations show improved results. Such sentiment n-gram lexicons are not publicly available. This paper presents a methodology to create such a lexicon called Senti-N-Gram. Proposed rule-based approach extracts the n-grams sentiment scores from a random corpus containing product reviews and corresponding numeric rating in five-point scale. The scores from this automated procedure are compared with that of the human annotators using t-test and found to be statistically equivalent. The paper also proposes a sentiment classification methodology by using a ratio based approach based on counts of positive and negative sentences of a document. When used Senti-N-Gram lexicon, proposed method outperforms well-known unigram-lexicon based approach using VADER and an n-gram sentiment analysis approach SO-CAL.",
     "paper_id": "doi:10.1016/j.eswa.2018.03.004",
     "source_id": "ZDlFRzg3RDhDRkc",
     "cache_sources": [
       "data/acemap_cache/08ed5d5f77b8b8ca6f900ef2c7a62c7116273fb1d3696163db04fd8897be9ef4.json"
     ],
-    "has_abstract": false
+    "has_abstract": true,
+    "abstract_source": {
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/434699ee930d2c318ca8e0e9e4fef5e324af6390",
+      "retrieved_at": "2026-11-30T15:25:49.035864+00:00"
+    }
   },
   {
     "title": "Taming Pre-trained Language Models with N-gram Representations for Low-Resource Domain Adaptation",
