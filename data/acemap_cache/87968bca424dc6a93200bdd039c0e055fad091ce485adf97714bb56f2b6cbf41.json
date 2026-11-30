@@ -1,0 +1,3243 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=forecasting+models&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "forecasting models",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-30T13:39:50.714413+00:00",
+  "response_sha256": "b51a308770a7eb73cdc5c1d0a086425a7ddce86a832906c8fe3b5186d40d53c6",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlFRDdHQkY5Qjg",
+        "title": "Accurate photovoltaic power forecasting models using deep LSTM-RNN",
+        "doi": "10.1007/s00521-017-3225-z",
+        "display_name": "Accurate photovoltaic power forecasting models using deep LSTM-RNN",
+        "publication_year": 2017,
+        "publication_date": "2017-10-14",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/s00521-017-3225-z",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhCRUZHRTlERg",
+            "display_name": "Neural Computing and Applications",
+            "issn_l": "0941-0643",
+            "issn": [
+              "0941-0643",
+              "1433-3058"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OENGQ0I5RkI",
+              "display_name": "Mohamed Abdel‐Nasser",
+              "orcid": "https://orcid.org/0000-0002-1074-2441"
+            },
+            "institutions": [
+              {
+                "id": "UEZEQTg3QUM3",
+                "display_name": "Aswan University",
+                "ror": "https://ror.org/048qnr849",
+                "country_code": "EG",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQTg3QUM3"
+                ]
+              }
+            ],
+            "countries": [
+              "EG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohamed Abdel-Nasser",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical Engineering, Aswan University, Aswan, 81542, Egypt"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RUM5OThHR0c",
+              "display_name": "Karar Mahmoud",
+              "orcid": "https://orcid.org/0000-0002-6729-6809"
+            },
+            "institutions": [
+              {
+                "id": "UEZEQTg3QUM3",
+                "display_name": "Aswan University",
+                "ror": "https://ror.org/048qnr849",
+                "country_code": "EG",
+                "type": "funder",
+                "lineage": [
+                  "UEZEQTg3QUM3"
+                ]
+              }
+            ],
+            "countries": [
+              "EG"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Karar Mahmoud",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Electrical Engineering, Aswan University, Aswan, 81542, Egypt"
+            ]
+          }
+        ],
+        "cited_by_count": 661,
+        "topics": [
+          {
+            "id": "YTg4OUVE",
+            "display_name": "Solar Radiation and Photovoltaics",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0M5",
+            "display_name": "Energy Load and Power Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkRG",
+            "display_name": "Photovoltaic System Optimization Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Renewable Energy, Sustainability and the Environment",
+              "id": "ejFpbXBsc2t6Lzk4N0M"
+            },
+            "field": {
+              "display_name": "Energy",
+              "id": "bXBsc2t6Lzk4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.82281315
+          },
+          {
+            "id": "SkI4OUc4N0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+            "display_name": "Photovoltaic system",
+            "level": 2,
+            "score": 0.820044
+          },
+          {
+            "id": "SjhCRThERkU3RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1457734",
+            "display_name": "Recurrent neural network",
+            "level": 3,
+            "score": 0.7967543
+          },
+          {
+            "id": "SjhGRkNFQUVHNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q12705",
+            "display_name": "Renewable energy",
+            "level": 2,
+            "score": 0.63647753
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.4814681
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.47895652
+          },
+          {
+            "id": "SjhEQTlDRjlCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25342",
+            "display_name": "Power (physics)",
+            "level": 2,
+            "score": 0.47852883
+          },
+          {
+            "id": "SjhBQUJGRkJERQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6673524",
+            "display_name": "Long short term memory",
+            "level": 4,
+            "score": 0.47420815
+          },
+          {
+            "id": "Sjg3Q0NGODc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q689855",
+            "display_name": "Smart grid",
+            "level": 2,
+            "score": 0.44582358
+          },
+          {
+            "id": "SkRGQ0dFREZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q362601",
+            "display_name": "Computational Science and Engineering",
+            "level": 2,
+            "score": 0.41897666
+          },
+          {
+            "id": "SkZHOTlFOEVC",
+            "wikidata": "https://www.wikidata.org/wiki/Q2388981",
+            "display_name": "Electric power system",
+            "level": 3,
+            "score": 0.4149116
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.37609422
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.06082359
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Abdel‐Nasser M, Mahmoud K. Accurate photovoltaic power forecasting models using deep LSTM-RNN[J]. Neural Computing and Applications, 2017, 31(7): 2727-2740.",
+          "MLA": "Abdel‐Nasser, M, and Karar Mahmoud. \"Accurate photovoltaic power forecasting models using deep LSTM-RNN.\" Neural Computing and Applications 31.7 (2017): 2727-2740.",
+          "APA": "Abdel‐Nasser, M.,  & Mahmoud, K. (2017). Accurate photovoltaic power forecasting models using deep LSTM-RNN. Neural Computing and Applications, 31(7), 2727-2740.",
+          "BibTeX": "@article{10.1007/s00521-017-3225-z,\n  title={Accurate photovoltaic power forecasting models using deep LSTM-RNN},\n  author={Abdel‐Nasser, Mohamed and Mahmoud, Karar},\n  journal={Neural Computing and Applications},\n  volume={31},\n  issue={7},\n  pages={2727--2740},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "31",
+          "issue": "7",
+          "first_page": "2727",
+          "last_page": "2740"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 56
+      },
+      {
+        "id": "ZEE4OENGR0JCQTk",
+        "title": "A review on COVID-19 forecasting models",
+        "doi": "10.1007/s00521-020-05626-8",
+        "display_name": "A review on COVID-19 forecasting models",
+        "publication_year": 2021,
+        "publication_date": "2021-02-04",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1007/s00521-020-05626-8",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00521-020-05626-8.pdf",
+          "source": {
+            "id": "WjhCRUZHRTlERg",
+            "display_name": "Neural Computing and Applications",
+            "issn_l": "0941-0643",
+            "issn": [
+              "0941-0643",
+              "1433-3058"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": "other-oa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/s00521-020-05626-8.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RjdDODlDRTk",
+              "display_name": "Iman Rahimi",
+              "orcid": "https://orcid.org/0000-0003-3780-4726"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0FCQTk5Qw",
+                "display_name": "Universiti Putra Malaysia",
+                "ror": "https://ror.org/02e91jd64",
+                "country_code": "MY",
+                "type": "funder",
+                "lineage": [
+                  "UDhBN0FCQTk5Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "MY"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Iman Rahimi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mechanical and Manufacturing Engineering, Faculty of Engineering, Universiti Putra Malaysia, Seri Kembangan, Malaysia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0JERDlHODc",
+              "display_name": "Chen Fang",
+              "orcid": "https://orcid.org/0000-0001-9425-5626"
+            },
+            "institutions": [
+              {
+                "id": "UDg4Qjc4RUJERA",
+                "display_name": "University of Technology Sydney",
+                "ror": "https://ror.org/03f0f6041",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Qjc4RUJERA"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Fang Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Data Science Institute, University of Technology Sydney, Ultimo, 2007, NSW, Australia"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUdBQjhGQ0M",
+              "display_name": "Amir H. Gandomi",
+              "orcid": "https://orcid.org/0000-0002-2798-0104"
+            },
+            "institutions": [
+              {
+                "id": "UDg4Qjc4RUJERA",
+                "display_name": "University of Technology Sydney",
+                "ror": "https://ror.org/03f0f6041",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg4Qjc4RUJERA"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Amir H. Gandomi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Data Science Institute, University of Technology Sydney, Ultimo, 2007, NSW, Australia"
+            ]
+          }
+        ],
+        "cited_by_count": 232,
+        "topics": [
+          {
+            "id": "YTg4RUVD",
+            "display_name": "COVID-19 diagnosis using AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Radiology, Nuclear Medicine and Imaging",
+              "id": "ejFpbXBsc2t6LzlFQjg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg3Qjg3",
+            "display_name": "COVID-19 epidemiological studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9943,
+            "subfield": {
+              "display_name": "Modeling and Simulation",
+              "id": "ejFpbXBsc2t6LzlEODg"
+            },
+            "field": {
+              "display_name": "Mathematics",
+              "id": "bXBsc2t6LzlE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9697,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Web of science",
+            "id": "cmw1M3Z5a3ovM2xpLXZtLXpqcGx1amw",
+            "keyword": null,
+            "score": 0.5974457
+          },
+          {
+            "display_name": "Section (typography)",
+            "id": "cmw1M3Z5a3ovemxqMHB2dQ",
+            "keyword": null,
+            "score": 0.57637477
+          },
+          {
+            "display_name": "2019-20 coronavirus outbreak",
+            "id": "cmw1M3Z5a3ovOTc4Ry05Ny1qdnl2dWgycHkxei12MTBpeWxocg",
+            "keyword": null,
+            "score": 0.4775927
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkE3N0Y3Q0Y4REU",
+            "wikidata": "https://www.wikidata.org/wiki/Q84263196",
+            "display_name": "Coronavirus disease 2019 (COVID-19)",
+            "level": 4,
+            "score": 0.7669839
+          },
+          {
+            "id": "SkZBRkRFR0NH",
+            "wikidata": "https://www.wikidata.org/wiki/Q371467",
+            "display_name": "Scopus",
+            "level": 3,
+            "score": 0.70754915
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6506866
+          },
+          {
+            "id": "SkE3OTdFRUJCOUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1201886",
+            "display_name": "Web of science",
+            "level": 3,
+            "score": 0.5974457
+          },
+          {
+            "id": "SkRGQ0dFREZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q362601",
+            "display_name": "Computational Science and Engineering",
+            "level": 2,
+            "score": 0.59185827
+          },
+          {
+            "id": "SjlFRjc4OUc3QUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1931107",
+            "display_name": "Section (typography)",
+            "level": 2,
+            "score": 0.57637477
+          },
+          {
+            "id": "SjhGRUQ5REJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42213",
+            "display_name": "Work (physics)",
+            "level": 2,
+            "score": 0.55778223
+          },
+          {
+            "id": "SkE3N0VGQUJBQzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q82069695",
+            "display_name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+            "level": 5,
+            "score": 0.51998883
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5103919
+          },
+          {
+            "id": "SkE3N0RFNzc5Q0M",
+            "wikidata": "https://www.wikidata.org/wiki/Q81068910",
+            "display_name": "2019-20 coronavirus outbreak",
+            "level": 3,
+            "score": 0.4775927
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4669517
+          },
+          {
+            "id": "SjlFRUVGQ0NDQzg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12310021",
+            "display_name": "Subject (documents)",
+            "level": 2,
+            "score": 0.4501637
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.38726187
+          },
+          {
+            "id": "Sjg4RERFQ0NEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3241045",
+            "display_name": "Outbreak",
+            "level": 2,
+            "score": 0.17920208
+          },
+          {
+            "id": "SjhEODhHOEZEQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q199655",
+            "display_name": "Library science",
+            "level": 1,
+            "score": 0.17872185
+          },
+          {
+            "id": "SjlFRUdCRUFGQTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1540899",
+            "display_name": "MEDLINE",
+            "level": 2,
+            "score": 0.10621914
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.096958876
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlFRUc4QUI5RDc",
+            "wikidata": "https://www.wikidata.org/wiki/Q12136",
+            "display_name": "Disease",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCOUU5QjlFOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7208",
+            "display_name": "Pathology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDRzdCRUVGQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7215",
+            "display_name": "Virology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkM5Qjk3QkJCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q788926",
+            "display_name": "Infectious disease (medical specialty)",
+            "level": 3,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The novel coronavirus (COVID-19) has spread to more than 200 countries worldwide, leading to more than 36 million confirmed cases as of October 10, 2020. As such, several machine learning models that can forecast the outbreak globally have been released. This work presents a review and brief analysis of the most important machine learning forecasting models against COVID-19. The work presented in this study possesses two parts. In the first section, a detailed scientometric analysis presents an influential tool for bibliometric analyses, which were performed on COVID-19 data from the Scopus and Web of Science databases. For the above-mentioned analysis, keywords and subject areas are addressed, while the classification of machine learning forecasting models, criteria evaluation, and comparison of solution approaches are discussed in the second section of the work. The conclusion and discussion are provided as the final sections of this study.",
+        "cite_info": {
+          "GB/T 7714": "Rahimi I, Fang C, Gandomi A H. A review on COVID-19 forecasting models[J]. Neural Computing and Applications, 2021, 35(33): 23671-23681.",
+          "MLA": "Rahimi, I, Chen Fang, and Amir H. Gandomi. \"A review on COVID-19 forecasting models.\" Neural Computing and Applications 35.33 (2021): 23671-23681.",
+          "APA": "Rahimi, I., Fang, C.,  & Gandomi, A. H. (2021). A review on COVID-19 forecasting models. Neural Computing and Applications, 35(33), 23671-23681.",
+          "BibTeX": "@article{10.1007/s00521-020-05626-8,\n  title={A review on COVID-19 forecasting models},\n  author={Rahimi, Iman and Fang, Chen and Gandomi, Amir H.},\n  journal={Neural Computing and Applications},\n  volume={35},\n  issue={33},\n  pages={23671--23681},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "35",
+          "issue": "33",
+          "first_page": "23671",
+          "last_page": "23681"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 95
+      },
+      {
+        "id": "ZDlFQkI4N0RFRkI",
+        "title": "Electrical load forecasting models: A critical systematic review",
+        "doi": "10.1016/j.scs.2017.08.009",
+        "display_name": "Electrical load forecasting models: A critical systematic review",
+        "publication_year": 2017,
+        "publication_date": "2017-08-12",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.scs.2017.08.009",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhEQURBQkFBNw",
+            "display_name": "Sustainable Cities and Society",
+            "issn_l": "2210-6707",
+            "issn": [
+              "2210-6707",
+              "2210-6715"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://orca.cardiff.ac.uk/id/eprint/103793/1/Manuscript.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkJBODc3RUE",
+              "display_name": "Corentin Kuster",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OThBOEU",
+                "display_name": "Centre for Sustainable Energy",
+                "ror": "https://ror.org/02z06eb16",
+                "country_code": "GB",
+                "type": "nonprofit",
+                "lineage": [
+                  "UEI5ODc4OThBOEU"
+                ]
+              },
+              {
+                "id": "UEVHQzg3OEVD",
+                "display_name": "Cardiff University",
+                "ror": "https://ror.org/03kk7td41",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEVHQzg3OEVD"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Corentin Kuster",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "BRE Trust Centre for Sustainable Engineering, School of Engineering, The Parade, Cardiff University, Cardiff CF24 3AA, United Kingdom"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTlBNzlEODk",
+              "display_name": "Yacine Rezgui",
+              "orcid": "https://orcid.org/0000-0002-5711-8400"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OThBOEU",
+                "display_name": "Centre for Sustainable Energy",
+                "ror": "https://ror.org/02z06eb16",
+                "country_code": "GB",
+                "type": "nonprofit",
+                "lineage": [
+                  "UEI5ODc4OThBOEU"
+                ]
+              },
+              {
+                "id": "UEVHQzg3OEVD",
+                "display_name": "Cardiff University",
+                "ror": "https://ror.org/03kk7td41",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEVHQzg3OEVD"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yacine Rezgui",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "BRE Trust Centre for Sustainable Engineering, School of Engineering, The Parade, Cardiff University, Cardiff CF24 3AA, United Kingdom"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEU5RkI5QUI",
+              "display_name": "Monjur Mourshed",
+              "orcid": "https://orcid.org/0000-0001-8347-1366"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OThBOEU",
+                "display_name": "Centre for Sustainable Energy",
+                "ror": "https://ror.org/02z06eb16",
+                "country_code": "GB",
+                "type": "nonprofit",
+                "lineage": [
+                  "UEI5ODc4OThBOEU"
+                ]
+              },
+              {
+                "id": "UEVHQzg3OEVD",
+                "display_name": "Cardiff University",
+                "ror": "https://ror.org/03kk7td41",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEVHQzg3OEVD"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Monjur Mourshed",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "BRE Trust Centre for Sustainable Engineering, School of Engineering, The Parade, Cardiff University, Cardiff CF24 3AA, United Kingdom"
+            ]
+          }
+        ],
+        "cited_by_count": 429,
+        "topics": [
+          {
+            "id": "YTg4N0M5",
+            "display_name": "Energy Load and Power Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RzhG",
+            "display_name": "Forecasting Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9932,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4QTlE",
+            "display_name": "Stock Market Forecasting Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9891,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Identification",
+            "id": "cmw1M3Z5a3ovcGtsdTBwbXBqaDBwdnU",
+            "keyword": null,
+            "score": 0.46626338
+          },
+          {
+            "display_name": "Predictive modelling",
+            "id": "cmw1M3Z5a3ovd3lsa3BqMHAybC10dmtsc3NwdW4",
+            "keyword": null,
+            "score": 0.43346944
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlCQUFGQ0U4",
+            "wikidata": "https://www.wikidata.org/wiki/Q2566298",
+            "display_name": "Autoregressive integrated moving average",
+            "level": 3,
+            "score": 0.7733754
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.63583297
+          },
+          {
+            "id": "SjhDOEI3REJBRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q186588",
+            "display_name": "Time series",
+            "level": 2,
+            "score": 0.544773
+          },
+          {
+            "id": "SjhDR0ZFRUc4Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2202883",
+            "display_name": "Autoregressive model",
+            "level": 2,
+            "score": 0.535126
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.51467353
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.47943252
+          },
+          {
+            "id": "Sjg4REZBQjlDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+            "display_name": "Identification (biology)",
+            "level": 2,
+            "score": 0.46626338
+          },
+          {
+            "id": "Sjg5OURFOEJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q282453",
+            "display_name": "Support vector machine",
+            "level": 2,
+            "score": 0.43439382
+          },
+          {
+            "id": "SkJDRjdCR0VF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7239673",
+            "display_name": "Predictive modelling",
+            "level": 2,
+            "score": 0.43346944
+          },
+          {
+            "id": "SjhCR0VGOTg5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q160039",
+            "display_name": "Econometrics",
+            "level": 1,
+            "score": 0.41146278
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.38240764
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.10668889
+          },
+          {
+            "id": "SkNHRjk5OEY5",
+            "wikidata": "https://www.wikidata.org/wiki/Q441",
+            "display_name": "Botany",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Kuster C, Rezgui Y, Mourshed M. Electrical load forecasting models: A critical systematic review[J]. Sustainable Cities and Society, 2017, 35: 257-270.",
+          "MLA": "Kuster, C, Yacine Rezgui, and Monjur Mourshed. \"Electrical load forecasting models: A critical systematic review.\" Sustainable Cities and Society 35 (2017): 257-270.",
+          "APA": "Kuster, C., Rezgui, Y.,  & Mourshed, M. (2017). Electrical load forecasting models: A critical systematic review. Sustainable Cities and Society, 35, 257-270.",
+          "BibTeX": "@article{10.1016/j.scs.2017.08.009,\n  title={Electrical load forecasting models: A critical systematic review},\n  author={Kuster, Corentin and Rezgui, Yacine and Mourshed, Monjur},\n  journal={Sustainable Cities and Society},\n  volume={35},\n  pages={257--270},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "35",
+          "issue": null,
+          "first_page": "257",
+          "last_page": "270"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 73
+      },
+      {
+        "id": "ZDk3QUFHN0I3QUQ",
+        "title": "River flow forecasting through conceptual models part I — A discussion of principles",
+        "doi": "10.1016/0022-1694(70)90255-6",
+        "display_name": "River flow forecasting through conceptual models part I — A discussion of principles",
+        "publication_year": 1970,
+        "publication_date": "1970-04-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/0022-1694(70)90255-6",
+          "pdf_url": null,
+          "source": {
+            "id": "WkNDRUFFOTdB",
+            "display_name": "Journal of Hydrology",
+            "issn_l": "0022-1694",
+            "issn": [
+              "0022-1694",
+              "1879-2707"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4ODhGR0ZFNzk",
+              "display_name": "J.E. Nash",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "J.E. Nash",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Dept. of Engineering, University College, Galway and Institute of Hydrology, Howbery Park, Wallingford, Berks., U.K."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODc3RzhBQ0Q",
+              "display_name": "J. V. Sutcliffe",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "J.V. Sutcliffe",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Dept. of Engineering, University College, Galway and Institute of Hydrology, Howbery Park, Wallingford, Berks., U.K."
+            ]
+          }
+        ],
+        "cited_by_count": 23207,
+        "topics": [
+          {
+            "id": "YTg3QUE3",
+            "display_name": "Hydrology and Watershed Management Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9964,
+            "subfield": {
+              "display_name": "Water Science and Technology",
+              "id": "ejFpbXBsc2t6LzlBODk"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qkc3",
+            "display_name": "Hydrological Forecasting Using AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.987,
+            "subfield": {
+              "display_name": "Environmental Engineering",
+              "id": "ejFpbXBsc2t6LzlBN0M"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QTc5",
+            "display_name": "Fish Ecology and Management Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9175,
+            "subfield": {
+              "display_name": "Nature and Landscape Conservation",
+              "id": "ejFpbXBsc2t6LzlBN0c"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Conceptual model",
+            "id": "cmw1M3Z5a3ovanZ1amx3MDFocy10dmtscw",
+            "keyword": null,
+            "score": 0.6581676
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjhBRDdERkc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q2623243",
+            "display_name": "Conceptual model",
+            "level": 2,
+            "score": 0.6581676
+          },
+          {
+            "id": "SkFGQUJHOUY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1434290",
+            "display_name": "Flow (mathematics)",
+            "level": 2,
+            "score": 0.4513468
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.44551492
+          },
+          {
+            "id": "SkNBRUFHQThD",
+            "wikidata": "https://www.wikidata.org/wiki/Q29425295",
+            "display_name": "Streamflow",
+            "level": 3,
+            "score": 0.43024975
+          },
+          {
+            "id": "SkNBR0RERUJENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2414942",
+            "display_name": "Management science",
+            "level": 1,
+            "score": 0.4197778
+          },
+          {
+            "id": "SjlFRURDQjlCR0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q5266672",
+            "display_name": "Development (topology)",
+            "level": 2,
+            "score": 0.41441417
+          },
+          {
+            "id": "SkFHQkE5QTdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q188847",
+            "display_name": "Environmental science",
+            "level": 0,
+            "score": 0.34151196
+          },
+          {
+            "id": "SkNFRkVHN0RE",
+            "wikidata": "https://www.wikidata.org/wiki/Q41217",
+            "display_name": "Mechanics",
+            "level": 1,
+            "score": 0.14125794
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.10196605
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.092610985
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.08258289
+          },
+          {
+            "id": "Sjg5RERCQ0NFRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q166620",
+            "display_name": "Drainage basin",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkNGREI3QkJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q42515",
+            "display_name": "Cartography",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Nash J, Sutcliffe J V. River flow forecasting through conceptual models part I — A discussion of principles[J]. Journal of Hydrology, 1970, 10(3): 282-290.",
+          "MLA": "Nash, J, and J. V. Sutcliffe. \"River flow forecasting through conceptual models part I — A discussion of principles.\" Journal of Hydrology 10.3 (1970): 282-290.",
+          "APA": "Nash, J.,  & Sutcliffe, J. V. (1970). River flow forecasting through conceptual models part I — A discussion of principles. Journal of Hydrology, 10(3), 282-290.",
+          "BibTeX": "@article{10.1016/0022-1694(70)90255-6,\n  title={River flow forecasting through conceptual models part I — A discussion of principles},\n  author={Nash, J.E. and Sutcliffe, J. V.},\n  journal={Journal of Hydrology},\n  volume={10},\n  issue={3},\n  pages={282--290},\n  year={1970},\n}"
+        },
+        "biblio": {
+          "volume": "10",
+          "issue": "3",
+          "first_page": "282",
+          "last_page": "290"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBN0U5Q0RFREI",
+        "title": "A summary of grey forecasting models",
+        "doi": "10.1108/gs-06-2022-0066",
+        "display_name": "A summary of grey forecasting models",
+        "publication_year": 2022,
+        "publication_date": "2022-10-25",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1108/gs-06-2022-0066",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4RkY5QUc",
+            "display_name": "Grey Systems Theory and Application",
+            "issn_l": "2043-9377",
+            "issn": [
+              "2043-9377",
+              "2043-9385"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdGODg",
+            "host_organization_name": "Emerald Publishing Limited",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGODg"
+            ],
+            "host_organization_lineage_names": [
+              "Emerald Publishing Limited"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RERCRURCRkQ",
+              "display_name": "Naiming Xie",
+              "orcid": "https://orcid.org/0000-0002-7368-1746"
+            },
+            "institutions": [
+              {
+                "id": "UEdGQjlCODk",
+                "display_name": "Nanjing University of Aeronautics and Astronautics",
+                "ror": "https://ror.org/01scyh794",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdGQjlCODk"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Naiming Xie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Economics and Management, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+            ]
+          }
+        ],
+        "cited_by_count": 55,
+        "topics": [
+          {
+            "id": "YTg5QURG",
+            "display_name": "Grey System Theory Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YThCQURH",
+            "display_name": "Diverse Interdisciplinary Research Innovations",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9585,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YThCOUQ5",
+            "display_name": "Extenics and Innovation Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9007,
+            "subfield": {
+              "display_name": "Computational Mechanics",
+              "id": "ejFpbXBsc2t6Lzk5N0Q"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhGOUFEQ0JBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q50701",
+            "display_name": "Variable (mathematics)",
+            "level": 2,
+            "score": 0.51459634
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4767286
+          },
+          {
+            "id": "SjhDRkQ5OUdBQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q660848",
+            "display_name": "Nonlinear system",
+            "level": 2,
+            "score": 0.4496055
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4433573
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.34035566
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.32607025
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.23206785
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Purpose The purpose of this paper is to summarize progress of grey forecasting modelling, explain mechanism of grey forecasting modelling and classify exist grey forecasting models. Design/methodology/approach General modelling process and mechanism of grey forecasting modelling is summarized and classification of grey forecasting models is done according to their differential equation structure. Grey forecasting models with linear structure are divided into continuous single variable grey forecasting models, discrete single variable grey forecasting models, continuous multiple variable grey forecasting models and discrete multiple variable grey forecasting models. The mechanism and traceability of these models are discussed. In addition, grey forecasting models with nonlinear structure, grey forecasting models with grey number sequences and grey forecasting models with multi-input and multi-output variables are further discussed. Findings It is clearly to explain differences between grey forecasting models with other forecasting models. Accumulation generation operation is the main difference between grey forecasting models and other models, and it is helpful to mining system developing law with limited data. A great majority of grey forecasting models are linear structure while grey forecasting models with nonlinear structure should be further studied. Practical implications Mechanism and classification of grey forecasting models are very helpful to combine with suitable real applications. Originality/value The main contributions of this paper are to classify models according to models' structure are linear or nonlinear, to analyse relationships and differences of models in same class and to deconstruct mechanism of grey forecasting models.",
+        "cite_info": {
+          "GB/T 7714": "Xie N. A summary of grey forecasting models[J]. Grey Systems Theory and Application, 2022, 12(4): 703-722.",
+          "MLA": "Xie, N. \"A summary of grey forecasting models.\" Grey Systems Theory and Application 12.4 (2022): 703-722.",
+          "APA": "Xie, N. (2022). A summary of grey forecasting models. Grey Systems Theory and Application, 12(4), 703-722.",
+          "BibTeX": "@article{10.1108/gs-06-2022-0066,\n  title={A summary of grey forecasting models},\n  author={Xie, Naiming},\n  journal={Grey Systems Theory and Application},\n  volume={12},\n  issue={4},\n  pages={703--722},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "12",
+          "issue": "4",
+          "first_page": "703",
+          "last_page": "722"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 43
+      },
+      {
+        "id": "ZDlGN0ZGRUc5Q0Q",
+        "title": "Judgmental selection of forecasting models",
+        "doi": "10.1016/j.jom.2018.05.005",
+        "display_name": "Judgmental selection of forecasting models",
+        "publication_year": 2018,
+        "publication_date": "2018-05-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.jom.2018.05.005",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhCOUE3REJGQg",
+            "display_name": "Journal of Operations Management",
+            "issn_l": "0272-6963",
+            "issn": [
+              "0272-6963",
+              "1873-1317"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdDR0M",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "V0JBODdBOTdDR0M"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://doi.org/10.1016/j.jom.2018.05.005",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Rzc4OENCOUU",
+              "display_name": "Fotios Petropoulos",
+              "orcid": "https://orcid.org/0000-0003-3039-4955"
+            },
+            "institutions": [
+              {
+                "id": "UEM4RDc4N0JD",
+                "display_name": "University of Bath",
+                "ror": "https://ror.org/002h8g185",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEM4RDc4N0JD"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Fotios Petropoulos",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Management, University of Bath, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REJBQjc5RDk",
+              "display_name": "Nikolaos Kourentzes",
+              "orcid": "https://orcid.org/0000-0003-0211-5218"
+            },
+            "institutions": [
+              {
+                "id": "UERFQjhDQUZF",
+                "display_name": "Lancaster University",
+                "ror": "https://ror.org/04f2nsd36",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UERFQjhDQUZF"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nikolaos Kourentzes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Lancaster University Management School, Lancaster University, UK"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHRkdFRkY",
+              "display_name": "Κωνσταντίνος Νικολόπουλος",
+              "orcid": "https://orcid.org/0000-0003-4268-2866"
+            },
+            "institutions": [
+              {
+                "id": "UDhEOENCRjlCRw",
+                "display_name": "Bangor University",
+                "ror": "https://ror.org/006jb1a24",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDhEOENCRjlCRw"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Konstantinos Nikolopoulos",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Bangor Business School, Bangor University, UK"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkQ4REVEQUI",
+              "display_name": "Enno Siemsen",
+              "orcid": "https://orcid.org/0000-0003-2033-3833"
+            },
+            "institutions": [
+              {
+                "id": "UDhBN0I5Q0Q5OUM",
+                "display_name": "University of Wisconsin System",
+                "ror": "https://ror.org/03ydkyb10",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UDhBN0I5Q0Q5OUM"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Enno Siemsen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Wisconsin School of Business, University of Wisconsin, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 149,
+        "topics": [
+          {
+            "id": "YTg4RzhG",
+            "display_name": "Forecasting Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg3QThD",
+            "display_name": "Decision-Making and Behavioral Economics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9937,
+            "subfield": {
+              "display_name": "General Decision Sciences",
+              "id": "ejFpbXBsc2t6LzhGNzc"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4RkU4",
+            "display_name": "Advanced Statistical Methods and Models",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9466,
+            "subfield": {
+              "display_name": "Statistics and Probability",
+              "id": "ejFpbXBsc2t6LzlEOEE"
+            },
+            "field": {
+              "display_name": "Mathematics",
+              "id": "bXBsc2t6LzlE"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkY4RzhFOEdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q628760",
+            "display_name": "Selection (genetic algorithm)",
+            "level": 2,
+            "score": 0.78115356
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.70446384
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.63706166
+          },
+          {
+            "id": "SkdBR0NHN0ZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q6888345",
+            "display_name": "Model selection",
+            "level": 2,
+            "score": 0.59388393
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.48008925
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4393731
+          },
+          {
+            "id": "Sjg4QjlGRzdFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3284399",
+            "display_name": "Statistical model",
+            "level": 2,
+            "score": 0.43865323
+          },
+          {
+            "id": "SjhCR0VGOTg5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q160039",
+            "display_name": "Econometrics",
+            "level": 1,
+            "score": 0.41103515
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.33216614
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.10032937
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract In this paper, we explored how judgment can be used to improve the selection of a forecasting model. We compared the performance of judgmental model selection against a standard algorithm based on information criteria. We also examined the efficacy of a judgmental model‐build approach, in which experts were asked to decide on the existence of the structural components (trend and seasonality) of the time series instead of directly selecting a model from a choice set. Our behavioral study used data from almost 700 participants, including forecasting practitioners. The results from our experiment suggest that selecting models judgmentally results in performance that is on par, if not better, to that of algorithmic selection. Further, judgmental model selection helps to avoid the worst models more frequently compared to algorithmic selection. Finally, a simple combination of the statistical and judgmental selections and judgmental aggregation significantly outperform both statistical and judgmental selections.",
+        "cite_info": {
+          "GB/T 7714": "Petropoulos F, Kourentzes N, Νικολόπουλος Κ, et al. Judgmental selection of forecasting models[J]. Journal of Operations Management, 2018, 60(1): 34-46.",
+          "MLA": "Petropoulos, F, et al. \"Judgmental selection of forecasting models.\" Journal of Operations Management 60.1 (2018): 34-46.",
+          "APA": "Petropoulos, F., Kourentzes, N., Νικολόπουλος, Κ.,  & Siemsen, E. (2018). Judgmental selection of forecasting models. Journal of Operations Management, 60(1), 34-46.",
+          "BibTeX": "@article{10.1016/j.jom.2018.05.005,\n  title={Judgmental selection of forecasting models},\n  author={Petropoulos, Fotios and Kourentzes, Nikolaos and Νικολόπουλος, Κωνσταντίνος and Siemsen, Enno},\n  journal={Journal of Operations Management},\n  volume={60},\n  issue={1},\n  pages={34--46},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": "60",
+          "issue": "1",
+          "first_page": "34",
+          "last_page": "46"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 72
+      },
+      {
+        "id": "ZDlHQkJHOTdERDk",
+        "title": "A comparison of day-ahead photovoltaic power forecasting models based on deep learning neural network",
+        "doi": "10.1016/j.apenergy.2019.113315",
+        "display_name": "A comparison of day-ahead photovoltaic power forecasting models based on deep learning neural network",
+        "publication_year": 2019,
+        "publication_date": "2019-05-16",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.apenergy.2019.113315",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg3R0NEQ0U3OQ",
+            "display_name": "Applied Energy",
+            "issn_l": "0306-2619",
+            "issn": [
+              "0306-2619",
+              "1872-9118"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QUc4QzhGRUE",
+              "display_name": "Kejun Wang",
+              "orcid": "https://orcid.org/0000-0002-2912-8994"
+            },
+            "institutions": [
+              {
+                "id": "UDhDOEU5RTk5Qw",
+                "display_name": "Harbin Engineering University",
+                "ror": "https://ror.org/03x80pn82",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDOEU5RTk5Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kejun Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Automation, Harbin Engineering University, Harbin 150001, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHQTc3RDk",
+              "display_name": "Xiaoxia Qi",
+              "orcid": "https://orcid.org/0000-0002-7358-5260"
+            },
+            "institutions": [
+              {
+                "id": "UDhDOEU5RTk5Qw",
+                "display_name": "Harbin Engineering University",
+                "ror": "https://ror.org/03x80pn82",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDOEU5RTk5Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaoxia Qi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Automation, Harbin Engineering University, Harbin 150001, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzhEQkE3QUc",
+              "display_name": "Hongda Liu",
+              "orcid": "https://orcid.org/0000-0003-1450-1394"
+            },
+            "institutions": [
+              {
+                "id": "UDhDOEU5RTk5Qw",
+                "display_name": "Harbin Engineering University",
+                "ror": "https://ror.org/03x80pn82",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhDOEU5RTk5Qw"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Hongda Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Automation, Harbin Engineering University, Harbin 150001, China"
+            ]
+          }
+        ],
+        "cited_by_count": 489,
+        "topics": [
+          {
+            "id": "YTg4OUVE",
+            "display_name": "Solar Radiation and Photovoltaics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4N0M5",
+            "display_name": "Energy Load and Power Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QkRG",
+            "display_name": "Photovoltaic System Optimization Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9956,
+            "subfield": {
+              "display_name": "Renewable Energy, Sustainability and the Environment",
+              "id": "ejFpbXBsc2t6Lzk4N0M"
+            },
+            "field": {
+              "display_name": "Energy",
+              "id": "bXBsc2t6Lzk4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4OUc4N0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+            "display_name": "Photovoltaic system",
+            "level": 2,
+            "score": 0.78961784
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.66129065
+          },
+          {
+            "id": "SjhBR0dCQ0I5Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1940696",
+            "display_name": "Mean squared error",
+            "level": 2,
+            "score": 0.63144207
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5686278
+          },
+          {
+            "id": "Sjg5Qzg4OUFFRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q176640",
+            "display_name": "Randomness",
+            "level": 2,
+            "score": 0.50339764
+          },
+          {
+            "id": "SjhCRThERkU3RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1457734",
+            "display_name": "Recurrent neural network",
+            "level": 3,
+            "score": 0.4958242
+          },
+          {
+            "id": "SjhDNzk4RUVEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q6803607",
+            "display_name": "Mean absolute percentage error",
+            "level": 3,
+            "score": 0.4673496
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.46082342
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4528906
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.44916517
+          },
+          {
+            "id": "SjhEQTlDRjlCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25342",
+            "display_name": "Power (physics)",
+            "level": 2,
+            "score": 0.426184
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.27559614
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.12277511
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.1155124
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0699583
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Wang K, Qi X, Liu H. A comparison of day-ahead photovoltaic power forecasting models based on deep learning neural network[J]. Applied Energy, 2019, 251: 113315-113315.",
+          "MLA": "Wang, K, Xiaoxia Qi, and Hongda Liu. \"A comparison of day-ahead photovoltaic power forecasting models based on deep learning neural network.\" Applied Energy 251 (2019): 113315-113315.",
+          "APA": "Wang, K., Qi, X.,  & Liu, H. (2019). A comparison of day-ahead photovoltaic power forecasting models based on deep learning neural network. Applied Energy, 251, 113315-113315.",
+          "BibTeX": "@article{10.1016/j.apenergy.2019.113315,\n  title={A comparison of day-ahead photovoltaic power forecasting models based on deep learning neural network},\n  author={Wang, Kejun and Qi, Xiaoxia and Liu, Hongda},\n  journal={Applied Energy},\n  volume={251},\n  pages={113315--113315},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "251",
+          "issue": null,
+          "first_page": "113315",
+          "last_page": "113315"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 37
+      },
+      {
+        "id": "ZDlHNzc3QUQ3RkU",
+        "title": "Optimising forecasting models for inventory planning",
+        "doi": "10.1016/j.ijpe.2019.107597",
+        "display_name": "Optimising forecasting models for inventory planning",
+        "publication_year": 2019,
+        "publication_date": "2019-12-19",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.ijpe.2019.107597",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhGQkY4REdFOA",
+            "display_name": "International Journal of Production Economics",
+            "issn_l": "0925-5273",
+            "issn": [
+              "0925-5273",
+              "1873-7579"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://eprints.lancs.ac.uk/id/eprint/140119/1/Kourentzes_2019_Optimising_forecasting_models_for_inventory_planning.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REJBQjc5RDk",
+              "display_name": "Nikolaos Kourentzes",
+              "orcid": "https://orcid.org/0000-0003-0211-5218"
+            },
+            "institutions": [
+              {
+                "id": "UDk3QzhDRkRCNw",
+                "display_name": "University of Skövde",
+                "ror": "https://ror.org/051mrsz47",
+                "country_code": "SE",
+                "type": "funder",
+                "lineage": [
+                  "UDk3QzhDRkRCNw"
+                ]
+              },
+              {
+                "id": "UERFQjhDQUZF",
+                "display_name": "Lancaster University",
+                "ror": "https://ror.org/04f2nsd36",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UERFQjhDQUZF"
+                ]
+              }
+            ],
+            "countries": [
+              "GB",
+              "SE"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Nikolaos Kourentzes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Management Science, Lancaster University Management School, UK",
+              "Skövde Artificial Intelligence Lab, School of Informatics, University of Skövde, Sweden"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0U5REVCRjc",
+              "display_name": "Juan R. Trapero",
+              "orcid": "https://orcid.org/0000-0002-5879-3133"
+            },
+            "institutions": [
+              {
+                "id": "UEVHOEZHOENG",
+                "display_name": "University of Castilla-La Mancha",
+                "ror": "https://ror.org/05r78ng12",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UEVHOEZHOENG"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Juan R. Trapero",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Business Administration, Universidad de Castilla-La Mancha, Ciudad Real, Spain"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzdFQkY5OEQ",
+              "display_name": "Devon K. Barrow",
+              "orcid": "https://orcid.org/0000-0001-8919-1701"
+            },
+            "institutions": [
+              {
+                "id": "UEVHRDhHRUdH",
+                "display_name": "University of Birmingham",
+                "ror": "https://ror.org/03angcq70",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UEVHRDhHRUdH"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Devon K. Barrow",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Birmingham Business School, University of Birmingham, Birmingham, UK"
+            ]
+          }
+        ],
+        "cited_by_count": 81,
+        "topics": [
+          {
+            "id": "YTg4RzhG",
+            "display_name": "Forecasting Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4QkJB",
+            "display_name": "Advanced Statistical Process Monitoring",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9745,
+            "subfield": {
+              "display_name": "Statistics, Probability and Uncertainty",
+              "id": "ejFpbXBsc2t6LzhGN0I"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4QTlE",
+            "display_name": "Stock Market Forecasting Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9542,
+            "subfield": {
+              "display_name": "Management Science and Operations Research",
+              "id": "ejFpbXBsc2t6LzhGN0E"
+            },
+            "field": {
+              "display_name": "Decision Sciences",
+              "id": "bXBsc2t6LzhG"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Stock (firearms)",
+            "id": "cmw1M3Z5a3ovejB2anI",
+            "keyword": null,
+            "score": 0.52497786
+          },
+          {
+            "display_name": "Lead time",
+            "id": "cmw1M3Z5a3ovc2xoay0wcHRs",
+            "keyword": null,
+            "score": 0.5049549
+          },
+          {
+            "display_name": "Cycle count",
+            "id": "cmw1M3Z5a3ovajVqc2wtanYxdTA",
+            "keyword": null,
+            "score": 0.44335353
+          },
+          {
+            "display_name": "Lost sales",
+            "id": "cmw1M3Z5a3ovc3Z6MC16aHNseg",
+            "keyword": null,
+            "score": 0.41734034
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6769424
+          },
+          {
+            "id": "SkI5QkVDR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q194292",
+            "display_name": "Operations research",
+            "level": 1,
+            "score": 0.5964637
+          },
+          {
+            "id": "Sjk3QjdBRDhFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q909380",
+            "display_name": "Stock (firearms)",
+            "level": 2,
+            "score": 0.52497786
+          },
+          {
+            "id": "SjlFRjhCREY3REI",
+            "wikidata": "https://www.wikidata.org/wiki/Q1267117",
+            "display_name": "Lead time",
+            "level": 2,
+            "score": 0.5049549
+          },
+          {
+            "id": "Sjg4RUdBRkM4OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+            "display_name": "Inventory control",
+            "level": 2,
+            "score": 0.4986596
+          },
+          {
+            "id": "SkE3OEZCQUI3OUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3761396",
+            "display_name": "Inventory management",
+            "level": 2,
+            "score": 0.49523464
+          },
+          {
+            "id": "SjlCQUVBQzlF",
+            "wikidata": "https://www.wikidata.org/wiki/Q252073",
+            "display_name": "Inventory theory",
+            "level": 3,
+            "score": 0.45041627
+          },
+          {
+            "id": "SjhHQUY3R0NFRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3409300",
+            "display_name": "Demand forecasting",
+            "level": 2,
+            "score": 0.44726083
+          },
+          {
+            "id": "SkdCOEdEQUQ5",
+            "wikidata": "https://www.wikidata.org/wiki/Q5198153",
+            "display_name": "Cycle count",
+            "level": 2,
+            "score": 0.44335353
+          },
+          {
+            "id": "SjlFRjg4RDhFQ0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q24451192",
+            "display_name": "Lost sales",
+            "level": 2,
+            "score": 0.41734034
+          },
+          {
+            "id": "Sjk4Q0JFNzhC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+            "display_name": "Operations management",
+            "level": 1,
+            "score": 0.21641704
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.15744981
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.08546054
+          },
+          {
+            "id": "SkVGQzhHRENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q101333",
+            "display_name": "Mechanical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Kourentzes N, Trapero J R, Barrow D K. Optimising forecasting models for inventory planning[J]. International Journal of Production Economics, 2019, 225: 107597-107597.",
+          "MLA": "Kourentzes, N, Juan R. Trapero, and Devon K. Barrow. \"Optimising forecasting models for inventory planning.\" International Journal of Production Economics 225 (2019): 107597-107597.",
+          "APA": "Kourentzes, N., Trapero, J. R.,  & Barrow, D. K. (2019). Optimising forecasting models for inventory planning. International Journal of Production Economics, 225, 107597-107597.",
+          "BibTeX": "@article{10.1016/j.ijpe.2019.107597,\n  title={Optimising forecasting models for inventory planning},\n  author={Kourentzes, Nikolaos and Trapero, Juan R. and Barrow, Devon K.},\n  journal={International Journal of Production Economics},\n  volume={225},\n  pages={107597--107597},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "225",
+          "issue": null,
+          "first_page": "107597",
+          "last_page": "107597"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 38
+      },
+      {
+        "id": "ZDk5Rzk3N0M3QUE",
+        "title": "Urban Air Pollution Monitoring System With Forecasting Models",
+        "doi": "10.1109/jsen.2016.2514378",
+        "display_name": "Urban Air Pollution Monitoring System With Forecasting Models",
+        "publication_year": 2016,
+        "publication_date": "2016-01-04",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/jsen.2016.2514378",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhGR0RHQjdGQw",
+            "display_name": "IEEE Sensors Journal",
+            "issn_l": "1530-437X",
+            "issn": [
+              "1530-437X",
+              "1558-1748"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTg3OUU",
+            "host_organization_name": "IEEE Sensors Council",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y",
+              "V0JBODdBOTg3OUU"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers",
+              "IEEE Sensors Council"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUc4OURFRTg",
+              "display_name": "Khaled Shaban",
+              "orcid": "https://orcid.org/0000-0002-5688-7515"
+            },
+            "institutions": [
+              {
+                "id": "UEQ3QUI5RkFH",
+                "display_name": "Qatar University",
+                "ror": "https://ror.org/00yhnba62",
+                "country_code": "QA",
+                "type": "funder",
+                "lineage": [
+                  "UEQ3QUI5RkFH"
+                ]
+              }
+            ],
+            "countries": [
+              "QA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Khaled Bashir Shaban",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Qatar University, Doha, Qatar"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4Nzg4OTlGREU",
+              "display_name": "Abdullah Kadri",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3Rzk4OEY",
+                "display_name": "Qatar Mobility Innovations Center",
+                "ror": "https://ror.org/00dgyys91",
+                "country_code": "QA",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc3Rzk4OEY"
+                ]
+              }
+            ],
+            "countries": [
+              "QA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Abdullah Kadri",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Qatar Mobility Innovations Center, Doha, Qatar"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0FEOUY4Rzc",
+              "display_name": "Eman Rezk",
+              "orcid": "https://orcid.org/0000-0002-0266-480X"
+            },
+            "institutions": [
+              {
+                "id": "UEQ3QUI5RkFH",
+                "display_name": "Qatar University",
+                "ror": "https://ror.org/00yhnba62",
+                "country_code": "QA",
+                "type": "funder",
+                "lineage": [
+                  "UEQ3QUI5RkFH"
+                ]
+              }
+            ],
+            "countries": [
+              "QA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Eman Rezk",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Engineering, Qatar University, Qatar"
+            ]
+          }
+        ],
+        "cited_by_count": 265,
+        "topics": [
+          {
+            "id": "YTg5ODk3",
+            "display_name": "Air Quality Monitoring and Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Environmental Engineering",
+              "id": "ejFpbXBsc2t6LzlBN0M"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RERF",
+            "display_name": "Advanced Chemical Sensor Technologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.989,
+            "subfield": {
+              "display_name": "Biomedical Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0I"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThCOUJH",
+            "display_name": "Water Quality Monitoring and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9774,
+            "subfield": {
+              "display_name": "Industrial and Manufacturing Engineering",
+              "id": "ejFpbXBsc2t6LzlBODg"
+            },
+            "field": {
+              "display_name": "Environmental Science",
+              "id": "bXBsc2t6LzlB"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Univariate",
+            "id": "cmw1M3Z5a3ovMXVwMmh5cGgwbA",
+            "keyword": null,
+            "score": 0.54851925
+          },
+          {
+            "display_name": "Data pre-processing",
+            "id": "cmw1M3Z5a3ova2gwaC13eWwtd3l2amx6enB1bg",
+            "keyword": null,
+            "score": 0.41346908
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5692693
+          },
+          {
+            "id": "SjhBR0dCQ0I5Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1940696",
+            "display_name": "Mean squared error",
+            "level": 2,
+            "score": 0.5632818
+          },
+          {
+            "id": "SjhHRzhEQUNDQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1681619",
+            "display_name": "Univariate",
+            "level": 3,
+            "score": 0.54851925
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.5384535
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.49984145
+          },
+          {
+            "id": "SjhEOENGQjg4RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1952580",
+            "display_name": "Multivariate statistics",
+            "level": 2,
+            "score": 0.4838268
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.48239744
+          },
+          {
+            "id": "SkFCRUFEOEU4",
+            "wikidata": "https://www.wikidata.org/wiki/Q918333",
+            "display_name": "Preprocessor",
+            "level": 2,
+            "score": 0.4723823
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.44188914
+          },
+          {
+            "id": "Sjg5REE4QkNFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2364111",
+            "display_name": "Air quality index",
+            "level": 2,
+            "score": 0.43695378
+          },
+          {
+            "id": "Sjg3Q0M4RThG",
+            "wikidata": "https://www.wikidata.org/wiki/Q5227332",
+            "display_name": "Data pre-processing",
+            "level": 2,
+            "score": 0.41346908
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.14750972
+          },
+          {
+            "id": "SjhDQTlHQjlHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q25261",
+            "display_name": "Meteorology",
+            "level": 1,
+            "score": 0.1334
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.131046
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "A system for monitoring and forecasting urban air pollution is presented in this paper. The system uses low-cost air-quality monitoring motes that are equipped with an array of gaseous and meteorological sensors. These motes wirelessly communicate to an intelligent sensing platform that consists of several modules. The modules are responsible for receiving and storing the data, preprocessing and converting the data into useful information, forecasting the pollutants based on historical information, and finally presenting the acquired information through different channels, such as mobile application, Web portal, and short message service. The focus of this paper is on the monitoring system and its forecasting module. Three machine learning (ML) algorithms are investigated to build accurate forecasting models for one-step and multi-step ahead of concentrations of ground-level ozone (O <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">3</sub> ), nitrogen dioxide (NO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> ), and sulfur dioxide (SO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> ). These ML algorithms are support vector machines, M5P model trees, and artificial neural networks (ANN). Two types of modeling are pursued: 1) univariate and 2) multivariate. The performance evaluation measures used are prediction trend accuracy and root mean square error (RMSE). The results show that using different features in multivariate modeling with M5P algorithm yields the best forecasting performances. For example, using M5P, RMSE is at its lowest, reaching 31.4, when hydrogen sulfide (H <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> S) is used to predict SO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> . Contrarily, the worst performance, i.e., RMSE of 62.4, for SO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> is when using ANN in univariate modeling. The outcome of this paper can be significantly useful for alarming applications in areas with high air pollution levels.",
+        "cite_info": {
+          "GB/T 7714": "Shaban K, Kadri A, Rezk E. Urban Air Pollution Monitoring System With Forecasting Models[J]. IEEE Sensors Journal, 2016, 16(8): 2598-2606.",
+          "MLA": "Shaban, K, Abdullah Kadri, and Eman Rezk. \"Urban Air Pollution Monitoring System With Forecasting Models.\" IEEE Sensors Journal 16.8 (2016): 2598-2606.",
+          "APA": "Shaban, K., Kadri, A.,  & Rezk, E. (2016). Urban Air Pollution Monitoring System With Forecasting Models. IEEE Sensors Journal, 16(8), 2598-2606.",
+          "BibTeX": "@article{10.1109/jsen.2016.2514378,\n  title={Urban Air Pollution Monitoring System With Forecasting Models},\n  author={Shaban, Khaled and Kadri, Abdullah and Rezk, Eman},\n  journal={IEEE Sensors Journal},\n  volume={16},\n  issue={8},\n  pages={2598--2606},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": "16",
+          "issue": "8",
+          "first_page": "2598",
+          "last_page": "2606"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 31
+      },
+      {
+        "id": "ZDlHQkJCRkU4QTg",
+        "title": "Data processing strategies in wind energy forecasting models and applications: A comprehensive review",
+        "doi": "10.1016/j.apenergy.2019.04.188",
+        "display_name": "Data processing strategies in wind energy forecasting models and applications: A comprehensive review",
+        "publication_year": 2019,
+        "publication_date": "2019-05-09",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.apenergy.2019.04.188",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg3R0NEQ0U3OQ",
+            "display_name": "Applied Energy",
+            "issn_l": "0306-2619",
+            "issn": [
+              "0306-2619",
+              "1872-9118"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdBRkVDN0c",
+              "display_name": "Hui Liu",
+              "orcid": "https://orcid.org/0000-0001-6654-4965"
+            },
+            "institutions": [
+              {
+                "id": "UDhBR0REN0JFRw",
+                "display_name": "Central South University",
+                "ror": "https://ror.org/00f1zfq44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBR0REN0JFRw"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Hui Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Artificial Intelligence and Robotics (IAIR), Key Laboratory of Traffic Safety on Track of Ministry of Education, School of Traffic and Transportation Engineering, Central South University, Changsha 410075, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzdCN0ZBRjg",
+              "display_name": "Chao Chen",
+              "orcid": "https://orcid.org/0000-0002-9408-1547"
+            },
+            "institutions": [
+              {
+                "id": "UDhBR0REN0JFRw",
+                "display_name": "Central South University",
+                "ror": "https://ror.org/00f1zfq44",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhBR0REN0JFRw"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chao Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Institute of Artificial Intelligence and Robotics (IAIR), Key Laboratory of Traffic Safety on Track of Ministry of Education, School of Traffic and Transportation Engineering, Central South University, Changsha 410075, China"
+            ]
+          }
+        ],
+        "cited_by_count": 329,
+        "topics": [
+          {
+            "id": "YTg4N0M5",
+            "display_name": "Energy Load and Power Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QjlC",
+            "display_name": "Electric Power System Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.997,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3REY3",
+            "display_name": "Wind Energy Research and Development",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9931,
+            "subfield": {
+              "display_name": "Aerospace Engineering",
+              "id": "ejFpbXBsc2t6Lzk5Nzk"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.6015885
+          },
+          {
+            "display_name": "Data Processing",
+            "id": "cmw1M3Z5a3ova2gwaC13eXZqbHp6cHVu",
+            "keyword": null,
+            "score": 0.4958931
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkVHQUFFREJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q779824",
+            "display_name": "Outlier",
+            "level": 2,
+            "score": 0.6672791
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.66272444
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.6171916
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.6015885
+          },
+          {
+            "id": "SkVGRDc3QkJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q43302",
+            "display_name": "Wind power",
+            "level": 2,
+            "score": 0.57811373
+          },
+          {
+            "id": "SjhCRkJGQUNGOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q446488",
+            "display_name": "Feature selection",
+            "level": 2,
+            "score": 0.50516874
+          },
+          {
+            "id": "SjhBRkY5RUJHOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6661985",
+            "display_name": "Data processing",
+            "level": 2,
+            "score": 0.4958931
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.42440593
+          },
+          {
+            "id": "SjhGRkNFQUVHNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q12705",
+            "display_name": "Renewable energy",
+            "level": 2,
+            "score": 0.4100866
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.36099708
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.21550098
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.09174791
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Liu H, Chen C. Data processing strategies in wind energy forecasting models and applications: A comprehensive review[J]. Applied Energy, 2019, 249: 392-408.",
+          "MLA": "Liu, H, and Chao Chen. \"Data processing strategies in wind energy forecasting models and applications: A comprehensive review.\" Applied Energy 249 (2019): 392-408.",
+          "APA": "Liu, H.,  & Chen, C. (2019). Data processing strategies in wind energy forecasting models and applications: A comprehensive review. Applied Energy, 249, 392-408.",
+          "BibTeX": "@article{10.1016/j.apenergy.2019.04.188,\n  title={Data processing strategies in wind energy forecasting models and applications: A comprehensive review},\n  author={Liu, Hui and Chen, Chao},\n  journal={Applied Energy},\n  volume={249},\n  pages={392--408},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "249",
+          "issue": null,
+          "first_page": "392",
+          "last_page": "408"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 132
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

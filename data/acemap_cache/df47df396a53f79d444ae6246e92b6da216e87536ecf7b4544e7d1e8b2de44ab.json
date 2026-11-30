@@ -1,0 +1,3158 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=autoencoders&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "autoencoders",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-30T14:46:28.027659+00:00",
+  "response_sha256": "8814218e02d9a185a6702db581b54a6ed8754cee6765bb6f99d5405d69e93127",
+  "response": {
+    "results": [
+      {
+        "id": "ZEJBOEE4Q0RCOUE",
+        "title": "Masked Autoencoders Are Scalable Vision Learners",
+        "doi": "10.1109/cvpr52688.2022.01553",
+        "display_name": "Masked Autoencoders Are Scalable Vision Learners",
+        "publication_year": 2022,
+        "publication_date": "2022-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr52688.2022.01553",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFNzg",
+            "display_name": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/2111.06377",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdFNzdBRDg",
+              "display_name": "Kaiming He",
+              "orcid": "https://orcid.org/0000-0001-7318-9658"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kaiming He",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research (FAIR)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhDN0VDR0Q",
+              "display_name": "Xinlei Chen",
+              "orcid": "https://orcid.org/0000-0001-5233-8335"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xinlei Chen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research (FAIR)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlCOERGREE",
+              "display_name": "Saining Xie",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Saining Xie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research (FAIR)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUdFRDc3Nzc",
+              "display_name": "Yanghao Li",
+              "orcid": "https://orcid.org/0000-0002-5274-1367"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yanghao Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research (FAIR)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0VGRERER0Y",
+              "display_name": "Piotr Dollár",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Piotr Dollar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research (FAIR)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Qkc5QkRCN0Y",
+              "display_name": "Ross Girshick",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ross Girshick",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research (FAIR)"
+            ]
+          }
+        ],
+        "cited_by_count": 4756,
+        "topics": [
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Rjg5",
+            "display_name": "Human Pose and Action Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.49919796
+          },
+          {
+            "display_name": "Feature Learning",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.47050354
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.85465753
+          },
+          {
+            "id": "SkJGN0JCQ0VG",
+            "wikidata": "https://www.wikidata.org/wiki/Q727490",
+            "display_name": "Scalability",
+            "level": 2,
+            "score": 0.71637344
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.63898396
+          },
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.60195875
+          },
+          {
+            "id": "SjlFRUVCNzk5Qjc",
+            "wikidata": "https://www.wikidata.org/wiki/Q6783436",
+            "display_name": "Masking (illustration)",
+            "level": 2,
+            "score": 0.5565752
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.49919796
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.47645357
+          },
+          {
+            "id": "SkNHQjdCOEY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q17013334",
+            "display_name": "Feature learning",
+            "level": 2,
+            "score": 0.47050354
+          },
+          {
+            "id": "SjhEN0RBQURFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q355198",
+            "display_name": "Pixel",
+            "level": 2,
+            "score": 0.44821495
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.43899587
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.3823349
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This paper shows that masked autoencoders (MAE) are scalable self-supervised learners for computer vision. Our MAE approach is simple: we mask random patches of the input image and reconstruct the missing pixels. It is based on two core designs. First, we develop an asymmetric encoder-decoder architecture, with an encoder that operates only on the visible subset of patches (without mask tokens), along with a lightweight decoder that reconstructs the original image from the latent representation and mask tokens. Second, we find that masking a high proportion of the input image, e.g., 75%, yields a nontrivial and meaningful self-supervisory task. Coupling these two designs enables us to train large models efficiently and effectively: we accelerate training (by 3× or more) and improve accuracy. Our scalable approach allows for learning high-capacity models that generalize well: e.g., a vanilla ViT-Huge model achieves the best accuracy (87.8%) among methods that use only ImageNet-1K data. Transfer performance in downstream tasks outperforms supervised pretraining and shows promising scaling behavior.",
+        "cite_info": {
+          "GB/T 7714": "He K, Chen X, Xie S, et al. Masked Autoencoders Are Scalable Vision Learners[C]//2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2022.",
+          "MLA": "He, K, et al. \"Masked Autoencoders Are Scalable Vision Learners.\" 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2022.",
+          "APA": "He, K., Chen, X., Xie, S., Li, Y., Dollár, P.,  & Girshick, R. (2022). Masked Autoencoders Are Scalable Vision Learners. 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR).",
+          "BibTeX": "@inproceedings{10.1109/cvpr52688.2022.01553,\n  title={Masked Autoencoders Are Scalable Vision Learners},\n  author={He, Kaiming and Chen, Xinlei and Xie, Saining and Li, Yanghao and Dollár, Piotr and Girshick, Ross},\n  booktitle={2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 69
+      },
+      {
+        "id": "ZDlHQkZHRUZGOUU",
+        "title": "An Introduction to Variational Autoencoders",
+        "doi": "10.1561/2200000056",
+        "display_name": "An Introduction to Variational Autoencoders",
+        "publication_year": 2019,
+        "publication_date": "2019-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1561/2200000056",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4RkY4RUQ",
+            "display_name": "Foundations and Trends® in Machine Learning",
+            "issn_l": "1935-8237",
+            "issn": [
+              "1935-8237",
+              "1935-8245"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEZDRUM",
+            "host_organization_name": "Now Publishers",
+            "host_organization_lineage": [
+              "V0JBODdBOEZDRUM"
+            ],
+            "host_organization_lineage_names": [
+              "Now Publishers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1906.02691",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUI3RENGOEM",
+              "display_name": "Diederik P. Kingma",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Diederik P. Kingma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkVBREZHRzg",
+              "display_name": "Max Welling",
+              "orcid": "https://orcid.org/0000-0003-1484-2121"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkVDR0Q",
+                "display_name": "Qualcomm (United States)",
+                "ror": "https://ror.org/002zrf773",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc3RkVDR0Q"
+                ]
+              },
+              {
+                "id": "UEZGRTdEQkFEQg",
+                "display_name": "University of Amsterdam",
+                "ror": "https://ror.org/04dkp9463",
+                "country_code": "NL",
+                "type": "funder",
+                "lineage": [
+                  "UEZGRTdEQkFEQg"
+                ]
+              }
+            ],
+            "countries": [
+              "NL",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Max Welling",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Amsterdam, The Netherlands, and Qualcomm, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 1953,
+        "topics": [
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RjhC",
+            "display_name": "Gaussian Processes and Bayesian Inference",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9886,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OTdE",
+            "display_name": "Model Reduction and Neural Networks",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9837,
+            "subfield": {
+              "display_name": "Statistical and Nonlinear Physics",
+              "id": "ejFpbXBsc2t6L0E4N0c"
+            },
+            "field": {
+              "display_name": "Physics and Astronomy",
+              "id": "bXBsc2t6L0E4"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.44066858
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkM4OERFRkJC",
+            "wikidata": "https://www.wikidata.org/wiki/Q4422623",
+            "display_name": "Latent variable",
+            "level": 2,
+            "score": 0.78837305
+          },
+          {
+            "id": "SjlFRUQ5OEI4RkY",
+            "wikidata": "https://www.wikidata.org/wiki/Q408386",
+            "display_name": "Inference",
+            "level": 2,
+            "score": 0.76380324
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.69117355
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.58795744
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.47497958
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.45358282
+          },
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.44066858
+          },
+          {
+            "id": "SjhGOUFEQ0JBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q50701",
+            "display_name": "Variable (mathematics)",
+            "level": 2,
+            "score": 0.4175043
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.22790167
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Variational autoencoders provide a principled framework for learning deep latent-variable models and corresponding inference models.In this work, we provide an introduction to variational autoencoders and some important extensions.",
+        "cite_info": {
+          "GB/T 7714": "Kingma D P, Welling M. An Introduction to Variational Autoencoders[J]. Foundations and Trends® in Machine Learning, 2019, 12(4): 307-392.",
+          "MLA": "Kingma, D P, and Max Welling. \"An Introduction to Variational Autoencoders.\" Foundations and Trends® in Machine Learning 12.4 (2019): 307-392.",
+          "APA": "Kingma, D. P.,  & Welling, M. (2019). An Introduction to Variational Autoencoders. Foundations and Trends® in Machine Learning, 12(4), 307-392.",
+          "BibTeX": "@article{10.1561/2200000056,\n  title={An Introduction to Variational Autoencoders},\n  author={Kingma, Diederik P. and Welling, Max},\n  journal={Foundations and Trends® in Machine Learning},\n  volume={12},\n  issue={4},\n  pages={307--392},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "12",
+          "issue": "4",
+          "first_page": "307",
+          "last_page": "392"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 196
+      },
+      {
+        "id": "ZEJBRkNHQ0Y3QkM",
+        "title": "Autoencoders",
+        "doi": "10.1007/978-3-031-24628-9_16",
+        "display_name": "Autoencoders",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-031-24628-9_16",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCREFHQUU",
+            "display_name": "Springer eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHREM",
+            "host_organization_name": "Springer Nature",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0RBR0FCN0I",
+              "display_name": "Dor Bank",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhEQUc4OEc5",
+                "display_name": "Tel Aviv University",
+                "ror": "https://ror.org/04mhzgx49",
+                "country_code": "IL",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQUc4OEc5"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dor Bank",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Electrical Engineering, Tel Aviv University, Tel Aviv, Israel"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkE3Nzk4N0E",
+              "display_name": "Noam Koenigstein",
+              "orcid": "https://orcid.org/0000-0001-8219-4512"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQUc4OEc5",
+                "display_name": "Tel Aviv University",
+                "ror": "https://ror.org/04mhzgx49",
+                "country_code": "IL",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQUc4OEc5"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Noam Koenigstein",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Industrial Engineering, Faculty of Engineering, Tel Aviv University, Tel Aviv, Israel"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RTlDRThDR0c",
+              "display_name": "Raja Giryes",
+              "orcid": "https://orcid.org/0000-0002-2830-0297"
+            },
+            "institutions": [
+              {
+                "id": "UDhEQUc4OEc5",
+                "display_name": "Tel Aviv University",
+                "ror": "https://ror.org/04mhzgx49",
+                "country_code": "IL",
+                "type": "funder",
+                "lineage": [
+                  "UDhEQUc4OEc5"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Raja Giryes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Electrical Engineering, Tel Aviv University, Tel Aviv, Israel"
+            ]
+          }
+        ],
+        "cited_by_count": 219,
+        "topics": [
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9927,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Rjg5",
+            "display_name": "Human Pose and Action Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9861,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.8851414
+          },
+          {
+            "display_name": "ENCODE",
+            "id": "cmw1M3Z5a3ovbHVqdmts",
+            "keyword": null,
+            "score": 0.72724265
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.6761575
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.8851414
+          },
+          {
+            "id": "SkRERUJEQ0U4",
+            "wikidata": "https://www.wikidata.org/wiki/Q1134833",
+            "display_name": "ENCODE",
+            "level": 3,
+            "score": 0.72724265
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7240237
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.6761575
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.65517354
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.5069416
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.4112014
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.040962726
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Bank D, Koenigstein N, Giryes R. Autoencoders[M]. Springer eBooks, 2023: 353-374.",
+          "MLA": "Bank, D, Noam Koenigstein, and Raja Giryes. \"Autoencoders.\" Springer eBooks (2023): 353-374.",
+          "APA": "Bank, D., Koenigstein, N.,  & Giryes, R. (2023). Autoencoders. Springer eBooks, 353-374.",
+          "BibTeX": "@article{10.1007/978-3-031-24628-9_16,\n  title={Autoencoders},\n  author={Bank, Dor and Koenigstein, Noam and Giryes, Raja},\n  journal={Springer eBooks},\n  pages={353--374},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "353",
+          "last_page": "374"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 29
+      },
+      {
+        "id": "ZEI5R0FBREFDREU",
+        "title": "Scheduled denoising autoencoders",
+        "doi": "10.48550/arxiv.1406.3269",
+        "display_name": "Scheduled denoising autoencoders",
+        "publication_year": 2014,
+        "publication_date": "2014-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1406.3269",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1406.3269",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODdHQ0JGOUI",
+              "display_name": "Krzysztof J. Geras",
+              "orcid": "https://orcid.org/0000-0003-0549-1446"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Geras, Krzysztof J.",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUZDNzg4RUY",
+              "display_name": "Charles Sutton",
+              "orcid": "https://orcid.org/0000-0002-0041-3820"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sutton, Charles",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 702,
+        "topics": [
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9924,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3REZG",
+            "display_name": "Image and Signal Denoising Methods",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9911,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RkQ5",
+            "display_name": "AI in cancer detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9818,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.80627024
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.5237037
+          },
+          {
+            "display_name": "Feature Learning",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.44233018
+          },
+          {
+            "display_name": "Normalization",
+            "id": "cmw1M3Z5a3ovdXZ5dGhzcDZoMHB2dQ",
+            "keyword": null,
+            "score": 0.41532928
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.80627024
+          },
+          {
+            "id": "SjhEQTlHQjdFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q581861",
+            "display_name": "Noise reduction",
+            "level": 2,
+            "score": 0.7069092
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6696537
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.6398756
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6221415
+          },
+          {
+            "id": "SkdHQkdGR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+            "display_name": "Noise (video)",
+            "level": 3,
+            "score": 0.54139674
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.5237037
+          },
+          {
+            "id": "SjhHN0JFN0JFRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2370229",
+            "display_name": "Invariant (physics)",
+            "level": 2,
+            "score": 0.49473426
+          },
+          {
+            "id": "SkY3QUZHR0M",
+            "wikidata": "https://www.wikidata.org/wiki/Q1152135",
+            "display_name": "Unsupervised learning",
+            "level": 2,
+            "score": 0.45532915
+          },
+          {
+            "id": "SkNHQjdCOEY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q17013334",
+            "display_name": "Feature learning",
+            "level": 2,
+            "score": 0.44233018
+          },
+          {
+            "id": "Sjk4QTdGQ0RE",
+            "wikidata": "https://www.wikidata.org/wiki/Q7169365",
+            "display_name": "Permutation (music)",
+            "level": 2,
+            "score": 0.42662323
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.4192239
+          },
+          {
+            "id": "SjhBREZGREJCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q926129",
+            "display_name": "Normalization (sociology)",
+            "level": 2,
+            "score": 0.41532928
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3638656
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.35662454
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.2296091
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.054499328
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlCRkc3RENE",
+            "wikidata": "https://www.wikidata.org/wiki/Q82811",
+            "display_name": "Acoustics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFFRzhCQzdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q156495",
+            "display_name": "Mathematical physics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCQjc5QkI3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q21201",
+            "display_name": "Sociology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHOERDOTlC",
+            "wikidata": "https://www.wikidata.org/wiki/Q23404",
+            "display_name": "Anthropology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We present a representation learning method that learns features at multiple different levels of scale. Working within the unsupervised framework of denoising autoencoders, we observe that when the input is heavily corrupted during training, the network tends to learn coarse-grained features, whereas when the input is only slightly corrupted, the network tends to learn fine-grained features. This motivates the scheduled denoising autoencoder, which starts with a high level of noise that lowers as training progresses. We find that the resulting representation yields a significant boost on a later supervised task compared to the original input, or to a standard denoising autoencoder trained at a single noise level. After supervised fine-tuning our best model achieves the lowest ever reported error on the CIFAR-10 data set among permutation-invariant methods.",
+        "cite_info": {
+          "GB/T 7714": "Geras K J, Sutton C. Scheduled denoising autoencoders[A]. arXiv (Cornell University), 2014.",
+          "MLA": "Geras, K J, and Charles Sutton. \"Scheduled denoising autoencoders.\" arXiv (Cornell University) (2014).",
+          "APA": "Geras, K. J.,  & Sutton, C. (2014). Scheduled denoising autoencoders. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1406.3269,\n  title={Scheduled denoising autoencoders},\n  author={Geras, Krzysztof J. and Sutton, Charles},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2014},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEI5R0FDREZBRUE",
+        "title": "Adversarial Autoencoders",
+        "doi": "10.48550/arxiv.1511.05644",
+        "display_name": "Adversarial Autoencoders",
+        "publication_year": 2015,
+        "publication_date": "2015-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1511.05644",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1511.05644",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QThDQUFEN0U",
+              "display_name": "Alireza Makhzani",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Makhzani, Alireza",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlBQ0RGOUU",
+              "display_name": "Jonathon Shlens",
+              "orcid": "https://orcid.org/0000-0001-9513-4244"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Shlens, Jonathon",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODlCQkNER0c",
+              "display_name": "Navdeep Jaitly",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Jaitly, Navdeep",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODg4QTlBQ0U",
+              "display_name": "Ian Goodfellow",
+              "orcid": "https://orcid.org/0000-0002-9483-510X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Goodfellow, Ian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0FBRDhHRUU",
+              "display_name": "Brendan J. Frey",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Frey, Brendan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 1157,
+        "topics": [
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9959,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QkJG",
+            "display_name": "Face recognition and analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9896,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.92283905
+          },
+          {
+            "display_name": "MNIST database",
+            "id": "cmw1M3Z5a3ovdHVwejAta2gwaGloemw",
+            "keyword": null,
+            "score": 0.7084336
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.92283905
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.72576594
+          },
+          {
+            "id": "SjhHN0M3OTlEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q17069496",
+            "display_name": "MNIST database",
+            "level": 3,
+            "score": 0.7084336
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.65924835
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.56916755
+          },
+          {
+            "id": "SkVBQ0NDQ0FC",
+            "wikidata": "https://www.wikidata.org/wiki/Q622825",
+            "display_name": "Cluster analysis",
+            "level": 2,
+            "score": 0.56891453
+          },
+          {
+            "id": "SkU3QzhGN0FH",
+            "wikidata": "https://www.wikidata.org/wiki/Q16000077",
+            "display_name": "Dimensionality reduction",
+            "level": 2,
+            "score": 0.55708253
+          },
+          {
+            "id": "SjlFRUQ5OEI4RkY",
+            "wikidata": "https://www.wikidata.org/wiki/Q408386",
+            "display_name": "Inference",
+            "level": 2,
+            "score": 0.4385985
+          },
+          {
+            "id": "SjhEQzdEQkZCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321061",
+            "display_name": "Matching (statistics)",
+            "level": 2,
+            "score": 0.43391752
+          },
+          {
+            "id": "SkY3QUZHR0M",
+            "wikidata": "https://www.wikidata.org/wiki/Q1152135",
+            "display_name": "Unsupervised learning",
+            "level": 2,
+            "score": 0.41338906
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.40471652
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.3930487
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.14911062
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In this paper, we propose the \"adversarial autoencoder\" (AAE), which is a probabilistic autoencoder that uses the recently proposed generative adversarial networks (GAN) to perform variational inference by matching the aggregated posterior of the hidden code vector of the autoencoder with an arbitrary prior distribution. Matching the aggregated posterior to the prior ensures that generating from any part of prior space results in meaningful samples. As a result, the decoder of the adversarial autoencoder learns a deep generative model that maps the imposed prior to the data distribution. We show how the adversarial autoencoder can be used in applications such as semi-supervised classification, disentangling style and content of images, unsupervised clustering, dimensionality reduction and data visualization. We performed experiments on MNIST, Street View House Numbers and Toronto Face datasets and show that adversarial autoencoders achieve competitive results in generative modeling and semi-supervised classification tasks.",
+        "cite_info": {
+          "GB/T 7714": "Makhzani A, Shlens J, Jaitly N, et al. Adversarial Autoencoders[A]. arXiv (Cornell University), 2015.",
+          "MLA": "Makhzani, A, et al. \"Adversarial Autoencoders.\" arXiv (Cornell University) (2015).",
+          "APA": "Makhzani, A., Shlens, J., Jaitly, N., Goodfellow, I.,  & Frey, B. J. (2015). Adversarial Autoencoders. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1511.05644,\n  title={Adversarial Autoencoders},\n  author={Makhzani, Alireza and Shlens, Jonathon and Jaitly, Navdeep and Goodfellow, Ian and Frey, Brendan J.},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2015},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlHREE3RkNGQkU",
+        "title": "Variational Autoencoders for Collaborative Filtering",
+        "doi": "10.1145/3178876.3186150",
+        "display_name": "Variational Autoencoders for Collaborative Filtering",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3178876.3186150",
+          "pdf_url": "http://dl.acm.org/ft_gateway.cfm?id=3186150&type=pdf",
+          "source": null,
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "http://dl.acm.org/ft_gateway.cfm?id=3186150&type=pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUdGRjlGRUM",
+              "display_name": "Dawen Liang",
+              "orcid": "https://orcid.org/0009-0002-9701-6473"
+            },
+            "institutions": [
+              {
+                "id": "UEZERzdGR0Q3OA",
+                "display_name": "Netflix (United States)",
+                "ror": "https://ror.org/0197qw696",
+                "country_code": "US",
+                "type": "company",
+                "lineage": [
+                  "UEZERzdGR0Q3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dawen Liang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Netflix, Los Gatos, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUFDOEJBQkY",
+              "display_name": "Rahul G. Krishnan",
+              "orcid": "https://orcid.org/0000-0002-7955-3956"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Rahul G. Krishnan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Massachusetts Institute of Technology, Cambridge, MA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0dGQzg4RkU",
+              "display_name": "Matthew D. Hoffman",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Matthew D. Hoffman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google AI, San Francisco, CA, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REY3RUVFN0I",
+              "display_name": "Tony Jebara",
+              "orcid": "https://orcid.org/0000-0003-0314-3376"
+            },
+            "institutions": [
+              {
+                "id": "UEZERzdGR0Q3OA",
+                "display_name": "Netflix (United States)",
+                "ror": "https://ror.org/0197qw696",
+                "country_code": "US",
+                "type": "company",
+                "lineage": [
+                  "UEZERzdGR0Q3OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tony Jebara",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Netflix, Los Gatos, CA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 1148,
+        "topics": [
+          {
+            "id": "YTg3OTdB",
+            "display_name": "Recommender Systems and Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdH",
+            "display_name": "Music and Audio Processing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.994,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9914,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Marginal likelihood",
+            "id": "cmw1M3Z5a3ovdGh5bnB1aHMtc3BybHNwb3Z2aw",
+            "keyword": null,
+            "score": 0.50520426
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7346285
+          },
+          {
+            "id": "Sjk4Q0RHREc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q94702",
+            "display_name": "Collaborative filtering",
+            "level": 3,
+            "score": 0.643519
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.6196268
+          },
+          {
+            "id": "SjlFRUQ5OEI4RkY",
+            "wikidata": "https://www.wikidata.org/wiki/Q408386",
+            "display_name": "Inference",
+            "level": 2,
+            "score": 0.5957503
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5687803
+          },
+          {
+            "id": "SkNDRUJFOEJHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q554950",
+            "display_name": "Recommender system",
+            "level": 2,
+            "score": 0.54422873
+          },
+          {
+            "id": "SkdDRzlBRzdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q6760420",
+            "display_name": "Marginal likelihood",
+            "level": 3,
+            "score": 0.50520426
+          },
+          {
+            "id": "SkdERUc3OEQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q1417473",
+            "display_name": "Principle of maximum entropy",
+            "level": 2,
+            "score": 0.49322075
+          },
+          {
+            "id": "SjhENzlBQjlDQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q812535",
+            "display_name": "Bayesian inference",
+            "level": 3,
+            "score": 0.4509742
+          },
+          {
+            "id": "SkJHR0FFQkNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q2599292",
+            "display_name": "Probabilistic logic",
+            "level": 2,
+            "score": 0.42425102
+          },
+          {
+            "id": "Sjg3RURFQUY4QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q812534",
+            "display_name": "Bayesian probability",
+            "level": 2,
+            "score": 0.4022598
+          }
+        ],
+        "abstract": "We extend variational autoencoders (VAEs) to collaborative filtering for implicit feedback. This non-linear probabilistic model enables us to go beyond the limited modeling capacity of linear factor models which still largely dominate collaborative filtering research.We introduce a generative model with multinomial likelihood and use Bayesian inference for parameter estimation. Despite widespread use in language modeling and economics, the multinomial likelihood receives less attention in the recommender systems literature. We introduce a different regularization parameter for the learning objective, which proves to be crucial for achieving competitive performance. Remarkably, there is an efficient way to tune the parameter using annealing. The resulting model and learning algorithm has information-theoretic connections to maximum entropy discrimination and the information bottleneck principle. Empirically, we show that the proposed approach significantly outperforms several state-of-the-art baselines, including two recently-proposed neural network approaches, on several real-world datasets. We also provide extended experiments comparing the multinomial likelihood with other commonly used likelihood functions in the latent factor collaborative filtering literature and show favorable results. Finally, we identify the pros and cons of employing a principled Bayesian inference approach and characterize settings where it provides the most significant improvements.",
+        "cite_info": {
+          "GB/T 7714": "Liang D, Krishnan R G, Hoffman M D, et al. Variational Autoencoders for Collaborative Filtering[Z]. , 2018: 689-698.",
+          "MLA": "Liang, D, et al. \"Variational Autoencoders for Collaborative Filtering.\"  (2018): 689-698.",
+          "APA": "Liang, D., Krishnan, R. G., Hoffman, M. D.,  & Jebara, T. (2018). Variational Autoencoders for Collaborative Filtering. , 689-698.",
+          "BibTeX": "@article{10.1145/3178876.3186150,\n  title={Variational Autoencoders for Collaborative Filtering},\n  author={Liang, Dawen and Krishnan, Rahul G. and Hoffman, Matthew D. and Jebara, Tony},\n  journal={},\n  pages={689--698},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "689",
+          "last_page": "698"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 50
+      },
+      {
+        "id": "ZDlCREVEN0JHNzg",
+        "title": "Tutorial on Variational Autoencoders",
+        "doi": "10.48550/arxiv.1606.05908",
+        "display_name": "Tutorial on Variational Autoencoders",
+        "publication_year": 2016,
+        "publication_date": "2016-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1606.05908",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1606.05908",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Rjg3QkVFQ0c",
+              "display_name": "Carl Doersch",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": true,
+            "raw_author_name": "Carl Doersch",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 1399,
+        "topics": [
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4ODdD",
+            "display_name": "Advanced Image Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9905,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RjhC",
+            "display_name": "Gaussian Processes and Bayesian Inference",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9901,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Stochastic Gradient Descent",
+            "id": "cmw1M3Z5a3ovejB2am9oejBwai1ueWhrcGx1MC1rbHpqbHUw",
+            "keyword": null,
+            "score": 0.42431113
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.70838046
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6899078
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.5014849
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.4840602
+          },
+          {
+            "id": "SjhCN0FEQkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+            "display_name": "Function (biology)",
+            "level": 2,
+            "score": 0.4831097
+          },
+          {
+            "id": "Sjg3RURFQUY4QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q812534",
+            "display_name": "Bayesian probability",
+            "level": 2,
+            "score": 0.44843712
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.42509568
+          },
+          {
+            "id": "Sjk3RERGRjlHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7617819",
+            "display_name": "Stochastic gradient descent",
+            "level": 3,
+            "score": 0.42431113
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.4046299
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.36686242
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.34559947
+          },
+          {
+            "id": "SkVGQkNGNzhE",
+            "wikidata": "https://www.wikidata.org/wiki/Q840400",
+            "display_name": "Evolutionary biology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In just three years, Variational Autoencoders (VAEs) have emerged as one of the most popular approaches to unsupervised learning of complicated distributions. VAEs are appealing because they are built on top of standard function approximators (neural networks), and can be trained with stochastic gradient descent. VAEs have already shown promise in generating many kinds of complicated data, including handwritten digits, faces, house numbers, CIFAR images, physical models of scenes, segmentation, and predicting the future from static images. This tutorial introduces the intuitions behind VAEs, explains the mathematics behind them, and describes some empirical behavior. No prior knowledge of variational Bayesian methods is assumed.",
+        "cite_info": {
+          "GB/T 7714": "Doersch C. Tutorial on Variational Autoencoders[A]. arXiv (Cornell University), 2016.",
+          "MLA": "Doersch, C. \"Tutorial on Variational Autoencoders.\" arXiv (Cornell University) (2016).",
+          "APA": "Doersch, C. (2016). Tutorial on Variational Autoencoders. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1606.05908,\n  title={Tutorial on Variational Autoencoders},\n  author={Doersch, Carl},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2016},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 25
+      },
+      {
+        "id": "ZEJBR0JERDlEQTg",
+        "title": "Autoencoders",
+        "doi": "10.48550/arxiv.2003.05991",
+        "display_name": "Autoencoders",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2003.05991",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2003.05991",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0RBR0FCN0I",
+              "display_name": "Dor Bank",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dor Bank",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkE3Nzk4N0E",
+              "display_name": "Noam Koenigstein",
+              "orcid": "https://orcid.org/0000-0001-8219-4512"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Noam Koenigstein",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RTlDRThDR0c",
+              "display_name": "Raja Giryes",
+              "orcid": "https://orcid.org/0000-0002-2830-0297"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Raja Giryes",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 109,
+        "topics": [
+          {
+            "id": "YTg5OTdD",
+            "display_name": "Time Series Analysis and Forecasting",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.0491,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBR0FD",
+            "display_name": "Mathematical Control Systems and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.0467,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.356462
+          }
+        ],
+        "abstract": "An autoencoder is a specific type of a neural network, which is mainly designed to encode the input into a compressed and meaningful representation, and then decode it back such that the reconstructed input is similar as possible to the original one. This chapter surveys the different types of autoencoders that are mainly used today. It also describes various applications and use-cases of autoencoders.",
+        "cite_info": {
+          "GB/T 7714": "Bank D, Koenigstein N, Giryes R. Autoencoders[A]. arXiv (Cornell University), 2020.",
+          "MLA": "Bank, D, Noam Koenigstein, and Raja Giryes. \"Autoencoders.\" arXiv (Cornell University) (2020).",
+          "APA": "Bank, D., Koenigstein, N.,  & Giryes, R. (2020). Autoencoders. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2003.05991,\n  title={Autoencoders},\n  author={Bank, Dor and Koenigstein, Noam and Giryes, Raja},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEI5RzdGRURBRDg",
+        "title": "GraphMAE: Self-Supervised Masked Graph Autoencoders",
+        "doi": "10.1145/3534678.3539321",
+        "display_name": "GraphMAE: Self-Supervised Masked Graph Autoencoders",
+        "publication_year": 2022,
+        "publication_date": "2022-08-12",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3534678.3539321",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0ZFREU",
+            "display_name": "Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://doi.org/10.1145/3534678.3539321",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RDc4NzlDRkM",
+              "display_name": "Zhenyu Hou",
+              "orcid": "https://orcid.org/0000-0002-1624-2149"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhenyu Hou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCQjg3R0I",
+              "display_name": "Xiao Liu",
+              "orcid": "https://orcid.org/0000-0002-9226-4569"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiao Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNHRkNEQzg",
+              "display_name": "Yukuo Cen",
+              "orcid": "https://orcid.org/0000-0001-5682-2810"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yukuo Cen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzk5RkI5OEY",
+              "display_name": "Yuxiao Dong",
+              "orcid": "https://orcid.org/0000-0002-6092-2002"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yuxiao Dong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjlDR0dFOEI",
+              "display_name": "Hongxia Yang",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJDRzlGRkU5",
+                "display_name": "Alibaba Group (China)",
+                "ror": "https://ror.org/00k642b80",
+                "country_code": "CN",
+                "type": "company",
+                "lineage": [
+                  "UEJDRzlGRkU5"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hongxia Yang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "DAMO Academy, Alibaba Group, Hangzhou, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdEREZDN0U",
+              "display_name": "Chunjie Wang",
+              "orcid": "https://orcid.org/0000-0001-8081-0748"
+            },
+            "institutions": [],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chunjie Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "BirenTech Research, Shanghai, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkJFRzhGRUM",
+              "display_name": "Jie Tang",
+              "orcid": "https://orcid.org/0000-0003-3487-4593"
+            },
+            "institutions": [
+              {
+                "id": "UEdHN0RDN0ZH",
+                "display_name": "Tsinghua University",
+                "ror": "https://ror.org/03cve4549",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UEdHN0RDN0ZH"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jie Tang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Tsinghua University, Beijing, China"
+            ]
+          }
+        ],
+        "cited_by_count": 360,
+        "topics": [
+          {
+            "id": "YTg4OUVB",
+            "display_name": "Advanced Graph Neural Networks",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9837,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OURH",
+            "display_name": "Epigenetics and DNA Methylation",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9308,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.6679913
+          },
+          {
+            "display_name": "Generative model",
+            "id": "cmw1M3Z5a3ovbmx1bHloMHAybC10dmtscw",
+            "keyword": null,
+            "score": 0.5170372
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.4764593
+          },
+          {
+            "display_name": "Feature Learning",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bC1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.4415733
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7671523
+          },
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.6679913
+          },
+          {
+            "id": "SkFHRkc3QURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q36108",
+            "display_name": "Generative grammar",
+            "level": 2,
+            "score": 0.64288557
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6340599
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.60313225
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.5664029
+          },
+          {
+            "id": "SjhERUdERDdCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q5532625",
+            "display_name": "Generative model",
+            "level": 3,
+            "score": 0.5170372
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.4764593
+          },
+          {
+            "id": "SkNHQjdCOEY3",
+            "wikidata": "https://www.wikidata.org/wiki/Q17013334",
+            "display_name": "Feature learning",
+            "level": 2,
+            "score": 0.4415733
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.37719315
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.35226423
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.33057737
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Self-supervised learning (SSL) has been extensively explored in recent years. Particularly, generative SSL has seen emerging success in natural language processing and other fields, such as the wide adoption of BERT and GPT. Despite this, contrastive learning---which heavily relies on structural data augmentation and complicated training strategies---has been the dominant approach in graph SSL, while the progress of generative SSL on graphs, especially graph autoencoders (GAEs), has thus far not reached the potential as promised in other fields. In this paper, we identify and examine the issues that negatively impact the development of GAEs, including their reconstruction objective, training robustness, and error metric. We present a masked graph autoencoder GraphMAE (code is publicly available at https://github.com/THUDM/GraphMAE) that mitigates these issues for generative self-supervised graph learning. Instead of reconstructing structures, we propose to focus on feature reconstruction with both a masking strategy and scaled cosine error that benefit the robust training of GraphMAE. We conduct extensive experiments on 21 public datasets for three different graph learning tasks. The results manifest that GraphMAE---a simple graph autoencoder with our careful designs---can consistently generate outperformance over both contrastive and generative state-of-the-art baselines. This study provides an understanding of graph autoencoders and demonstrates the potential of generative self-supervised learning on graphs.",
+        "cite_info": {
+          "GB/T 7714": "Hou Z, Liu X, Cen Y, et al. GraphMAE: Self-Supervised Masked Graph Autoencoders[C]//Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2022: 594-604.",
+          "MLA": "Hou, Z, et al. \"GraphMAE: Self-Supervised Masked Graph Autoencoders.\" Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2022.",
+          "APA": "Hou, Z., Liu, X., Cen, Y., Dong, Y., Yang, H., Wang, C.,  & Tang, J. (2022). GraphMAE: Self-Supervised Masked Graph Autoencoders. Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (pp. 594-604).",
+          "BibTeX": "@inproceedings{10.1145/3534678.3539321,\n  title={GraphMAE: Self-Supervised Masked Graph Autoencoders},\n  author={Hou, Zhenyu and Liu, Xiao and Cen, Yukuo and Dong, Yuxiao and Yang, Hongxia and Wang, Chunjie and Tang, Jie},\n  booktitle={Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining},\n  pages={594--604},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "594",
+          "last_page": "604"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 14
+      },
+      {
+        "id": "ZDlFQkE4QUY5REY",
+        "title": "Anomaly Detection with Robust Deep Autoencoders",
+        "doi": "10.1145/3097983.3098052",
+        "display_name": "Anomaly Detection with Robust Deep Autoencoders",
+        "publication_year": 2017,
+        "publication_date": "2017-08-04",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3097983.3098052",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlGODdGQ0E",
+              "display_name": "Chong Zhou",
+              "orcid": "https://orcid.org/0000-0003-3638-4125"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RTdFRUE5QQ",
+                "display_name": "Worcester Polytechnic Institute",
+                "ror": "https://ror.org/05ejpqr48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RTdFRUE5QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Chong Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Worcester Polytechnic Institute, Worcester, MA, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUVEQ0NHRkY",
+              "display_name": "Randy Paffenroth",
+              "orcid": "https://orcid.org/0000-0002-4823-1348"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RTdFRUE5QQ",
+                "display_name": "Worcester Polytechnic Institute",
+                "ror": "https://ror.org/05ejpqr48",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RTdFRUE5QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Randy C. Paffenroth",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Worcester Polytechnic Institute, Worcester, MA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 1290,
+        "topics": [
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9987,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4OTk3",
+            "display_name": "Water Systems and Optimization",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9937,
+            "subfield": {
+              "display_name": "Civil and Structural Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0M"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Autoencoder",
+            "id": "cmw1M3Z5a3ovaDEwdmx1anZrbHk",
+            "keyword": null,
+            "score": 0.8602612
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.76858634
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.44918168
+          },
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.4131037
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3OEVBRjlCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q786435",
+            "display_name": "Autoencoder",
+            "level": 3,
+            "score": 0.8602612
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.78639555
+          },
+          {
+            "id": "SkVHQUFFREJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q779824",
+            "display_name": "Outlier",
+            "level": 2,
+            "score": 0.7732725
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.76858634
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.7680205
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.73749673
+          },
+          {
+            "id": "SkVBR0ZGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q3560506",
+            "display_name": "Anomaly detection",
+            "level": 2,
+            "score": 0.72098774
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.62121576
+          },
+          {
+            "id": "SkdHQkdGR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+            "display_name": "Noise (video)",
+            "level": 3,
+            "score": 0.49562538
+          },
+          {
+            "id": "SjlFRUVFQkc4OUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q17148469",
+            "display_name": "Robust principal component analysis",
+            "level": 3,
+            "score": 0.47296447
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.44918168
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.41510397
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.4131037
+          },
+          {
+            "id": "SjlFQkFGQUE5",
+            "wikidata": "https://www.wikidata.org/wiki/Q2873",
+            "display_name": "Principal component analysis",
+            "level": 2,
+            "score": 0.4004432
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.07714179
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Deep autoencoders, and other deep neural networks, have demonstrated their effectiveness in discovering non-linear features across many problem domains. However, in many real-world problems, large outliers and pervasive noise are commonplace, and one may not have access to clean training data as required by standard deep denoising autoencoders. Herein, we demonstrate novel extensions to deep autoencoders which not only maintain a deep autoencoders' ability to discover high quality, non-linear features but can also eliminate outliers and noise without access to any clean training data. Our model is inspired by Robust Principal Component Analysis, and we split the input data X into two parts, $X = L_{D} + S$, where $L_{D}$ can be effectively reconstructed by a deep autoencoder and $S$ contains the outliers and noise in the original data X. Since such splitting increases the robustness of standard deep autoencoders, we name our model a \"Robust Deep Autoencoder (RDA)\". Further, we present generalizations of our results to grouped sparsity norms which allow one to distinguish random anomalies from other types of structured corruptions, such as a collection of features being corrupted across many instances or a collection of instances having more corruptions than their fellows. Such \"Group Robust Deep Autoencoders (GRDA)\" give rise to novel anomaly detection approaches whose superior performance we demonstrate on a selection of benchmark problems.",
+        "cite_info": {
+          "GB/T 7714": "Zhou C, Paffenroth R. Anomaly Detection with Robust Deep Autoencoders[Z]. , 2017: 665-674.",
+          "MLA": "Zhou, C, and Randy Paffenroth. \"Anomaly Detection with Robust Deep Autoencoders.\"  (2017): 665-674.",
+          "APA": "Zhou, C.,  & Paffenroth, R. (2017). Anomaly Detection with Robust Deep Autoencoders. , 665-674.",
+          "BibTeX": "@article{10.1145/3097983.3098052,\n  title={Anomaly Detection with Robust Deep Autoencoders},\n  author={Zhou, Chong and Paffenroth, Randy},\n  journal={},\n  pages={665--674},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "665",
+          "last_page": "674"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 22
+      }
+    ],
+    "meta": {
+      "count": 7092,
+      "page": 1,
+      "size": 10,
+      "total_pages": 710,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

@@ -1,0 +1,3276 @@
+[
+  {
+    "title": "Diabetes Prediction using Machine Learning Algorithms",
+    "year": 2019,
+    "doi": "10.1016/j.procs.2020.01.047",
+    "url": "https://doi.org/10.1016/j.procs.2020.01.047",
+    "authors": [
+      "Aishwarya Madhav Mujumdar",
+      "V. Vaidehi"
+    ],
+    "abstract": "Diabetes Mellitus is among critical diseases and lots of people are suffering from this disease. Age, obesity, lack of exercise, hereditary diabetes, living style, bad diet, high blood pressure, etc. can cause Diabetes Mellitus. People having diabetes have high risk of diseases like heart disease, kidney disease, stroke, eye problem, nerve damage, etc. Current practice in hospital is to collect required information for diabetes diagnosis through various tests and appropriate treatment is provided based on diagnosis. Big Data Analytics plays an significant role in healthcare industries. Healthcare industries have large volume databases. Using big data analytics one can study huge datasets and find hidden information, hidden patterns to discover knowledge from the data and predict outcomes accordingly. In existing method, the classification and prediction accuracy is not so high. In this paper, we have proposed a diabetes prediction model for better classification of diabetes which includes few external factors responsible for diabetes along with regular factors like Glucose, BMI, Age, Insulin, etc. Classification accuracy is boosted with new dataset compared to existing dataset. Further with imposed a pipeline model for diabetes prediction intended towards improving the accuracy of classification.",
+    "paper_id": "doi:10.1016/j.procs.2020.01.047",
+    "source_id": "ZEE3N0Y5QUFFNzk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Gaussian Processes for Machine Learning",
+    "year": 2005,
+    "doi": "10.7551/mitpress/3206.001.0001",
+    "url": "https://doi.org/10.7551/mitpress/3206.001.0001",
+    "authors": [
+      "Carl Edward Rasmussen",
+      "Christopher K. I. Williams"
+    ],
+    "abstract": "A comprehensive and self-contained introduction to Gaussian processes, which provide a principled, practical, probabilistic approach to learning in kernel machines. Gaussian processes (GPs) provide a principled, practical, probabilistic approach to learning in kernel machines. GPs have received increased attention in the machine-learning community over the past decade, and this book provides a long-needed systematic and unified treatment of theoretical and practical aspects of GPs in machine learning. The treatment is comprehensive and self-contained, targeted at researchers and students in machine learning and applied statistics. The book deals with the supervised-learning problem for both regression and classification, and includes detailed algorithms. A wide variety of covariance (kernel) functions are presented and their properties discussed. Model selection is discussed both from a Bayesian and a classical perspective. Many connections to other well-known techniques from machine learning and statistics are discussed, including support-vector machines, neural networks, splines, regularization networks, relevance vector machines and others. Theoretical issues including learning curves and the PAC-Bayesian framework are treated, and several approximation methods for learning with large datasets are discussed. The book contains illustrative examples and exercises, and code and datasets are available on the Web. Appendixes provide mathematical background and a discussion of Gaussian Markov processes.",
+    "paper_id": "doi:10.7551/mitpress/3206.001.0001",
+    "source_id": "ZEI5ODg3QkdHQ0U",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Multimodal Machine Learning: A Survey and Taxonomy",
+    "year": 2018,
+    "doi": "10.1109/tpami.2018.2798607",
+    "url": "https://doi.org/10.1109/tpami.2018.2798607",
+    "authors": [
+      "Tadas Baltrušaitis",
+      "Chaitanya Ahuja",
+      "Louis‐Philippe Morency"
+    ],
+    "abstract": "Our experience of the world is multimodal - we see objects, hear sounds, feel texture, smell odors, and taste flavors. Modality refers to the way in which something happens or is experienced and a research problem is characterized as multimodal when it includes multiple such modalities. In order for Artificial Intelligence to make progress in understanding the world around us, it needs to be able to interpret such multimodal signals together. Multimodal machine learning aims to build models that can process and relate information from multiple modalities. It is a vibrant multi-disciplinary field of increasing importance and with extraordinary potential. Instead of focusing on specific multimodal applications, this paper surveys the recent advances in multimodal machine learning itself and presents them in a common taxonomy. We go beyond the typical early and late fusion categorization and identify broader challenges that are faced by multimodal machine learning, namely: representation, translation, alignment, fusion, and co-learning. This new taxonomy will enable researchers to better understand the state of the field and identify directions for future research.",
+    "paper_id": "doi:10.1109/tpami.2018.2798607",
+    "source_id": "ZDlEOEdBRkFFRkc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Deep Reinforcement Learning with Double Q-Learning",
+    "year": 2016,
+    "doi": "10.1609/aaai.v30i1.10295",
+    "url": "https://doi.org/10.1609/aaai.v30i1.10295",
+    "authors": [
+      "Hado van Hasselt",
+      "Arthur Guez",
+      "David Silver"
+    ],
+    "abstract": "The popular Q-learning algorithm is known to overestimate action values under certain conditions. It was not previously known whether, in practice, such overestimations are common, whether they harm performance, and whether they can generally be prevented. In this paper, we answer all these questions affirmatively. In particular, we first show that the recent DQN algorithm, which combines Q-learning with a deep neural network, suffers from substantial overestimations in some games in the Atari 2600 domain. We then show that the idea behind the Double Q-learning algorithm, which was introduced in a tabular setting, can be generalized to work with large-scale function approximation. We propose a specific adaptation to the DQN algorithm and show that the resulting algorithm not only reduces the observed overestimations, as hypothesized, but that this also leads to much better performance on several games.",
+    "paper_id": "doi:10.1609/aaai.v30i1.10295",
+    "source_id": "ZDlFQkRDQ0FCREQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Handbook of Cluster Analysis",
+    "year": 2015,
+    "doi": "10.1201/b19706",
+    "url": "https://doi.org/10.1201/b19706",
+    "authors": [
+      "Sébastien Déjean",
+      "Josiane Mothe"
+    ],
+    "abstract": "Handbook of Cluster Analysis provides a comprehensive and unified account of the main research developments in cluster analysis. Written by active, distinguished researchers in this area, the book helps readers make informed choices of the most suitable clustering approach for their problem and make better use of existing cluster analysis tools.\r\n\r\nThe book is organized according to the traditional core approaches to cluster analysis, from the origins to recent developments. After an overview of approaches and a quick journey through the history of cluster analysis, the book focuses on the four major approaches to cluster analysis. These approaches include methods for optimizing an objective function that describes how well data is grouped around centroids, dissimilarity-based methods, mixture models and partitioning models, and clustering methods inspired by nonparametric density estimation. The book also describes additional approaches to cluster analysis, including constrained and semi-supervised clustering, and explores other relevant issues, such as evaluating the quality of a cluster.\r\n\r\nThis handbook is accessible to readers from various disciplines, reflecting the interdisciplinary nature of cluster analysis. For those already experienced with cluster analysis, the book offers a broad and structured overview. For newcomers to the field, it presents an introduction to key issues. For researchers who are temporarily or marginally involved with cluster analysis problems, the book gives enough algorithmic and practical details to facilitate working knowledge of specific clustering areas.",
+    "paper_id": "doi:10.1201/b19706",
+    "source_id": "ZDk5QUJFREFCQ0U",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Understanding of a convolutional neural network",
+    "year": 2017,
+    "doi": "10.1109/icengtechnol.2017.8308186",
+    "url": "https://doi.org/10.1109/icengtechnol.2017.8308186",
+    "authors": [
+      "Saad Albawi",
+      "Tareq Abed Mohammed",
+      "Saad Al-Azawi"
+    ],
+    "abstract": "The term Deep Learning or Deep Neural Network refers to Artificial Neural Networks (ANN) with multi layers. Over the last few decades, it has been considered to be one of the most powerful tools, and has become very popular in the literature as it is able to handle a huge amount of data. The interest in having deeper hidden layers has recently begun to surpass classical methods performance in different fields; especially in pattern recognition. One of the most popular deep neural networks is the Convolutional Neural Network (CNN). It take this name from mathematical linear operation between matrixes called convolution. CNN have multiple layers; including convolutional layer, non-linearity layer, pooling layer and fully-connected layer. The convolutional and fully-connected layers have parameters but pooling and non-linearity layers don't have parameters. The CNN has an excellent performance in machine learning problems. Specially the applications that deal with image data, such as largest image classification data set (Image Net), computer vision, and in natural language processing (NLP) and the results achieved were very amazing. In this paper we will explain and define all the elements and important issues related to CNN, and how these elements work. In addition, we will also state the parameters that effect CNN efficiency. This paper assumes that the readers have adequate knowledge about both machine learning and artificial neural network.",
+    "paper_id": "doi:10.1109/icengtechnol.2017.8308186",
+    "source_id": "ZDlFRkdGRURFRjc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning Algorithms - A Review",
+    "year": 2020,
+    "doi": "10.21275/art20203995",
+    "url": "https://doi.org/10.21275/art20203995",
+    "authors": [
+      "Batta Mahesh"
+    ],
+    "abstract": "Machine learning (ML) is the scientific study of algorithms and statistical models that computer systems use to perform a specific task without being explicitly programmed. Learning algorithms in many applications that's we make use of daily. Every time a web search engine like Google is used to search the internet, one of the reasons that work so well is because a learning algorithm thathas learned how to rank web pages.These algorithms are used for various purposes like data mining, image processing, predictive analytics, etc. to name a few.The main advantage of using machine learning is that, once an algorithm learns what to do with data, it can do its work automatically.In this paper, a brief review and future prospect of the vast applications of machine learning algorithms has been made.",
+    "paper_id": "doi:10.21275/art20203995",
+    "source_id": "ZEJCNzc4QUJFRDg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json",
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 10
+      },
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Scikit-learn: Machine Learning in Python",
+    "year": 2011,
+    "doi": "10.5555/1953048.2078195",
+    "url": "https://dl.acm.org/citation.cfm?id=1953048.2078195",
+    "authors": [
+      "PedregosaFabian",
+      "VaroquauxGaël",
+      "GramfortAlexandre",
+      "MichelVincent",
+      "ThirionBertrand",
+      "GriselOlivier",
+      "BlondelMathieu",
+      "PrettenhoferPeter",
+      "WeissRon",
+      "DubourgVincent",
+      "VanderplasJake",
+      "PassosAlexandre",
+      "CournapeauDavid",
+      "BrucherMatthieu",
+      "PerrotMatthieu",
+      "DuchesnayÉdouard"
+    ],
+    "abstract": "Scikit-learn is a Python module integrating a wide range of state-of-the-art machine learning algorithms for medium-scale supervised and unsupervised problems. This package focuses on bringing mach...",
+    "paper_id": "doi:10.5555/1953048.2078195",
+    "source_id": "ZDlHR0VDRzhFOUU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Dynamic salience processing in paraventricular thalamus gates associative learning",
+    "year": 2018,
+    "doi": "10.1126/science.aat0481",
+    "url": "https://doi.org/10.1126/science.aat0481",
+    "authors": [
+      "Yingjie Zhu",
+      "Gregory Nachtrab",
+      "Piper C. Keyes",
+      "William E. Allen",
+      "Liqun Luo",
+      "Xiaoke Chen"
+    ],
+    "abstract": "A close view of the paraventricular thalamus The paraventricular thalamus is a relay station connecting brainstem and hypothalamic signals that represent internal states with the limbic forebrain that performs associative functions in emotional contexts. Zhu et al. found that paraventricular thalamic neurons represent multiple salient features of sensory stimuli, including reward, aversiveness, novelty, and surprise. The nucleus thus provides context-dependent salience encoding. The thalamus gates sensory information and contributes to the sleep-wake cycle through its interactions with the cerebral cortex. Ren et al. recorded from neurons in the paraventricular thalamus and observed that both population and single-neuron activity were tightly coupled with wakefulness. Science , this issue p. 423 , p. 429",
+    "paper_id": "doi:10.1126/science.aat0481",
+    "source_id": "ZDlGR0ZDRURFN0M",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Pattern Recognition and Machine Learning",
+    "year": 2007,
+    "doi": "10.1198/tech.2007.s518",
+    "url": "https://doi.org/10.1198/tech.2007.s518",
+    "authors": [
+      "Radford M. Neal"
+    ],
+    "abstract": "(2007). Pattern Recognition and Machine Learning. Technometrics: Vol. 49, No. 3, pp. 366-366.",
+    "paper_id": "doi:10.1198/tech.2007.s518",
+    "source_id": "ZDk3N0c3RkRHQjk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Federated Machine Learning",
+    "year": 2019,
+    "doi": "10.1145/3298981",
+    "url": "https://doi.org/10.1145/3298981",
+    "authors": [
+      "Qiang Yang",
+      "Yang Liu",
+      "Tianjian Chen",
+      "Yongxin Tong"
+    ],
+    "abstract": "Today’s artificial intelligence still faces two major challenges. One is that, in most industries, data exists in the form of isolated islands. The other is the strengthening of data privacy and security. We propose a possible solution to these challenges: secure federated learning. Beyond the federated-learning framework first proposed by Google in 2016, we introduce a comprehensive secure federated-learning framework, which includes horizontal federated learning, vertical federated learning, and federated transfer learning. We provide definitions, architectures, and applications for the federated-learning framework, and provide a comprehensive survey of existing works on this subject. In addition, we propose building data networks among organizations based on federated mechanisms as an effective solution to allowing knowledge to be shared without compromising user privacy.",
+    "paper_id": "doi:10.1145/3298981",
+    "source_id": "ZDlHODk5OEE3REY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "year": 2018,
+    "doi": "10.1109/cvpr40276.2018",
+    "url": "https://doi.org/10.1109/cvpr40276.2018",
+    "authors": [],
+    "abstract": "",
+    "paper_id": "doi:10.1109/cvpr40276.2018",
+    "source_id": "ZEI5Q0NDQ0RFR0U",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Silhouettes: A graphical aid to the interpretation and validation of cluster analysis",
+    "year": 1987,
+    "doi": "10.1016/0377-0427(87)90125-7",
+    "url": "https://doi.org/10.1016/0377-0427(87)90125-7",
+    "authors": [
+      "Peter J. Rousseeuw"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/0377-0427(87)90125-7",
+    "source_id": "ZDhHRkVHRThHQ0Y",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+    "year": 2016,
+    "doi": "10.18653/v1/n16-3020",
+    "url": "https://doi.org/10.18653/v1/n16-3020",
+    "authors": [
+      "Marco Ribeiro",
+      "Sameer Singh",
+      "Carlos Guestrin"
+    ],
+    "abstract": "Despite widespread adoption in NLP, machine learning models remain mostly black boxes.Understanding the reasons behind predictions is, however, quite important in assessing trust in a model.Trust is fundamental if one plans to take action based on a prediction, or when choosing whether or not to deploy a new model.In this work, we describe LIME, a novel explanation technique that explains the predictions of any classifier in an interpretable and faithful manner.We further present a method to explain models by presenting representative individual predictions and their explanations in a non-redundant manner.We propose a demonstration of these ideas on different NLP tasks such as document classification, politeness detection, and sentiment analysis, with classifiers like neural networks and SVMs.The user interactions include explanations of free-form text, challenging users to identify the better classifier from a pair, and perform basic feature engineering to improve the classifiers.",
+    "paper_id": "doi:10.18653/v1/n16-3020",
+    "source_id": "ZDlDOERGN0dFN0M",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Machine learning and the physical sciences",
+    "year": 2019,
+    "doi": "10.1103/revmodphys.91.045002",
+    "url": "https://doi.org/10.1103/revmodphys.91.045002",
+    "authors": [
+      "Giuseppe Carleo",
+      "J. I. Cirac",
+      "K. Cranmer",
+      "Laurent Daudet",
+      "Maria Schuld",
+      "Naftali Tishby",
+      "Leslie Vogt-Maranto",
+      "Lenka Zdeborová"
+    ],
+    "abstract": "In October 2018 an APS Physics Next Workshop on Machine Learning was held in Riverhead, NY. This article reviews and summarizes the proceedings of this very broad, emerging field.This needs to be a placard in the left-hand column, with a custom tag.",
+    "paper_id": "doi:10.1103/revmodphys.91.045002",
+    "source_id": "ZDlHOUFDQUU3OUc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Random forest classifier for remote sensing classification",
+    "year": 2005,
+    "doi": "10.1080/01431160412331269698",
+    "url": "https://doi.org/10.1080/01431160412331269698",
+    "authors": [
+      "Mahesh Pal"
+    ],
+    "abstract": "Abstract Growing an ensemble of decision trees and allowing them to vote for the most popular class produced a significant increase in classification accuracy for land cover classification. The objective of this study is to present results obtained with the random forest classifier and to compare its performance with the support vector machines (SVMs) in terms of classification accuracy, training time and user defined parameters. Landsat Enhanced Thematic Mapper Plus (ETM+) data of an area in the UK with seven different land covers were used. Results from this study suggest that the random forest classifier performs equally well to SVMs in terms of classification accuracy and training time. This study also concludes that the number of user‐defined parameters required by random forest classifiers is less than the number required for SVMs and easier to define. Acknowledgment The author is grateful for the critical comments of two anonymous referees, whose advice has led to an improvement in the presentation of this paper.",
+    "paper_id": "doi:10.1080/01431160412331269698",
+    "source_id": "ZDk4Q0NEQTk5REQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Interpretable machine learning",
+    "year": 2020,
+    "doi": "10.58248/pn633",
+    "url": "https://doi.org/10.58248/pn633",
+    "authors": [
+      "Lorna Christie"
+    ],
+    "abstract": "Machine learning (ML, a type of artificial intelligence) is increasingly being used to support decision making in a variety of applications including recruitment and clinical diagnoses. While ML has many advantages, there are concerns that in some cases it may not be possible to explain completely how its outputs have been produced. This POSTnote gives an overview of ML and its role in decision-making. It examines the challenges of understanding how a complex ML system has reached its output, and some of the technical approaches to making ML easier to interpret. It also gives a brief overview of some of the proposed tools for making ML systems more accountable.",
+    "paper_id": "doi:10.58248/pn633",
+    "source_id": "ZEJCNzlGQkFHRUY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "How the machine ‘thinks’: Understanding opacity in machine learning algorithms",
+    "year": 2016,
+    "doi": "10.1177/2053951715622512",
+    "url": "https://doi.org/10.1177/2053951715622512",
+    "authors": [
+      "Jenna Burrell"
+    ],
+    "abstract": "This article considers the issue of opacity as a problem for socially consequential mechanisms of classification and ranking, such as spam filters, credit card fraud detection, search engines, news trends, market segmentation and advertising, insurance or loan qualification, and credit scoring. These mechanisms of classification all frequently rely on computational algorithms, and in many cases on machine learning algorithms to do this work. In this article, I draw a distinction between three forms of opacity: (1) opacity as intentional corporate or state secrecy, (2) opacity as technical illiteracy, and (3) an opacity that arises from the characteristics of machine learning algorithms and the scale required to apply them usefully. The analysis in this article gets inside the algorithms themselves. I cite existing literatures in computer science, known industry practices (as they are publicly presented), and do some testing and manipulation of code as a form of lightweight code audit. I argue that recognizing the distinct forms of opacity that may be coming into play in a given application is a key to determining which of a variety of technical and non-technical solutions could help to prevent harm.",
+    "paper_id": "doi:10.1177/2053951715622512",
+    "source_id": "ZEE4OTlDQkZGQ0c",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Pattern recognition receptors in health and diseases",
+    "year": 2021,
+    "doi": "10.1038/s41392-021-00687-0",
+    "url": "https://doi.org/10.1038/s41392-021-00687-0",
+    "authors": [
+      "Danyang Li",
+      "Minghua Wu"
+    ],
+    "abstract": "Abstract Pattern recognition receptors (PRRs) are a class of receptors that can directly recognize the specific molecular structures on the surface of pathogens, apoptotic host cells, and damaged senescent cells. PRRs bridge nonspecific immunity and specific immunity. Through the recognition and binding of ligands, PRRs can produce nonspecific anti-infection, antitumor, and other immunoprotective effects. Most PRRs in the innate immune system of vertebrates can be classified into the following five types based on protein domain homology: Toll-like receptors (TLRs), nucleotide oligomerization domain (NOD)-like receptors (NLRs), retinoic acid-inducible gene-I (RIG-I)-like receptors (RLRs), C-type lectin receptors (CLRs), and absent in melanoma-2 (AIM2)-like receptors (ALRs). PRRs are basically composed of ligand recognition domains, intermediate domains, and effector domains. PRRs recognize and bind their respective ligands and recruit adaptor molecules with the same structure through their effector domains, initiating downstream signaling pathways to exert effects. In recent years, the increased researches on the recognition and binding of PRRs and their ligands have greatly promoted the understanding of different PRRs signaling pathways and provided ideas for the treatment of immune-related diseases and even tumors. This review describes in detail the history, the structural characteristics, ligand recognition mechanism, the signaling pathway, the related disease, new drugs in clinical trials and clinical therapy of different types of PRRs, and discusses the significance of the research on pattern recognition mechanism for the treatment of PRR-related diseases.",
+    "paper_id": "doi:10.1038/s41392-021-00687-0",
+    "source_id": "ZEE4RkY5QkdCRDg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "An introduction to variable and feature selection",
+    "year": 2003,
+    "doi": "10.5555/944919.944968",
+    "url": "https://dl.acm.org/doi/10.5555/944919.944968",
+    "authors": [
+      "GuyonIsabelle",
+      "ElisseeffAndré"
+    ],
+    "abstract": "Variable and feature selection have become the focus of much research in areas of application for which datasets with tens or hundreds of thousands of variables are available. These areas include t...",
+    "paper_id": "doi:10.5555/944919.944968",
+    "source_id": "ZDlHR0Y5OEQ5R0M",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Understanding Machine Learning",
+    "year": 2014,
+    "doi": "10.1017/cbo9781107298019",
+    "url": "https://doi.org/10.1017/cbo9781107298019",
+    "authors": [
+      "Shai Shalev‐Shwartz",
+      "Shai Ben-David"
+    ],
+    "abstract": "Machine learning is one of the fastest growing areas of computer science, with far-reaching applications. The aim of this textbook is to introduce machine learning, and the algorithmic paradigms it offers, in a principled way. The book provides a theoretical account of the fundamentals underlying machine learning and the mathematical derivations that transform these principles into practical algorithms. Following a presentation of the basics, the book covers a wide array of central topics unaddressed by previous textbooks. These include a discussion of the computational complexity of learning and the concepts of convexity and stability; important algorithmic paradigms including stochastic gradient descent, neural networks, and structured output learning; and emerging theoretical concepts such as the PAC-Bayes approach and compression-based bounds. Designed for advanced undergraduates or beginning graduates, the text makes the fundamentals and algorithms of machine learning accessible to students and non-expert readers in statistics, computer science, mathematics and engineering.",
+    "paper_id": "doi:10.1017/cbo9781107298019",
+    "source_id": "ZEI5QURBRDlBN0c",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Reinforcement Learning: An Introduction",
+    "year": 1998,
+    "doi": "10.1109/tnn.1998.712192",
+    "url": "https://doi.org/10.1109/tnn.1998.712192",
+    "authors": [
+      "Richard S. Sutton",
+      "Andy Barto"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1109/tnn.1998.712192",
+    "source_id": "ZEI5OEJFOEVBRTc",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Membership Inference Attacks Against Machine Learning Models",
+    "year": 2017,
+    "doi": "10.1109/sp.2017.41",
+    "url": "https://doi.org/10.1109/sp.2017.41",
+    "authors": [
+      "Reza Shokri",
+      "Marco Stronati",
+      "Congzheng Song",
+      "Vitaly Shmatikov"
+    ],
+    "abstract": "We quantitatively investigate how machine learning models leak information about the individual data records on which they were trained. We focus on the basic membership inference attack: given a data record and black-box access to a model, determine if the record was in the model's training dataset. To perform membership inference against a target model, we make adversarial use of machine learning and train our own inference model to recognize differences in the target model's predictions on the inputs that it trained on versus the inputs that it did not train on. We empirically evaluate our inference techniques on classification models trained by commercial \"machine learning as a service\" providers such as Google and Amazon. Using realistic datasets and classification tasks, including a hospital discharge dataset whose membership is sensitive from the privacy perspective, we show that these models can be vulnerable to membership inference attacks. We then investigate the factors that influence this leakage and evaluate mitigation strategies.",
+    "paper_id": "doi:10.1109/sp.2017.41",
+    "source_id": "ZDlDQUNERzdGQ0M",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Supervised Machine Learning Algorithms: Classification and Comparison",
+    "year": 2017,
+    "doi": "10.14445/22312803/ijctt-v48p126",
+    "url": "https://doi.org/10.14445/22312803/ijctt-v48p126",
+    "authors": [
+      "Osisanwo F.Y",
+      "Akinsola J.E.T",
+      "Oludele Awodele",
+      "Hinmikaiye J. O",
+      "Oluwakemi Deborah Olakanmi",
+      "J Akinjobi"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.14445/22312803/ijctt-v48p126",
+    "source_id": "ZDlFQ0Q5RzhBQkE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning",
+    "year": 2021,
+    "doi": "10.1007/978-981-15-1967-3",
+    "url": "https://doi.org/10.1007/978-981-15-1967-3",
+    "authors": [
+      "Zhi‐Hua Zhou"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-981-15-1967-3",
+    "source_id": "ZEI5QTlDQUFDQUc",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Neural Network Acceptability Judgments",
+    "year": 2019,
+    "doi": "10.1162/tacl_a_00290",
+    "url": "https://doi.org/10.1162/tacl_a_00290",
+    "authors": [
+      "Alex Warstadt",
+      "Amanpreet Singh",
+      "Samuel R. Bowman"
+    ],
+    "abstract": "This paper investigates the ability of artificial neural networks to judge the grammatical acceptability of a sentence, with the goal of testing their linguistic competence. We introduce the Corpus of Linguistic Acceptability (CoLA), a set of 10,657 English sentences labeled as grammatical or ungrammatical from published linguistics literature. As baselines, we train several recurrent neural network models on acceptability classification, and find that our models outperform unsupervised models by Lau et al. (2016) on CoLA. Error-analysis on specific grammatical phenomena reveals that both Lau et al.’s models and ours learn systematic generalizations like subject-verb-object order. However, all models we test perform far below human level on a wide range of grammatical constructions.",
+    "paper_id": "doi:10.1162/tacl_a_00290",
+    "source_id": "ZDlHRUZERTdCQUc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Pattern Recognition Receptors and Inflammation",
+    "year": 2010,
+    "doi": "10.1016/j.cell.2010.01.022",
+    "url": "https://doi.org/10.1016/j.cell.2010.01.022",
+    "authors": [
+      "Osamu Takeuchi",
+      "Shizuo Akira"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.cell.2010.01.022",
+    "source_id": "ZDk3QjlCQUFGREE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Feature Selection: A Data Perspective",
+    "year": 2016,
+    "doi": "",
+    "url": "http://arxiv.org/abs/1601.07996",
+    "authors": [
+      "Jundong Li",
+      "Kewei Cheng",
+      "Suhang Wang",
+      "Fred Morstatter",
+      "Robert P. Treviño",
+      "Jiliang Tang",
+      "Huan Liu"
+    ],
+    "abstract": "Feature selection, as a data preprocessing strategy, has been proven to be effective and efficient in preparing data (especially high-dimensional data) for various data mining and machine learning problems. The objectives of feature selection include: building simpler and more comprehensible models, improving data mining performance, and preparing clean, understandable data. The recent proliferation of big data has presented some substantial challenges and opportunities to feature selection. In this survey, we provide a comprehensive and structured overview of recent advances in feature selection research. Motivated by current challenges and opportunities in the era of big data, we revisit feature selection research from a data perspective and review representative feature selection algorithms for conventional data, structured data, heterogeneous data and streaming data. Methodologically, to emphasize the differences and similarities of most existing feature selection algorithms for conventional data, we categorize them into four main groups: similarity based, information theoretical based, sparse learning based and statistical based methods. To facilitate and promote the research in this community, we also present an open-source feature selection repository that consists of most of the popular feature selection algorithms (\\url{this http URL}). Also, we use it as an example to show how to evaluate feature selection algorithms. At the end of the survey, we present a discussion about some open problems and challenges that require more attention in future research.",
+    "paper_id": "id:ZDk5RDdFRTg5OEY",
+    "source_id": "ZDk5RDdFRTg5OEY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Humour in advertising: An associative processing model",
+    "year": 2013,
+    "doi": "10.1080/10463283.2013.822215",
+    "url": "https://doi.org/10.1080/10463283.2013.822215",
+    "authors": [
+      "Madelijn Strick",
+      "Rob W. Holland",
+      "Rick B. van Baaren",
+      "Ad van Knippenberg",
+      "Ap Dijksterhuis"
+    ],
+    "abstract": "This chapter reviews a research programme on the effects of humour in advertising on positive and negative brand associations and brand choice, and integrates the findings into a single overarching model. Based on the Associative and Propositional Processes Model of Evaluation (Gawronski & Bodenhausen, 2006, 2007, 2011), we propose that repeated pairings of a novel brand with brand-unrelated humour forms positive brand associations, which mediate spontaneous brand choice. This associative process was found to be independent from the level of distraction posed by humour and from awareness of the stimulus pairings. In fact the distraction posed by humour benefits persuasion by preventing negative brand associations. Previous marketing research, which mainly viewed humour as a cue in peripheral processing, was rather pessimistic about the persuasive impact of humour. In contrast, this research programme suggests that a repeated pairing of a brand with humour affects the brand's underlying associative structure, which may lead to stable attitude changes that guide overt spontaneous brand choice. Theoretical and practical implications are discussed.",
+    "paper_id": "doi:10.1080/10463283.2013.822215",
+    "source_id": "ZDhHRkREOEVHRkc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Latent Class Cluster Analysis",
+    "year": 2002,
+    "doi": "10.1017/cbo9780511499531.004",
+    "url": "https://doi.org/10.1017/cbo9780511499531.004",
+    "authors": [
+      "Jeroen K. Vermunt",
+      "Jay Magidson"
+    ],
+    "abstract": "Kaufman and Rousseeuw (1990) define cluster analysis as the classification of similar objects into groups, in which the number of groups as well as their forms are unknown. The form of a group refers to the parameters of cluster; that is, to its cluster-specific means, variances, and covariances that also have a geometrical interpretation. A similar definition is given by Everitt (1993), who speaks about deriving a useful division into a number of classes, in which both the number of classes and the properties of the classes are to be determined. These could also be definitions of exploratory latent class (LC) analysis, in which objects are assumed to belong to one of a set of K latent classes, with the number of classes and their sizes not known a priori. In addition, objects belonging to the same class are similar with respect to the observed variables in the sense that their observed scores are assumed to come from the same probability distributions, whose parameters are, however, unknown quantities to be estimated. Because of the similarity between cluster and exploratory LC analysis, it is not surprising that the latter method is becoming a more popular clustering tool.",
+    "paper_id": "doi:10.1017/cbo9780511499531.004",
+    "source_id": "ZEI5REU3QzlG",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Machine learning and deep learning",
+    "year": 2021,
+    "doi": "10.1007/s12525-021-00475-2",
+    "url": "https://doi.org/10.1007/s12525-021-00475-2",
+    "authors": [
+      "Christian Janiesch",
+      "Patrick Zschech",
+      "Kai Heinrich"
+    ],
+    "abstract": "Abstract Today, intelligent systems that offer artificial intelligence capabilities often rely on machine learning. Machine learning describes the capacity of systems to learn from problem-specific training data to automate the process of analytical model building and solve associated tasks. Deep learning is a machine learning concept based on artificial neural networks. For many applications, deep learning models outperform shallow machine learning models and traditional data analysis approaches. In this article, we summarize the fundamentals of machine learning and deep learning to generate a broader understanding of the methodical underpinning of current intelligent systems. In particular, we provide a conceptual distinction between relevant terms and concepts, explain the process of automated analytical model building through machine learning and deep learning, and discuss the challenges that arise when implementing such intelligent systems in the field of electronic markets and networked business. These naturally go beyond technological aspects and highlight issues in human-machine interaction and artificial intelligence servitization.",
+    "paper_id": "doi:10.1007/s12525-021-00475-2",
+    "source_id": "ZEE4Q0NFQUdFN0Q",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Accelerating the Super-Resolution Convolutional Neural Network",
+    "year": 2016,
+    "doi": "10.1007/978-3-319-46475-6_25",
+    "url": "https://doi.org/10.1007/978-3-319-46475-6_25",
+    "authors": [
+      "Chao Dong",
+      "Chen Change Loy",
+      "Xiaoou Tang"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-319-46475-6_25",
+    "source_id": "ZDlDN0FBQUc3OEE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning : A Probabilistic Perspective",
+    "year": 2012,
+    "doi": "",
+    "url": "http://cds.cern.ch/record/1981503",
+    "authors": [
+      "Kevin P. Murphy"
+    ],
+    "abstract": "Today's Web-enabled deluge of electronic data calls for automated methods of data analysis. Machine learning provides these, developing methods that can automatically detect patterns in data and then use the uncovered patterns to predict future data. This textbook offers a comprehensive and self-contained introduction to the field of machine learning, based on a unified, probabilistic approach. The coverage combines breadth and depth, offering necessary background material on such topics as probability, optimization, and linear algebra as well as discussion of recent developments in the field, including conditional random fields, L1 regularization, and deep learning. The book is written in an informal, accessible style, complete with pseudo-code for the most important algorithms. All topics are copiously illustrated with color images and worked examples drawn from such application domains as biology, text processing, computer vision, and robotics. Rather than providing a cookbook of different heuristic methods, the book stresses a principled model-based approach, often using the language of graphical models to specify models in a concise and intuitive way. Almost all the models described have been implemented in a MATLAB software package--PMTK (probabilistic modeling toolkit)--that is freely available online. The book is suitable for upper-level undergraduates with an introductory-level college math background and beginning graduate students.",
+    "paper_id": "id:ZDhDN0FBR0ZHRkI",
+    "source_id": "ZDhDN0FBR0ZHRkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Machine-learning methods for ligand–protein molecular docking",
+    "year": 2021,
+    "doi": "10.1016/j.drudis.2021.09.007",
+    "url": "https://doi.org/10.1016/j.drudis.2021.09.007",
+    "authors": [
+      "Kévin Crampon",
+      "Alexis Giorkallos",
+      "Myrtille Deldossi",
+      "Stéphanie Baud",
+      "Luiz Angelo Steffenel"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.drudis.2021.09.007",
+    "source_id": "ZEE4R0dGRkE4REQ",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Spatiotemporal dynamics between interictal epileptiform discharges and ripples during associative memory processing",
+    "year": 2021,
+    "doi": "10.1093/brain/awab044",
+    "url": "https://doi.org/10.1093/brain/awab044",
+    "authors": [
+      "Simon Henin",
+      "Anita Shankar",
+      "Helen Borges",
+      "Adeen Flinker",
+      "Werner Doyle",
+      "Daniel Friedman",
+      "Orrin Devinsky",
+      "György Buzsáki",
+      "Anli Liu"
+    ],
+    "abstract": "Abstract We describe the spatiotemporal course of cortical high-gamma activity, hippocampal ripple activity and interictal epileptiform discharges during an associative memory task in 15 epilepsy patients undergoing invasive EEG. Successful encoding trials manifested significantly greater high-gamma activity in hippocampus and frontal regions. Successful cued recall trials manifested sustained high-gamma activity in hippocampus compared to failed responses. Hippocampal ripple rates were greater during successful encoding and retrieval trials. Interictal epileptiform discharges during encoding were associated with 15% decreased odds of remembering in hippocampus (95% confidence interval 6–23%). Hippocampal interictal epileptiform discharges during retrieval predicted 25% decreased odds of remembering (15–33%). Odds of remembering were reduced by 25–52% if interictal epileptiform discharges occurred during the 500–2000 ms window of encoding or by 41% during retrieval. During encoding and retrieval, hippocampal interictal epileptiform discharges were followed by a transient decrease in ripple rate. We hypothesize that interictal epileptiform discharges impair associative memory in a regionally and temporally specific manner by decreasing physiological hippocampal ripples necessary for effective encoding and recall. Because dynamic memory impairment arises from pathological interictal epileptiform discharge events competing with physiological ripples, interictal epileptiform discharges represent a promising therapeutic target for memory remediation in patients with epilepsy.",
+    "paper_id": "doi:10.1093/brain/awab044",
+    "source_id": "ZEE4Q0M3RUQ5QUI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "A Survey on Neural Network Interpretability",
+    "year": 2021,
+    "doi": "10.1109/tetci.2021.3100641",
+    "url": "https://doi.org/10.1109/tetci.2021.3100641",
+    "authors": [
+      "Yu Zhang",
+      "Peter Tiño",
+      "Aleš Leonardis",
+      "Ke Tang"
+    ],
+    "abstract": "Along with the great success of deep neural networks, there is also growing concern about their black-box nature. The interpretability issue affects people's trust on deep learning systems. It is also related to many ethical problems, e.g., algorithmic discrimination. Moreover, interpretability is a desired property for deep networks to become powerful tools in other research fields, e.g., drug discovery and genomics. In this survey, we conduct a comprehensive review of the neural network interpretability research. We first clarify the definition of interpretability as it has been used in many different contexts. Then we elaborate on the importance of interpretability and propose a novel taxonomy organized along three dimensions: type of engagement (passive vs. active interpretation approaches), the type of explanation, and the focus (from local to global interpretability). This taxonomy provides a meaningful 3D view of distribution of papers from the relevant literature as two of the dimensions are not simply categorical but allow ordinal subcategories. Finally, we summarize the existing interpretability evaluation methods and suggest possible research directions inspired by our new taxonomy.",
+    "paper_id": "doi:10.1109/tetci.2021.3100641",
+    "source_id": "ZEE4R0JEREZHR0Y",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Automated Machine Learning",
+    "year": 2019,
+    "doi": "10.1007/978-3-030-05318-5",
+    "url": "https://doi.org/10.1007/978-3-030-05318-5",
+    "authors": [
+      "Frank Hutter",
+      "Lars Kotthoff",
+      "Joaquin Vanschoren"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-030-05318-5",
+    "source_id": "ZEI5OEFBN0ZBR0Y",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "The Graph Neural Network Model",
+    "year": 2008,
+    "doi": "10.1109/tnn.2008.2005605",
+    "url": "https://doi.org/10.1109/tnn.2008.2005605",
+    "authors": [
+      "Franco Scarselli",
+      "M. Gori",
+      "Ah Chung Tsoi",
+      "Markus Hagenbuchner",
+      "Gabriele Monfardini"
+    ],
+    "abstract": "Many underlying relationships among data in several areas of science and engineering, e.g., computer vision, molecular chemistry, molecular biology, pattern recognition, and data mining, can be represented in terms of graphs. In this paper, we propose a new neural network model, called graph neural network (GNN) model, that extends existing neural network methods for processing the data represented in graph domains. This GNN model, which can directly process most of the practically useful types of graphs, e.g., acyclic, cyclic, directed, and undirected, implements a function tau(G,n) isin IR <sup xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">m</sup> that maps a graph G and one of its nodes <i xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">n</i> into an <i xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">m</i> -dimensional Euclidean space. A supervised learning algorithm is derived to estimate the parameters of the proposed GNN model. The computational cost of the proposed algorithm is also considered. Some experimental results are shown to validate the proposed learning algorithm, and to demonstrate its generalization capabilities.",
+    "paper_id": "doi:10.1109/tnn.2008.2005605",
+    "source_id": "ZDk4OERBQjhDNzk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Practical Bayesian Optimization of Machine Learning Algorithms",
+    "year": 2012,
+    "doi": "10.48550/arxiv.1206.2944",
+    "url": "https://arxiv.org/abs/1206.2944",
+    "authors": [
+      "Jasper Snoek",
+      "Hugo Larochelle",
+      "Ryan P. Adams"
+    ],
+    "abstract": "Machine learning algorithms frequently require careful tuning of model hyperparameters, regularization terms, and optimization parameters. Unfortunately, this tuning is often a \"black art\" that requires expert experience, unwritten rules of thumb, or sometimes brute-force search. Much more appealing is the idea of developing automatic approaches which can optimize the performance of a given learning algorithm to the task at hand. In this work, we consider the automatic tuning problem within the framework of Bayesian optimization, in which a learning algorithm's generalization performance is modeled as a sample from a Gaussian process (GP). The tractable posterior distribution induced by the GP leads to efficient use of the information gathered by previous experiments, enabling optimal choices about what parameters to try next. Here we show how the effects of the Gaussian process prior and the associated inference procedure can have a large impact on the success or failure of Bayesian optimization. We show that thoughtful choices can lead to results that exceed expert-level performance in tuning machine learning algorithms. We also describe new algorithms that take into account the variable cost (duration) of learning experiments and that can leverage the presence of multiple cores for parallel experimentation. We show that these proposed algorithms improve on previous automatic procedures and can reach or surpass human expert-level optimization on a diverse set of contemporary algorithms including latent Dirichlet allocation, structured SVMs and convolutional neural networks.",
+    "paper_id": "doi:10.48550/arxiv.1206.2944",
+    "source_id": "ZDk4QTg5QjhCQkY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Fully hardware-implemented memristor convolutional neural network",
+    "year": 2020,
+    "doi": "10.1038/s41586-020-1942-4",
+    "url": "https://doi.org/10.1038/s41586-020-1942-4",
+    "authors": [
+      "Peng Yao",
+      "Huaqiang Wu",
+      "Bin Gao",
+      "Jianshi Tang",
+      "Qingtian Zhang",
+      "Wenqiang Zhang",
+      "J. Joshua Yang",
+      "He Qian"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s41586-020-1942-4",
+    "source_id": "ZEE3N0FGOThEREM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Multimodal Information Processing and Associative Learning in the Insect Brain",
+    "year": 2022,
+    "doi": "10.3390/insects13040332",
+    "url": "https://doi.org/10.3390/insects13040332",
+    "authors": [
+      "Devasena Thiagarajan",
+      "Silke Sachse"
+    ],
+    "abstract": "The study of sensory systems in insects has a long-spanning history of almost an entire century. Olfaction, vision, and gustation are thoroughly researched in several robust insect models and new discoveries are made every day on the more elusive thermo- and mechano-sensory systems. Few specialized senses such as hygro- and magneto-reception are also identified in some insects. In light of recent advancements in the scientific investigation of insect behavior, it is not only important to study sensory modalities individually, but also as a combination of multimodal inputs. This is of particular significance, as a combinatorial approach to study sensory behaviors mimics the real-time environment of an insect with a wide spectrum of information available to it. As a fascinating field that is recently gaining new insight, multimodal integration in insects serves as a fundamental basis to understand complex insect behaviors including, but not limited to navigation, foraging, learning, and memory. In this review, we have summarized various studies that investigated sensory integration across modalities, with emphasis on three insect models (honeybees, ants and flies), their behaviors, and the corresponding neuronal underpinnings.",
+    "paper_id": "doi:10.3390/insects13040332",
+    "source_id": "ZEI5OTdHQ0dGQUI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Comparing different supervised machine learning algorithms for disease prediction",
+    "year": 2019,
+    "doi": "10.1186/s12911-019-1004-8",
+    "url": "https://doi.org/10.1186/s12911-019-1004-8",
+    "authors": [
+      "Shahadat Uddin",
+      "Arif Khan",
+      "Md Ekramul Hossain",
+      "Mohammad Ali Moni"
+    ],
+    "abstract": "Abstract Background Supervised machine learning algorithms have been a dominant method in the data mining field. Disease prediction using health data has recently shown a potential application area for these methods. This study aims to identify the key trends among different types of supervised machine learning algorithms, and their performance and usage for disease risk prediction. Methods In this study, extensive research efforts were made to identify those studies that applied more than one supervised machine learning algorithm on single disease prediction. Two databases (i.e., Scopus and PubMed) were searched for different types of search items. Thus, we selected 48 articles in total for the comparison among variants supervised machine learning algorithms for disease prediction. Results We found that the Support Vector Machine (SVM) algorithm is applied most frequently (in 29 studies) followed by the Naïve Bayes algorithm (in 23 studies). However, the Random Forest (RF) algorithm showed superior accuracy comparatively. Of the 17 studies where it was applied, RF showed the highest accuracy in 9 of them, i.e., 53%. This was followed by SVM which topped in 41% of the studies it was considered. Conclusion This study provides a wide overview of the relative performance of different variants of supervised machine learning algorithms for disease prediction. This important information of relative performance can be used to aid researchers in the selection of an appropriate supervised machine learning algorithm for their studies.",
+    "paper_id": "doi:10.1186/s12911-019-1004-8",
+    "source_id": "ZDlHR0M3R0ZGR0E",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Finding Groups in Data: An Introduction to Cluster Analysis.",
+    "year": 1991,
+    "doi": "10.2307/2290430",
+    "url": "https://doi.org/10.2307/2290430",
+    "authors": [
+      "Warren S. Sarle",
+      "Leonard Kaufman",
+      "Peter J. Rousseeuw"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.2307/2290430",
+    "source_id": "ZEI5R0ZGRjlGQUM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Decreased associative processing and memory confidence in aphantasia",
+    "year": 2022,
+    "doi": "10.1101/lm.053610.122",
+    "url": "https://doi.org/10.1101/lm.053610.122",
+    "authors": [
+      "Bianca C. Wittmann",
+      "Yılmaz Şatırer"
+    ],
+    "abstract": "Visual imagery and mental reconstruction of scenes are considered core components of episodic memory retrieval. Individuals with absent visual imagery (aphantasia) score lower on tests of autobiographical memory, suggesting that aphantasia may be associated with differences in episodic and associative processing. In this online study, we tested aphantasic participants and controls on associative recognition and memory confidence for three types of associations encoded incidentally: associations between visual-visual and audio-visual stimulus pairs, associations between an object and its location on the screen, and intraitem associations. Aphantasic participants had a lower rate of high-confidence hits in all associative memory tests compared with controls. Performance on auditory-visual associations was correlated with individual differences in a measure of object imagery in the aphantasic group but not in controls. No overall group difference in memory performance was found, indicating that visual imagery selectively contributes to memory confidence. Analysis of the encoding task revealed that aphantasics made fewer associative links between the stimuli, suggesting a role for visual imagery in associative processing of visual and auditory input. These data enhance our understanding of visual imagery contributions to associative memory and further characterize the cognitive profile of aphantasia.",
+    "paper_id": "doi:10.1101/lm.053610.122",
+    "source_id": "ZEJBN0RCN0c5ODk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Proceedings of IEEE Conference on Computer Vision and Pattern Recognition",
+    "year": 1993,
+    "doi": "10.1109/cvpr.1993",
+    "url": "https://doi.org/10.1109/cvpr.1993",
+    "authors": [],
+    "abstract": "",
+    "paper_id": "doi:10.1109/cvpr.1993",
+    "source_id": "ZEI5QURHREM3N0Y",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Associative Processing Is Inherent in Scene Perception",
+    "year": 2015,
+    "doi": "10.1371/journal.pone.0128840",
+    "url": "https://doi.org/10.1371/journal.pone.0128840",
+    "authors": [
+      "Elissa Aminoff",
+      "Michael J. Tarr"
+    ],
+    "abstract": "How are complex visual entities such as scenes represented in the human brain? More concretely, along what visual and semantic dimensions are scenes encoded in memory? One hypothesis is that global spatial properties provide a basis for categorizing the neural response patterns arising from scenes. In contrast, non-spatial properties, such as single objects, also account for variance in neural responses. The list of critical scene dimensions has continued to grow—sometimes in a contradictory manner—coming to encompass properties such as geometric layout, big/small, crowded/sparse, and three-dimensionality. We demonstrate that these dimensions may be better understood within the more general framework of associative properties. That is, across both the perceptual and semantic domains, features of scene representations are related to one another through learned associations. Critically, the components of such associations are consistent with the dimensions that are typically invoked to account for scene understanding and its neural bases. Using fMRI, we show that non-scene stimuli displaying novel associations across identities or locations recruit putatively scene-selective regions of the human brain (the parahippocampal/lingual region, the retrosplenial complex, and the transverse occipital sulcus/occipital place area). Moreover, we find that the voxel-wise neural patterns arising from these associations are significantly correlated with the neural patterns arising from everyday scenes providing critical evidence whether the same encoding principals underlie both types of processing. These neuroimaging results provide evidence for the hypothesis that the neural representation of scenes is better understood within the broader theoretical framework of associative processing. In addition, the results demonstrate a division of labor that arises across scene-selective regions when processing associations and scenes providing better understanding of the functional roles of each region within the cortical network that mediates scene processing.",
+    "paper_id": "doi:10.1371/journal.pone.0128840",
+    "source_id": "ZDk5RjhFQ0Y4OUY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Machine learning methods for solar radiation forecasting: A review",
+    "year": 2017,
+    "doi": "10.1016/j.renene.2016.12.095",
+    "url": "https://doi.org/10.1016/j.renene.2016.12.095",
+    "authors": [
+      "Cyril Voyant",
+      "Gilles Notton",
+      "Soteris A. Kalogirou",
+      "Marie Laure Nivet",
+      "Christophe Paoli",
+      "Fabrice Motte",
+      "Alexis Fouilloy"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.renene.2016.12.095",
+    "source_id": "ZDlDREdBQkdHQjg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Distilling the Knowledge in a Neural Network",
+    "year": 2015,
+    "doi": "10.48550/arxiv.1503.02531",
+    "url": "https://arxiv.org/abs/1503.02531",
+    "authors": [
+      "Geoffrey E. Hinton",
+      "Oriol Vinyals",
+      "Jay B. Dean"
+    ],
+    "abstract": "A very simple way to improve the performance of almost any machine learning algorithm is to train many different models on the same data and then to average their predictions. Unfortunately, making predictions using a whole ensemble of models is cumbersome and may be too computationally expensive to allow deployment to a large number of users, especially if the individual models are large neural nets. Caruana and his collaborators have shown that it is possible to compress the knowledge in an ensemble into a single model which is much easier to deploy and we develop this approach further using a different compression technique. We achieve some surprising results on MNIST and we show that we can significantly improve the acoustic model of a heavily used commercial system by distilling the knowledge in an ensemble of models into a single model. We also introduce a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse. Unlike a mixture of experts, these specialist models can be trained rapidly and in parallel.",
+    "paper_id": "doi:10.48550/arxiv.1503.02531",
+    "source_id": "ZDhGOThCRDlDRDc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+    "year": 2009,
+    "doi": "10.1109/cvpr14067.2009",
+    "url": "https://doi.org/10.1109/cvpr14067.2009",
+    "authors": [],
+    "abstract": "",
+    "paper_id": "doi:10.1109/cvpr14067.2009",
+    "source_id": "ZEI5Qkc4Qjk3ODk",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "A dendrite method for cluster analysis",
+    "year": 1974,
+    "doi": "10.1080/03610927408827101",
+    "url": "https://doi.org/10.1080/03610927408827101",
+    "authors": [
+      "T. Calinski",
+      "J. Harabasz"
+    ],
+    "abstract": "Abstract A method for identifying clusters of points in a multidimensional Euclidean space is described and its application to taxonomy considered. It reconciles, in a sense, two different approaches to the investigation of the spatial relationships between the points, viz., the agglomerative and the divisive methods. A graph, the shortest dendrite of Florek etal. (1951a), is constructed on a nearest neighbour basis and then divided into clusters by applying the criterion of minimum within cluster sum of squares. This procedure ensures an effective reduction of the number of possible splits. The method may be applied to a dichotomous division, but is perfectly suitable also for a global division into any number of clusters. An informal indicator of the \"best number\" of clusters is suggested. It is a\"variance ratio criterion\" giving some insight into the structure of the points. The method is illustrated by three examples, one of which is original. The results obtained by the dendrite method are compared with those obtained by using the agglomerative method or Ward (1963) and the divisive method of Edwards and Cavalli-Sforza (1965). Keywords: numerical taxonomy cluster analysis minimum variance (WGSS) criterion for optimal grouping approximate grouping procedure shortest dendrite = minimum spanning tree variance ratio criterion for best number of groups",
+    "paper_id": "doi:10.1080/03610927408827101",
+    "source_id": "ZDk3RkNCRkU5OUQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Learning a Unified Classifier Incrementally via Rebalancing",
+    "year": 2019,
+    "doi": "10.1109/cvpr.2019.00092",
+    "url": "https://doi.org/10.1109/cvpr.2019.00092",
+    "authors": [
+      "Saihui Hou",
+      "Xinyu Pan",
+      "Chen Change Loy",
+      "Zilei Wang",
+      "Dahua Lin"
+    ],
+    "abstract": "Conventionally, deep neural networks are trained offline, relying on a large dataset prepared in advance. This paradigm is often challenged in real-world applications, e.g. online services that involve continuous streams of incoming data. Recently, incremental learning receives increasing attention, and is considered as a promising solution to the practical challenges mentioned above. However, it has been observed that incremental learning is subject to a fundamental difficulty -- catastrophic forgetting, namely adapting a model to new data often results in severe performance degradation on previous tasks or classes. Our study reveals that the imbalance between previous and new data is a crucial cause to this problem. In this work, we develop a new framework for incrementally learning a unified classifier, e.g. a classifier that treats both old and new classes uniformly. Specifically, we incorporate three components, cosine normalization, less-forget constraint, and inter-class separation, to mitigate the adverse effects of the imbalance. Experiments show that the proposed method can effectively rebalance the training process, thus obtaining superior performance compared to the existing methods. On CIFAR-100 and ImageNet, our method can reduce the classification errors by more than 6% and 13% respectively, under the incremental setting of 10 phases.",
+    "paper_id": "doi:10.1109/cvpr.2019.00092",
+    "source_id": "ZDlHQkZFQUI3REI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Regularized Evolution for Image Classifier Architecture Search",
+    "year": 2019,
+    "doi": "10.1609/aaai.v33i01.33014780",
+    "url": "https://doi.org/10.1609/aaai.v33i01.33014780",
+    "authors": [
+      "Esteban Real",
+      "Alok Aggarwal",
+      "Yanping Huang",
+      "Quoc V. Le"
+    ],
+    "abstract": "The effort devoted to hand-crafting neural network image classifiers has motivated the use of architecture search to discover them automatically. Although evolutionary algorithms have been repeatedly applied to neural network topologies, the image classifiers thus discovered have remained inferior to human-crafted ones. Here, we evolve an image classifier— AmoebaNet-A—that surpasses hand-designs for the first time. To do this, we modify the tournament selection evolutionary algorithm by introducing an age property to favor the younger genotypes. Matching size, AmoebaNet-A has comparable accuracy to current state-of-the-art ImageNet models discovered with more complex architecture-search methods. Scaled to larger size, AmoebaNet-A sets a new state-of-theart 83.9% top-1 / 96.6% top-5 ImageNet accuracy. In a controlled comparison against a well known reinforcement learning algorithm, we give evidence that evolution can obtain results faster with the same hardware, especially at the earlier stages of the search. This is relevant when fewer compute resources are available. Evolution is, thus, a simple method to effectively discover high-quality architectures.",
+    "paper_id": "doi:10.1609/aaai.v33i01.33014780",
+    "source_id": "ZDlHRENEQ0ZGREU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "An overview of the supervised machine learning methods",
+    "year": 2017,
+    "doi": "10.20544/horizons.b.04.1.17.p05",
+    "url": "https://doi.org/10.20544/horizons.b.04.1.17.p05",
+    "authors": [
+      "Vladimir Nasteski"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.20544/horizons.b.04.1.17.p05",
+    "source_id": "ZDlGR0NHQzhFN0Y",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Reinforcement Learning: A Survey",
+    "year": 1996,
+    "doi": "10.1613/jair.301",
+    "url": "https://doi.org/10.1613/jair.301",
+    "authors": [
+      "Leslie Pack Kaelbling",
+      "Michael L. Littman",
+      "Andrew Moore"
+    ],
+    "abstract": "This paper surveys the field of reinforcement learning from a computer-science perspective. It is written to be accessible to researchers familiar with machine learning. Both the historical basis of the field and a broad selection of current work are summarized. Reinforcement learning is the problem faced by an agent that learns behavior through trial-and-error interactions with a dynamic environment. The work described here has a resemblance to work in psychology, but differs considerably in the details and in the use of the word ``reinforcement.'' The paper discusses central issues of reinforcement learning, including trading off exploration and exploitation, establishing the foundations of the field via Markov decision theory, learning from delayed reinforcement, constructing empirical models to accelerate learning, making use of generalization and hierarchy, and coping with hidden state. It concludes with a survey of some implemented systems and an assessment of the practical utility of current methods for reinforcement learning.",
+    "paper_id": "doi:10.1613/jair.301",
+    "source_id": "ZDk4N0VFOUQ4ODg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Functional lateralization of the medial temporal lobe in novel associative processing during creativity evaluation",
+    "year": 2022,
+    "doi": "10.1093/cercor/bhac129",
+    "url": "https://doi.org/10.1093/cercor/bhac129",
+    "authors": [
+      "Jingyuan Ren",
+      "Furong Huang",
+      "Chuanji Gao",
+      "Jarrod Gott",
+      "Sarah F. Schoch",
+      "Shaozheng Qin",
+      "Martin Dresler",
+      "Jing Luo"
+    ],
+    "abstract": "Although hemispheric lateralization of creativity has been a longstanding topic of debate, the underlying neurocognitive mechanism remains poorly understood. Here we designed 2 types of novel stimuli-\"novel useful and novel useless,\" adapted from \"familiar useful\" designs taken from daily life-to demonstrate how the left and right medial temporal lobe (MTL) respond to novel designs of different usefulness. Taking the \"familiar useful\" design as a baseline, we found that the right MTL showed increased activation in response to \"novel useful\" designs, followed by \"novel useless\" ones, while the left MTL only showed increased activation in response to \"novel useful\" designs. Calculating an asymmetry index suggests that usefulness processing is predominant in the left MTL, whereas the right MTL is predominantly involved in novelty processing. Moreover, the left parahippocampal gyrus (PHG) showed stronger functional connectivity with the anterior cingulate cortex when responding to \"novel useless\" designs. In contrast, the right PHG showed stronger connectivity with the amygdala, midbrain, and hippocampus. Critically, multivoxel representational similarity analyses revealed that the left MTL was more effective than the right MTL at distinguishing the usefulness differences in novel stimuli, while representational patterns in the left PHG positively predicted the post-behavior evaluation of \"truly creative\" products. These findings suggest an apparent dissociation of the left and right MTL in integrating the novelty and usefulness information and novel associative processing during creativity evaluation, respectively. Our results provide novel insights into a longstanding and controversial question in creativity research by demonstrating functional lateralization of the MTL in processing novel associations.",
+    "paper_id": "doi:10.1093/cercor/bhac129",
+    "source_id": "ZEI5OTdGQjhCRTk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Maximum Classifier Discrepancy for Unsupervised Domain Adaptation",
+    "year": 2018,
+    "doi": "10.1109/cvpr.2018.00392",
+    "url": "https://doi.org/10.1109/cvpr.2018.00392",
+    "authors": [
+      "Kuniaki Saito",
+      "Kohei Watanabe",
+      "Yoshitaka Ushiku",
+      "Tatsuya Harada"
+    ],
+    "abstract": "In this work, we present a method for unsupervised domain adaptation. Many adversarial learning methods train domain classifier networks to distinguish the features as either a source or target and train a feature generator network to mimic the discriminator. Two problems exist with these methods. First, the domain classifier only tries to distinguish the features as a source or target and thus does not consider task-specific decision boundaries between classes. Therefore, a trained generator can generate ambiguous features near class boundaries. Second, these methods aim to completely match the feature distributions between different domains, which is difficult because of each domain's characteristics. To solve these problems, we introduce a new approach that attempts to align distributions of source and target by utilizing the task-specific decision boundaries. We propose to maximize the discrepancy between two classifiers' outputs to detect target samples that are far from the support of the source. A feature generator learns to generate target features near the support to minimize the discrepancy. Our method outperforms other methods on several datasets of image classification and semantic segmentation. The codes are available at https://github.com/mil-tokyo/MCD_DA.",
+    "paper_id": "doi:10.1109/cvpr.2018.00392",
+    "source_id": "ZDlHRDlERkU5RUM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "From explanations to feature selection: assessing SHAP values as feature selection mechanism",
+    "year": 2020,
+    "doi": "10.1109/sibgrapi51738.2020.00053",
+    "url": "https://doi.org/10.1109/sibgrapi51738.2020.00053",
+    "authors": [
+      "Wilson E. Marcílio-Jr",
+      "Danilo Medeiros Eler"
+    ],
+    "abstract": "Explainability has become one of the most discussed topics in machine learning research in recent years, and although a lot of methodologies that try to provide explanations to black-box models have been proposed to address such an issue, little discussion has been made on the pre-processing steps involving the pipeline of development of machine learning solutions, such as feature selection. In this work, we evaluate a game-theoretic approach used to explain the output of any machine learning model, SHAP, as a feature selection mechanism. In the experiments, we show that besides being able to explain the decisions of a model, it achieves better results than three commonly used feature selection algorithms.",
+    "paper_id": "doi:10.1109/sibgrapi51738.2020.00053",
+    "source_id": "ZEE4N0dBREdHOUY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Stability of feature selection algorithm: A review",
+    "year": 2019,
+    "doi": "10.1016/j.jksuci.2019.06.012",
+    "url": "https://doi.org/10.1016/j.jksuci.2019.06.012",
+    "authors": [
+      "Utkarsh Mahadeo Khaire",
+      "R. Dhanalakshmi"
+    ],
+    "abstract": "Feature selection technique is a knowledge discovery tool which provides an understanding of the problem through the analysis of the most relevant features. Feature selection aims at building better classifier by listing significant features which also helps in reducing computational overload. Due to existing high throughput technologies and their recent advancements are resulting in high dimensional data due to which feature selection is being treated as handy and mandatory in such datasets. This actually questions the interpretability and stability of traditional feature selection algorithms. The high correlation in features frequently produces multiple equally optimal signatures, which makes traditional feature selection method unstable and thus leading to instability which reduces the confidence of selected features. Stability is the robustness of the feature preferences it produces to perturbation of training samples. Stability indicates the reproducibility power of the feature selection method. High stability of the feature selection algorithm is equally important as the high classification accuracy when evaluating feature selection performance. In this paper, we provide an overview of feature selection techniques and instability of the feature selection algorithm. We also present some of the solutions which can handle the different source of instability.",
+    "paper_id": "doi:10.1016/j.jksuci.2019.06.012",
+    "source_id": "ZDlHQ0NEODk5QUQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Multivariate Statistical Machine Learning Methods for Genomic Prediction",
+    "year": 2022,
+    "doi": "10.1007/978-3-030-89010-0",
+    "url": "https://doi.org/10.1007/978-3-030-89010-0",
+    "authors": [
+      "Osval A. Montesinos‐López",
+      "Abelardo Montesinos‐López",
+      "José Crossa"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-030-89010-0",
+    "source_id": "ZEI5N0Q4RDc3OUQ",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Deep Reinforcement Learning: A Brief Survey",
+    "year": 2017,
+    "doi": "10.1109/msp.2017.2743240",
+    "url": "https://doi.org/10.1109/msp.2017.2743240",
+    "authors": [
+      "Kai Arulkumaran",
+      "Marc Peter Deisenroth",
+      "Miles Brundage",
+      "Anil A. Bharath"
+    ],
+    "abstract": "Deep reinforcement learning is poised to revolutionise the field of AI and represents a step towards building autonomous systems with a higher level understanding of the visual world. Currently, deep learning is enabling reinforcement learning to scale to problems that were previously intractable, such as learning to play video games directly from pixels. Deep reinforcement learning algorithms are also applied to robotics, allowing control policies for robots to be learned directly from camera inputs in the real world. In this survey, we begin with an introduction to the general field of reinforcement learning, then progress to the main streams of value-based and policy-based methods. Our survey will cover central algorithms in deep reinforcement learning, including the deep $Q$-network, trust region policy optimisation, and asynchronous advantage actor-critic. In parallel, we highlight the unique advantages of deep neural networks, focusing on visual understanding via reinforcement learning. To conclude, we describe several current areas of research within the field.",
+    "paper_id": "doi:10.1109/msp.2017.2743240",
+    "source_id": "ZEE4NzdFRkc5Rjc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "A guide to machine learning for biologists",
+    "year": 2021,
+    "doi": "10.1038/s41580-021-00407-0",
+    "url": "https://doi.org/10.1038/s41580-021-00407-0",
+    "authors": [
+      "Joe G. Greener",
+      "Shaun M. Kandathil",
+      "Lewis Moffat",
+      "David T. Jones"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s41580-021-00407-0",
+    "source_id": "ZEE5NzdFN0VBQkE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Statistics versus machine learning",
+    "year": 2018,
+    "doi": "10.1038/nmeth.4642",
+    "url": "https://doi.org/10.1038/nmeth.4642",
+    "authors": [
+      "Danilo Bzdok",
+      "Naomi Altman",
+      "Martin Krzywinski"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nmeth.4642",
+    "source_id": "ZDlFRzlHOEc5RkU",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "A Comprehensive Review of Dimensionality Reduction Techniques for Feature Selection and Feature Extraction",
+    "year": 2020,
+    "doi": "10.38094/jastt1224",
+    "url": "https://doi.org/10.38094/jastt1224",
+    "authors": [
+      "Rizgar R. Zebari",
+      "Adnan Mohsin Abdulazeez",
+      "Diyar Qader Zeebaree",
+      "Dilovan Assad Zebari",
+      "Jwan Najeeb Saeed"
+    ],
+    "abstract": "Due to sharp increases in data dimensions, working on every data mining or machine learning (ML) task requires more efficient techniques to get the desired results. Therefore, in recent years, researchers have proposed and developed many methods and techniques to reduce the high dimensions of data and to attain the required accuracy. To ameliorate the accuracy of learning features as well as to decrease the training time dimensionality reduction is used as a pre-processing step, which can eliminate irrelevant data, noise, and redundant features. Dimensionality reduction (DR) has been performed based on two main methods, which are feature selection (FS) and feature extraction (FE). FS is considered an important method because data is generated continuously at an ever-increasing rate; some serious dimensionality problems can be reduced with this method, such as decreasing redundancy effectively, eliminating irrelevant data, and ameliorating result comprehensibility. Moreover, FE transacts with the problem of finding the most distinctive, informative, and decreased set of features to ameliorate the efficiency of both the processing and storage of data. This paper offers a comprehensive approach to FS and FE in the scope of DR. Moreover, the details of each paper, such as used algorithms/approaches, datasets, classifiers, and achieved results are comprehensively analyzed and summarized. Besides, a systematic discussion of all of the reviewed methods to highlight authors' trends, determining the method(s) has been done, which significantly reduced computational time, and selecting the most accurate classifiers. As a result, the different types of both methods have been discussed and analyzed the findings.",
+    "paper_id": "doi:10.38094/jastt1224",
+    "source_id": "ZEE3OUJBQUFHQTk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Empirical Asset Pricing via Machine Learning",
+    "year": 2020,
+    "doi": "10.1093/rfs/hhaa009",
+    "url": "https://doi.org/10.1093/rfs/hhaa009",
+    "authors": [
+      "Shihao Gu",
+      "Bryan Kelly",
+      "Dacheng Xiu"
+    ],
+    "abstract": "Abstract We perform a comparative analysis of machine learning methods for the canonical problem of empirical asset pricing: measuring asset risk premiums. We demonstrate large economic gains to investors using machine learning forecasts, in some cases doubling the performance of leading regression-based strategies from the literature. We identify the best-performing methods (trees and neural networks) and trace their predictive gains to allowing nonlinear predictor interactions missed by other methods. All methods agree on the same set of dominant predictive signals, a set that includes variations on momentum, liquidity, and volatility. Authors have furnished an Internet Appendix, which is available on the Oxford University Press Web site next to the link to the final published paper online.",
+    "paper_id": "doi:10.1093/rfs/hhaa009",
+    "source_id": "ZEI5N0NDQUdHQkY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning in Medicine",
+    "year": 2015,
+    "doi": "10.1161/circulationaha.115.001593",
+    "url": "https://doi.org/10.1161/circulationaha.115.001593",
+    "authors": [
+      "Rahul C. Deo"
+    ],
+    "abstract": "Spurred by advances in processing power, memory, storage, and an unprecedented wealth of data, computers are being asked to tackle increasingly complex learning tasks, often with astonishing success. Computers have now mastered a popular variant of poker, learned the laws of physics from experimental data, and become experts in video games - tasks that would have been deemed impossible not too long ago. In parallel, the number of companies centered on applying complex data analysis to varying industries has exploded, and it is thus unsurprising that some analytic companies are turning attention to problems in health care. The purpose of this review is to explore what problems in medicine might benefit from such learning approaches and use examples from the literature to introduce basic concepts in machine learning. It is important to note that seemingly large enough medical data sets and adequate learning algorithms have been available for many decades, and yet, although there are thousands of papers applying machine learning algorithms to medical data, very few have contributed meaningfully to clinical care. This lack of impact stands in stark contrast to the enormous relevance of machine learning to many other industries. Thus, part of my effort will be to identify what obstacles there may be to changing the practice of medicine through statistical learning approaches, and discuss how these might be overcome.",
+    "paper_id": "doi:10.1161/circulationaha.115.001593",
+    "source_id": "ZDk4RUVGRTdDREM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Water quality prediction using machine learning methods",
+    "year": 2018,
+    "doi": "10.2166/wqrj.2018.025",
+    "url": "https://doi.org/10.2166/wqrj.2018.025",
+    "authors": [
+      "Amir Hamzeh Haghiabi",
+      "Ali Nasrolahi",
+      "Abbas Parsaie"
+    ],
+    "abstract": "Abstract This study investigates the performance of artificial intelligence techniques including artificial neural network (ANN), group method of data handling (GMDH) and support vector machine (SVM) for predicting water quality components of Tireh River located in the southwest of Iran. To develop the ANN and SVM, different types of transfer and kernel functions were tested, respectively. Reviewing the results of ANN and SVM indicated that both models have suitable performance for predicting water quality components. During the process of development of ANN and SVM, it was found that tansig and RBF as transfer and kernel functions have the best performance among the tested functions. Comparison of outcomes of GMDH model with other applied models shows that although this model has acceptable performance for predicting the components of water quality, its accuracy is slightly less than ANN and SVM. The evaluation of the accuracy of the applied models according to the error indexes declared that SVM was the most accurate model. Examining the results of the models showed that all of them had some over-estimation properties. By evaluating the results of the models based on the DDR index, it was found that the lowest DDR value was related to the performance of the SVM model.",
+    "paper_id": "doi:10.2166/wqrj.2018.025",
+    "source_id": "ZDlFRkM4N0E5QkQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning Methods in Drug Discovery",
+    "year": 2020,
+    "doi": "10.3390/molecules25225277",
+    "url": "https://doi.org/10.3390/molecules25225277",
+    "authors": [
+      "Lauv Patel",
+      "Tripti Shukla",
+      "Xiuzhen Huang",
+      "David W. Ussery",
+      "Shanzhi Wang"
+    ],
+    "abstract": "The advancements of information technology and related processing techniques have created a fertile base for progress in many scientific fields and industries. In the fields of drug discovery and development, machine learning techniques have been used for the development of novel drug candidates. The methods for designing drug targets and novel drug discovery now routinely combine machine learning and deep learning algorithms to enhance the efficiency, efficacy, and quality of developed outputs. The generation and incorporation of big data, through technologies such as high-throughput screening and high through-put computational analysis of databases used for both lead and target discovery, has increased the reliability of the machine learning and deep learning incorporated techniques. The use of these virtual screening and encompassing online information has also been highlighted in developing lead synthesis pathways. In this review, machine learning and deep learning algorithms utilized in drug discovery and associated techniques will be discussed. The applications that produce promising results and methods will be reviewed.",
+    "paper_id": "doi:10.3390/molecules25225277",
+    "source_id": "ZEE3R0c5Qzk5RUE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Proceedings of IEEE Conference on Computer Vision and Pattern Recognition",
+    "year": 1993,
+    "doi": "10.1109/cvpr.1993.341010",
+    "url": "https://doi.org/10.1109/cvpr.1993.341010",
+    "authors": [],
+    "abstract": "",
+    "paper_id": "doi:10.1109/cvpr.1993.341010",
+    "source_id": "ZEI5QUJDQzlBRkM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Optimising forecasting models for inventory planning",
+    "year": 2019,
+    "doi": "10.1016/j.ijpe.2019.107597",
+    "url": "https://doi.org/10.1016/j.ijpe.2019.107597",
+    "authors": [
+      "Nikolaos Kourentzes",
+      "Juan R. Trapero",
+      "Devon K. Barrow"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.ijpe.2019.107597",
+    "source_id": "ZDlHNzc3QUQ3RkU",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Explainable AI: A Review of Machine Learning Interpretability Methods",
+    "year": 2020,
+    "doi": "10.3390/e23010018",
+    "url": "https://doi.org/10.3390/e23010018",
+    "authors": [
+      "Pantelis Linardatos",
+      "Vasilis Papastefanopoulos",
+      "Sotiris Kotsiantis"
+    ],
+    "abstract": "Recent advances in artificial intelligence (AI) have led to its widespread industrial adoption, with machine learning systems demonstrating superhuman performance in a significant number of tasks. However, this surge in performance, has often been achieved through increased model complexity, turning such systems into “black box” approaches and causing uncertainty regarding the way they operate and, ultimately, the way that they come to decisions. This ambiguity has made it problematic for machine learning systems to be adopted in sensitive yet critical domains, where their value could be immense, such as healthcare. As a result, scientific interest in the field of Explainable Artificial Intelligence (XAI), a field that is concerned with the development of new methods that explain and interpret machine learning models, has been tremendously reignited over recent years. This study focuses on machine learning interpretability methods; more specifically, a literature review and taxonomy of these methods are presented, as well as links to their programming implementations, in the hope that this survey would serve as a reference point for both theorists and practitioners.",
+    "paper_id": "doi:10.3390/e23010018",
+    "source_id": "ZEE4OEQ5RkQ4N0I",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Cluster Quality Analysis Using Silhouette Score",
+    "year": 2020,
+    "doi": "10.1109/dsaa49011.2020.00096",
+    "url": "https://doi.org/10.1109/dsaa49011.2020.00096",
+    "authors": [
+      "Ketan Shahapure",
+      "Charles Nicholas"
+    ],
+    "abstract": "Clustering is an important phase in data mining. Selecting the number of clusters in a clustering algorithm, e.g. choosing the best value of k in the various k-means algorithms [1], can be difficult. We studied the use of silhouette scores and scatter plots to suggest, and then validate, the number of clusters we specified in running the k-means clustering algorithm on two publicly available data sets. Scikit-learn's [4] silhouette score method, which is a measure of the quality of a cluster, was used to find the mean silhouette co-efficient of all the samples for different number of clusters. The highest silhouette score indicates the optimal number of clusters. We present several instances of utilizing the silhouette score to determine the best value of k for those data sets.",
+    "paper_id": "doi:10.1109/dsaa49011.2020.00096",
+    "source_id": "ZEE4ODdCQUNER0I",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Relief-based feature selection: Introduction and review",
+    "year": 2018,
+    "doi": "10.1016/j.jbi.2018.07.014",
+    "url": "https://doi.org/10.1016/j.jbi.2018.07.014",
+    "authors": [
+      "Ryan J. Urbanowicz",
+      "Melissa Meeker",
+      "William La Cava",
+      "Randal S. Olson",
+      "Jason H. Moore"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.jbi.2018.07.014",
+    "source_id": "ZDlHREI5RUZFRUM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Pattern Recognition and Machine Learning",
+    "year": 2007,
+    "doi": "10.1108/03684920710743466",
+    "url": "https://doi.org/10.1108/03684920710743466",
+    "authors": [
+      "W.R. Howard"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1108/03684920710743466",
+    "source_id": "ZDhENzhFR0NEODg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Physics-informed machine learning",
+    "year": 2021,
+    "doi": "10.1038/s42254-021-00314-5",
+    "url": "https://doi.org/10.1038/s42254-021-00314-5",
+    "authors": [
+      "George Em Karniadakis",
+      "Ioannis G. Kevrekidis",
+      "Lu Lu",
+      "Paris Perdikaris",
+      "Sifan Wang",
+      "Liu Yang"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s42254-021-00314-5",
+    "source_id": "ZEE4REFHR0FERjg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Human-level control through deep reinforcement learning",
+    "year": 2015,
+    "doi": "10.1038/nature14236",
+    "url": "https://doi.org/10.1038/nature14236",
+    "authors": [
+      "Volodymyr Mnih",
+      "Koray Kavukcuoglu",
+      "David Silver",
+      "Andrei A. Rusu",
+      "Joel Veness",
+      "Marc G. Bellemare",
+      "Alex Graves",
+      "Martin Riedmiller",
+      "Andreas Fidjeland",
+      "Georg Ostrovski",
+      "Stig Petersen",
+      "Charles Beattie",
+      "Amir Sadik",
+      "Ioannis Antonoglou",
+      "Helen King",
+      "Dharshan Kumaran",
+      "Daan Wierstra",
+      "Shane Legg",
+      "Demis Hassabis"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nature14236",
+    "source_id": "ZDk4QkNBQUc5N0U",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Statistical power for cluster analysis",
+    "year": 2022,
+    "doi": "10.1186/s12859-022-04675-1",
+    "url": "https://doi.org/10.1186/s12859-022-04675-1",
+    "authors": [
+      "Edwin S. Dalmaijer",
+      "Camilla L. Nord",
+      "Duncan E. Astle"
+    ],
+    "abstract": "Cluster algorithms are gaining in popularity in biomedical research due to their compelling ability to identify discrete subgroups in data, and their increasing accessibility in mainstream software. While guidelines exist for algorithm selection and outcome evaluation, there are no firmly established ways of computing a priori statistical power for cluster analysis. Here, we estimated power and classification accuracy for common analysis pipelines through simulation. We systematically varied subgroup size, number, separation (effect size), and covariance structure. We then subjected generated datasets to dimensionality reduction approaches (none, multi-dimensional scaling, or uniform manifold approximation and projection) and cluster algorithms (k-means, agglomerative hierarchical clustering with Ward or average linkage and Euclidean or cosine distance, HDBSCAN). Finally, we directly compared the statistical power of discrete (k-means), \"fuzzy\" (c-means), and finite mixture modelling approaches (which include latent class analysis and latent profile analysis).We found that clustering outcomes were driven by large effect sizes or the accumulation of many smaller effects across features, and were mostly unaffected by differences in covariance structure. Sufficient statistical power was achieved with relatively small samples (N = 20 per subgroup), provided cluster separation is large (Δ = 4). Finally, we demonstrated that fuzzy clustering can provide a more parsimonious and powerful alternative for identifying separable multivariate normal distributions, particularly those with slightly lower centroid separation (Δ = 3).Traditional intuitions about statistical power only partially apply to cluster analysis: increasing the number of participants above a sufficient sample size did not improve power, but effect size was crucial. Notably, for the popular dimensionality reduction and clustering algorithms tested here, power was only satisfactory for relatively large effect sizes (clear separation between subgroups). Fuzzy clustering provided higher power in multivariate normal distributions. Overall, we recommend that researchers (1) only apply cluster analysis when large subgroup separation is expected, (2) aim for sample sizes of N = 20 to N = 30 per expected subgroup, (3) use multi-dimensional scaling to improve cluster separation, and (4) use fuzzy clustering or mixture modelling approaches that are more powerful and more parsimonious with partially overlapping multivariate normal distributions.",
+    "paper_id": "doi:10.1186/s12859-022-04675-1",
+    "source_id": "ZEE3N0U3QUQ4OUY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "On hyperparameter optimization of machine learning algorithms: Theory and practice",
+    "year": 2020,
+    "doi": "10.1016/j.neucom.2020.07.061",
+    "url": "https://doi.org/10.1016/j.neucom.2020.07.061",
+    "authors": [
+      "Li Yang",
+      "Abdallah Shami"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neucom.2020.07.061",
+    "source_id": "ZEE3QkM3N0JDQTk",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Linking major depression and the neural substrates of associative processing",
+    "year": 2016,
+    "doi": "10.3758/s13415-016-0449-9",
+    "url": "https://doi.org/10.3758/s13415-016-0449-9",
+    "authors": [
+      "Eiran Vadim Harel",
+      "Robert L. Tennyson",
+      "Maurizio Fava",
+      "Moshe Bar"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.3758/s13415-016-0449-9",
+    "source_id": "ZDlDODlCR0dBQ0Q",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Quantum machine learning",
+    "year": 2017,
+    "doi": "10.1038/nature23474",
+    "url": "https://doi.org/10.1038/nature23474",
+    "authors": [
+      "Jacob Biamonte",
+      "Péter Wittek",
+      "Nicola Pancotti",
+      "Patrick Rebentrost",
+      "Nathan Wiebe",
+      "Seth Lloyd"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nature23474",
+    "source_id": "ZDlDQ0dBR0JCOEY",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Electrical load forecasting models: A critical systematic review",
+    "year": 2017,
+    "doi": "10.1016/j.scs.2017.08.009",
+    "url": "https://doi.org/10.1016/j.scs.2017.08.009",
+    "authors": [
+      "Corentin Kuster",
+      "Yacine Rezgui",
+      "Monjur Mourshed"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.scs.2017.08.009",
+    "source_id": "ZDlFQkI4N0RFRkI",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Machine learning for alloys",
+    "year": 2021,
+    "doi": "10.1038/s41578-021-00340-w",
+    "url": "https://doi.org/10.1038/s41578-021-00340-w",
+    "authors": [
+      "Gus L. W. Hart",
+      "Tim Mueller",
+      "Cormac Toher",
+      "Stefano Curtarolo"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s41578-021-00340-w",
+    "source_id": "ZEE4RkFFREVEQUc",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Machine learning: Trends, perspectives, and prospects",
+    "year": 2015,
+    "doi": "10.1126/science.aaa8415",
+    "url": "https://doi.org/10.1126/science.aaa8415",
+    "authors": [
+      "Michael I. Jordan",
+      "Tom M. Mitchell"
+    ],
+    "abstract": "Machine learning addresses the question of how to build computers that improve automatically through experience. It is one of today’s most rapidly growing technical fields, lying at the intersection of computer science and statistics, and at the core of artificial intelligence and data science. Recent progress in machine learning has been driven both by the development of new learning algorithms and theory and by the ongoing explosion in the availability of online data and low-cost computation. The adoption of data-intensive machine-learning methods can be found throughout science, technology and commerce, leading to more evidence-based decision-making across many walks of life, including health care, manufacturing, education, financial modeling, policing, and marketing.",
+    "paper_id": "doi:10.1126/science.aaa8415",
+    "source_id": "ZDhHNzhEOERDR0I",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Pattern Recognition and Machine Learning",
+    "year": 2006,
+    "doi": "10.1007/978-0-387-45528-0",
+    "url": "https://doi.org/10.1007/978-0-387-45528-0",
+    "authors": [],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-0-387-45528-0",
+    "source_id": "ZEI5ODlGREFHRkM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Learning from Failure: De-biasing Classifier from Biased Classifier",
+    "year": 2020,
+    "doi": "",
+    "url": "https://papers.nips.cc/paper/2020/file/eddc3427c5d77843c2253f1e799fe933-Paper.pdf",
+    "authors": [
+      "Jun Hyun Nam",
+      "Hyuntak Cha",
+      "Sungsoo Ahn",
+      "Jaeho Lee",
+      "Jinwoo Shin"
+    ],
+    "abstract": "",
+    "paper_id": "id:ZEE3R0ZDOUY3Qjc",
+    "source_id": "ZEE3R0ZDOUY3Qjc",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Classifier-Free Diffusion Guidance",
+    "year": 2022,
+    "doi": "10.48550/arxiv.2207.12598",
+    "url": "https://arxiv.org/abs/2207.12598",
+    "authors": [
+      "Jonathan Ho",
+      "Tim Salimans"
+    ],
+    "abstract": "Classifier guidance is a recently introduced method to trade off mode coverage and sample fidelity in conditional diffusion models post training, in the same spirit as low temperature sampling or truncation in other types of generative models. Classifier guidance combines the score estimate of a diffusion model with the gradient of an image classifier and thereby requires training an image classifier separate from the diffusion model. It also raises the question of whether guidance can be performed without a classifier. We show that guidance can be indeed performed by a pure generative model without such a classifier: in what we call classifier-free guidance, we jointly train a conditional and an unconditional diffusion model, and we combine the resulting conditional and unconditional score estimates to attain a trade-off between sample quality and diversity similar to that obtained using classifier guidance.",
+    "paper_id": "doi:10.48550/arxiv.2207.12598",
+    "source_id": "ZEI5RkY3R0dEREQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Data processing strategies in wind energy forecasting models and applications: A comprehensive review",
+    "year": 2019,
+    "doi": "10.1016/j.apenergy.2019.04.188",
+    "url": "https://doi.org/10.1016/j.apenergy.2019.04.188",
+    "authors": [
+      "Hui Liu",
+      "Chao Chen"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.apenergy.2019.04.188",
+    "source_id": "ZDlHQkJCRkU4QTg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Stable-Baselines3: Reliable Reinforcement Learning Implementations",
+    "year": 2021,
+    "doi": "",
+    "url": "https://jmlr.org/papers/volume22/20-1364/20-1364.pdf",
+    "authors": [
+      "Antonin Raffin",
+      "Ashley Hill",
+      "Adam Gleave",
+      "Anssi Kanervisto",
+      "Maximilian Ernestus",
+      "Noah Dormann"
+    ],
+    "abstract": "",
+    "paper_id": "id:ZEE5OERFRTlCREU",
+    "source_id": "ZEE5OERFRTlCREU",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Machine learning methods for better water quality prediction",
+    "year": 2019,
+    "doi": "10.1016/j.jhydrol.2019.124084",
+    "url": "https://doi.org/10.1016/j.jhydrol.2019.124084",
+    "authors": [
+      "Ali Najah Ahmed",
+      "Faridah Othman",
+      "Haitham Abdulmohsin Afan",
+      "Rusul Khaleel Ibrahim",
+      "Chow Ming Fai",
+      "Md. Shabbir Hossain",
+      "Mohammad Ehteram",
+      "Ahmed El‐Shafie"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.jhydrol.2019.124084",
+    "source_id": "ZDlHRTdGQUM3QUY",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+    "year": 2021,
+    "doi": "10.1007/s42979-021-00592-x",
+    "url": "https://doi.org/10.1007/s42979-021-00592-x",
+    "authors": [
+      "Iqbal H. Sarker"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s42979-021-00592-x",
+    "source_id": "ZEE4QUM3OUZFN0E",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json",
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 1
+      },
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Feature Selection with the<b>Boruta</b>Package",
+    "year": 2010,
+    "doi": "10.18637/jss.v036.i11",
+    "url": "https://doi.org/10.18637/jss.v036.i11",
+    "authors": [
+      "Miron B. Kursa",
+      "Witold R. Rudnicki"
+    ],
+    "abstract": "This article describes a <b>R</b> package <b>Boruta</b>, implementing a novel feature selection algorithm for finding emph{all relevant variables}. The algorithm is designed as a wrapper around a Random Forest classification algorithm. It iteratively removes the features which are proved by a statistical test to be less relevant than random probes. The <b>Boruta</b> package provides a convenient interface to the algorithm. The short description of the algorithm and examples of its application are presented.",
+    "paper_id": "doi:10.18637/jss.v036.i11",
+    "source_id": "ZDk4Q0RERENGR0Q",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Rhythmic coordination of hippocampal neurons during associative memory processing",
+    "year": 2016,
+    "doi": "10.7554/elife.09849",
+    "url": "https://doi.org/10.7554/elife.09849",
+    "authors": [
+      "Lara M. Rangel",
+      "Jon W. Rueckemann",
+      "Pamela D. Rivière",
+      "Katherine R. Keefe",
+      "Blake Porter",
+      "Ian Heimbuch",
+      "Carl H Budlong",
+      "Howard Eichenbaum"
+    ],
+    "abstract": "Hippocampal oscillations are dynamic, with unique oscillatory frequencies present during different behavioral states. To examine the extent to which these oscillations reflect neuron engagement in distinct local circuit processes that are important for memory, we recorded single cell and local field potential activity from the CA1 region of the hippocampus as rats performed a context-guided odor-reward association task. We found that theta (4–12 Hz), beta (15–35 Hz), low gamma (35–55 Hz), and high gamma (65–90 Hz) frequencies exhibited dynamic amplitude profiles as rats sampled odor cues. Interneurons and principal cells exhibited unique engagement in each of the four rhythmic circuits in a manner that related to successful performance of the task. Moreover, principal cells coherent to each rhythm differentially represented task dimensions. These results demonstrate that distinct processing states arise from the engagement of rhythmically identifiable circuits, which have unique roles in organizing task-relevant processing in the hippocampus.",
+    "paper_id": "doi:10.7554/elife.09849",
+    "source_id": "ZDk5QUZGQzhHRUM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "A review on COVID-19 forecasting models",
+    "year": 2021,
+    "doi": "10.1007/s00521-020-05626-8",
+    "url": "https://doi.org/10.1007/s00521-020-05626-8",
+    "authors": [
+      "Iman Rahimi",
+      "Chen Fang",
+      "Amir H. Gandomi"
+    ],
+    "abstract": "The novel coronavirus (COVID-19) has spread to more than 200 countries worldwide, leading to more than 36 million confirmed cases as of October 10, 2020. As such, several machine learning models that can forecast the outbreak globally have been released. This work presents a review and brief analysis of the most important machine learning forecasting models against COVID-19. The work presented in this study possesses two parts. In the first section, a detailed scientometric analysis presents an influential tool for bibliometric analyses, which were performed on COVID-19 data from the Scopus and Web of Science databases. For the above-mentioned analysis, keywords and subject areas are addressed, while the classification of machine learning forecasting models, criteria evaluation, and comparison of solution approaches are discussed in the second section of the work. The conclusion and discussion are provided as the final sections of this study.",
+    "paper_id": "doi:10.1007/s00521-020-05626-8",
+    "source_id": "ZEE4OENGR0JCQTk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Selecting critical features for data classification based on machine learning methods",
+    "year": 2020,
+    "doi": "10.1186/s40537-020-00327-4",
+    "url": "https://doi.org/10.1186/s40537-020-00327-4",
+    "authors": [
+      "Rung-Ching Chen",
+      "Christine Dewi",
+      "Su-Wen Huang",
+      "Rezzy Eko Caraka"
+    ],
+    "abstract": "Abstract Feature selection becomes prominent, especially in the data sets with many variables and features. It will eliminate unimportant variables and improve the accuracy as well as the performance of classification. Random Forest has emerged as a quite useful algorithm that can handle the feature selection issue even with a higher number of variables. In this paper, we use three popular datasets with a higher number of variables (Bank Marketing, Car Evaluation Database, Human Activity Recognition Using Smartphones) to conduct the experiment. There are four main reasons why feature selection is essential. First, to simplify the model by reducing the number of parameters, next to decrease the training time, to reduce overfilling by enhancing generalization, and to avoid the curse of dimensionality. Besides, we evaluate and compare each accuracy and performance of the classification model, such as Random Forest (RF), Support Vector Machines (SVM), K-Nearest Neighbors (KNN), and Linear Discriminant Analysis (LDA). The highest accuracy of the model is the best classifier. Practically, this paper adopts Random Forest to select the important feature in classification. Our experiments clearly show the comparative study of the RF algorithm from different perspectives. Furthermore, we compare the result of the dataset with and without essential features selection by RF methods varImp(), Boruta, and Recursive Feature Elimination (RFE) to get the best percentage accuracy and kappa. Experimental results demonstrate that Random Forest achieves a better performance in all experiment groups.",
+    "paper_id": "doi:10.1186/s40537-020-00327-4",
+    "source_id": "ZEE3QkJGQ0FDOUY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Feature selection in machine learning: A new perspective",
+    "year": 2018,
+    "doi": "10.1016/j.neucom.2017.11.077",
+    "url": "https://doi.org/10.1016/j.neucom.2017.11.077",
+    "authors": [
+      "Jie Cai",
+      "Jiawei Luo",
+      "Shulin Wang",
+      "Sheng Yang"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neucom.2017.11.077",
+    "source_id": "ZDlFRzhBOENERUM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Fundamentals of Recurrent Neural Network (RNN) and Long Short-Term Memory (LSTM) network",
+    "year": 2020,
+    "doi": "10.1016/j.physd.2019.132306",
+    "url": "https://doi.org/10.1016/j.physd.2019.132306",
+    "authors": [
+      "A. Sherstinsky"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.physd.2019.132306",
+    "source_id": "ZDlGRkM4R0NBQkY",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "A Survey on Bias and Fairness in Machine Learning",
+    "year": 2021,
+    "doi": "10.1145/3457607",
+    "url": "https://doi.org/10.1145/3457607",
+    "authors": [
+      "Ninareh Mehrabi",
+      "Fred Morstatter",
+      "Nripsuta Ani Saxena",
+      "Kristina Lerman",
+      "Aram Galstyan"
+    ],
+    "abstract": "With the widespread use of artificial intelligence (AI) systems and applications in our everyday lives, accounting for fairness has gained significant importance in designing and engineering of such systems. AI systems can be used in many sensitive environments to make important and life-changing decisions; thus, it is crucial to ensure that these decisions do not reflect discriminatory behavior toward certain groups or populations. More recently some work has been developed in traditional machine learning and deep learning that address such challenges in different subdomains. With the commercialization of these systems, researchers are becoming more aware of the biases that these applications can contain and are attempting to address them. In this survey, we investigated different real-world applications that have shown biases in various ways, and we listed different sources of biases that can affect AI applications. We then created a taxonomy for fairness definitions that machine learning researchers have defined to avoid the existing bias in AI systems. In addition to that, we examined different domains and subdomains in AI showing what researchers have observed with regard to unfair outcomes in the state-of-the-art methods and ways they have tried to address them. There are still many future directions and solutions that can be taken to mitigate the problem of bias in AI systems. We are hoping that this survey will motivate researchers to tackle these issues in the near future by observing existing work in their respective fields.",
+    "paper_id": "doi:10.1145/3457607",
+    "source_id": "ZEE4RjhCOEJGOTc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "iCaRL: Incremental Classifier and Representation Learning",
+    "year": 2017,
+    "doi": "10.1109/cvpr.2017.587",
+    "url": "https://doi.org/10.1109/cvpr.2017.587",
+    "authors": [
+      "Sylvestre-Alvise Rebuffi",
+      "Alexander Kolesnikov",
+      "Georg Sperl",
+      "Christoph H. Lampert"
+    ],
+    "abstract": "A major open problem on the road to artificial intelligence is the development of incrementally learning systems that learn about more and more concepts over time from a stream of data. In this work, we introduce a new training strategy, iCaRL, that allows learning in such a class-incremental way: only the training data for a small number of classes has to be present at the same time and new classes can be added progressively. iCaRL learns strong classifiers and a data representation simultaneously. This distinguishes it from earlier works that were fundamentally limited to fixed data representations and therefore incompatible with deep learning architectures. We show by experiments on CIFAR-100 and ImageNet ILSVRC 2012 data that iCaRL can learn many classes incrementally over a long period of time where other strategies quickly fail.",
+    "paper_id": "doi:10.1109/cvpr.2017.587",
+    "source_id": "ZDlHREI4Rkc3REI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Cluster Analysis",
+    "year": 1984,
+    "doi": "10.4135/9781412983648",
+    "url": "https://doi.org/10.4135/9781412983648",
+    "authors": [
+      "Mark Aldenderfer",
+      "Roger K. Blashfield"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.4135/9781412983648",
+    "source_id": "ZEI5QkI3OUFFQkI",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Urban Air Pollution Monitoring System With Forecasting Models",
+    "year": 2016,
+    "doi": "10.1109/jsen.2016.2514378",
+    "url": "https://doi.org/10.1109/jsen.2016.2514378",
+    "authors": [
+      "Khaled Shaban",
+      "Abdullah Kadri",
+      "Eman Rezk"
+    ],
+    "abstract": "A system for monitoring and forecasting urban air pollution is presented in this paper. The system uses low-cost air-quality monitoring motes that are equipped with an array of gaseous and meteorological sensors. These motes wirelessly communicate to an intelligent sensing platform that consists of several modules. The modules are responsible for receiving and storing the data, preprocessing and converting the data into useful information, forecasting the pollutants based on historical information, and finally presenting the acquired information through different channels, such as mobile application, Web portal, and short message service. The focus of this paper is on the monitoring system and its forecasting module. Three machine learning (ML) algorithms are investigated to build accurate forecasting models for one-step and multi-step ahead of concentrations of ground-level ozone (O <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">3</sub> ), nitrogen dioxide (NO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> ), and sulfur dioxide (SO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> ). These ML algorithms are support vector machines, M5P model trees, and artificial neural networks (ANN). Two types of modeling are pursued: 1) univariate and 2) multivariate. The performance evaluation measures used are prediction trend accuracy and root mean square error (RMSE). The results show that using different features in multivariate modeling with M5P algorithm yields the best forecasting performances. For example, using M5P, RMSE is at its lowest, reaching 31.4, when hydrogen sulfide (H <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> S) is used to predict SO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> . Contrarily, the worst performance, i.e., RMSE of 62.4, for SO <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sub> is when using ANN in univariate modeling. The outcome of this paper can be significantly useful for alarming applications in areas with high air pollution levels.",
+    "paper_id": "doi:10.1109/jsen.2016.2514378",
+    "source_id": "ZDk5Rzk3N0M3QUE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms",
+    "year": 2017,
+    "doi": "10.48550/arxiv.1708.07747",
+    "url": "https://arxiv.org/abs/1708.07747",
+    "authors": [
+      "Xiao Han",
+      "Kashif Rasul",
+      "Roland Vollgraf"
+    ],
+    "abstract": "We present Fashion-MNIST, a new dataset comprising of 28x28 grayscale images of 70,000 fashion products from 10 categories, with 7,000 images per category. The training set has 60,000 images and the test set has 10,000 images. Fashion-MNIST is intended to serve as a direct drop-in replacement for the original MNIST dataset for benchmarking machine learning algorithms, as it shares the same image size, data format and the structure of training and testing splits. The dataset is freely available at https://github.com/zalandoresearch/fashion-mnist",
+    "paper_id": "doi:10.48550/arxiv.1708.07747",
+    "source_id": "ZDlFQzdBRkJDQkU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "ShuffleNet: An Extremely Efficient Convolutional Neural Network for Mobile Devices",
+    "year": 2018,
+    "doi": "10.1109/cvpr.2018.00716",
+    "url": "https://doi.org/10.1109/cvpr.2018.00716",
+    "authors": [
+      "Xiangyu Zhang",
+      "Xinyu Zhou",
+      "Mengxiao Lin",
+      "Jian Sun"
+    ],
+    "abstract": "We introduce an extremely computation-efficient CNN architecture named ShuffleNet, which is designed specially for mobile devices with very limited computing power (e.g., 10-150 MFLOPs). The new architecture utilizes two new operations, pointwise group convolution and channel shuffle, to greatly reduce computation cost while maintaining accuracy. Experiments on ImageNet classification and MS COCO object detection demonstrate the superior performance of ShuffleNet over other structures, e.g. lower top-1 error (absolute 7.8%) than recent MobileNet [12] on ImageNet classification task, under the computation budget of 40 MFLOPs. On an ARM-based mobile device, ShuffleNet achieves ~13× actual speedup over AlexNet while maintaining comparable accuracy.",
+    "paper_id": "doi:10.1109/cvpr.2018.00716",
+    "source_id": "ZDlHREE4OUM3ODc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Accurate photovoltaic power forecasting models using deep LSTM-RNN",
+    "year": 2017,
+    "doi": "10.1007/s00521-017-3225-z",
+    "url": "https://doi.org/10.1007/s00521-017-3225-z",
+    "authors": [
+      "Mohamed Abdel‐Nasser",
+      "Karar Mahmoud"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s00521-017-3225-z",
+    "source_id": "ZDlFRDdHQkY5Qjg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Hyper-Ap: Enhancing Associative Processing Through A Full-Stack Optimization",
+    "year": 2020,
+    "doi": "10.1109/isca45697.2020.00074",
+    "url": "https://doi.org/10.1109/isca45697.2020.00074",
+    "authors": [
+      "Yue Zha",
+      "Jing Li"
+    ],
+    "abstract": "Associative processing (AP) is a promising PIM paradigm that overcomes the von Neumann bottleneck (memory wall) by virtue of a radically different execution model. By decomposing arbitrary computations into a sequence of primitive memory operations (i.e., search and write), AP's execution model supports concurrent SIMD computations in-situ in the memory array to eliminate the need for data movement. This execution model also provides a native support for flexible data types and only requires a minimal modification on the existing memory design (low hardware complexity). Despite these advantages, the execution model of AP has two limitations that substantially increase the execution time, i.e., 1) it can only search a single pattern in one search operation and 2) it needs to perform a write operation after each search operation. In this paper, we propose the Highly Performant Associative Processor (Hyper- AP) to fully address the aforementioned limitations. The core of Hyper- AP is an enhanced execution model that reduces the number of search and write operations needed for computations, thereby reducing the execution time. This execution model is generic and improves the performance for both CMOS-based and RRAM-based AP, but it is more beneficial for the RRAMbased AP due to the substantially reduced write operations. We then provide complete architecture and micro-architecture with several optimizations to efficiently implement Hyper-AP. In order to reduce the programming complexity, we also develop a compilation framework so that users can write C-like programs with several constraints to run applications on Hyper- AP. Several optimizations have been applied in the compilation process to exploit the unique properties of Hyper- AP. Our experimental results show that, compared with the recent work IMP, Hyper- AP achieves up to 54×/4.4× better power-/area-efficiency for various representative arithmetic operations. For the evaluated benchmarks, Hyper-AP achieves 3.3× speedup and 23.8× energy reduction on average compared with IMP. Our evaluation also confirms that the proposed execution model is more beneficial for the RRAM-based AP than its CMOS-based counterpart.",
+    "paper_id": "doi:10.1109/isca45697.2020.00074",
+    "source_id": "ZEE3QkE3RkdFQkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/217b0ceba465ccd9fc7fe6bbf23c5a361ce919552b12a99d2bde55dd2bab8e9b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "associative processing",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "UCI Machine Learning Repository",
+    "year": 2007,
+    "doi": "",
+    "url": "http://ci.nii.ac.jp/naid/20001247967",
+    "authors": [
+      "Arthur Asuncion"
+    ],
+    "abstract": "",
+    "paper_id": "id:ZEE4OTdFQjdDQUE",
+    "source_id": "ZEE4OTdFQjdDQUE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning Methods That Economists Should Know About",
+    "year": 2019,
+    "doi": "10.1146/annurev-economics-080217-053433",
+    "url": "https://doi.org/10.1146/annurev-economics-080217-053433",
+    "authors": [
+      "Susan Athey",
+      "Guido W. Imbens"
+    ],
+    "abstract": "We discuss the relevance of the recent machine learning (ML) literature for economics and econometrics. First we discuss the differences in goals, methods, and settings between the ML literature and the traditional econometrics and statistics literatures. Then we discuss some specific methods from the ML literature that we view as important for empirical researchers in economics. These include supervised learning methods for regression and classification, unsupervised learning methods, and matrix completion methods. Finally, we highlight newly developed methods at the intersection of ML and econometrics that typically perform better than either off-the-shelf ML or more traditional econometric methods when applied to particular classes of problems, including causal inference for average treatment effects, optimal policy estimation, and estimation of the counterfactual effect of price changes in consumer choice models.",
+    "paper_id": "doi:10.1146/annurev-economics-080217-053433",
+    "source_id": "ZDlHOTlFN0M4Qjc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/b3544f2c86dfee50579e14fddb7a0935c75085ff7a4f5bde21c965e1706265de.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning methods",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Foundations of Machine Learning",
+    "year": 2019,
+    "doi": "10.2139/ssrn.3399990",
+    "url": "https://doi.org/10.2139/ssrn.3399990",
+    "authors": [
+      "Ajit Singh"
+    ],
+    "abstract": "The emphasis of machine learning is on automatic methods. In other words, the goal is to devise learning algorithms that do the learning automatically without human intervention or assistance. The machine learning paradigm can be viewed as \"programming by example.\" Often we have a specific task in mind, such as spam filtering. But rather than program the computer to solve the task directly, in machine learning, we seek methods by which the computer will come up with its own program based on examples that i provide.Before getting to our first learning model, i will need some definitions. An example (sometimes also called an instance) is the object that is being classified. For instance, in spam filtering, the email messages are the examples.Usually, an example is described by a set of attributes, also known as features or variables. For instance, in medical diagnosis, a patient might be described by attributes such as gender, age, weight, blood pressure, body temperature, etc.The label is the category that we are trying to predict. For instance, in spam filtering, the possible labels are \"spam\" and \"not spam\". During training, the learning algorithm is supplied with labeled examples, while during testing, only unlabeled examples are provided.",
+    "paper_id": "doi:10.2139/ssrn.3399990",
+    "source_id": "ZEE4Q0dEQkdER0M",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Deep Reinforcement Learning for Autonomous Driving: A Survey",
+    "year": 2021,
+    "doi": "10.1109/tits.2021.3054625",
+    "url": "https://doi.org/10.1109/tits.2021.3054625",
+    "authors": [
+      "Bangalore Ravi Kiran",
+      "Ibrahim Sobh",
+      "Victor Talpaert",
+      "Patrick Mannion",
+      "Ahmad A. Al Sallab",
+      "Senthil Yogamani",
+      "Patrick Pérez"
+    ],
+    "abstract": "With the development of deep representation learning, the domain of reinforcement learning (RL) has become a powerful learning framework now capable of learning complex policies in high dimensional environments. This review summarises deep reinforcement learning (DRL) algorithms and provides a taxonomy of automated driving tasks where (D)RL methods have been employed, while addressing key computational challenges in real world deployment of autonomous driving agents. It also delineates adjacent domains such as behavior cloning, imitation learning, inverse reinforcement learning that are related but are not classical RL algorithms. The role of simulators in training agents, methods to validate, test and robustify existing solutions in RL are discussed.",
+    "paper_id": "doi:10.1109/tits.2021.3054625",
+    "source_id": "ZEE4OUVDRDhHOUE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "A survey of decision tree classifier methodology",
+    "year": 1991,
+    "doi": "10.1109/21.97458",
+    "url": "https://doi.org/10.1109/21.97458",
+    "authors": [
+      "S.R. Safavian",
+      "D. A. Landgrebe"
+    ],
+    "abstract": "A survey is presented of current methods for decision tree classifier (DTC) designs and the various existing issues. After considering potential advantages of DTCs over single-state classifiers, the subjects of tree structure design, feature selection at each internal node, and decision and search strategies are discussed. The relation between decision trees and neutral networks (NN) is also discussed.< <ETX xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&gt;</ETX>",
+    "paper_id": "doi:10.1109/21.97458",
+    "source_id": "ZDk4OUM5RkFENzc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Cluster Analysis",
+    "year": 2011,
+    "doi": "10.1002/9780470977811",
+    "url": "https://doi.org/10.1002/9780470977811",
+    "authors": [
+      "Barry J. Everitt",
+      "Sabine Landau",
+      "Morven Leese",
+      "Daniel Ståhl"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1002/9780470977811",
+    "source_id": "ZDlCRUdDQThBRkI",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "River flow forecasting through conceptual models part I — A discussion of principles",
+    "year": 1970,
+    "doi": "10.1016/0022-1694(70)90255-6",
+    "url": "https://doi.org/10.1016/0022-1694(70)90255-6",
+    "authors": [
+      "J.E. Nash",
+      "J. V. Sutcliffe"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/0022-1694(70)90255-6",
+    "source_id": "ZDk3QUFHN0I3QUQ",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning in Agriculture: A Review",
+    "year": 2018,
+    "doi": "10.3390/s18082674",
+    "url": "https://doi.org/10.3390/s18082674",
+    "authors": [
+      "Κωνσταντίνος Λιάκος",
+      "Patrizia Busato",
+      "Dimitrios Moshou",
+      "Simon Pearson",
+      "Dionysis Bochtis"
+    ],
+    "abstract": "Machine learning has emerged with big data technologies and high-performance computing to create new opportunities for data intensive science in the multi-disciplinary agri-technologies domain. In this paper, we present a comprehensive review of research dedicated to applications of machine learning in agricultural production systems. The works analyzed were categorized in (a) crop management, including applications on yield prediction, disease detection, weed detection crop quality, and species recognition; (b) livestock management, including applications on animal welfare and livestock production; (c) water management; and (d) soil management. The filtering and classification of the presented articles demonstrate how agriculture will benefit from machine learning technologies. By applying machine learning to sensor data, farm management systems are evolving into real time artificial intelligence enabled programs that provide rich recommendations and insights for farmer decision support and action.",
+    "paper_id": "doi:10.3390/s18082674",
+    "source_id": "ZDlGRkNFRTdFOUQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "A Quick Review of Machine Learning Algorithms",
+    "year": 2019,
+    "doi": "10.1109/comitcon.2019.8862451",
+    "url": "https://doi.org/10.1109/comitcon.2019.8862451",
+    "authors": [
+      "Susmita Ray"
+    ],
+    "abstract": "Machine learning is predominantly an area of Artificial Intelligence which has been a key component of digitalization solutions that has caught major attention in the digital arena. In this paper author intends to do a brief review of various machine learning algorithms which are most frequently used and therefore are the most popular ones. The author intends to highlight the merits and demerits of the machine learning algorithms from their application perspective to aid in an informed decision making towards selecting the appropriate learning algorithm to meet the specific requirement of the application.",
+    "paper_id": "doi:10.1109/comitcon.2019.8862451",
+    "source_id": "ZDlHRUdDQkFBQUE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/196cbb2d490ba5ac2eca6a31e27db4fdd7d850748e78d4020071e5992c7befb0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning algorithms",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Reinforcement Learning: An Introduction",
+    "year": 2000,
+    "doi": "10.1016/s0925-2312(00)00324-6",
+    "url": "https://doi.org/10.1016/s0925-2312(00)00324-6",
+    "authors": [
+      "Jeffrey D. Johnson",
+      "Jinghong Li",
+      "Zengshi Chen"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/s0925-2312(00)00324-6",
+    "source_id": "ZEI4Q0NCQzk3",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "A Dendrite Method for Cluster Analysis",
+    "year": 1974,
+    "doi": "10.1080/03610917408548446",
+    "url": "https://doi.org/10.1080/03610917408548446",
+    "authors": [
+      "T. Calinski",
+      "J. Harabasz"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1080/03610917408548446",
+    "source_id": "ZEI5QjlCNzg3RDk",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/36ad774972778833feda450f9d3e034efb6786883e8d558c3ba23cebea3d4179.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "cluster analysis",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Feature Selection",
+    "year": 2017,
+    "doi": "10.1145/3136625",
+    "url": "https://doi.org/10.1145/3136625",
+    "authors": [
+      "Jundong Li",
+      "Kewei Cheng",
+      "Suhang Wang",
+      "Fred Morstatter",
+      "Robert P. Treviño",
+      "Jiliang Tang",
+      "Huan Liu"
+    ],
+    "abstract": "Feature selection, as a data preprocessing strategy, has been proven to be effective and efficient in preparing data (especially high-dimensional data) for various data mining and machine learning problems. The objectives of feature selection include: building simpler and more comprehensible models, improving data mining performance, and preparing clean, understandable data. The recent proliferation of big data has presented some substantial challenges and opportunities to feature selection. In this survey, we provide a comprehensive and structured overview of recent advances in feature selection research. Motivated by current challenges and opportunities in the era of big data, we revisit feature selection research from a data perspective and review representative feature selection algorithms for conventional data, structured data, heterogeneous data and streaming data. Methodologically, to emphasize the differences and similarities of most existing feature selection algorithms for conventional data, we categorize them into four main groups: similarity based, information theoretical based, sparse learning based and statistical based methods. To facilitate and promote the research in this community, we also present an open-source feature selection repository that consists of most of the popular feature selection algorithms (\\url{http://featureselection.asu.edu/}). Also, we use it as an example to show how to evaluate feature selection algorithms. At the end of the survey, we present a discussion about some open problems and challenges that require more attention in future research.",
+    "paper_id": "doi:10.1145/3136625",
+    "source_id": "ZEI5Rkc5QUQ4RkQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Machine learning for molecular and materials science",
+    "year": 2018,
+    "doi": "10.1038/s41586-018-0337-2",
+    "url": "https://doi.org/10.1038/s41586-018-0337-2",
+    "authors": [
+      "Keith T. Butler",
+      "Daniel W. Davies",
+      "Hugh Cartwright",
+      "Olexandr Isayev",
+      "Aron Walsh"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s41586-018-0337-2",
+    "source_id": "ZDlGRkJCQTc5QUQ",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Interpretable Machine Learning",
+    "year": 2021,
+    "doi": "10.1145/3511299",
+    "url": "https://doi.org/10.1145/3511299",
+    "authors": [
+      "Valerie Chen",
+      "Jeffrey Li",
+      "Joon Sik Kim",
+      "Gregory Plumb",
+      "Ameet Talwalkar"
+    ],
+    "abstract": "The emergence of machine learning as a society-changing technology in the past decade has triggered concerns about people's inability to understand the reasoning of increasingly complex models. The field of IML (interpretable machine learning) grew out of these concerns, with the goal of empowering various stakeholders to tackle use cases, such as building trust in models, performing model debugging, and generally informing real human decision-making.",
+    "paper_id": "doi:10.1145/3511299",
+    "source_id": "ZEI5N0Q3RDc3N0Y",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/6d279528ea47056772562517ecb7359102fe9a6b5bd034850c557422c706cc2a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 3,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "A summary of grey forecasting models",
+    "year": 2022,
+    "doi": "10.1108/gs-06-2022-0066",
+    "url": "https://doi.org/10.1108/gs-06-2022-0066",
+    "authors": [
+      "Naiming Xie"
+    ],
+    "abstract": "Purpose The purpose of this paper is to summarize progress of grey forecasting modelling, explain mechanism of grey forecasting modelling and classify exist grey forecasting models. Design/methodology/approach General modelling process and mechanism of grey forecasting modelling is summarized and classification of grey forecasting models is done according to their differential equation structure. Grey forecasting models with linear structure are divided into continuous single variable grey forecasting models, discrete single variable grey forecasting models, continuous multiple variable grey forecasting models and discrete multiple variable grey forecasting models. The mechanism and traceability of these models are discussed. In addition, grey forecasting models with nonlinear structure, grey forecasting models with grey number sequences and grey forecasting models with multi-input and multi-output variables are further discussed. Findings It is clearly to explain differences between grey forecasting models with other forecasting models. Accumulation generation operation is the main difference between grey forecasting models and other models, and it is helpful to mining system developing law with limited data. A great majority of grey forecasting models are linear structure while grey forecasting models with nonlinear structure should be further studied. Practical implications Mechanism and classification of grey forecasting models are very helpful to combine with suitable real applications. Originality/value The main contributions of this paper are to classify models according to models' structure are linear or nonlinear, to analyse relationships and differences of models in same class and to deconstruct mechanism of grey forecasting models.",
+    "paper_id": "doi:10.1108/gs-06-2022-0066",
+    "source_id": "ZEJBN0U5Q0RFREI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Continuous control with deep reinforcement learning",
+    "year": 2016,
+    "doi": "",
+    "url": "https://arxiv.org/pdf/1509.02971.pdf",
+    "authors": [
+      "Timothy Lillicrap",
+      "Jonathan J. Hunt",
+      "Alexander Pritzel",
+      "Nicolas Heess",
+      "Tom Erez",
+      "Yuval Tassa",
+      "David Silver",
+      "Daan Wierstra"
+    ],
+    "abstract": "Abstract: We adapt the ideas underlying the success of Deep Q-Learning to the continuous action domain. We present an actor-critic, model-free algorithm based on the deterministic policy gradient that can operate over continuous action spaces. Using the same learning algorithm, network architecture and hyper-parameters, our algorithm robustly solves more than 20 simulated physics tasks, including classic problems such as cartpole swing-up, dexterous manipulation, legged locomotion and car driving. Our algorithm is able to find policies whose performance is competitive with those found by a planning algorithm with full access to the dynamics of the domain and its derivatives. We further demonstrate that for many of the tasks the algorithm can learn policies end-to-end: directly from raw pixel inputs.",
+    "paper_id": "id:ZDlHREFGREJCOTg",
+    "source_id": "ZDlHREFGREJCOTg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "A survey on feature selection methods",
+    "year": 2013,
+    "doi": "10.1016/j.compeleceng.2013.11.024",
+    "url": "https://doi.org/10.1016/j.compeleceng.2013.11.024",
+    "authors": [
+      "Girish Chandrashekar",
+      "Ferat Sahin"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.compeleceng.2013.11.024",
+    "source_id": "ZDk4REU4NzhFQUQ",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/110eab6b55b5747d5ca722280d191d80acf16888456ab0ae151c8fe78501e2a8.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "feature selection",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning Force Fields",
+    "year": 2021,
+    "doi": "10.1021/acs.chemrev.0c01111",
+    "url": "https://doi.org/10.1021/acs.chemrev.0c01111",
+    "authors": [
+      "Oliver T. Unke",
+      "Stefan Chmiela",
+      "Huziel E. Sauceda",
+      "Michael Gastegger",
+      "Igor Poltavsky",
+      "Kristof T. Schütt",
+      "Alexandre Tkatchenko",
+      "Klaus‐Robert Müller"
+    ],
+    "abstract": "In recent years, the use of machine learning (ML) in computational chemistry has enabled numerous advances previously out of reach due to the computational complexity of traditional electronic-structure methods. One of the most promising applications is the construction of ML-based force fields (FFs), with the aim to narrow the gap between the accuracy of ab initio methods and the efficiency of classical FFs. The key idea is to learn the statistical relation between chemical structure and potential energy without relying on a preconceived notion of fixed chemical bonds or knowledge about the relevant interactions. Such universal ML approximations are in principle only limited by the quality and quantity of the reference data used to train them. This review gives an overview of applications of ML-FFs and the chemical insights that can be obtained from them. The core concepts underlying ML-FFs are described in detail, and a step-by-step guide for constructing and testing them from scratch is given. The text concludes with a discussion of the challenges that remain to be overcome by the next generation of ML-FFs.",
+    "paper_id": "doi:10.1021/acs.chemrev.0c01111",
+    "source_id": "ZEE4QUFHQThDRzc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/a07e3372e3c053e48614db3f39acf228e58a1bf2c5489b2b4a09587527bf7f80.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 2,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Heterogeneous Graph Neural Network",
+    "year": 2019,
+    "doi": "10.1145/3292500.3330961",
+    "url": "https://doi.org/10.1145/3292500.3330961",
+    "authors": [
+      "Chuxu Zhang",
+      "Dongjin Song",
+      "Chao Huang",
+      "Ananthram Swami",
+      "Nitesh V. Chawla"
+    ],
+    "abstract": "Representation learning in heterogeneous graphs aims to pursue a meaningful vector representation for each node so as to facilitate downstream applications such as link prediction, personalized recommendation, node classification, etc. This task, however, is challenging not only because of the demand to incorporate heterogeneous structural (graph) information consisting of multiple types of nodes and edges, but also due to the need for considering heterogeneous attributes or contents (e.g., text or image) associated with each node. Despite a substantial amount of effort has been made to homogeneous (or heterogeneous) graph embedding, attributed graph embedding as well as graph neural networks, few of them can jointly consider heterogeneous structural (graph) information as well as heterogeneous contents information of each node effectively. In this paper, we propose HetGNN, a heterogeneous graph neural network model, to resolve this issue. Specifically, we first introduce a random walk with restart strategy to sample a fixed size of strongly correlated heterogeneous neighbors for each node and group them based upon node types. Next, we design a neural network architecture with two modules to aggregate feature information of those sampled neighboring nodes. The first module encodes \"deep\" feature interactions of heterogeneous contents and generates content embedding for each node. The second module aggregates content (attribute) embeddings of different neighboring groups (types) and further combines them by considering the impacts of different groups to obtain the ultimate node embedding. Finally, we leverage a graph context loss and a mini-batch gradient descent procedure to train the model in an end-to-end manner. Extensive experiments on several datasets demonstrate that HetGNN can outperform state-of-the-art baselines in various graph mining tasks, i.e., link prediction, recommendation, node classification & clustering and inductive node classification & clustering.",
+    "paper_id": "doi:10.1145/3292500.3330961",
+    "source_id": "ZDlHRENGQ0VGRzg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e6a1fc49608acfe16214c7ab34e57356914a7a1fa4bbbd44527aff48d27308ef.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "neural network",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "A comparison of day-ahead photovoltaic power forecasting models based on deep learning neural network",
+    "year": 2019,
+    "doi": "10.1016/j.apenergy.2019.113315",
+    "url": "https://doi.org/10.1016/j.apenergy.2019.113315",
+    "authors": [
+      "Kejun Wang",
+      "Xiaoxia Qi",
+      "Hongda Liu"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.apenergy.2019.113315",
+    "source_id": "ZDlHQkJHOTdERDk",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Neural Networks for Pattern Recognition",
+    "year": 1995,
+    "doi": "10.1093/oso/9780198538493.001.0001",
+    "url": "https://doi.org/10.1093/oso/9780198538493.001.0001",
+    "authors": [
+      "Chris Bishop"
+    ],
+    "abstract": "Abstract This book provides the first comprehensive treatment of feed-forward neural networks from the perspective of statistical pattern recognition. After introducing the basic concepts of pattern recognition, the book describes techniques for modelling probability density functions, and discusses the properties and relative merits of the multi-layer perceptron and radial basis function network models. It also motivates the use of various forms of error functions, and reviews the principal algorithms for error function minimization. As well as providing a detailed discussion of learning and generalization in neural networks, the book also covers the important topics of data processing, feature extraction, and prior knowledge. The book concludes with an extensive treatment of Bayesian techniques and their applications to neural networks.",
+    "paper_id": "doi:10.1093/oso/9780198538493.001.0001",
+    "source_id": "ZEJBRkY5R0VCREI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/39baa8cfad9cdda7aa3fda8f626ec4492747f4e1a1c80fe40a6537cc951f533f.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "pattern recognition",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Judgmental selection of forecasting models",
+    "year": 2018,
+    "doi": "10.1016/j.jom.2018.05.005",
+    "url": "https://doi.org/10.1016/j.jom.2018.05.005",
+    "authors": [
+      "Fotios Petropoulos",
+      "Nikolaos Kourentzes",
+      "Κωνσταντίνος Νικολόπουλος",
+      "Enno Siemsen"
+    ],
+    "abstract": "Abstract In this paper, we explored how judgment can be used to improve the selection of a forecasting model. We compared the performance of judgmental model selection against a standard algorithm based on information criteria. We also examined the efficacy of a judgmental model‐build approach, in which experts were asked to decide on the existence of the structural components (trend and seasonality) of the time series instead of directly selecting a model from a choice set. Our behavioral study used data from almost 700 participants, including forecasting practitioners. The results from our experiment suggest that selecting models judgmentally results in performance that is on par, if not better, to that of algorithmic selection. Further, judgmental model selection helps to avoid the worst models more frequently compared to algorithmic selection. Finally, a simple combination of the statistical and judgmental selections and judgmental aggregation significantly outperform both statistical and judgmental selections.",
+    "paper_id": "doi:10.1016/j.jom.2018.05.005",
+    "source_id": "ZDlGN0ZGRUc5Q0Q",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/87968bca424dc6a93200bdd039c0e055fad091ce485adf97714bb56f2b6cbf41.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "forecasting models",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "ICLabel: An automated electroencephalographic independent component classifier, dataset, and website",
+    "year": 2019,
+    "doi": "10.1016/j.neuroimage.2019.05.026",
+    "url": "https://doi.org/10.1016/j.neuroimage.2019.05.026",
+    "authors": [
+      "Luca Pion-Tonachini",
+      "Ken Kreutz-Delgado",
+      "Scott Makeig"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neuroimage.2019.05.026",
+    "source_id": "ZDlHOEI5QUVGQ0I",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/d41384766fc4245d8b0d176f5bf1d096cdaf3701836c64982b138d7686057018.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "classifier",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning in Medicine",
+    "year": 2019,
+    "doi": "10.1056/nejmra1814259",
+    "url": "https://doi.org/10.1056/nejmra1814259",
+    "authors": [
+      "Alvin Rajkomar",
+      "Jay B. Dean",
+      "Isaac S. Kohane"
+    ],
+    "abstract": "Interview with Dr. Isaac Kohane on machine learning in medicine. (16:31)Download In this view of the future of medicine, patient–provider interactions are informed and supported by massive amounts of data from interactions with similar patients. These data are collected and curated to provide the latest evidence-based assessment and recommendations.",
+    "paper_id": "doi:10.1056/nejmra1814259",
+    "source_id": "ZDlHQUJBR0c3OEE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/4be32c5a0972f45a59fd862efd244ce2647cf06cd65e8090d05131f81c7af2f0.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "machine learning",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Playing Atari with Deep Reinforcement Learning",
+    "year": 2013,
+    "doi": "10.48550/arxiv.1312.5602",
+    "url": "https://arxiv.org/abs/1312.5602",
+    "authors": [
+      "Volodymyr Mnih",
+      "Koray Kavukcuoglu",
+      "David Silver",
+      "Alex Graves",
+      "Ioannis Antonoglou",
+      "Daan Wierstra",
+      "Martin Riedmiller"
+    ],
+    "abstract": "We present the first deep learning model to successfully learn control policies directly from high-dimensional sensory input using reinforcement learning. The model is a convolutional neural network, trained with a variant of Q-learning, whose input is raw pixels and whose output is a value function estimating future rewards. We apply our method to seven Atari 2600 games from the Arcade Learning Environment, with no adjustment of the architecture or learning algorithm. We find that it outperforms all previous approaches on six of the games and surpasses a human expert on three of them.",
+    "paper_id": "doi:10.48550/arxiv.1312.5602",
+    "source_id": "ZEI5R0ZGQ0VHREQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e79f123b702c81ce92da89b6f5ac732adcbcb5ae03036f26809664055406e2f6.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "reinforcement learning",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  }
+]

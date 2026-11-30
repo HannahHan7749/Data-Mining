@@ -1,0 +1,3550 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=llms&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "llms",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-30T14:46:33.101662+00:00",
+  "response_sha256": "189a7488932971998ffc34dabb6e645fd1c03e464aa0123881715473cf2c3072",
+  "response": {
+    "results": [
+      {
+        "id": "ZEJBRUZDN0dCQkc",
+        "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+        "doi": "10.48550/arxiv.2305.14314",
+        "display_name": "QLoRA: Efficient Finetuning of Quantized LLMs",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2305.14314",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2305.14314",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3REVDOEJDREI",
+              "display_name": "Tim Dettmers",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dettmers, Tim",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEZBREU4REY",
+              "display_name": "Artidoro Pagnoni",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Pagnoni, Artidoro",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REE4QzhHOEU",
+              "display_name": "Ari Holtzman",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Holtzman, Ari",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REVHOEdCNzg",
+              "display_name": "Luke Zettlemoyer",
+              "orcid": "https://orcid.org/0009-0008-8296-0764"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zettlemoyer, Luke",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 429,
+        "topics": [
+          {
+            "id": "YTg5RjdG",
+            "display_name": "Ferroelectric and Negative Capacitance Devices",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9937,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0NC",
+            "display_name": "Parallel Computing and Optimization Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9872,
+            "subfield": {
+              "display_name": "Hardware and Architecture",
+              "id": "ejFpbXBsc2t6LzhFN0Y"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.62692547
+          },
+          {
+            "display_name": "Memory footprint",
+            "id": "cmw1M3Z5a3ovdGx0dnk1LW12djB3eXB1MA",
+            "keyword": null,
+            "score": 0.618528
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.81561345
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.62692547
+          },
+          {
+            "id": "SkVCRzg5OUM4",
+            "wikidata": "https://www.wikidata.org/wiki/Q6815727",
+            "display_name": "Memory footprint",
+            "level": 2,
+            "score": 0.618528
+          },
+          {
+            "id": "SjlGRkNDQUE5",
+            "wikidata": "https://www.wikidata.org/wiki/Q198099",
+            "display_name": "Quantization (signal processing)",
+            "level": 2,
+            "score": 0.49657327
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.48391634
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.316531
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.24435142
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.14699072
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We present QLoRA, an efficient finetuning approach that reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance. QLoRA backpropagates gradients through a frozen, 4-bit quantized pretrained language model into Low Rank Adapters~(LoRA). Our best model family, which we name Guanaco, outperforms all previous openly released models on the Vicuna benchmark, reaching 99.3% of the performance level of ChatGPT while only requiring 24 hours of finetuning on a single GPU. QLoRA introduces a number of innovations to save memory without sacrificing performance: (a) 4-bit NormalFloat (NF4), a new data type that is information theoretically optimal for normally distributed weights (b) double quantization to reduce the average memory footprint by quantizing the quantization constants, and (c) paged optimziers to manage memory spikes. We use QLoRA to finetune more than 1,000 models, providing a detailed analysis of instruction following and chatbot performance across 8 instruction datasets, multiple model types (LLaMA, T5), and model scales that would be infeasible to run with regular finetuning (e.g. 33B and 65B parameter models). Our results show that QLoRA finetuning on a small high-quality dataset leads to state-of-the-art results, even when using smaller models than the previous SoTA. We provide a detailed analysis of chatbot performance based on both human and GPT-4 evaluations showing that GPT-4 evaluations are a cheap and reasonable alternative to human evaluation. Furthermore, we find that current chatbot benchmarks are not trustworthy to accurately evaluate the performance levels of chatbots. A lemon-picked analysis demonstrates where Guanaco fails compared to ChatGPT. We release all of our models and code, including CUDA kernels for 4-bit training.",
+        "cite_info": {
+          "GB/T 7714": "Dettmers T, Pagnoni A, Holtzman A, et al. QLoRA: Efficient Finetuning of Quantized LLMs[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Dettmers, T, et al. \"QLoRA: Efficient Finetuning of Quantized LLMs.\" arXiv (Cornell University) (2023).",
+          "APA": "Dettmers, T., Pagnoni, A., Holtzman, A.,  & Zettlemoyer, L. (2023). QLoRA: Efficient Finetuning of Quantized LLMs. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2305.14314,\n  title={QLoRA: Efficient Finetuning of Quantized LLMs},\n  author={Dettmers, Tim and Pagnoni, Artidoro and Holtzman, Ari and Zettlemoyer, Luke},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBRkQ5QkRGQUM",
+        "title": "Supporting Human-AI Collaboration in Auditing LLMs with LLMs",
+        "doi": "10.1145/3600211.3604712",
+        "display_name": "Supporting Human-AI Collaboration in Auditing LLMs with LLMs",
+        "publication_year": 2023,
+        "publication_date": "2023-08-08",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3600211.3604712",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3600211.3604712",
+          "source": null,
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3600211.3604712",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0FCOEdHRkY",
+              "display_name": "Charvi Rastogi",
+              "orcid": "https://orcid.org/0000-0003-0820-4115"
+            },
+            "institutions": [
+              {
+                "id": "UEVCR0VBOEFH",
+                "display_name": "Carnegie Mellon University",
+                "ror": "https://ror.org/05x2bcf33",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCR0VBOEFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Charvi Rastogi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Machine Learning Department, Carnegie Mellon University, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEdFOURFQUI",
+              "display_name": "Marco Túlio Ribeiro",
+              "orcid": "https://orcid.org/0000-0002-3301-1297"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marco Tulio Ribeiro",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhEQUQ3QkM",
+              "display_name": "Nicholas S. P. King",
+              "orcid": "https://orcid.org/0009-0002-2126-5115"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicholas King",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzdERTlBOTc",
+              "display_name": "Harsha Nori",
+              "orcid": "https://orcid.org/0000-0002-5442-1359"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Harsha Nori",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0VDQjhEQTc",
+              "display_name": "Saleema Amershi",
+              "orcid": "https://orcid.org/0000-0002-3294-7288"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Saleema Amershi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 48,
+        "topics": [
+          {
+            "id": "YTg3RkZB",
+            "display_name": "Ethics and Social Impacts of AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9964,
+            "subfield": {
+              "display_name": "Safety Research",
+              "id": "ejFpbXBsc2t6L0FBODg"
+            },
+            "field": {
+              "display_name": "Social Sciences",
+              "id": "bXBsc2t6L0FB"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg3OUQ3",
+            "display_name": "Software Engineering Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9935,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5NzlE",
+            "display_name": "Explainable Artificial Intelligence (XAI)",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9933,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Sensemaking",
+            "id": "cmw1M3Z5a3ovemx1emx0aHJwdW4",
+            "keyword": null,
+            "score": 0.7935797
+          },
+          {
+            "display_name": "Sociotechnical system",
+            "id": "cmw1M3Z5a3ovenZqcHYwbGpvdXBqaHMtejV6MGx0",
+            "keyword": null,
+            "score": 0.763757
+          },
+          {
+            "display_name": "Leverage (statistics)",
+            "id": "cmw1M3Z5a3ovc2wybHlobmw",
+            "keyword": null,
+            "score": 0.49023443
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjdDQ0JBRjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2063340",
+            "display_name": "Sensemaking",
+            "level": 2,
+            "score": 0.7935797
+          },
+          {
+            "id": "Sjg5RUQ5RUNERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1639361",
+            "display_name": "Sociotechnical system",
+            "level": 2,
+            "score": 0.763757
+          },
+          {
+            "id": "SjhHR0M5OEJHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q181487",
+            "display_name": "Audit",
+            "level": 2,
+            "score": 0.69952166
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.59608465
+          },
+          {
+            "id": "Sjg3Q0FBR0FEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+            "display_name": "Software deployment",
+            "level": 2,
+            "score": 0.5503251
+          },
+          {
+            "id": "SjhDQTdGQUU4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6535263",
+            "display_name": "Leverage (statistics)",
+            "level": 2,
+            "score": 0.49023443
+          },
+          {
+            "id": "Sjk3OEE3Q0RFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q852998",
+            "display_name": "Stakeholder",
+            "level": 2,
+            "score": 0.48422027
+          },
+          {
+            "id": "SkNERUFHN0JE",
+            "wikidata": "https://www.wikidata.org/wiki/Q192060",
+            "display_name": "Knowledge management",
+            "level": 1,
+            "score": 0.46756253
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.38710213
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3716249
+          },
+          {
+            "id": "Sjg4Q0c3QUZERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q80993",
+            "display_name": "Software engineering",
+            "level": 1,
+            "score": 0.1921185
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.1432853
+          },
+          {
+            "id": "Sjg5OEdDQ0RBRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+            "display_name": "Accounting",
+            "level": 1,
+            "score": 0.12244797
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.109645575
+          },
+          {
+            "id": "SkFHQ0JHOEFC",
+            "wikidata": "https://www.wikidata.org/wiki/Q133080",
+            "display_name": "Public relations",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Large language models (LLMs) are increasingly becoming all-powerful and pervasive via deployment in sociotechnical systems. Yet these language models, be it for classification or generation, have been shown to be biased, behave irresponsibly, causing harm to people at scale. It is crucial to audit these language models rigorously before deployment. Existing auditing tools use either or both humans and AI to find failures. In this work, we draw upon literature in human-AI collaboration and sensemaking, and interview research experts in safe and fair AI, to build upon the auditing tool: AdaTest [36], which is powered by a generative LLM. Through the design process we highlight the importance of sensemaking and human-AI communication to leverage complementary strengths of humans and generative models in collaborative auditing. To evaluate the effectiveness of AdaTest++, the augmented tool, we conduct user studies with participants auditing two commercial language models: OpenAI's GPT-3 and Azure's sentiment analysis model. Qualitative analysis shows that AdaTest++ effectively leverages human strengths such as schematization, hypothesis testing. Further, with our tool, users identified a variety of failures modes, covering 26 different topics over 2 tasks, that have been shown in formal audits and also those previously under-reported.",
+        "cite_info": {
+          "GB/T 7714": "Rastogi C, Ribeiro M T, King N S P, et al. Supporting Human-AI Collaboration in Auditing LLMs with LLMs[Z]. , 2023: 913-926.",
+          "MLA": "Rastogi, C, et al. \"Supporting Human-AI Collaboration in Auditing LLMs with LLMs.\"  (2023): 913-926.",
+          "APA": "Rastogi, C., Ribeiro, M. T., King, N. S. P., Nori, H.,  & Amershi, S. (2023). Supporting Human-AI Collaboration in Auditing LLMs with LLMs. , 913-926.",
+          "BibTeX": "@article{10.1145/3600211.3604712,\n  title={Supporting Human-AI Collaboration in Auditing LLMs with LLMs},\n  author={Rastogi, Charvi and Ribeiro, Marco Túlio and King, Nicholas S. P. and Nori, Harsha and Amershi, Saleema},\n  journal={},\n  pages={913--926},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "913",
+          "last_page": "926"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 29
+      },
+      {
+        "id": "ZEJBR0dGQkZFRkc",
+        "title": "GPTs are GPTs: Labor market impact potential of LLMs",
+        "doi": "10.1126/science.adj0998",
+        "display_name": "GPTs are GPTs: Labor market impact potential of LLMs",
+        "publication_year": 2024,
+        "publication_date": "2024-06-20",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1126/science.adj0998",
+          "pdf_url": null,
+          "source": {
+            "id": "WkFGRjc5RkM",
+            "display_name": "Science",
+            "issn_l": "0036-8075",
+            "issn": [
+              "0036-8075",
+              "1095-9203"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOENGOUE",
+            "host_organization_name": "American Association for the Advancement of Science",
+            "host_organization_lineage": [
+              "V0JBODdBOENGOUE"
+            ],
+            "host_organization_lineage_names": [
+              "American Association for the Advancement of Science"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RENHOEVCN0Y",
+              "display_name": "Tyna Eloundou",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4RDhCRDc",
+                "display_name": "OpenAI (United States)",
+                "ror": "https://ror.org/05wx9n238",
+                "country_code": "US",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc4RDhCRDc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tyna Eloundou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "OpenAI, San Francisco, CA, USA."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qjc5RUREQkI",
+              "display_name": "Sam Manning",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0NHQTk",
+                "display_name": "Centre for the Governance of AI",
+                "ror": "https://ror.org/00z5fvd84",
+                "country_code": null,
+                "type": "nonprofit",
+                "lineage": [
+                  "UEJBRkU4Q0NHQTk"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sam Manning",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Centre for the Governance of AI, Oxford, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUZFRTlBRjg",
+              "display_name": "Pamela Mishkin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4RDhCRDc",
+                "display_name": "OpenAI (United States)",
+                "ror": "https://ror.org/05wx9n238",
+                "country_code": "US",
+                "type": "company",
+                "lineage": [
+                  "UEI5ODc4RDhCRDc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Pamela Mishkin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "OpenAI, San Francisco, CA, USA."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEZDNzlHRUM",
+              "display_name": "Daniel L. Rock",
+              "orcid": "https://orcid.org/0000-0002-8548-3317"
+            },
+            "institutions": [
+              {
+                "id": "UEVHQ0VER0JE",
+                "display_name": "University of Pennsylvania",
+                "ror": "https://ror.org/00b30xv10",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVHQ0VER0JE"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Daniel Rock",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Wharton School, University of Pennsylvania, Philadelphia, PA, USA."
+            ]
+          }
+        ],
+        "cited_by_count": 284,
+        "topics": [
+          {
+            "id": "YTg3OTdG",
+            "display_name": "Labor market dynamics and wage inequality",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9964,
+            "subfield": {
+              "display_name": "Economics and Econometrics",
+              "id": "ejFpbXBsc2t6Lzk3Nzk"
+            },
+            "field": {
+              "display_name": "Economics, Econometrics and Finance",
+              "id": "bXBsc2t6Lzk3"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          },
+          {
+            "id": "YTg4QkdH",
+            "display_name": "ICT Impact and Policies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9928,
+            "subfield": {
+              "display_name": "Media Technology",
+              "id": "ejFpbXBsc2t6Lzk5OEI"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RTk5",
+            "display_name": "Innovation Policy and R&D",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9881,
+            "subfield": {
+              "display_name": "Economics and Econometrics",
+              "id": "ejFpbXBsc2t6Lzk3Nzk"
+            },
+            "field": {
+              "display_name": "Economics, Econometrics and Finance",
+              "id": "bXBsc2t6Lzk3"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.4017456
+          }
+        ],
+        "abstract": "Research is needed to estimate how jobs may be affected.",
+        "cite_info": {
+          "GB/T 7714": "Eloundou T, Manning S, Mishkin P, et al. GPTs are GPTs: Labor market impact potential of LLMs[J]. Science, 2024, 384(6702): 1306-1308.",
+          "MLA": "Eloundou, T, et al. \"GPTs are GPTs: Labor market impact potential of LLMs.\" Science 384.6702 (2024): 1306-1308.",
+          "APA": "Eloundou, T., Manning, S., Mishkin, P.,  & Rock, D. L. (2024). GPTs are GPTs: Labor market impact potential of LLMs. Science, 384(6702), 1306-1308.",
+          "BibTeX": "@article{10.1126/science.adj0998,\n  title={GPTs are GPTs: Labor market impact potential of LLMs},\n  author={Eloundou, Tyna and Manning, Sam and Mishkin, Pamela and Rock, Daniel L.},\n  journal={Science},\n  volume={384},\n  issue={6702},\n  pages={1306--1308},\n  year={2024},\n}"
+        },
+        "biblio": {
+          "volume": "384",
+          "issue": "6702",
+          "first_page": "1306",
+          "last_page": "1308"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 12
+      },
+      {
+        "id": "ZEJBOEFDQkVDQkc",
+        "title": "Few-shot training LLMs for project-specific code-summarization",
+        "doi": "10.1145/3551349.3559555",
+        "display_name": "Few-shot training LLMs for project-specific code-summarization",
+        "publication_year": 2022,
+        "publication_date": "2022-10-10",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3551349.3559555",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3551349.3559555",
+          "source": null,
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3551349.3559555",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RTlDRUFDQ0E",
+              "display_name": "Toufique Ahmed",
+              "orcid": "https://orcid.org/0000-0002-4427-1350"
+            },
+            "institutions": [
+              {
+                "id": "UEZCOThGRjc3",
+                "display_name": "University of California, Davis",
+                "ror": "https://ror.org/05rrcem69",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZCOThGRjc3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Toufique Ahmed",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science, UC Davis, United States of America"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QURFQkJHRkQ",
+              "display_name": "Prémkumar Dévanbu",
+              "orcid": "https://orcid.org/0000-0002-4346-5276"
+            },
+            "institutions": [
+              {
+                "id": "UEZCOThGRjc3",
+                "display_name": "University of California, Davis",
+                "ror": "https://ror.org/05rrcem69",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEZCOThGRjc3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Premkumar Devanbu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science, UC Davis, United States of America"
+            ]
+          }
+        ],
+        "cited_by_count": 136,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUQ3",
+            "display_name": "Software Engineering Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9989,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9888,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhFN0ZDRkNDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1394144",
+            "display_name": "Automatic summarization",
+            "level": 2,
+            "score": 0.7557607
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.69322413
+          },
+          {
+            "id": "SjhDQkM3Qjc4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q853614",
+            "display_name": "Identifier",
+            "level": 2,
+            "score": 0.52089906
+          },
+          {
+            "id": "SjhFR0M4RjhBRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q5140297",
+            "display_name": "Coding (social sciences)",
+            "level": 2,
+            "score": 0.46404403
+          },
+          {
+            "id": "SkNCRThHQzdCRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1725664",
+            "display_name": "Terminology",
+            "level": 2,
+            "score": 0.45913225
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.4287591
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.4279259
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.35636616
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.20767555
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.1878098
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Very large language models (LLMs), such as GPT-3 and Codex have achieved state-of-the-art performance on several natural-language tasks, and show great promise also for code. A particularly exciting aspect of LLMs is their knack for few-shot and zero-shot learning: they can learn to perform a task with very few examples. Few-shotting has particular synergies in software engineering, where there are a lot of phenomena (identifier names, APIs, terminology, coding patterns) that are known to be highly project-specific. However, project-specific data can be quite limited, especially early in the history of a project; thus the few-shot learning capacity of LLMs might be very relevant. In this paper, we investigate the use few-shot training with the very large GPT (Generative Pre-trained Transformer) Codex model, and find evidence suggesting that one can significantly surpass state-of-the-art models for code-summarization, leveraging project-specific training.",
+        "cite_info": {
+          "GB/T 7714": "Ahmed T, Dévanbu P. Few-shot training LLMs for project-specific code-summarization[Z]. , 2022: 1-5.",
+          "MLA": "Ahmed, T, and Prémkumar Dévanbu. \"Few-shot training LLMs for project-specific code-summarization.\"  (2022): 1-5.",
+          "APA": "Ahmed, T.,  & Dévanbu, P. (2022). Few-shot training LLMs for project-specific code-summarization. , 1-5.",
+          "BibTeX": "@article{10.1145/3551349.3559555,\n  title={Few-shot training LLMs for project-specific code-summarization},\n  author={Ahmed, Toufique and Dévanbu, Prémkumar},\n  journal={},\n  pages={1--5},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1",
+          "last_page": "5"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 11
+      },
+      {
+        "id": "ZEJBRUZCR0c4QkM",
+        "title": "The False Promise of Imitating Proprietary LLMs",
+        "doi": "10.48550/arxiv.2305.15717",
+        "display_name": "The False Promise of Imitating Proprietary LLMs",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2305.15717",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2305.15717",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Rzk3QTg5N0E",
+              "display_name": "Arnav Gudibande",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Gudibande, Arnav",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODg5OURGN0M",
+              "display_name": "Eric Wallace",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Wallace, Eric",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzlGQ0ZFQUc",
+              "display_name": "Charlie Snell",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Snell, Charlie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhEQkNDRUE",
+              "display_name": "Xinyang Geng",
+              "orcid": "https://orcid.org/0009-0000-5500-6387"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Geng, Xinyang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCQ0ZFRkc",
+              "display_name": "Hao Liu",
+              "orcid": "https://orcid.org/0000-0002-1975-1272"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Liu, Hao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdBQkc4Q0I",
+              "display_name": "Pieter Abbeel",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Abbeel, Pieter",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OURBOTk5Nzc",
+              "display_name": "Sergey Levine",
+              "orcid": "https://orcid.org/0000-0001-6764-2743"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Levine, Sergey",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEdCOURHREY",
+              "display_name": "Dawn Song",
+              "orcid": "https://orcid.org/0000-0001-9745-6802"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Song, Dawn",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 47,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.992,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RjdG",
+            "display_name": "Ferroelectric and Negative Capacitance Devices",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9903,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUQ3",
+            "display_name": "Software Engineering Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9662,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Leverage (statistics)",
+            "id": "cmw1M3Z5a3ovc2wybHlobmw",
+            "keyword": null,
+            "score": 0.7086351
+          },
+          {
+            "display_name": "Base (topology)",
+            "id": "cmw1M3Z5a3ovaWh6bA",
+            "keyword": null,
+            "score": 0.4470991
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg5REFGRkNBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1131737",
+            "display_name": "Imitation",
+            "level": 2,
+            "score": 0.8736774
+          },
+          {
+            "id": "SjhDQTdGQUU4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6535263",
+            "display_name": "Leverage (statistics)",
+            "level": 2,
+            "score": 0.7086351
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6901401
+          },
+          {
+            "id": "SkI5N0NGQkU5",
+            "wikidata": "https://www.wikidata.org/wiki/Q810214",
+            "display_name": "Base (topology)",
+            "level": 2,
+            "score": 0.4470991
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.42757738
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.15110019
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "An emerging method to cheaply improve a weaker language model is to finetune it on outputs from a stronger model, such as a proprietary system like ChatGPT (e.g., Alpaca, Self-Instruct, and others). This approach looks to cheaply imitate the proprietary model's capabilities using a weaker open-source model. In this work, we critically analyze this approach. We first finetune a series of LMs that imitate ChatGPT using varying base model sizes (1.5B--13B), data sources, and imitation data amounts (0.3M--150M tokens). We then evaluate the models using crowd raters and canonical NLP benchmarks. Initially, we were surprised by the output quality of our imitation models -- they appear far better at following instructions, and crowd workers rate their outputs as competitive with ChatGPT. However, when conducting more targeted automatic evaluations, we find that imitation models close little to none of the gap from the base LM to ChatGPT on tasks that are not heavily supported in the imitation data. We show that these performance discrepancies may slip past human raters because imitation models are adept at mimicking ChatGPT's style but not its factuality. Overall, we conclude that model imitation is a false promise: there exists a substantial capabilities gap between open and closed LMs that, with current methods, can only be bridged using an unwieldy amount of imitation data or by using more capable base LMs. In turn, we argue that the highest leverage action for improving open-source models is to tackle the difficult challenge of developing better base LMs, rather than taking the shortcut of imitating proprietary systems.",
+        "cite_info": {
+          "GB/T 7714": "Gudibande A, Wallace E, Snell C, et al. The False Promise of Imitating Proprietary LLMs[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Gudibande, A, et al. \"The False Promise of Imitating Proprietary LLMs.\" arXiv (Cornell University) (2023).",
+          "APA": "Gudibande, A., Wallace, E., Snell, C., Geng, X., Liu, H., Abbeel, P., ... & Song, D. (2023). The False Promise of Imitating Proprietary LLMs. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2305.15717,\n  title={The False Promise of Imitating Proprietary LLMs},\n  author={Gudibande, Arnav and Wallace, Eric and Snell, Charlie and Geng, Xinyang and Liu, Hao and Abbeel, Pieter and Levine, Sergey and Song, Dawn},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBRzk5Qjc5RDk",
+        "title": "Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond",
+        "doi": "10.1145/3649506",
+        "display_name": "Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond",
+        "publication_year": 2024,
+        "publication_date": "2024-02-28",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3649506",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3649506",
+          "source": {
+            "id": "WkI4QzlBRkY5",
+            "display_name": "ACM Transactions on Knowledge Discovery from Data",
+            "issn_l": "1556-4681",
+            "issn": [
+              "1556-4681",
+              "1556-472X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3649506",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzhCR0NBOTk",
+              "display_name": "Jingfeng Yang",
+              "orcid": "https://orcid.org/0000-0001-9713-1792"
+            },
+            "institutions": [
+              {
+                "id": "UDhBODhERkY3Qjc",
+                "display_name": "Amazon (United States)",
+                "ror": "https://ror.org/04mv4n011",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBODhERkY3Qjc"
+                ]
+              },
+              {
+                "id": "UENGRDg3QkZC",
+                "display_name": "Seattle University",
+                "ror": "https://ror.org/02jqc0m91",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UENGRDg3QkZC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jingfeng Yang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Amazon.com Inc, Seattle, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REFDR0VDR0M",
+              "display_name": "Hongye Jin",
+              "orcid": "https://orcid.org/0009-0009-7920-632X"
+            },
+            "institutions": [
+              {
+                "id": "UEc4N0JDRkE3",
+                "display_name": "Texas A&M University",
+                "ror": "https://ror.org/01f5ytq51",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEc4N0JDRkE3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hongye Jin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Texas A&amp;M University College Station, College Station, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhERDc5Qzg",
+              "display_name": "Ruixiang Tang",
+              "orcid": "https://orcid.org/0000-0001-6476-2336"
+            },
+            "institutions": [
+              {
+                "id": "UEVCRUVDQjg3",
+                "display_name": "Rice University",
+                "ror": "https://ror.org/008zs3103",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCRUVDQjg3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ruixiang Tang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Rice University, Houston, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OENBOURDODg",
+              "display_name": "Xiaotian Han",
+              "orcid": "https://orcid.org/0000-0003-1175-7925"
+            },
+            "institutions": [
+              {
+                "id": "UEc4N0JDRkE3",
+                "display_name": "Texas A&M University",
+                "ror": "https://ror.org/01f5ytq51",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEc4N0JDRkE3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaotian Han",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science and Engineering, Texas A&amp;M University, College Station, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjdDRUJCQUM",
+              "display_name": "Qizhang Feng",
+              "orcid": "https://orcid.org/0000-0002-2574-0270"
+            },
+            "institutions": [
+              {
+                "id": "UEc4N0JDRkE3",
+                "display_name": "Texas A&M University",
+                "ror": "https://ror.org/01f5ytq51",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEc4N0JDRkE3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Qizhang Feng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Texas A&amp;M University College Station, College Station, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTdBRDg4RDg",
+              "display_name": "Haoming Jiang",
+              "orcid": "https://orcid.org/0000-0003-0789-525X"
+            },
+            "institutions": [
+              {
+                "id": "UDhBODhERkY3Qjc",
+                "display_name": "Amazon (United States)",
+                "ror": "https://ror.org/04mv4n011",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBODhERkY3Qjc"
+                ]
+              },
+              {
+                "id": "UENGRDg3QkZC",
+                "display_name": "Seattle University",
+                "ror": "https://ror.org/02jqc0m91",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UENGRDg3QkZC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Haoming Jiang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Amazon.com Inc, Seattle, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzdDQTc4Qkc",
+              "display_name": "Shaochen Zhong",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEVCRUVDQjg3",
+                "display_name": "Rice University",
+                "ror": "https://ror.org/008zs3103",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCRUVDQjg3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shaochen Zhong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Rice University, Houston, United States"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkNDOEc5RUE",
+              "display_name": "Bing Yin",
+              "orcid": "https://orcid.org/0000-0002-5890-0031"
+            },
+            "institutions": [
+              {
+                "id": "UDhBODhERkY3Qjc",
+                "display_name": "Amazon (United States)",
+                "ror": "https://ror.org/04mv4n011",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBODhERkY3Qjc"
+                ]
+              },
+              {
+                "id": "UENGRDg3QkZC",
+                "display_name": "Seattle University",
+                "ror": "https://ror.org/02jqc0m91",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UENGRDg3QkZC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bing Yin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Amazon.com Inc, Seattle, United States"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3REZCRUVCQTg",
+              "display_name": "Xia Hu",
+              "orcid": "https://orcid.org/0000-0003-2234-3226"
+            },
+            "institutions": [
+              {
+                "id": "UEVCRUVDQjg3",
+                "display_name": "Rice University",
+                "ror": "https://ror.org/008zs3103",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVCRUVDQjg3"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xia Hu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Computer Science, Rice University, Houston, United States"
+            ]
+          }
+        ],
+        "cited_by_count": 272,
+        "topics": [
+          {
+            "id": "YTg4REFE",
+            "display_name": "Artificial Intelligence in Healthcare and Education",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Health Informatics",
+              "id": "ejFpbXBsc2t6LzlFOEY"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9768,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RURC",
+            "display_name": "Privacy-Preserving Technologies in Data",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9693,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjhEQTlDRjlCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25342",
+            "display_name": "Power (physics)",
+            "level": 2,
+            "score": 0.46776077
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.37869895
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.34227562
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.32451338
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.26085627
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "This article presents a comprehensive and practical guide for practitioners and end-users working with Large Language Models (LLMs) in their downstream Natural Language Processing (NLP) tasks. We provide discussions and insights into the usage of LLMs from the perspectives of models, data, and downstream tasks. First, we offer an introduction and brief summary of current language models. Then, we discuss the influence of pre-training data, training data, and test data. Most importantly, we provide a detailed discussion about the use and non-use cases of large language models for various natural language processing tasks, such as knowledge-intensive tasks, traditional natural language understanding tasks, generation tasks, emergent abilities, and considerations for specific tasks. We present various use cases and non-use cases to illustrate the practical applications and limitations of LLMs in real-world scenarios. We also try to understand the importance of data and the specific challenges associated with each NLP task. Furthermore, we explore the impact of spurious biases on LLMs and delve into other essential considerations, such as efficiency, cost, and latency, to ensure a comprehensive understanding of deploying LLMs in practice. This comprehensive guide aims to provide researchers and practitioners with valuable insights and best practices for working with LLMs, thereby enabling the successful implementation of these models in a wide range of NLP tasks. A curated list of practical guide resources of LLMs, regularly updated, can be found at https://github.com/Mooler0410/LLMsPracticalGuide . An LLMs evolutionary tree, editable yet regularly updated, can be found at llmtree.ai .",
+        "cite_info": {
+          "GB/T 7714": "Yang J, Jin H, Tang R, et al. Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond[J]. ACM Transactions on Knowledge Discovery from Data, 2024, 18(6): 1-32.",
+          "MLA": "Yang, J, et al. \"Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond.\" ACM Transactions on Knowledge Discovery from Data 18.6 (2024): 1-32.",
+          "APA": "Yang, J., Jin, H., Tang, R., Han, X., Feng, Q., Jiang, H., ... & Hu, X. (2024). Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond. ACM Transactions on Knowledge Discovery from Data, 18(6), 1-32.",
+          "BibTeX": "@article{10.1145/3649506,\n  title={Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond},\n  author={Yang, Jingfeng and Jin, Hongye and Tang, Ruixiang and Han, Xiaotian and Feng, Qizhang and Jiang, Haoming and Zhong, Shaochen and Yin, Bing and Hu, Xia},\n  journal={ACM Transactions on Knowledge Discovery from Data},\n  volume={18},\n  issue={6},\n  pages={1--32},\n  year={2024},\n}"
+        },
+        "biblio": {
+          "volume": "18",
+          "issue": "6",
+          "first_page": "1",
+          "last_page": "32"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 63
+      },
+      {
+        "id": "ZEJBRkc4Q0ZCRUI",
+        "title": "InferFix: End-to-End Program Repair with LLMs",
+        "doi": "10.1145/3611643.3613892",
+        "display_name": "InferFix: End-to-End Program Repair with LLMs",
+        "publication_year": 2023,
+        "publication_date": "2023-11-30",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3611643.3613892",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://doi.org/10.1145/3611643.3613892",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RjhGOEdBRjg",
+              "display_name": "Matthew Jin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Matthew Jin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, Redmond, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNERUZBRzg",
+              "display_name": "Syed Shahriar",
+              "orcid": "https://orcid.org/0009-0000-1151-2077"
+            },
+            "institutions": [
+              {
+                "id": "UDhEOEE4RkVEQw",
+                "display_name": "University of California, Los Angeles",
+                "ror": "https://ror.org/046rm7j60",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhEOEE4RkVEQw"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Syed Shahriar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of California at Los Angeles, Los Angeles, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTc4Q0JCQUM",
+              "display_name": "Michele Tufano",
+              "orcid": "https://orcid.org/0000-0003-2225-2420"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michele Tufano",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, Redmond, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4OEJDRkM5OUQ",
+              "display_name": "Xin Shi",
+              "orcid": "https://orcid.org/0009-0001-5463-4434"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xin Shi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, Redmond, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODlDQkVGQkc",
+              "display_name": "Shuai Lu",
+              "orcid": "https://orcid.org/0000-0001-7466-2064"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFBREc",
+                "display_name": "Microsoft Research Asia (China)",
+                "ror": "https://ror.org/0300m5276",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4OEFBREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shuai Lu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Beijing, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkM5RkJGRkE",
+              "display_name": "Neel Sundaresan",
+              "orcid": "https://orcid.org/0000-0002-0394-7588"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Neel Sundaresan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, Redmond, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0NERTlFQkM",
+              "display_name": "A. Svyatkovskiy",
+              "orcid": "https://orcid.org/0000-0001-7714-4481"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alexey Svyatkovskiy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, Redmond, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 79,
+        "topics": [
+          {
+            "id": "YTg3RUJB",
+            "display_name": "Software Testing and Debugging Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Software",
+              "id": "ejFpbXBsc2t6LzhFODk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QjlB",
+            "display_name": "Software Reliability and Analysis Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Software",
+              "id": "ejFpbXBsc2t6LzhFODk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUQ3",
+            "display_name": "Software Engineering Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9986,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Identification",
+            "id": "cmw1M3Z5a3ovcGtsdTBwbXBqaDBwdnU",
+            "keyword": null,
+            "score": 0.58368844
+          },
+          {
+            "display_name": "End-to-end principle",
+            "id": "cmw1M3Z5a3ovbHVrLTB2LWx1ay13eXB1anB3c2w",
+            "keyword": null,
+            "score": 0.41291943
+          },
+          {
+            "display_name": "Social software engineering",
+            "id": "cmw1M3Z5a3ovenZqcGhzLXp2bTAzaHlsLWx1bnB1bGx5cHVu",
+            "keyword": null,
+            "score": 0.41275483
+          },
+          {
+            "display_name": "Software bug",
+            "id": "cmw1M3Z5a3ovenZtMDNoeWwtaTFu",
+            "keyword": null,
+            "score": 0.41136786
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkM5RzhFQUM3Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q638608",
+            "display_name": "Software development",
+            "level": 3,
+            "score": 0.59636587
+          },
+          {
+            "id": "Sjg4Q0c3QUZERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q80993",
+            "display_name": "Software engineering",
+            "level": 1,
+            "score": 0.58936626
+          },
+          {
+            "id": "Sjg4REZBQjlDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+            "display_name": "Identification (biology)",
+            "level": 2,
+            "score": 0.58368844
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.55872583
+          },
+          {
+            "id": "SjlFRUVHN0JCODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q7397",
+            "display_name": "Software",
+            "level": 2,
+            "score": 0.5147069
+          },
+          {
+            "id": "SjhGNzhDOUdDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2904257",
+            "display_name": "Software development process",
+            "level": 4,
+            "score": 0.44206557
+          },
+          {
+            "id": "SkVCOUdEQkZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q2527392",
+            "display_name": "End-to-end principle",
+            "level": 2,
+            "score": 0.41291943
+          },
+          {
+            "id": "SjhGOUM3N0dDRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7551380",
+            "display_name": "Social software engineering",
+            "level": 5,
+            "score": 0.41275483
+          },
+          {
+            "id": "Sjg3N0dHOUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q179550",
+            "display_name": "Software bug",
+            "level": 3,
+            "score": 0.41136786
+          },
+          {
+            "id": "SjhGREZCRERDQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3398377",
+            "display_name": "Software construction",
+            "level": 4,
+            "score": 0.36035407
+          },
+          {
+            "id": "Sjk3N0Q3OEI4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+            "display_name": "Reliability engineering",
+            "level": 1,
+            "score": 0.32488978
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.3021041
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.17864096
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.17016485
+          },
+          {
+            "id": "SkNHRjk5OEY5",
+            "wikidata": "https://www.wikidata.org/wiki/Q441",
+            "display_name": "Botany",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Software development life cycle is profoundly influenced by bugs; their introduction, identification, and eventual resolution account for a significant portion of software development cost. This has motivated software engineering researchers and practitioners to propose different approaches for automating the identification and repair of software defects.",
+        "cite_info": {
+          "GB/T 7714": "Jin M, Shahriar S, Tufano M, et al. InferFix: End-to-End Program Repair with LLMs[Z]. , 2023: 1646-1656.",
+          "MLA": "Jin, M, et al. \"InferFix: End-to-End Program Repair with LLMs.\"  (2023): 1646-1656.",
+          "APA": "Jin, M., Shahriar, S., Tufano, M., Shi, X., Lu, S., Sundaresan, N.,  & Svyatkovskiy, A. (2023). InferFix: End-to-End Program Repair with LLMs. , 1646-1656.",
+          "BibTeX": "@article{10.1145/3611643.3613892,\n  title={InferFix: End-to-End Program Repair with LLMs},\n  author={Jin, Matthew and Shahriar, Syed and Tufano, Michele and Shi, Xin and Lu, Shuai and Sundaresan, Neel and Svyatkovskiy, A.},\n  journal={},\n  pages={1646--1656},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1646",
+          "last_page": "1656"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 26
+      },
+      {
+        "id": "ZEJBRkNERjk4QUQ",
+        "title": "AgentBench: Evaluating LLMs as Agents",
+        "doi": "10.48550/arxiv.2308.03688",
+        "display_name": "AgentBench: Evaluating LLMs as Agents",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2308.03688",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2308.03688",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUNHQURFQTk",
+              "display_name": "Xiao Liu",
+              "orcid": "https://orcid.org/0000-0001-8400-5754"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Liu, Xiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0M5REVERUU",
+              "display_name": "Hao Yu",
+              "orcid": "https://orcid.org/0000-0002-7261-5448"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Yu, Hao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzhFOUJDN0I",
+              "display_name": "Hanchen Zhang",
+              "orcid": "https://orcid.org/0000-0003-0498-429X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhang, Hanchen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REU5N0RDQ0c",
+              "display_name": "Yifan Xu",
+              "orcid": "https://orcid.org/0000-0003-1591-0384"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Xu, Yifan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlDRkRFRkI",
+              "display_name": "Xuanyu Lei",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lei, Xuanyu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0ZHOENEQkM",
+              "display_name": "Hanyu Lai",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lai, Hanyu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZBQkREN0E",
+              "display_name": "Yu‐Cheng Gu",
+              "orcid": "https://orcid.org/0000-0002-6400-6167"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Gu, Yu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RURDRTlCREc",
+              "display_name": "Hangliang Ding",
+              "orcid": "https://orcid.org/0000-0001-9479-5040"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ding, Hangliang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4OEI4RkdBREc",
+              "display_name": "Kaiwen Men",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Men, Kaiwen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODg3OThFREU",
+              "display_name": "Kejuan Yang",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Yang, Kejuan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4OEE5Q0ZDODk",
+              "display_name": "Shudan Zhang",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhang, Shudan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODhER0JERUQ",
+              "display_name": "Xiang Deng",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Deng, Xiang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0M5RUU4Q0M",
+              "display_name": "Aohan Zeng",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zeng, Aohan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEZBQUREQ0Q",
+              "display_name": "Zhengxiao Du",
+              "orcid": "https://orcid.org/0000-0002-8223-4147"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Du, Zhengxiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjlCRkY3OEY",
+              "display_name": "Chenhui Zhang",
+              "orcid": "https://orcid.org/0000-0002-0124-6315"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhang, Chenhui",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFRkJGOEY",
+              "display_name": "Sheng Shen",
+              "orcid": "https://orcid.org/0000-0003-4734-1008"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Shen, Sheng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhDRTg4ODk",
+              "display_name": "Tianjun Zhang",
+              "orcid": "https://orcid.org/0000-0001-6137-2340"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhang, Tianjun",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODg3QkE5OTc",
+              "display_name": "Yu Su",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Su, Yu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdGOUJFNzk",
+              "display_name": "Huan Sun",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sun, Huan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkI3Qjk4QUY",
+              "display_name": "Minlie Huang",
+              "orcid": "https://orcid.org/0000-0001-7111-1849"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Huang, Minlie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzk5RkI5OEY",
+              "display_name": "Yuxiao Dong",
+              "orcid": "https://orcid.org/0000-0002-6092-2002"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Dong, Yuxiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkJFRzhGRUM",
+              "display_name": "Jie Tang",
+              "orcid": "https://orcid.org/0000-0003-3487-4593"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Tang, Jie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 34,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9964,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9941,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Competitor analysis",
+            "id": "cmw1M3Z5a3ovanZ0d2wwcDB2eS1odWhzNXpweg",
+            "keyword": null,
+            "score": 0.62773776
+          },
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.493108
+          },
+          {
+            "display_name": "USable",
+            "id": "cmw1M3Z5a3ovMXpoaXNs",
+            "keyword": null,
+            "score": 0.4746219
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg5RUNFREc4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q624630",
+            "display_name": "Competitor analysis",
+            "level": 2,
+            "score": 0.62773776
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5419929
+          },
+          {
+            "id": "SjlFRUdDQTdFQ0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q1207505",
+            "display_name": "Quality (philosophy)",
+            "level": 2,
+            "score": 0.49368033
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.493108
+          },
+          {
+            "id": "SjlFRjdEOENGQUQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2471869",
+            "display_name": "USable",
+            "level": 2,
+            "score": 0.4746219
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.34980708
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.22522151
+          },
+          {
+            "id": "SjhBREVEQjc5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q466",
+            "display_name": "World Wide Web",
+            "level": 1,
+            "score": 0.19233954
+          },
+          {
+            "id": "SjhEOUZDQUFFNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q39809",
+            "display_name": "Marketing",
+            "level": 1,
+            "score": 0.11702508
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.08945036
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Large Language Models (LLMs) are becoming increasingly smart and autonomous, targeting real-world pragmatic missions beyond traditional NLP tasks. As a result, there has been an urgent need to evaluate LLMs as agents on challenging tasks in interactive environments. We present AgentBench, a multi-dimensional evolving benchmark that currently consists of 8 distinct environments to assess LLM-as-Agent's reasoning and decision-making abilities in a multi-turn open-ended generation setting. Our extensive test over 27 API-based and open-sourced (OSS) LLMs shows that, while top commercial LLMs present a strong ability of acting as agents in complex environments, there is a significant disparity in performance between them and OSS competitors. We identify the typical reasons of failures in environments and LLMs, showing that poor long-term reasoning, decision-making, and instruction following abilities are the main obstacles for developing usable LLM agents. Training on code and high quality multi-turn alignment data could improve agent performance. Datasets, environments, and an integrated evaluation package for AgentBench are released at \\url{https://github.com/THUDM/AgentBench}.",
+        "cite_info": {
+          "GB/T 7714": "Liu X, Yu H, Zhang H, et al. AgentBench: Evaluating LLMs as Agents[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Liu, X, et al. \"AgentBench: Evaluating LLMs as Agents.\" arXiv (Cornell University) (2023).",
+          "APA": "Liu, X., Yu, H., Zhang, H., Xu, Y., Lei, X., Lai, H., ... & Tang, J. (2023). AgentBench: Evaluating LLMs as Agents. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2308.03688,\n  title={AgentBench: Evaluating LLMs as Agents},\n  author={Liu, Xiao and Yu, Hao and Zhang, Hanchen and Xu, Yifan and Lei, Xuanyu and Lai, Hanyu and Gu, Yu‐Cheng and Ding, Hangliang and Men, Kaiwen and Yang, Kejuan and Zhang, Shudan and Deng, Xiang and Zeng, Aohan and Du, Zhengxiao and Zhang, Chenhui and Shen, Sheng and Zhang, Tianjun and Su, Yu and Sun, Huan and Huang, Minlie and Dong, Yuxiao and Tang, Jie},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBRURBODhHQjc",
+        "title": "Do LLMs Understand User Preferences? Evaluating LLMs On User Rating Prediction",
+        "doi": "10.48550/arxiv.2305.06474",
+        "display_name": "Do LLMs Understand User Preferences? Evaluating LLMs On User Rating Prediction",
+        "publication_year": 2023,
+        "publication_date": "2023-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2305.06474",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2305.06474",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RzdDR0VDR0c",
+              "display_name": "Wang-Cheng Kang",
+              "orcid": "https://orcid.org/0009-0006-8795-3665"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Kang, Wang-Cheng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUVGOEVFQ0c",
+              "display_name": "Jianmo Ni",
+              "orcid": "https://orcid.org/0000-0002-6863-8073"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ni, Jianmo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUZDQzdBOUU",
+              "display_name": "Nikhil Mehta",
+              "orcid": "https://orcid.org/0000-0002-7501-9975"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mehta, Nikhil",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0dDOUJEQTc",
+              "display_name": "Maheswaran Sathiamoorthy",
+              "orcid": "https://orcid.org/0009-0005-2192-3423"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sathiamoorthy, Maheswaran",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUc3RkNBREQ",
+              "display_name": "Lichan Hong",
+              "orcid": "https://orcid.org/0009-0004-9563-554X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Hong, Lichan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUY4OUNBR0c",
+              "display_name": "Ed H.",
+              "orcid": "https://orcid.org/0000-0003-3230-5338"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Chi, Ed",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0NCRkJCNzg",
+              "display_name": "Derek Zhiyuan Cheng",
+              "orcid": "https://orcid.org/0009-0000-7943-8328"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Cheng, Derek Zhiyuan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 19,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.995,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OTdB",
+            "display_name": "Recommender Systems and Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9944,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBOUVC",
+            "display_name": "Expert finding and Q&A systems",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9345,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.5101488
+          },
+          {
+            "id": "SjlFRUZBQkJGRjk",
+            "wikidata": "https://www.wikidata.org/wiki/Q278938",
+            "display_name": "Shot (pellet)",
+            "level": 2,
+            "score": 0.4898667
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.47321218
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.12783718
+          },
+          {
+            "id": "SjhGRUVBRDdFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+            "display_name": "Management",
+            "level": 1,
+            "score": 0.09299728
+          },
+          {
+            "id": "SjhFRkVHN0Q5Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q11351",
+            "display_name": "Organic chemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Large Language Models (LLMs) have demonstrated exceptional capabilities in generalizing to new tasks in a zero-shot or few-shot manner. However, the extent to which LLMs can comprehend user preferences based on their previous behavior remains an emerging and still unclear research question. Traditionally, Collaborative Filtering (CF) has been the most effective method for these tasks, predominantly relying on the extensive volume of rating data. In contrast, LLMs typically demand considerably less data while maintaining an exhaustive world knowledge about each item, such as movies or products. In this paper, we conduct a thorough examination of both CF and LLMs within the classic task of user rating prediction, which involves predicting a user's rating for a candidate item based on their past ratings. We investigate various LLMs in different sizes, ranging from 250M to 540B parameters and evaluate their performance in zero-shot, few-shot, and fine-tuning scenarios. We conduct comprehensive analysis to compare between LLMs and strong CF methods, and find that zero-shot LLMs lag behind traditional recommender models that have the access to user interaction data, indicating the importance of user interaction data. However, through fine-tuning, LLMs achieve comparable or even better performance with only a small fraction of the training data, demonstrating their potential through data efficiency.",
+        "cite_info": {
+          "GB/T 7714": "Kang W, Ni J, Mehta N, et al. Do LLMs Understand User Preferences? Evaluating LLMs On User Rating Prediction[A]. arXiv (Cornell University), 2023.",
+          "MLA": "Kang, W, et al. \"Do LLMs Understand User Preferences? Evaluating LLMs On User Rating Prediction.\" arXiv (Cornell University) (2023).",
+          "APA": "Kang, W., Ni, J., Mehta, N., Sathiamoorthy, M., Hong, L., H., E.,  & Cheng, D. Z. (2023). Do LLMs Understand User Preferences? Evaluating LLMs On User Rating Prediction. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2305.06474,\n  title={Do LLMs Understand User Preferences? Evaluating LLMs On User Rating Prediction},\n  author={Kang, Wang-Cheng and Ni, Jianmo and Mehta, Nikhil and Sathiamoorthy, Maheswaran and Hong, Lichan and H., Ed and Cheng, Derek Zhiyuan},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBRjk5QUdHRjc",
+        "title": "Repair Is Nearly Generation: Multilingual Program Repair with LLMs",
+        "doi": "10.1609/aaai.v37i4.25642",
+        "display_name": "Repair Is Nearly Generation: Multilingual Program Repair with LLMs",
+        "publication_year": 2023,
+        "publication_date": "2023-06-26",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1609/aaai.v37i4.25642",
+          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/25642/25414",
+          "source": {
+            "id": "WkI5ODc4RzhCQ0Y",
+            "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+            "issn_l": "2159-5399",
+            "issn": [
+              "2159-5399",
+              "2374-3468"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTc3Q0Y",
+            "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+            "host_organization_lineage": [
+              "V0JBODdBOTc3Q0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for the Advancement of Artificial Intelligence"
+            ],
+            "type": "conference"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/25642/25414",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0FCRkE3RkQ",
+              "display_name": "Harshit Joshi",
+              "orcid": "https://orcid.org/0000-0002-3493-9775"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4RDk4Qjg",
+                "display_name": "Microsoft (India)",
+                "ror": "https://ror.org/04ww0w091",
+                "country_code": "IN",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4RDk4Qjg"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Harshit Joshi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, India"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0I4QUNEQ0M",
+              "display_name": "José Cambronero Sánchez",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "José Cambronero Sanchez",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODhDQkE4RDk",
+              "display_name": "Sumit Gulwani",
+              "orcid": "https://orcid.org/0000-0002-9226-9634"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sumit Gulwani",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhEQzlCOEc",
+              "display_name": "Vu Le",
+              "orcid": "https://orcid.org/0000-0003-1625-4200"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Vu Le",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0NFQUNHQTg",
+              "display_name": "Gust Verbruggen",
+              "orcid": "https://orcid.org/0000-0001-9182-597X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4QzhCQ0Y",
+                "display_name": "Microsoft (Belgium)",
+                "ror": "https://ror.org/05168yk81",
+                "country_code": "BE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc4QzhCQ0Y"
+                ]
+              }
+            ],
+            "countries": [
+              "BE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gust Verbruggen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, Belgium"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDdCREVCQTc",
+              "display_name": "Ivan Radiček",
+              "orcid": "https://orcid.org/0000-0002-5106-1837"
+            },
+            "institutions": [],
+            "countries": [
+              "HR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ivan Radiček",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft, Croatia"
+            ]
+          }
+        ],
+        "cited_by_count": 59,
+        "topics": [
+          {
+            "id": "YTg3OUQ3",
+            "display_name": "Software Engineering Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QjlB",
+            "display_name": "Software Reliability and Analysis Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9969,
+            "subfield": {
+              "display_name": "Software",
+              "id": "ejFpbXBsc2t6LzhFODk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUJB",
+            "display_name": "Software Testing and Debugging Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9966,
+            "subfield": {
+              "display_name": "Software",
+              "id": "ejFpbXBsc2t6LzhFODk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Programmer",
+            "id": "cmw1M3Z5a3ovd3l2bnlodHRseQ",
+            "keyword": null,
+            "score": 0.5871652
+          },
+          {
+            "display_name": "Code (set theory)",
+            "id": "cmw1M3Z5a3ovanZrbA",
+            "keyword": null,
+            "score": 0.49401718
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8197484
+          },
+          {
+            "id": "SjlFRUZDOEJDODg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1374194",
+            "display_name": "Programmer",
+            "level": 2,
+            "score": 0.5871652
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.57152724
+          },
+          {
+            "id": "SjlFRURFRDc4Nzk",
+            "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+            "display_name": "Code (set theory)",
+            "level": 3,
+            "score": 0.49401718
+          },
+          {
+            "id": "SjlFRUU5ODlBRDg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5127848",
+            "display_name": "Class (philosophy)",
+            "level": 2,
+            "score": 0.48817378
+          },
+          {
+            "id": "SjhGR0JBN0JERQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7293293",
+            "display_name": "Ranking (information retrieval)",
+            "level": 2,
+            "score": 0.44708118
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.42408004
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.3547716
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.35080075
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Most programmers make mistakes when writing code. Some of these mistakes are small and require few edits to the original program – a class of errors recently termed last mile mistakes. These errors break the flow for experienced developers and can stump novice programmers. Existing automated repair techniques targeting this class of errors are language-specific and do not easily carry over to new languages. Transferring symbolic approaches requires substantial engineering and neural approaches require data and retraining. We introduce RING, a multilingual repair engine powered by a large language model trained on code (LLMC) such as Codex. Such a multilingual engine enables a flipped model for programming assistance, one where the programmer writes code and the AI assistance suggests fixes, compared to traditional code suggestion technology. Taking inspiration from the way programmers manually fix bugs, we show that a prompt-based strategy that conceptualizes repair as localization, transformation, and candidate ranking, can successfully repair programs in multiple languages with minimal effort. We present the first results for such a multilingual repair engine by evaluating on 6 different languages and comparing performance to language-specific repair engines. We show that RING can outperform language-specific repair engines for three of these languages.",
+        "cite_info": {
+          "GB/T 7714": "Joshi H, Sánchez J C, Gulwani S, et al. Repair Is Nearly Generation: Multilingual Program Repair with LLMs[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2023, 37(4): 5131-5140.",
+          "MLA": "Joshi, H, et al. \"Repair Is Nearly Generation: Multilingual Program Repair with LLMs.\" Proceedings of the AAAI Conference on Artificial Intelligence. 2023.",
+          "APA": "Joshi, H., Sánchez, J. C., Gulwani, S., Le, V., Verbruggen, G.,  & Radiček, I. (2023). Repair Is Nearly Generation: Multilingual Program Repair with LLMs. Proceedings of the AAAI Conference on Artificial Intelligence, 37(4) (pp. 5131-5140).",
+          "BibTeX": "@inproceedings{10.1609/aaai.v37i4.25642,\n  title={Repair Is Nearly Generation: Multilingual Program Repair with LLMs},\n  author={Joshi, Harshit and Sánchez, José Cambronero and Gulwani, Sumit and Le, Vu and Verbruggen, Gust and Radiček, Ivan},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  pages={5131--5140},\n  year={2023},\n}"
+        },
+        "biblio": {
+          "volume": "37",
+          "issue": "4",
+          "first_page": "5131",
+          "last_page": "5140"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 38
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

@@ -62,11 +62,9 @@ select { font: inherit; padding: 10px 12px; border: 1px solid #b8c7d8; border-ra
 .map-region-land { fill: var(--island); stroke: var(--shore); stroke-width: 1.2px; stroke-linejoin: round; transition: stroke-width .18s ease, filter .18s ease; }
 .map-region[data-map-topic] { cursor: pointer; outline: none; }
 .map-region[data-map-topic]:hover .map-region-land, .map-region[data-map-topic]:focus-visible .map-region-land { stroke-width: 3px; filter: drop-shadow(0 2px 4px #315b5440); }
-.map-region--covered .map-region-land { stroke: #348b72; stroke-width: 2.6px; }
 .map-region-selection { fill: none; stroke: #a65127; stroke-width: 3px; stroke-dasharray: 7 5; stroke-linejoin: round; pointer-events: none; }
 .map-region-name { fill: #244c52; fill-opacity: .94; font-weight: 700; paint-order: stroke; stroke: #f8fbfa; stroke-opacity: .92; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
 .map-region-count { fill: #405e6b; fill-opacity: .88; font-size: 12px; font-weight: 600; pointer-events: none; }
-.map-region-count--covered { fill: #28705c; font-weight: 700; }
 .map-region-overflow { fill: #f7f9fb; stroke: #c7d5df; stroke-dasharray: 5 4; }
 .map-view-title { color: #315767; font-size: 13px; }
 .map-edge { stroke: #348b72; stroke-width: 1.6; stroke-opacity: .6; }

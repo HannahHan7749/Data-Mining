@@ -6,7 +6,7 @@ const modeLabels = {overall: '整体相近', other_methods: '相近问题的不�
   other_applications: '相近方法的其他应用', author_hops: '同作者及合作者的工作'};
 
 export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBack, mapTitle = '',
-  layout, papers = [], selectedId = '', highlightedIds = [], coveredBranches = [], visibleIds = null, mode = ''} = {}) {
+  layout, papers = [], selectedId = '', highlightedIds = [], visibleIds = null, mode = ''} = {}) {
   const activeId = element.contains(document.activeElement) ? document.activeElement.dataset.paperId : null;
   const previous = views.get(element);
   previous?.controller.abort();
@@ -92,20 +92,17 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
   const selectedBranches = layout?.memberships.get(selectedId) || [];
   // A paper can match several topics, but its dot is placed in exactly one region.
   const selectedRegion = regionContainingPaper(layout, selectedId);
-  const coverageIds = new Set(coveredBranches);
   const shownIds = new Set(points.filter(point => !visibleIds || visibleIds.has(point.paper_id)).map(point => point.paper_id));
   const activateTopic = id => id === layout.otherId ? onOtherTopics() : onTopic(id);
   const regionLabels = [];
   for (const region of (layout?.regions || [])) {
     const {polygon, center: [x, y], labelWidth} = region;
-    const covered = region.branchIds.some(id => coverageIds.has(id));
     const selected = region === selectedRegion;
     const count = [...region.members].filter(id => shownIds.has(id)).length;
     const placed = region.points.filter(point => shownIds.has(point.paper_id)).length;
     const countLabel = placed === count ? `${count} 篇` : `匹配 ${count} 篇 · 本区 ${placed} 点`;
-    const label = `${region.label}，${countLabel}${covered ? '，导览已覆盖' : ''}${selected ? '，当前论文所在区域' : ''}`;
-    const classes = ['map-region', `map-region--${region.color}`, covered && 'map-region--covered'];
-    const group = create('g', {class: classes.filter(Boolean).join(' ')});
+    const label = `${region.label}，${countLabel}${selected ? '，当前论文所在区域' : ''}`;
+    const group = create('g', {class: `map-region map-region--${region.color}`});
     if (region.branchIds.length) {
       group.setAttribute('data-map-topic', region.id);
       group.setAttribute('tabindex', '0');
@@ -129,9 +126,9 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
       create('tspan', {x, dy: line ? fontSize * 1.05 : 0}, title).textContent = text;
     }
     const countNode = create('text', {x, y: y + halfHeight + 20,
-      'text-anchor': 'middle', class: `map-region-count${covered ? ' map-region-count--covered' : ''}`}, group);
+      'text-anchor': 'middle', class: 'map-region-count'}, group);
     countNode.textContent =
-      `${countLabel}${covered ? ' · 导览已覆盖' : ''}${region.id === layout.otherId ? ' · 进入地图 ›' : ''}`;
+      `${countLabel}${region.id === layout.otherId ? ' · 进入地图 ›' : ''}`;
     regionLabels.push(title, countNode);
   }
   if (selectedRegion) {
@@ -165,7 +162,8 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
     create('circle', {cx, cy, r: isSeed ? 11 : isRecommended ? 9 : 6,
       class: isSeed ? 'seed-node' : isRecommended ? 'recommended-node' : 'paper-node',
       'vector-effect': 'non-scaling-stroke'}, group);
-    if (isSeed || isRecommended) {
+    // The guide can mark ten papers at once; keep their titles in tooltips and the guide list.
+    if (isSeed || (isRecommended && mode !== 'coverage')) {
       const label = create('text', {x: cx + (cx > 700 ? -16 : 16), y: cy + 4,
         'text-anchor': cx > 700 ? 'end' : 'start', class: 'map-label'}, group);
       label.textContent = paper.title.length > 46 ? paper.title.slice(0, 44) + '…' : paper.title;
@@ -255,7 +253,7 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
       : selectedId && seed && layout ? ' · 当前论文在此话题区域外' : '') +
     (outsideRecommendations ? ` · 另标出范围外推荐 ${outsideRecommendations} 篇` : '') + ' · ' +
     (modeLabels[mode] ? `${edges} 条“${modeLabels[mode]}”推荐连线`
-      : mode === 'coverage' ? '绿色描边为导览已覆盖的话题' : '点击彩色区域进入子话题');
+      : mode === 'coverage' ? '绿色论文点为导览入选' : '点击彩色区域进入子话题');
   const explanation = document.createElement('details'); explanation.className = 'map-explainer';
   const explanationSummary = document.createElement('summary');
   explanationSummary.textContent = '地图操作与计数说明';

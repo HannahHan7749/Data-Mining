@@ -1,0 +1,2939 @@
+[
+  {
+    "title": "Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond",
+    "year": 2024,
+    "doi": "10.1145/3649506",
+    "url": "https://doi.org/10.1145/3649506",
+    "authors": [
+      "Jingfeng Yang",
+      "Hongye Jin",
+      "Ruixiang Tang",
+      "Xiaotian Han",
+      "Qizhang Feng",
+      "Haoming Jiang",
+      "Shaochen Zhong",
+      "Bing Yin",
+      "Xia Hu"
+    ],
+    "abstract": "This article presents a comprehensive and practical guide for practitioners and end-users working with Large Language Models (LLMs) in their downstream Natural Language Processing (NLP) tasks. We provide discussions and insights into the usage of LLMs from the perspectives of models, data, and downstream tasks. First, we offer an introduction and brief summary of current language models. Then, we discuss the influence of pre-training data, training data, and test data. Most importantly, we provide a detailed discussion about the use and non-use cases of large language models for various natural language processing tasks, such as knowledge-intensive tasks, traditional natural language understanding tasks, generation tasks, emergent abilities, and considerations for specific tasks. We present various use cases and non-use cases to illustrate the practical applications and limitations of LLMs in real-world scenarios. We also try to understand the importance of data and the specific challenges associated with each NLP task. Furthermore, we explore the impact of spurious biases on LLMs and delve into other essential considerations, such as efficiency, cost, and latency, to ensure a comprehensive understanding of deploying LLMs in practice. This comprehensive guide aims to provide researchers and practitioners with valuable insights and best practices for working with LLMs, thereby enabling the successful implementation of these models in a wide range of NLP tasks. A curated list of practical guide resources of LLMs, regularly updated, can be found at https://github.com/Mooler0410/LLMsPracticalGuide . An LLMs evolutionary tree, editable yet regularly updated, can be found at llmtree.ai .",
+    "paper_id": "doi:10.1145/3649506",
+    "source_id": "ZEJBRzk5Qjc5RDk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Distributed stochastic gradient tracking methods",
+    "year": 2020,
+    "doi": "10.1007/s10107-020-01487-0",
+    "url": "https://doi.org/10.1007/s10107-020-01487-0",
+    "authors": [
+      "Shi Pu",
+      "Angelia Nedić"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s10107-020-01487-0",
+    "source_id": "ZEE3ODg5QzlHRkM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "A survey on Image Data Augmentation for Deep Learning",
+    "year": 2019,
+    "doi": "10.1186/s40537-019-0197-0",
+    "url": "https://doi.org/10.1186/s40537-019-0197-0",
+    "authors": [
+      "Connor Shorten",
+      "Taghi M. Khoshgoftaar"
+    ],
+    "abstract": "Deep convolutional neural networks have performed remarkably well on many Computer Vision tasks. However, these networks are heavily reliant on big data to avoid overfitting. Overfitting refers to the phenomenon when a network learns a function with very high variance such as to perfectly model the training data. Unfortunately, many application domains do not have access to big data, such as medical image analysis. This survey focuses on Data Augmentation, a data-space solution to the problem of limited data. Data Augmentation encompasses a suite of techniques that enhance the size and quality of training datasets such that better Deep Learning models can be built using them. The image augmentation algorithms discussed in this survey include geometric transformations, color space augmentations, kernel filters, mixing images, random erasing, feature space augmentation, adversarial training, generative adversarial networks, neural style transfer, and meta-learning. The application of augmentation methods based on GANs are heavily covered in this survey. In addition to augmentation techniques, this paper will briefly discuss other characteristics of Data Augmentation such as test-time augmentation, resolution impact, final dataset size, and curriculum learning. This survey will present existing methods for Data Augmentation, promising developments, and meta-level decisions for implementing Data Augmentation. Readers will understand how Data Augmentation can improve the performance of their models and expand limited datasets to take advantage of the capabilities of big data.",
+    "paper_id": "doi:10.1186/s40537-019-0197-0",
+    "source_id": "ZDlHQ0JHR0RFOUQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Push–Pull Gradient Methods for Distributed Optimization in Networks",
+    "year": 2020,
+    "doi": "10.1109/tac.2020.2972824",
+    "url": "https://doi.org/10.1109/tac.2020.2972824",
+    "authors": [
+      "Shi Pu",
+      "Wei Shi",
+      "Jinming Xu",
+      "Angelia Nedić"
+    ],
+    "abstract": "In this article, we focus on solving a distributed convex optimization problem in a network, where each agent has its own convex cost function and the goal is to minimize the sum of the agents' cost functions while obeying the network connectivity structure. In order to minimize the sum of the cost functions, we consider new distributed gradient-based methods where each node maintains two estimates, namely an estimate of the optimal decision variable and an estimate of the gradient for the average of the agents' objective functions. From the viewpoint of an agent, the information about the gradients is pushed to the neighbors, whereas the information about the decision variable is pulled from the neighbors, hence giving the name \"push-pull gradient methods.\" The methods utilize two different graphs for the information exchange among agents and, as such, unify the algorithms with different types of distributed architecture, including decentralized (peer to peer), centralized (master-slave), and semicentralized (leader-follower) architectures. We show that the proposed algorithms and their many variants converge linearly for strongly convex and smooth objective functions over a network (possibly with unidirectional data links) in both synchronous and asynchronous random-gossip settings. In particular, under the random-gossip setting, \"push-pull\" is the first class of algorithms for distributed optimization over directed graphs. Moreover, we numerically evaluate our proposed algorithms in both scenarios, and show that they outperform other existing linearly convergent schemes, especially for ill-conditioned problems and networks that are not well balanced.",
+    "paper_id": "doi:10.1109/tac.2020.2972824",
+    "source_id": "ZEE3N0RDQkZFRTg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "InferFix: End-to-End Program Repair with LLMs",
+    "year": 2023,
+    "doi": "10.1145/3611643.3613892",
+    "url": "https://doi.org/10.1145/3611643.3613892",
+    "authors": [
+      "Matthew Jin",
+      "Syed Shahriar",
+      "Michele Tufano",
+      "Xin Shi",
+      "Shuai Lu",
+      "Neel Sundaresan",
+      "A. Svyatkovskiy"
+    ],
+    "abstract": "Software development life cycle is profoundly influenced by bugs; their introduction, identification, and eventual resolution account for a significant portion of software development cost. This has motivated software engineering researchers and practitioners to propose different approaches for automating the identification and repair of software defects.",
+    "paper_id": "doi:10.1145/3611643.3613892",
+    "source_id": "ZEJBRkc4Q0ZCRUI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Fault diagnosis for small samples based on attention mechanism",
+    "year": 2021,
+    "doi": "10.1016/j.measurement.2021.110242",
+    "url": "https://doi.org/10.1016/j.measurement.2021.110242",
+    "authors": [
+      "Xin Zhang",
+      "Chao He",
+      "Yanping Lu",
+      "Biao Chen",
+      "Le Zhu",
+      "Li Zhang"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.measurement.2021.110242",
+    "source_id": "ZEE5N0FCR0I3N0c",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Pushing the Boundaries of Molecular Representation for Drug Discovery with the Graph Attention Mechanism",
+    "year": 2019,
+    "doi": "10.1021/acs.jmedchem.9b00959",
+    "url": "https://doi.org/10.1021/acs.jmedchem.9b00959",
+    "authors": [
+      "Zhaoping Xiong",
+      "Dingyan Wang",
+      "Xiaohong Liu",
+      "Feisheng Zhong",
+      "Xiaozhe Wan",
+      "Xutong Li",
+      "Zhaojun Li",
+      "Xiaomin Luo",
+      "Kaixian Chen",
+      "Hualiang Jiang",
+      "Mingyue Zheng"
+    ],
+    "abstract": "Hunting for chemicals with favorable pharmacological, toxicological, and pharmacokinetic properties remains a formidable challenge for drug discovery. Deep learning provides us with powerful tools to build predictive models that are appropriate for the rising amounts of data, but the gap between what these neural networks learn and what human beings can comprehend is growing. Moreover, this gap may induce distrust and restrict deep learning applications in practice. Here, we introduce a new graph neural network architecture called Attentive FP for molecular representation that uses a graph attention mechanism to learn from relevant drug discovery data sets. We demonstrate that Attentive FP achieves state-of-the-art predictive performances on a variety of data sets and that what it learns is interpretable. The feature visualization for Attentive FP suggests that it automatically learns nonlocal intramolecular interactions from specified tasks, which can help us gain chemical insights directly from data beyond human perception.",
+    "paper_id": "doi:10.1021/acs.jmedchem.9b00959",
+    "source_id": "ZDlHREZFQUJCN0U",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Survey on deep learning with class imbalance",
+    "year": 2019,
+    "doi": "10.1186/s40537-019-0192-5",
+    "url": "https://doi.org/10.1186/s40537-019-0192-5",
+    "authors": [
+      "Justin Johnson",
+      "Taghi M. Khoshgoftaar"
+    ],
+    "abstract": "The purpose of this study is to examine existing deep learning techniques for addressing class imbalanced data. Effective classification with imbalanced data is an important area of research, as high class imbalance is naturally inherent in many real-world applications, e.g., fraud detection and cancer detection. Moreover, highly imbalanced data poses added difficulty, as most learners will exhibit bias towards the majority class, and in extreme cases, may ignore the minority class altogether. Class imbalance has been studied thoroughly over the last two decades using traditional machine learning models, i.e. non-deep learning. Despite recent advances in deep learning, along with its increasing popularity, very little empirical work in the area of deep learning with class imbalance exists. Having achieved record-breaking performance results in several complex domains, investigating the use of deep neural networks for problems containing high levels of class imbalance is of great interest. Available studies regarding class imbalance and deep learning are surveyed in order to better understand the efficacy of deep learning when applied to class imbalanced data. This survey discusses the implementation details and experimental results for each study, and offers additional insight into their strengths and weaknesses. Several areas of focus include: data complexity, architectures tested, performance interpretation, ease of use, big data application, and generalization to other domains. We have found that research in this area is very limited, that most existing work focuses on computer vision tasks with convolutional neural networks, and that the effects of big data are rarely considered. Several traditional methods for class imbalance, e.g. data sampling and cost-sensitive learning, prove to be applicable in deep learning, while more advanced methods that exploit neural network feature learning abilities show promising results. The survey concludes with a discussion that highlights various gaps in deep learning from class imbalanced data for the purpose of guiding future research.",
+    "paper_id": "doi:10.1186/s40537-019-0192-5",
+    "source_id": "ZDlHQURDN0E3OUU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Machine learning and deep learning",
+    "year": 2021,
+    "doi": "10.1007/s12525-021-00475-2",
+    "url": "https://doi.org/10.1007/s12525-021-00475-2",
+    "authors": [
+      "Christian Janiesch",
+      "Patrick Zschech",
+      "Kai Heinrich"
+    ],
+    "abstract": "Abstract Today, intelligent systems that offer artificial intelligence capabilities often rely on machine learning. Machine learning describes the capacity of systems to learn from problem-specific training data to automate the process of analytical model building and solve associated tasks. Deep learning is a machine learning concept based on artificial neural networks. For many applications, deep learning models outperform shallow machine learning models and traditional data analysis approaches. In this article, we summarize the fundamentals of machine learning and deep learning to generate a broader understanding of the methodical underpinning of current intelligent systems. In particular, we provide a conceptual distinction between relevant terms and concepts, explain the process of automated analytical model building through machine learning and deep learning, and discuss the challenges that arise when implementing such intelligent systems in the field of electronic markets and networked business. These naturally go beyond technological aspects and highlight issues in human-machine interaction and artificial intelligence servitization.",
+    "paper_id": "doi:10.1007/s12525-021-00475-2",
+    "source_id": "ZEE4Q0NFQUdFN0Q",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Ensemble deep learning: A review",
+    "year": 2022,
+    "doi": "10.1016/j.engappai.2022.105151",
+    "url": "https://doi.org/10.1016/j.engappai.2022.105151",
+    "authors": [
+      "M. A. Ganaie",
+      "Minghui Hu",
+      "A. K. Malik",
+      "M. Tanveer",
+      "Ponnuthurai Nagaratnam Suganthan"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.engappai.2022.105151",
+    "source_id": "ZEE4QkdGQUdFQkU",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "GPTs are GPTs: Labor market impact potential of LLMs",
+    "year": 2024,
+    "doi": "10.1126/science.adj0998",
+    "url": "https://doi.org/10.1126/science.adj0998",
+    "authors": [
+      "Tyna Eloundou",
+      "Sam Manning",
+      "Pamela Mishkin",
+      "Daniel L. Rock"
+    ],
+    "abstract": "Research is needed to estimate how jobs may be affected.",
+    "paper_id": "doi:10.1126/science.adj0998",
+    "source_id": "ZEJBR0dGQkZFRkc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Deep-learning seismology",
+    "year": 2022,
+    "doi": "10.1126/science.abm4470",
+    "url": "https://doi.org/10.1126/science.abm4470",
+    "authors": [
+      "S. Mostafa Mousavi",
+      "Gregory C. Beroza"
+    ],
+    "abstract": "Seismic waves from earthquakes and other sources are used to infer the structure and properties of Earth's interior. The availability of large-scale seismic datasets and the suitability of deep-learning techniques for seismic data processing have pushed deep learning to the forefront of fundamental, long-standing research investigations in seismology. However, some aspects of applying deep learning to seismology are likely to prove instructive for the geosciences, and perhaps other research areas more broadly. Deep learning is a powerful approach, but there are subtleties and nuances in its application. We present a systematic overview of trends, challenges, and opportunities in applications of deep-learning methods in seismology.",
+    "paper_id": "doi:10.1126/science.abm4470",
+    "source_id": "ZEI5R0E5R0ZCOEE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Deep Learning--based Text Classification",
+    "year": 2021,
+    "doi": "10.1145/3439726",
+    "url": "https://doi.org/10.1145/3439726",
+    "authors": [
+      "Shervin Minaee",
+      "Nal Kalchbrenner",
+      "Erik Cambria",
+      "Narjes Nikzad-Khasmakhi",
+      "Meysam Chenaghlu",
+      "Jianfeng Gao"
+    ],
+    "abstract": "Deep learning--based models have surpassed classical machine learning--based approaches in various text classification tasks, including sentiment analysis, news categorization, question answering, and natural language inference. In this article, we provide a comprehensive review of more than 150 deep learning--based models for text classification developed in recent years, and we discuss their technical contributions, similarities, and strengths. We also provide a summary of more than 40 popular datasets widely used for text classification. Finally, we provide a quantitative analysis of the performance of different deep learning models on popular benchmarks, and we discuss future research directions.",
+    "paper_id": "doi:10.1145/3439726",
+    "source_id": "ZEE4Q0RBQUE4OUc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Multiscale Vision Transformers",
+    "year": 2021,
+    "doi": "10.1109/iccv48922.2021.00675",
+    "url": "https://doi.org/10.1109/iccv48922.2021.00675",
+    "authors": [
+      "Haoqi Fan",
+      "Bo Xiong",
+      "Karttikeya Mangalam",
+      "Yanghao Li",
+      "Zhicheng Yan",
+      "Jitendra Malik",
+      "Christoph Feichtenhofer"
+    ],
+    "abstract": "We present Multiscale Vision Transformers (MViT) for video and image recognition, by connecting the seminal idea of multiscale feature hierarchies with transformer models. Multiscale Transformers have several channel-resolution scale stages. Starting from the input resolution and a small channel dimension, the stages hierarchically expand the channel capacity while reducing the spatial resolution. This creates a multiscale pyramid of features with early layers operating at high spatial resolution to model simple low-level visual information, and deeper layers at spatially coarse, but complex, high-dimensional features. We evaluate this fundamental architectural prior for modeling the dense nature of visual signals for a variety of video recognition tasks where it outperforms concurrent vision transformers that rely on large scale external pre-training and are 5-10× more costly in computation and parameters. We further remove the temporal dimension and apply our model for image classification where it outperforms prior work on vision transformers. Code is available at: https://github.com/facebookresearch/SlowFast.",
+    "paper_id": "doi:10.1109/iccv48922.2021.00675",
+    "source_id": "ZEI5OEJEOEI4RkE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome",
+    "year": 2021,
+    "doi": "10.1093/bioinformatics/btab083",
+    "url": "https://doi.org/10.1093/bioinformatics/btab083",
+    "authors": [
+      "Yanrong Ji",
+      "Zhihan Zhou",
+      "Han Liu",
+      "Ramana V. Davuluri"
+    ],
+    "abstract": "Abstract Motivation Deciphering the language of non-coding DNA is one of the fundamental problems in genome research. Gene regulatory code is highly complex due to the existence of polysemy and distant semantic relationship, which previous informatics methods often fail to capture especially in data-scarce scenarios. Results To address this challenge, we developed a novel pre-trained bidirectional encoder representation, named DNABERT, to capture global and transferrable understanding of genomic DNA sequences based on up and downstream nucleotide contexts. We compared DNABERT to the most widely used programs for genome-wide regulatory elements prediction and demonstrate its ease of use, accuracy and efficiency. We show that the single pre-trained transformers model can simultaneously achieve state-of-the-art performance on prediction of promoters, splice sites and transcription factor binding sites, after easy fine-tuning using small task-specific labeled data. Further, DNABERT enables direct visualization of nucleotide-level importance and semantic relationship within input sequences for better interpretability and accurate identification of conserved sequence motifs and functional genetic variant candidates. Finally, we demonstrate that pre-trained DNABERT with human genome can even be readily applied to other organisms with exceptional performance. We anticipate that the pre-trained DNABERT model can be fined tuned to many other sequence analyses tasks. Availability and implementation The source code, pretrained and finetuned model for DNABERT are available at GitHub (https://github.com/jerryji1993/DNABERT). Supplementary information Supplementary data are available at Bioinformatics online.",
+    "paper_id": "doi:10.1093/bioinformatics/btab083",
+    "source_id": "ZEE4OUU5QUY4Qjg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Super-resolution image display using diffractive decoders",
+    "year": 2022,
+    "doi": "10.1126/sciadv.add3433",
+    "url": "https://doi.org/10.1126/sciadv.add3433",
+    "authors": [
+      "Çağatay Işıl",
+      "Deniz Mengü",
+      "Yifan Zhao",
+      "Anika Tabassum",
+      "Jingxi Li",
+      "Yi Luo",
+      "Mona Jarrahi",
+      "Aydogan Özcan"
+    ],
+    "abstract": "High-resolution synthesis/projection of images over a large field-of-view (FOV) is hindered by the restricted space-bandwidth-product (SBP) of wavefront modulators. We report a deep learning-enabled diffractive display design that is based on a jointly-trained pair of an electronic encoder and a diffractive optical decoder to synthesize/project super-resolved images using low-resolution wavefront modulators. The digital encoder, composed of a trained convolutional neural network (CNN), rapidly pre-processes the high-resolution images of interest so that their spatial information is encoded into low-resolution (LR) modulation patterns, projected via a low SBP wavefront modulator. The diffractive decoder processes this LR encoded information using thin transmissive layers that are structured using deep learning to all-optically synthesize and project super-resolved images at its output FOV. Our results indicate that this diffractive image display can achieve a super-resolution factor of ~4, demonstrating a ~16-fold increase in SBP. We also experimentally validate the success of this diffractive super-resolution display using 3D-printed diffractive decoders that operate at the THz spectrum. This diffractive image decoder can be scaled to operate at visible wavelengths and inspire the design of large FOV and high-resolution displays that are compact, low-power, and computationally efficient.",
+    "paper_id": "doi:10.1126/sciadv.add3433",
+    "source_id": "ZEJBODdEQUFHRUM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "A Term Weighted Neural Language Model and Stacked Bidirectional LSTM Based Framework for Sarcasm Identification",
+    "year": 2021,
+    "doi": "10.1109/access.2021.3049734",
+    "url": "https://doi.org/10.1109/access.2021.3049734",
+    "authors": [
+      "Aytuğ Onan",
+      "Mansur Alp Toçoğlu"
+    ],
+    "abstract": "Sarcasm identification on text documents is one of the most challenging tasks in natural language processing (NLP), has become an essential research direction, due to its prevalence on social media data. The purpose of our research is to present an effective sarcasm identification framework on social media data by pursuing the paradigms of neural language models and deep neural networks. To represent text documents, we introduce inverse gravity moment based term weighted word embedding model with trigrams. In this way, critical words/terms have higher values by keeping the word-ordering information. In our model, we present a three-layer stacked bidirectional long short-term memory architecture to identify sarcastic text documents. For the evaluation task, the presented framework has been evaluated on three-sarcasm identification corpus. In the empirical analysis, three neural language models (i.e., word2vec, fastText and GloVe), two unsupervised term weighting functions (i.e., term-frequency, and TF-IDF) and eight supervised term weighting functions (i.e., odds ratio, relevance frequency, balanced distributional concentration, inverse question frequency-question frequency-inverse category frequency, short text weighting, inverse gravity moment, regularized entropy and inverse false negative-true positive-inverse category frequency) have been evaluated. For sarcasm identification task, the presented model yields promising results with a classification accuracy of 95.30%.",
+    "paper_id": "doi:10.1109/access.2021.3049734",
+    "source_id": "ZEE4OEZHOEFEQTg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Scheduled denoising autoencoders",
+    "year": 2014,
+    "doi": "10.48550/arxiv.1406.3269",
+    "url": "https://arxiv.org/abs/1406.3269",
+    "authors": [
+      "Krzysztof J. Geras",
+      "Charles Sutton"
+    ],
+    "abstract": "We present a representation learning method that learns features at multiple different levels of scale. Working within the unsupervised framework of denoising autoencoders, we observe that when the input is heavily corrupted during training, the network tends to learn coarse-grained features, whereas when the input is only slightly corrupted, the network tends to learn fine-grained features. This motivates the scheduled denoising autoencoder, which starts with a high level of noise that lowers as training progresses. We find that the resulting representation yields a significant boost on a later supervised task compared to the original input, or to a standard denoising autoencoder trained at a single noise level. After supervised fine-tuning our best model achieves the lowest ever reported error on the CIFAR-10 data set among permutation-invariant methods.",
+    "paper_id": "doi:10.48550/arxiv.1406.3269",
+    "source_id": "ZEI5R0FBREFDREU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Engineering Document Summarization: A Bidirectional Language Model-Based Approach",
+    "year": 2022,
+    "doi": "10.1115/1.4054203",
+    "url": "https://doi.org/10.1115/1.4054203",
+    "authors": [
+      "Yunjian Qiu",
+      "Yan Jin"
+    ],
+    "abstract": "Abstract In this study, the extractive summarization using sentence embeddings generated by the finetuned Bidirectional Encoder Representations from Transformers (BERT) models and the k-means clustering method has been investigated. To show how the BERT model can capture the knowledge in specific domains like engineering design and what it can produce after being finetuned based on domain-specific data sets, several BERT models are trained, and the sentence embeddings extracted from the finetuned models are used to generate summaries of a set of papers. Different evaluation methods are then applied to measure the quality of summarization results. Both the machine evaluation method Recall-Oriented Understudy for Gisting Evaluation (ROUGE) and a human-based evaluation method are used for the comparison study. The results indicate that the BERT model finetuned with a larger dataset can generate summaries with more domain terminologies than the pretrained BERT model. Moreover, the summaries generated by BERT models have more contents overlapping with original documents than those obtained through other popular non-BERT-based models. The experimental results indicate that the BERT-based method can provide better and more informative summaries to engineers. It has also been demonstrated that the contextualized representations generated by BERT-based models can capture information in text and have better performance in applications like text summarizations after being trained by domain-specific data sets.",
+    "paper_id": "doi:10.1115/1.4054203",
+    "source_id": "ZEI5OTdHRUJHRUI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Variational Autoencoders for Collaborative Filtering",
+    "year": 2018,
+    "doi": "10.1145/3178876.3186150",
+    "url": "https://doi.org/10.1145/3178876.3186150",
+    "authors": [
+      "Dawen Liang",
+      "Rahul G. Krishnan",
+      "Matthew D. Hoffman",
+      "Tony Jebara"
+    ],
+    "abstract": "We extend variational autoencoders (VAEs) to collaborative filtering for implicit feedback. This non-linear probabilistic model enables us to go beyond the limited modeling capacity of linear factor models which still largely dominate collaborative filtering research.We introduce a generative model with multinomial likelihood and use Bayesian inference for parameter estimation. Despite widespread use in language modeling and economics, the multinomial likelihood receives less attention in the recommender systems literature. We introduce a different regularization parameter for the learning objective, which proves to be crucial for achieving competitive performance. Remarkably, there is an efficient way to tune the parameter using annealing. The resulting model and learning algorithm has information-theoretic connections to maximum entropy discrimination and the information bottleneck principle. Empirically, we show that the proposed approach significantly outperforms several state-of-the-art baselines, including two recently-proposed neural network approaches, on several real-world datasets. We also provide extended experiments comparing the multinomial likelihood with other commonly used likelihood functions in the latent factor collaborative filtering literature and show favorable results. Finally, we identify the pros and cons of employing a principled Bayesian inference approach and characterize settings where it provides the most significant improvements.",
+    "paper_id": "doi:10.1145/3178876.3186150",
+    "source_id": "ZDlHREE3RkNGQkU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Few-shot training LLMs for project-specific code-summarization",
+    "year": 2022,
+    "doi": "10.1145/3551349.3559555",
+    "url": "https://doi.org/10.1145/3551349.3559555",
+    "authors": [
+      "Toufique Ahmed",
+      "Prémkumar Dévanbu"
+    ],
+    "abstract": "Very large language models (LLMs), such as GPT-3 and Codex have achieved state-of-the-art performance on several natural-language tasks, and show great promise also for code. A particularly exciting aspect of LLMs is their knack for few-shot and zero-shot learning: they can learn to perform a task with very few examples. Few-shotting has particular synergies in software engineering, where there are a lot of phenomena (identifier names, APIs, terminology, coding patterns) that are known to be highly project-specific. However, project-specific data can be quite limited, especially early in the history of a project; thus the few-shot learning capacity of LLMs might be very relevant. In this paper, we investigate the use few-shot training with the very large GPT (Generative Pre-trained Transformer) Codex model, and find evidence suggesting that one can significantly surpass state-of-the-art models for code-summarization, leveraging project-specific training.",
+    "paper_id": "doi:10.1145/3551349.3559555",
+    "source_id": "ZEJBOEFDQkVDQkc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Masked Autoencoders Are Scalable Vision Learners",
+    "year": 2022,
+    "doi": "10.1109/cvpr52688.2022.01553",
+    "url": "https://doi.org/10.1109/cvpr52688.2022.01553",
+    "authors": [
+      "Kaiming He",
+      "Xinlei Chen",
+      "Saining Xie",
+      "Yanghao Li",
+      "Piotr Dollár",
+      "Ross Girshick"
+    ],
+    "abstract": "This paper shows that masked autoencoders (MAE) are scalable self-supervised learners for computer vision. Our MAE approach is simple: we mask random patches of the input image and reconstruct the missing pixels. It is based on two core designs. First, we develop an asymmetric encoder-decoder architecture, with an encoder that operates only on the visible subset of patches (without mask tokens), along with a lightweight decoder that reconstructs the original image from the latent representation and mask tokens. Second, we find that masking a high proportion of the input image, e.g., 75%, yields a nontrivial and meaningful self-supervisory task. Coupling these two designs enables us to train large models efficiently and effectively: we accelerate training (by 3× or more) and improve accuracy. Our scalable approach allows for learning high-capacity models that generalize well: e.g., a vanilla ViT-Huge model achieves the best accuracy (87.8%) among methods that use only ImageNet-1K data. Transfer performance in downstream tasks outperforms supervised pretraining and shows promising scaling behavior.",
+    "paper_id": "doi:10.1109/cvpr52688.2022.01553",
+    "source_id": "ZEJBOEE4Q0RCOUE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Deep belief networks",
+    "year": 2009,
+    "doi": "10.4249/scholarpedia.5947",
+    "url": "https://doi.org/10.4249/scholarpedia.5947",
+    "authors": [
+      "Geoffrey E. Hinton"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.4249/scholarpedia.5947",
+    "source_id": "ZDhHRUFCQkM3RkY",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Policy Gradient Methods for Reinforcement Learning with Function Approximation",
+    "year": 1999,
+    "doi": "",
+    "url": "http://papers.nips.cc/paper/1713-policy-gradient-methods-for-reinforcement-learning-with-function-approximation.pdf",
+    "authors": [
+      "Richard S. Sutton",
+      "David McAllester",
+      "Satinder Singh",
+      "Yishay Mansour"
+    ],
+    "abstract": "Function approximation is essential to reinforcement learning, but the standard approach of approximating a value function and determining a policy from it has so far proven theoretically intractable. In this paper we explore an alternative approach in which the policy is explicitly represented by its own function approximator, independent of the value function, and is updated according to the gradient of expected reward with respect to the policy parameters. Williams's REINFORCE method and actor-critic methods are examples of this approach. Our main new result is to show that the gradient can be written in a form suitable for estimation from experience aided by an approximate action-value or advantage function. Using this result, we prove for the first time that a version of policy iteration with arbitrary differentiable function approximation is convergent to a locally optimal policy.",
+    "paper_id": "id:ZDk4Q0M3OUU3N0U",
+    "source_id": "ZDk4Q0M3OUU3N0U",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Repair Is Nearly Generation: Multilingual Program Repair with LLMs",
+    "year": 2023,
+    "doi": "10.1609/aaai.v37i4.25642",
+    "url": "https://doi.org/10.1609/aaai.v37i4.25642",
+    "authors": [
+      "Harshit Joshi",
+      "José Cambronero Sánchez",
+      "Sumit Gulwani",
+      "Vu Le",
+      "Gust Verbruggen",
+      "Ivan Radiček"
+    ],
+    "abstract": "Most programmers make mistakes when writing code. Some of these mistakes are small and require few edits to the original program – a class of errors recently termed last mile mistakes. These errors break the flow for experienced developers and can stump novice programmers. Existing automated repair techniques targeting this class of errors are language-specific and do not easily carry over to new languages. Transferring symbolic approaches requires substantial engineering and neural approaches require data and retraining. We introduce RING, a multilingual repair engine powered by a large language model trained on code (LLMC) such as Codex. Such a multilingual engine enables a flipped model for programming assistance, one where the programmer writes code and the AI assistance suggests fixes, compared to traditional code suggestion technology. Taking inspiration from the way programmers manually fix bugs, we show that a prompt-based strategy that conceptualizes repair as localization, transformation, and candidate ranking, can successfully repair programs in multiple languages with minimal effort. We present the first results for such a multilingual repair engine by evaluating on 6 different languages and comparing performance to language-specific repair engines. We show that RING can outperform language-specific repair engines for three of these languages.",
+    "paper_id": "doi:10.1609/aaai.v37i4.25642",
+    "source_id": "ZEJBRjk5QUdHRjc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Fast Polar Decoders: Algorithm and Implementation",
+    "year": 2014,
+    "doi": "10.1109/jsac.2014.140514",
+    "url": "https://doi.org/10.1109/jsac.2014.140514",
+    "authors": [
+      "Gabi Sarkis",
+      "Pascal Giard",
+      "Alexander Vardy",
+      "Claude Thibeault",
+      "Warren J. Gross"
+    ],
+    "abstract": "Polar codes provably achieve the symmetric capacity of a memoryless channel while having an explicit construction. The adoption of polar codes however, has been hampered by the low throughput of their decoding algorithm. This work aims to increase the throughput of polar decoding hardware by an order of magnitude relative to successive-cancellation decoders and is more than 8 times faster than the current fastest polar decoder. We present an algorithm, architecture, and FPGA implementation of a flexible, gigabit-per-second polar decoder.",
+    "paper_id": "doi:10.1109/jsac.2014.140514",
+    "source_id": "ZDk3N0E5N0I5QUU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Deep learning",
+    "year": 2015,
+    "doi": "10.1038/nature14539",
+    "url": "https://doi.org/10.1038/nature14539",
+    "authors": [
+      "Yann LeCun",
+      "Yoshua Bengio",
+      "Geoffrey E. Hinton"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nature14539",
+    "source_id": "ZDlHOEc4OENFRTg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Deep learning for AI",
+    "year": 2021,
+    "doi": "10.1145/3448250",
+    "url": "https://doi.org/10.1145/3448250",
+    "authors": [
+      "Yoshua Bengio",
+      "Yann LeCun",
+      "Geoffrey E. Hinton"
+    ],
+    "abstract": "How can neural networks learn the rich internal representations required for difficult tasks such as recognizing objects or understanding language?",
+    "paper_id": "doi:10.1145/3448250",
+    "source_id": "ZEE4RURFN0U4Q0U",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Deep Bidirectional Language-Knowledge Graph Pretraining",
+    "year": 2022,
+    "doi": "10.48550/arxiv.2210.09338",
+    "url": "https://arxiv.org/abs/2210.09338",
+    "authors": [
+      "Michihiro Yasunaga",
+      "Antoine Bosselut",
+      "Hong‐Yu Ren",
+      "Xikun Zhang",
+      "Christopher D. Manning",
+      "Percy Liang",
+      "Jure Leskovec"
+    ],
+    "abstract": "Pretraining a language model (LM) on text has been shown to help various downstream NLP tasks. Recent works show that a knowledge graph (KG) can complement text data, offering structured background knowledge that provides a useful scaffold for reasoning. However, these works are not pretrained to learn a deep fusion of the two modalities at scale, limiting the potential to acquire fully joint representations of text and KG. Here we propose DRAGON (Deep Bidirectional Language-Knowledge Graph Pretraining), a self-supervised approach to pretraining a deeply joint language-knowledge foundation model from text and KG at scale. Specifically, our model takes pairs of text segments and relevant KG subgraphs as input and bidirectionally fuses information from both modalities. We pretrain this model by unifying two self-supervised reasoning tasks, masked language modeling and KG link prediction. DRAGON outperforms existing LM and LM+KG models on diverse downstream tasks including question answering across general and biomedical domains, with +5% absolute gain on average. In particular, DRAGON achieves notable performance on complex reasoning about language and knowledge (+10% on questions involving long contexts or multi-step reasoning) and low-resource QA (+8% on OBQA and RiddleSense), and new state-of-the-art results on various BioNLP tasks. Our code and trained models are available at https://github.com/michiyasunaga/dragon.",
+    "paper_id": "doi:10.48550/arxiv.2210.09338",
+    "source_id": "ZEJBN0U3N0FFQkY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Intrusion detection using deep belief networks",
+    "year": 2015,
+    "doi": "10.1109/naecon.2015.7443094",
+    "url": "https://doi.org/10.1109/naecon.2015.7443094",
+    "authors": [
+      "Md Zahangir Alom",
+      "Venkataramesh Bontupalli",
+      "Tarek M. Taha"
+    ],
+    "abstract": "With the advent of digital technology, security threats for computer networks have increased dramatically over the last decade being much bolder and brazen. There is a great need for an effective Intrusion Detection System (IDS) which are intelligent specialized system designed to interpret the intrusion attempts in incoming network traffic. Deep belief neural (DBN) networks proved to be the most influential deep neural nets and generative neural networks that stack Restricted Boltzmann Machines. In this paper, we explore the capabilities of DBN's performing intrusion detection through series of experiments after training it with NSL-KDD dataset. The trained DBN network now identifies any kind of unknown attack in dataset supplied to it and to the best of our knowledge this is first comprehensive paper performing intrusion detection using deep belief nets. The proposed system not only detect attacks but also classify them in five groups with the accuracy of identifying and classifying network activity based on limited, incomplete, and nonlinear data sources. The proposed system achieved detection accuracy about 97.5% for only fifty iterations that is state of art performance compare to the existing system till today for intrusion detection.",
+    "paper_id": "doi:10.1109/naecon.2015.7443094",
+    "source_id": "ZDlDQjhGQjhBOEY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "The False Promise of Imitating Proprietary LLMs",
+    "year": 2023,
+    "doi": "10.48550/arxiv.2305.15717",
+    "url": "https://arxiv.org/abs/2305.15717",
+    "authors": [
+      "Arnav Gudibande",
+      "Eric Wallace",
+      "Charlie Snell",
+      "Xinyang Geng",
+      "Hao Liu",
+      "Pieter Abbeel",
+      "Sergey Levine",
+      "Dawn Song"
+    ],
+    "abstract": "An emerging method to cheaply improve a weaker language model is to finetune it on outputs from a stronger model, such as a proprietary system like ChatGPT (e.g., Alpaca, Self-Instruct, and others). This approach looks to cheaply imitate the proprietary model's capabilities using a weaker open-source model. In this work, we critically analyze this approach. We first finetune a series of LMs that imitate ChatGPT using varying base model sizes (1.5B--13B), data sources, and imitation data amounts (0.3M--150M tokens). We then evaluate the models using crowd raters and canonical NLP benchmarks. Initially, we were surprised by the output quality of our imitation models -- they appear far better at following instructions, and crowd workers rate their outputs as competitive with ChatGPT. However, when conducting more targeted automatic evaluations, we find that imitation models close little to none of the gap from the base LM to ChatGPT on tasks that are not heavily supported in the imitation data. We show that these performance discrepancies may slip past human raters because imitation models are adept at mimicking ChatGPT's style but not its factuality. Overall, we conclude that model imitation is a false promise: there exists a substantial capabilities gap between open and closed LMs that, with current methods, can only be bridged using an unwieldy amount of imitation data or by using more capable base LMs. In turn, we argue that the highest leverage action for improving open-source models is to tackle the difficult challenge of developing better base LMs, rather than taking the shortcut of imitating proprietary systems.",
+    "paper_id": "doi:10.48550/arxiv.2305.15717",
+    "source_id": "ZEJBRUZCR0c4QkM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Understanding deep learning (still) requires rethinking generalization",
+    "year": 2021,
+    "doi": "10.1145/3446776",
+    "url": "https://doi.org/10.1145/3446776",
+    "authors": [
+      "Chiyuan Zhang",
+      "Samy Bengio",
+      "Moritz Hardt",
+      "Benjamin Recht",
+      "Oriol Vinyals"
+    ],
+    "abstract": "Despite their massive size, successful deep artificial neural networks can exhibit a remarkably small gap between training and test performance. Conventional wisdom attributes small generalization error either to properties of the model family or to the regularization techniques used during training. Through extensive systematic experiments, we show how these traditional approaches fail to explain why large neural networks generalize well in practice. Specifically, our experiments establish that state-of-the-art convolutional networks for image classification trained with stochastic gradient methods easily fit a random labeling of the training data. This phenomenon is qualitatively unaffected by explicit regularization and occurs even if we replace the true images by completely unstructured random noise. We corroborate these experimental findings with a theoretical construction showing that simple depth two neural networks already have perfect finite sample expressivity as soon as the number of parameters exceeds the number of data points as it usually does in practice. We interpret our experimental findings by comparison with traditional models. We supplement this republication with a new section at the end summarizing recent progresses in the field since the original version of this paper.",
+    "paper_id": "doi:10.1145/3446776",
+    "source_id": "ZDlDREQ3RUc5R0I",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "A survey on deep learning in medical image analysis",
+    "year": 2017,
+    "doi": "10.1016/j.media.2017.07.005",
+    "url": "https://doi.org/10.1016/j.media.2017.07.005",
+    "authors": [
+      "Geert Litjens",
+      "Thijs Kooi",
+      "Babak Ehteshami Bejnordi",
+      "Arnaud A. A. Setio",
+      "Francesco Ciompi",
+      "Mohsen Ghafoorian",
+      "Jeroen van der Laak",
+      "Bram van Ginneken",
+      "Clara I. Sá‎nchez"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.media.2017.07.005",
+    "source_id": "ZDlDRzlHOUdERTk",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "A Bidirectional LSTM Language Model for Code Evaluation and Repair",
+    "year": 2021,
+    "doi": "10.3390/sym13020247",
+    "url": "https://doi.org/10.3390/sym13020247",
+    "authors": [
+      "Md. Mostafizer Rahman",
+      "Yutaka Watanobe",
+      "Keita Nakamura"
+    ],
+    "abstract": "Programming is a vital skill in computer science and engineering-related disciplines. However, developing source code is an error-prone task. Logical errors in code are particularly hard to identify for both students and professionals, and a single error is unexpected to end-users. At present, conventional compilers have difficulty identifying many of the errors (especially logical errors) that can occur in code. To mitigate this problem, we propose a language model for evaluating source codes using a bidirectional long short-term memory (BiLSTM) neural network. We trained the BiLSTM model with a large number of source codes with tuning various hyperparameters. We then used the model to evaluate incorrect code and assessed the model’s performance in three principal areas: source code error detection, suggestions for incorrect code repair, and erroneous code classification. Experimental results showed that the proposed BiLSTM model achieved 50.88% correctness in identifying errors and providing suggestions. Moreover, the model achieved an F-score of approximately 97%, outperforming other state-of-the-art models (recurrent neural networks (RNNs) and long short-term memory (LSTM)).",
+    "paper_id": "doi:10.3390/sym13020247",
+    "source_id": "ZEE4OUVCN0JEQ0Q",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Bidirectional LSTM with attention mechanism and convolutional layer for text classification",
+    "year": 2019,
+    "doi": "10.1016/j.neucom.2019.01.078",
+    "url": "https://doi.org/10.1016/j.neucom.2019.01.078",
+    "authors": [
+      "Gang Liu",
+      "Jiabao Guo"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neucom.2019.01.078",
+    "source_id": "ZDlHOEJFREU5QkM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+    "year": 2021,
+    "doi": "10.1186/s40537-021-00444-8",
+    "url": "https://doi.org/10.1186/s40537-021-00444-8",
+    "authors": [
+      "Laith Alzubaidi",
+      "Jinglan Zhang",
+      "Amjad J. Humaidi",
+      "Ayad Q. Al-Dujaili",
+      "Ye Duan",
+      "Omran Al-Shamma",
+      "José Santamaría",
+      "Mohammed A. Fadhel",
+      "Muthana Al‐Amidie",
+      "Laith Farhan"
+    ],
+    "abstract": "In the last few years, the deep learning (DL) computing paradigm has been deemed the Gold Standard in the machine learning (ML) community. Moreover, it has gradually become the most widely used computational approach in the field of ML, thus achieving outstanding results on several complex cognitive tasks, matching or even beating those provided by human performance. One of the benefits of DL is the ability to learn massive amounts of data. The DL field has grown fast in the last few years and it has been extensively used to successfully address a wide range of traditional applications. More importantly, DL has outperformed well-known ML techniques in many domains, e.g., cybersecurity, natural language processing, bioinformatics, robotics and control, and medical information processing, among many others. Despite it has been contributed several works reviewing the State-of-the-Art on DL, all of them only tackled one aspect of the DL, which leads to an overall lack of knowledge about it. Therefore, in this contribution, we propose using a more holistic approach in order to provide a more suitable starting point from which to develop a full understanding of DL. Specifically, this review attempts to provide a more comprehensive survey of the most important aspects of DL and including those enhancements recently added to the field. In particular, this paper outlines the importance of DL, presents the types of DL techniques and networks. It then presents convolutional neural networks (CNNs) which the most utilized DL network type and describes the development of CNNs architectures together with their main features, e.g., starting with the AlexNet network and closing with the High-Resolution network (HR.Net). Finally, we further present the challenges and suggested solutions to help researchers understand the existing research gaps. It is followed by a list of the major DL applications. Computational tools including FPGA, GPU, and CPU are summarized along with a description of their influence on DL. The paper ends with the evolution matrix, benchmark datasets, and summary and conclusion.",
+    "paper_id": "doi:10.1186/s40537-021-00444-8",
+    "source_id": "ZEE4QjdGQ0JCQUU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+    "year": 2017,
+    "doi": "10.48550/arxiv.1706.06083",
+    "url": "https://arxiv.org/abs/1706.06083",
+    "authors": [
+      "Aleksander Mądry",
+      "Aleksandar Makelov",
+      "Ludwig Schmidt",
+      "Dimitris Tsipras",
+      "Adrian Vladu"
+    ],
+    "abstract": "Recent work has demonstrated that deep neural networks are vulnerable to adversarial examples---inputs that are almost indistinguishable from natural data and yet classified incorrectly by the network. In fact, some of the latest findings suggest that the existence of adversarial attacks may be an inherent weakness of deep learning models. To address this problem, we study the adversarial robustness of neural networks through the lens of robust optimization. This approach provides us with a broad and unifying view on much of the prior work on this topic. Its principled nature also enables us to identify methods for both training and attacking neural networks that are reliable and, in a certain sense, universal. In particular, they specify a concrete security guarantee that would protect against any adversary. These methods let us train networks with significantly improved resistance to a wide range of adversarial attacks. They also suggest the notion of security against a first-order adversary as a natural and broad security guarantee. We believe that robustness against such well-defined classes of adversaries is an important stepping stone towards fully resistant deep learning models. Code and pre-trained models are available at https://github.com/MadryLab/mnist_challenge and https://github.com/MadryLab/cifar10_challenge.",
+    "paper_id": "doi:10.48550/arxiv.1706.06083",
+    "source_id": "ZEI5R0FGQkQ5Nzg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Neural Networks and Deep Learning",
+    "year": 2018,
+    "doi": "10.1007/978-3-319-94463-0",
+    "url": "https://doi.org/10.1007/978-3-319-94463-0",
+    "authors": [
+      "Charų C. Aggarwal"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-319-94463-0",
+    "source_id": "ZDlGR0RDQ0RBQkI",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Deep learning in agriculture: A survey",
+    "year": 2018,
+    "doi": "10.1016/j.compag.2018.02.016",
+    "url": "https://doi.org/10.1016/j.compag.2018.02.016",
+    "authors": [
+      "Andreas Kamilaris",
+      "Francesc X. Prenafeta‐Boldú"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.compag.2018.02.016",
+    "source_id": "ZDlFRzdHRUdFQ0M",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Breast cancer classification using deep belief networks",
+    "year": 2015,
+    "doi": "10.1016/j.eswa.2015.10.015",
+    "url": "https://doi.org/10.1016/j.eswa.2015.10.015",
+    "authors": [
+      "Ahmed M. Abdel-Zaher",
+      "Ayman El‐Baz"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.eswa.2015.10.015",
+    "source_id": "ZDk4RzdFQkQ5OUM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Deep Learning with Differential Privacy",
+    "year": 2016,
+    "doi": "10.1145/2976749.2978318",
+    "url": "https://doi.org/10.1145/2976749.2978318",
+    "authors": [
+      "Martı́n Abadi",
+      "Andy Chu",
+      "Ian Goodfellow",
+      "H. Brendan McMahan",
+      "Ilya Mironov",
+      "Kunal Talwar",
+      "Li Zhang"
+    ],
+    "abstract": "Machine learning techniques based on neural networks are achieving remarkable results in a wide variety of domains. Often, the training of models requires large, representative datasets, which may be crowdsourced and contain sensitive information. The models should not expose private information in these datasets. Addressing this goal, we develop new algorithmic techniques for learning and a refined analysis of privacy costs within the framework of differential privacy. Our implementation and experiments demonstrate that we can train deep neural networks with non-convex objectives, under a modest privacy budget, and at a manageable cost in software complexity, training efficiency, and model quality.",
+    "paper_id": "doi:10.1145/2976749.2978318",
+    "source_id": "ZDlCRUFCOEZBQkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "A survey of transformers",
+    "year": 2022,
+    "doi": "10.1016/j.aiopen.2022.10.001",
+    "url": "https://doi.org/10.1016/j.aiopen.2022.10.001",
+    "authors": [
+      "Tianyang Lin",
+      "Yuxin Wang",
+      "Xiangyang Liu",
+      "Xipeng Qiu"
+    ],
+    "abstract": "Transformers have achieved great success in many artificial intelligence fields, such as natural language processing, computer vision, and audio processing. Therefore, it is natural to attract lots of interest from academic and industry researchers. Up to the present, a great variety of Transformer variants (a.k.a. X-formers) have been proposed, however, a systematic and comprehensive literature review on these Transformer variants is still missing. In this survey, we provide a comprehensive review of various X-formers. We first briefly introduce the vanilla Transformer and then propose a new taxonomy of X-formers. Next, we introduce the various X-formers from three perspectives: architectural modification, pre-training, and applications. Finally, we outline some potential directions for future research.",
+    "paper_id": "doi:10.1016/j.aiopen.2022.10.001",
+    "source_id": "ZEJBN0RHQ0NCRkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Deep Belief Networks and deep learning",
+    "year": 2015,
+    "doi": "10.1109/icaiot.2015.7111524",
+    "url": "https://doi.org/10.1109/icaiot.2015.7111524",
+    "authors": [
+      "Yuming Hua",
+      "Junhai Guo",
+      "Hua Zhao"
+    ],
+    "abstract": "Deep Belief Network is an algorithm among deep learning. It is an effective method of solving the problems from neural network with deep layers, such as low velocity and the overfitting phenomenon in learning. In this paper, we will introduce how to process a Deep Belief Network by using Restricted Boltzmann Machines. What is more, we will combine the Deep Belief Network together with softmax classifier, and use it in the recognition of handwritten numbers.",
+    "paper_id": "doi:10.1109/icaiot.2015.7111524",
+    "source_id": "ZDhDQTdDQURDODg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Anomaly Detection with Robust Deep Autoencoders",
+    "year": 2017,
+    "doi": "10.1145/3097983.3098052",
+    "url": "https://doi.org/10.1145/3097983.3098052",
+    "authors": [
+      "Chong Zhou",
+      "Randy Paffenroth"
+    ],
+    "abstract": "Deep autoencoders, and other deep neural networks, have demonstrated their effectiveness in discovering non-linear features across many problem domains. However, in many real-world problems, large outliers and pervasive noise are commonplace, and one may not have access to clean training data as required by standard deep denoising autoencoders. Herein, we demonstrate novel extensions to deep autoencoders which not only maintain a deep autoencoders' ability to discover high quality, non-linear features but can also eliminate outliers and noise without access to any clean training data. Our model is inspired by Robust Principal Component Analysis, and we split the input data X into two parts, $X = L_{D} + S$, where $L_{D}$ can be effectively reconstructed by a deep autoencoder and $S$ contains the outliers and noise in the original data X. Since such splitting increases the robustness of standard deep autoencoders, we name our model a \"Robust Deep Autoencoder (RDA)\". Further, we present generalizations of our results to grouped sparsity norms which allow one to distinguish random anomalies from other types of structured corruptions, such as a collection of features being corrupted across many instances or a collection of instances having more corruptions than their fellows. Such \"Group Robust Deep Autoencoders (GRDA)\" give rise to novel anomaly detection approaches whose superior performance we demonstrate on a selection of benchmark problems.",
+    "paper_id": "doi:10.1145/3097983.3098052",
+    "source_id": "ZDlFQkE4QUY5REY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "The Convergence of Sparsified Gradient Methods",
+    "year": 2018,
+    "doi": "10.48550/arxiv.1809.10505",
+    "url": "https://arxiv.org/abs/1809.10505",
+    "authors": [
+      "Dan Alistarh",
+      "Torsten Hoefler",
+      "Mikael Johansson",
+      "Nikola Konstantinov",
+      "Sarit Khirirat",
+      "Cédric Renggli"
+    ],
+    "abstract": "Distributed training of massive machine learning models, in particular deep neural networks, via Stochastic Gradient Descent (SGD) is becoming commonplace. Several families of communication-reduction methods, such as quantization, large-batch methods, and gradient sparsification, have been proposed. To date, gradient sparsification methods - where each node sorts gradients by magnitude, and only communicates a subset of the components, accumulating the rest locally - are known to yield some of the largest practical gains. Such methods can reduce the amount of communication per step by up to three orders of magnitude, while preserving model accuracy. Yet, this family of methods currently has no theoretical justification. This is the question we address in this paper. We prove that, under analytic assumptions, sparsifying gradients by magnitude with local error correction provides convergence guarantees, for both convex and non-convex smooth objectives, for data-parallel SGD. The main insight is that sparsification methods implicitly maintain bounds on the maximum impact of stale updates, thanks to selection by magnitude. Our analysis and empirical validation also reveal that these methods do require analytical conditions to converge well, justifying existing heuristics.",
+    "paper_id": "doi:10.48550/arxiv.1809.10505",
+    "source_id": "ZDlHREFFRERERkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Self-Supervised Equivariant Attention Mechanism for Weakly Supervised Semantic Segmentation",
+    "year": 2020,
+    "doi": "10.1109/cvpr42600.2020.01229",
+    "url": "https://doi.org/10.1109/cvpr42600.2020.01229",
+    "authors": [
+      "Yude Wang",
+      "Jie Zhang",
+      "Meina Kan",
+      "Shiguang Shan",
+      "Xilin Chen"
+    ],
+    "abstract": "Image-level weakly supervised semantic segmentation is a challenging problem that has been deeply studied in recent years. Most of advanced solutions exploit class activation map (CAM). However, CAMs can hardly serve as the object mask due to the gap between full and weak supervisions. In this paper, we propose a self-supervised equivariant attention mechanism (SEAM) to discover additional supervision and narrow the gap. Our method is based on the observation that equivariance is an implicit constraint in fully supervised semantic segmentation, whose pixel-level labels take the same spatial transformation as the input images during data augmentation. However, this constraint is lost on the CAMs trained by image-level supervision. Therefore, we propose consistency regularization on predicted CAMs from various transformed images to provide self-supervision for network learning. Moreover, we propose a pixel correlation module (PCM), which exploits context appearance information and refines the prediction of current pixel by its similar neighbors, leading to further improvement on CAMs consistency. Extensive experiments on PASCAL VOC 2012 dataset demonstrate our method outperforms state-of-the-art methods using the same level of supervision. The code is released online.",
+    "paper_id": "doi:10.1109/cvpr42600.2020.01229",
+    "source_id": "ZEE3QUJHQTdGRUQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Two-Point Step Size Gradient Methods",
+    "year": 1988,
+    "doi": "10.1093/imanum/8.1.141",
+    "url": "https://doi.org/10.1093/imanum/8.1.141",
+    "authors": [
+      "Jonathan Barzilai",
+      "Jonathan M. Borwein"
+    ],
+    "abstract": "We derive two-point step sizes for the steepest-descent method by approximating the secant equation. At the cost of storage of an extra iterate and gradient, these algorithms achieve better performance and cheaper computation than the classical steepest-descent method. We indicate a convergence analysis of the method in the two-dimensional quadratic case. The behaviour is highly remarkable and the analysis entirely nonstandard.",
+    "paper_id": "doi:10.1093/imanum/8.1.141",
+    "source_id": "ZDk3RUREN0NCRzc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Multiobjective Deep Belief Networks Ensemble for Remaining Useful Life Estimation in Prognostics",
+    "year": 2016,
+    "doi": "10.1109/tnnls.2016.2582798",
+    "url": "https://doi.org/10.1109/tnnls.2016.2582798",
+    "authors": [
+      "Chong Zhang",
+      "Pin Lim",
+      "A. K. Qin",
+      "Kay Chen Tan"
+    ],
+    "abstract": "In numerous industrial applications where safety, efficiency, and reliability are among primary concerns, condition-based maintenance (CBM) is often the most effective and reliable maintenance policy. Prognostics, as one of the key enablers of CBM, involves the core task of estimating the remaining useful life (RUL) of the system. Neural networks-based approaches have produced promising results on RUL estimation, although their performances are influenced by handcrafted features and manually specified parameters. In this paper, we propose a multiobjective deep belief networks ensemble (MODBNE) method. MODBNE employs a multiobjective evolutionary algorithm integrated with the traditional DBN training technique to evolve multiple DBNs simultaneously subject to accuracy and diversity as two conflicting objectives. The eventually evolved DBNs are combined to establish an ensemble model used for RUL estimation, where combination weights are optimized via a single-objective differential evolution algorithm using a task-oriented objective function. We evaluate the proposed method on several prognostic benchmarking data sets and also compare it with some existing approaches. Experimental results demonstrate the superiority of our proposed method.",
+    "paper_id": "doi:10.1109/tnnls.2016.2582798",
+    "source_id": "ZDlCRTg4RDhHQ0Y",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "AdaAttN: Revisit Attention Mechanism in Arbitrary Neural Style Transfer",
+    "year": 2021,
+    "doi": "10.1109/iccv48922.2021.00658",
+    "url": "https://doi.org/10.1109/iccv48922.2021.00658",
+    "authors": [
+      "Songhua Liu",
+      "Tianwei Lin",
+      "Dongliang He",
+      "Fu Li",
+      "Meiling Wang",
+      "Xin Li",
+      "Zhengxing Sun",
+      "Qian Li",
+      "Errui Ding"
+    ],
+    "abstract": "Fast arbitrary neural style transfer has attracted widespread attention from academic, industrial and art communities due to its flexibility in enabling various applications. Existing solutions either attentively fuse deep style feature into deep content feature without considering feature distributions, or adaptively normalize deep content feature according to the style such that their global statistics are matched. Although effective, leaving shallow feature unexplored and without locally considering feature statistics, they are prone to unnatural output with unpleasing local distortions. To alleviate this problem, in this paper, we propose a novel attention and normalization module, named Adaptive Attention Normalization (AdaAttN), to adaptively perform attentive normalization on per-point basis. Specifically, spatial attention score is learnt from both shallow and deep features of content and style images. Then perpoint weighted statistics are calculated by regarding a style feature point as a distribution of attention-weighted output of all style feature points. Finally, the content feature is normalized so that they demonstrate the same local feature statistics as the calculated per-point weighted style feature statistics. Besides, a novel local feature loss is derived based on AdaAttN to enhance local visual quality. We also extend AdaAttN to be ready for video style transfer with slight modifications. Experiments demonstrate that our method achieves state-of-the-art arbitrary image/video style transfer. Codes and models are available on https://github.com/wzmsltw/AdaAttN.",
+    "paper_id": "doi:10.1109/iccv48922.2021.00658",
+    "source_id": "ZEE5NzlFREVCRkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "GraphMAE: Self-Supervised Masked Graph Autoencoders",
+    "year": 2022,
+    "doi": "10.1145/3534678.3539321",
+    "url": "https://doi.org/10.1145/3534678.3539321",
+    "authors": [
+      "Zhenyu Hou",
+      "Xiao Liu",
+      "Yukuo Cen",
+      "Yuxiao Dong",
+      "Hongxia Yang",
+      "Chunjie Wang",
+      "Jie Tang"
+    ],
+    "abstract": "Self-supervised learning (SSL) has been extensively explored in recent years. Particularly, generative SSL has seen emerging success in natural language processing and other fields, such as the wide adoption of BERT and GPT. Despite this, contrastive learning---which heavily relies on structural data augmentation and complicated training strategies---has been the dominant approach in graph SSL, while the progress of generative SSL on graphs, especially graph autoencoders (GAEs), has thus far not reached the potential as promised in other fields. In this paper, we identify and examine the issues that negatively impact the development of GAEs, including their reconstruction objective, training robustness, and error metric. We present a masked graph autoencoder GraphMAE (code is publicly available at https://github.com/THUDM/GraphMAE) that mitigates these issues for generative self-supervised graph learning. Instead of reconstructing structures, we propose to focus on feature reconstruction with both a masking strategy and scaled cosine error that benefit the robust training of GraphMAE. We conduct extensive experiments on 21 public datasets for three different graph learning tasks. The results manifest that GraphMAE---a simple graph autoencoder with our careful designs---can consistently generate outperformance over both contrastive and generative state-of-the-art baselines. This study provides an understanding of graph autoencoders and demonstrates the potential of generative self-supervised learning on graphs.",
+    "paper_id": "doi:10.1145/3534678.3539321",
+    "source_id": "ZEI5RzdGRURBRDg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Vision Transformers for Dense Prediction",
+    "year": 2021,
+    "doi": "10.1109/iccv48922.2021.01196",
+    "url": "https://doi.org/10.1109/iccv48922.2021.01196",
+    "authors": [
+      "René Ranftl",
+      "Alexey Bochkovskiy",
+      "Vladlen Koltun"
+    ],
+    "abstract": "We introduce dense prediction transformers, an architecture that leverages vision transformers in place of convolutional networks as a backbone for dense prediction tasks. We assemble tokens from various stages of the vision transformer into image-like representations at various resolutions and progressively combine them into full-resolution predictions using a convolutional decoder. The transformer backbone processes representations at a constant and relatively high resolution and has a global receptive field at every stage. These properties allow the dense prediction transformer to provide finer-grained and more globally coherent predictions when compared to fully-convolutional networks. Our experiments show that this architecture yields substantial improvements on dense prediction tasks, especially when a large amount of training data is available. For monocular depth estimation, we observe an improvement of up to 28% in relative performance when compared to a state-of-the-art fully-convolutional network. When applied to semantic segmentation, dense prediction transformers set a new state of the art on ADE20K with 49.02% mIoU. We further show that the architecture can be fine-tuned on smaller datasets such as NYUv2, KITTI, and Pascal Context where it also sets the new state of the art. Our models are available at https://github.com/intel-isl/DPT.",
+    "paper_id": "doi:10.1109/iccv48922.2021.01196",
+    "source_id": "ZEI5OEJDOTc4RDc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "A guide to deep learning in healthcare",
+    "year": 2018,
+    "doi": "10.1038/s41591-018-0316-z",
+    "url": "https://doi.org/10.1038/s41591-018-0316-z",
+    "authors": [
+      "Andre Esteva",
+      "Alexandre Robicquet",
+      "Bharath Ramsundar",
+      "Volodymyr Kuleshov",
+      "Mark A. DePristo",
+      "Katherine Chou",
+      "Claire Cui",
+      "Greg S. Corrado",
+      "Sebastian Thrun",
+      "Jeff Dean"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/s41591-018-0316-z",
+    "source_id": "ZDlHN0NGODdBNzg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Relaxed Transformer Decoders for Direct Action Proposal Generation",
+    "year": 2021,
+    "doi": "10.1109/iccv48922.2021.01327",
+    "url": "https://doi.org/10.1109/iccv48922.2021.01327",
+    "authors": [
+      "Jing Tan",
+      "Jiaqi Tang",
+      "Limin Wang",
+      "Gangshan Wu"
+    ],
+    "abstract": "Temporal action proposal generation is an important and challenging task in video understanding, which aims at detecting all temporal segments containing action in-stances of interest. The existing proposal generation approaches are generally based on pre-defined anchor windows or heuristic bottom-up boundary matching strategies. This paper presents a simple and efficient framework (RTD-Net) for direct action proposal generation, by re-purposing a Transformer-alike architecture. To tackle the essential visual difference between time and space, we make three important improvements over the original transformer detection framework (DETR). First, to deal with slowness prior in videos, we replace the original Transformer en-coder with a boundary attentive module to better capture long-range temporal information. Second, due to the ambiguous temporal boundary and relatively sparse annotations, we present a relaxed matching scheme to relieve the strict criteria of single assignment to each groundtruth. Finally, we devise a three-branch head to further improve the proposal confidence estimation by explicitly predicting its completeness. Extensive experiments on THUMOS14 and ActivityNet-1.3 benchmarks demonstrate the effectiveness of RTD-Net, on both tasks of temporal action proposal generation and temporal action detection. Moreover, due to its simplicity in design, our framework is more efficient than previous proposal generation methods, without non-maximum suppression post-processing. The code and models are made available at https://github.com/MCG-NJU/RTD-Action.",
+    "paper_id": "doi:10.1109/iccv48922.2021.01327",
+    "source_id": "ZEE4OUZEOURFOUY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Linear Convergence of Gradient and Proximal-Gradient Methods Under the Polyak-Łojasiewicz Condition",
+    "year": 2016,
+    "doi": "10.1007/978-3-319-46128-1_50",
+    "url": "https://doi.org/10.1007/978-3-319-46128-1_50",
+    "authors": [
+      "Hamed Karimi",
+      "Julie Nutini",
+      "Mark Schmidt"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-319-46128-1_50",
+    "source_id": "ZDlHREE5QkZGR0E",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "year": 2019,
+    "doi": "10.48550/arxiv.1912.01703",
+    "url": "https://arxiv.org/abs/1912.01703",
+    "authors": [
+      "Adam Paszke",
+      "Sam Gross",
+      "Francisco Massa",
+      "Adam Lerer",
+      "James T. Bradbury",
+      "Gregory Chanan",
+      "Trevor Killeen",
+      "Zeming Lin",
+      "Natalia Gimelshein",
+      "Luca Antiga",
+      "Alban Desmaison",
+      "Andreas Köpf",
+      "Edward Yang",
+      "Zach DeVito",
+      "Martin Raison",
+      "Alykhan Tejani",
+      "Sasank Chilamkurthy",
+      "Benoit Steiner",
+      "Lu Fang",
+      "Junjie Bai",
+      "Soumith Chintala"
+    ],
+    "abstract": "Deep learning frameworks have often focused on either usability or speed, but not both. PyTorch is a machine learning library that shows that these two goals are in fact compatible: it provides an imperative and Pythonic programming style that supports code as a model, makes debugging easy and is consistent with other popular scientific computing libraries, while remaining efficient and supporting hardware accelerators such as GPUs. In this paper, we detail the principles that drove the implementation of PyTorch and how they are reflected in its architecture. We emphasize that every aspect of PyTorch is a regular Python program under the full control of its user. We also explain how the careful and pragmatic implementation of the key components of its runtime enables them to work together to achieve compelling performance. We demonstrate the efficiency of individual subsystems, as well as the overall speed of PyTorch on several common benchmarks.",
+    "paper_id": "doi:10.48550/arxiv.1912.01703",
+    "source_id": "ZEI5R0NBODlFRkY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Human-level control through deep reinforcement learning",
+    "year": 2015,
+    "doi": "10.1038/nature14236",
+    "url": "https://doi.org/10.1038/nature14236",
+    "authors": [
+      "Volodymyr Mnih",
+      "Koray Kavukcuoglu",
+      "David Silver",
+      "Andrei A. Rusu",
+      "Joel Veness",
+      "Marc G. Bellemare",
+      "Alex Graves",
+      "Martin Riedmiller",
+      "Andreas Fidjeland",
+      "Georg Ostrovski",
+      "Stig Petersen",
+      "Charles Beattie",
+      "Amir Sadik",
+      "Ioannis Antonoglou",
+      "Helen King",
+      "Dharshan Kumaran",
+      "Daan Wierstra",
+      "Shane Legg",
+      "Demis Hassabis"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nature14236",
+    "source_id": "ZDk4QkNBQUc5N0U",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "year": 2018,
+    "doi": "10.48550/arxiv.1810.04805",
+    "url": "https://arxiv.org/abs/1810.04805",
+    "authors": [
+      "Jacob Devlin",
+      "Ming‐Wei Chang",
+      "Kenton Lee",
+      "Kristina Toutanova"
+    ],
+    "abstract": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).",
+    "paper_id": "doi:10.48550/arxiv.1810.04805",
+    "source_id": "ZDlGR0RCQ0U4RkE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json",
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 2
+      },
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks",
+    "year": 2024,
+    "doi": "10.1101/2024.02.28.581983",
+    "url": "https://doi.org/10.1101/2024.02.28.581983",
+    "authors": [
+      "Zhangzhi Peng",
+      "Benjamin Schussheim",
+      "Pranam Chatterjee"
+    ],
+    "abstract": "Proteins serve as the workhorses of living organisms, orchestrating a wide array of vital functions. Post-translational modifications (PTMs) of their amino acids greatly influence the structural and functional diversity of different protein types and uphold proteostasis, allowing cells to swiftly respond to environmental changes and intricately regulate complex biological processes. To this point, efforts to model the complex features of proteins have involved the training of large and expressive protein language models (pLMs) such as ESM-2 and ProtT5, which accurately encode structural, functional, and physicochemical properties of input protein sequences. However, the over 200 million sequences that these pLMs were trained on merely scratch the surface of proteomic diversity, as they neither input nor account for the effects of PTMs. In this work, we fill this major gap in protein sequence modeling by introducing PTM tokens into the pLM training regime. We then leverage recent advancements in structured state space models (SSMs), specifically Mamba, which utilizes efficient hardware-aware primitives to overcome the quadratic time complexities of Transformers. After adding a comprehensive set of PTM tokens to the model vocabulary, we train bidirectional Mamba blocks whose outputs are fused with state-of-the-art ESM-2 embeddings via a novel gating mechanism. We demonstrate that our resultant PTM-aware pLM, PTM-Mamba, improves upon ESM-2's performance on various PTM-specific tasks. PTM-Mamba is the first and only pLM that can uniquely input and represent both wild-type and PTM sequences, motivating downstream modeling and design applications specific to post-translationally modified proteins. To facilitate PTM-aware protein language modeling applications, we have made our model available at: https://huggingface.co/ChatterjeeLab/PTM-Mamba.",
+    "paper_id": "doi:10.1101/2024.02.28.581983",
+    "source_id": "ZEJBRzlBQzlERkU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Attention mechanism-based CNN for facial expression recognition",
+    "year": 2020,
+    "doi": "10.1016/j.neucom.2020.06.014",
+    "url": "https://doi.org/10.1016/j.neucom.2020.06.014",
+    "authors": [
+      "Jing Li",
+      "Kan Jin",
+      "Dalin Zhou",
+      "Naoyuki Kubota",
+      "Zhaojie Ju"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neucom.2020.06.014",
+    "source_id": "ZEE3QUNDRENHN0I",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Scaling Vision Transformers",
+    "year": 2022,
+    "doi": "10.1109/cvpr52688.2022.01179",
+    "url": "https://doi.org/10.1109/cvpr52688.2022.01179",
+    "authors": [
+      "Xiaohua Zhai",
+      "Alexander Kolesnikov",
+      "Neil Houlsby",
+      "Lucas Beyer"
+    ],
+    "abstract": "Attention-based neural networks such as the Vision Transformer (ViT) have recently attained state-of-the-art results on many computer vision benchmarks. Scale is a primary ingredient in attaining excellent results, therefore, understanding a model's scaling properties is a key to designing future generations effectively. While the laws for scaling Transformer language models have been studied, it is unknown how Vision Transformers scale. To address this, we scale ViT models and data, both up and down, and characterize the relationships between error rate, data, and compute. Along the way, we refine the architecture and training of ViT, reducing memory consumption and increasing accuracy of the resulting models. As a result, we successfully train a ViT model with two billion parameters, which attains a new state-of-the-art on ImageNet of 90.45% top-1 accuracy. The model also performs well for few-shot transfer, for example, reaching 84.86% top-1 accuracy on ImageNet with only 10 examples per class.",
+    "paper_id": "doi:10.1109/cvpr52688.2022.01179",
+    "source_id": "ZEE4RTlHQjk3REE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Multiplier and gradient methods",
+    "year": 1969,
+    "doi": "10.1007/bf00927673",
+    "url": "https://doi.org/10.1007/bf00927673",
+    "authors": [
+      "Magnus R. Hestenes"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/bf00927673",
+    "source_id": "ZDk3Q0VEOUJDQUE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Image Segmentation Using Deep Learning: A Survey",
+    "year": 2021,
+    "doi": "10.1109/tpami.2021.3059968",
+    "url": "https://doi.org/10.1109/tpami.2021.3059968",
+    "authors": [
+      "Shervin Minaee",
+      "Yuri Boykov",
+      "Fatih Porikli",
+      "Antonio Plaza",
+      "Nasser Kehtarnavaz",
+      "Demetri Terzopoulos"
+    ],
+    "abstract": "Image segmentation is a key task in computer vision and image processing with important applications such as scene understanding, medical image analysis, robotic perception, video surveillance, augmented reality, and image compression, among others, and numerous segmentation algorithms are found in the literature. Against this backdrop, the broad success of deep learning (DL) has prompted the development of new image segmentation approaches leveraging DL models. We provide a comprehensive review of this recent literature, covering the spectrum of pioneering efforts in semantic and instance segmentation, including convolutional pixel-labeling networks, encoder-decoder architectures, multiscale and pyramid-based approaches, recurrent networks, visual attention models, and generative models in adversarial settings. We investigate the relationships, strengths, and challenges of these DL-based segmentation models, examine the widely used datasets, compare performances, and discuss promising research directions.",
+    "paper_id": "doi:10.1109/tpami.2021.3059968",
+    "source_id": "ZEE4QTlCQ0NBOTg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Learning to Diversify Deep Belief Networks for Hyperspectral Image Classification",
+    "year": 2017,
+    "doi": "10.1109/tgrs.2017.2675902",
+    "url": "https://doi.org/10.1109/tgrs.2017.2675902",
+    "authors": [
+      "Ping Zhong",
+      "Zhiqiang Gong",
+      "Shutao Li",
+      "Carola‐Bibiane Schönlieb"
+    ],
+    "abstract": "In the literature of remote sensing, deep models with multiple layers have demonstrated their potentials in learning the abstract and invariant features for better representation and classification of hyperspectral images. The usual supervised deep models, such as convolutional neural networks, need a large number of labeled training samples to learn their model parameters. However, the real-world hyperspectral image classification task provides only a limited number of training samples. This paper adopts another popular deep model, i.e., deep belief networks (DBNs), to deal with this problem. The DBNs allow unsupervised pretraining over unlabeled samples at first and then a supervised fine-tuning over labeled samples. But the usual pretraining and fine-tuning method would make many hidden units in the learned DBNs tend to behave very similarly or perform as \"dead\" (never responding) or \"potential over-tolerant\" (always responding) latent factors. These results could negatively affect description ability and thus classification performance of DBNs. To further improve DBN's performance, this paper develops a new diversified DBN through regularizing pretraining and fine-tuning procedures by a diversity promoting prior over latent factors. Moreover, the regularized pretraining and fine-tuning can be efficiently implemented through usual recursive greedy and back-propagation learning framework. The experiments over real-world hyperspectral images demonstrated that the diversity promoting prior in both pretraining and fine-tuning procedure lead to the learned DBNs with more diverse latent factors, which directly make the diversified DBNs obtain much better results than original DBNs and comparable or even better performances compared with other recent hyperspectral image classification methods.",
+    "paper_id": "doi:10.1109/tgrs.2017.2675902",
+    "source_id": "ZDlEN0FCOTk4RkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Deep Architecture for Traffic Flow Prediction: Deep Belief Networks With Multitask Learning",
+    "year": 2014,
+    "doi": "10.1109/tits.2014.2311123",
+    "url": "https://doi.org/10.1109/tits.2014.2311123",
+    "authors": [
+      "Wenhao Huang",
+      "Guojie Song",
+      "Haikun Hong",
+      "Kunqing Xie"
+    ],
+    "abstract": "Traffic flow prediction is a fundamental problem in transportation modeling and management. Many existing approaches fail to provide favorable results due to being: 1) shallow in architecture; 2) hand engineered in features; and 3) separate in learning. In this paper we propose a deep architecture that consists of two parts, i.e., a deep belief network (DBN) at the bottom and a multitask regression layer at the top. A DBN is employed here for unsupervised feature learning. It can learn effective features for traffic flow prediction in an unsupervised fashion, which has been examined and found to be effective for many areas such as image and audio classification. To the best of our knowledge, this is the first paper that applies the deep learning approach to transportation research. To incorporate multitask learning (MTL) in our deep architecture, a multitask regression layer is used above the DBN for supervised prediction. We further investigate homogeneous MTL and heterogeneous MTL for traffic flow prediction. To take full advantage of weight sharing in our deep architecture, we propose a grouping method based on the weights in the top layer to make MTL more effective. Experiments on transportation data sets show good performance of our deep architecture. Abundant experiments show that our approach achieved close to 5% improvements over the state of the art. It is also presented that MTL can improve the generalization performance of shared tasks. These positive results demonstrate that deep learning and MTL are promising in transportation research.",
+    "paper_id": "doi:10.1109/tits.2014.2311123",
+    "source_id": "ZDk4RENHRzg4N0Y",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "EEG-based emotion classification using deep belief networks",
+    "year": 2014,
+    "doi": "10.1109/icme.2014.6890166",
+    "url": "https://doi.org/10.1109/icme.2014.6890166",
+    "authors": [
+      "Wei‐Long Zheng",
+      "Jiayi Zhu",
+      "Yong Peng",
+      "Bao‐Liang Lu"
+    ],
+    "abstract": "In recent years, there are many great successes in using deep architectures for unsupervised feature learning from data, especially for images and speech. In this paper, we introduce recent advanced deep learning models to classify two emotional categories (positive and negative) from EEG data. We train a deep belief network (DBN) with differential entropy features extracted from multichannel EEG as input. A hidden markov model (HMM) is integrated to accurately capture a more reliable emotional stage switching. We also compare the performance of the deep models to KNN, SVM and Graph regularized Extreme Learning Machine (GELM). The average accuracies of DBN-HMM, DBN, GELM, SVM, and KNN in our experiments are 87.62%, 86.91%, 85.67%, 84.08%, and 69.66%, respectively. Our experimental results show that the DBN and DBN-HMM models improve the accuracy of EEG-based emotion classification in comparison with the state-of-the-art methods.",
+    "paper_id": "doi:10.1109/icme.2014.6890166",
+    "source_id": "ZDk3N0I4N0JFQTg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Global Attention Mechanism: Retain Information to Enhance Channel-Spatial Interactions",
+    "year": 2021,
+    "doi": "10.48550/arxiv.2112.05561",
+    "url": "https://arxiv.org/abs/2112.05561",
+    "authors": [
+      "Yichao Liu",
+      "Zongru Shao",
+      "Nico Hoffmann"
+    ],
+    "abstract": "A variety of attention mechanisms have been studied to improve the performance of various computer vision tasks. However, the prior methods overlooked the significance of retaining the information on both channel and spatial aspects to enhance the cross-dimension interactions. Therefore, we propose a global attention mechanism that boosts the performance of deep neural networks by reducing information reduction and magnifying the global interactive representations. We introduce 3D-permutation with multilayer-perceptron for channel attention alongside a convolutional spatial attention submodule. The evaluation of the proposed mechanism for the image classification task on CIFAR-100 and ImageNet-1K indicates that our method stably outperforms several recent attention mechanisms with both ResNet and lightweight MobileNet.",
+    "paper_id": "doi:10.48550/arxiv.2112.05561",
+    "source_id": "ZEI5NzdEQUI4QkI",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Occlusion Aware Facial Expression Recognition Using CNN With Attention Mechanism",
+    "year": 2018,
+    "doi": "10.1109/tip.2018.2886767",
+    "url": "https://doi.org/10.1109/tip.2018.2886767",
+    "authors": [
+      "Yong Li",
+      "Jiabei Zeng",
+      "Shiguang Shan",
+      "Xilin Chen"
+    ],
+    "abstract": "Facial expression recognition in the wild is challenging due to various unconstrained conditions. Although existing facial expression classifiers have been almost perfect on analyzing constrained frontal faces, they fail to perform well on partially occluded faces that are common in the wild. In this paper, we propose a convolution neutral network (CNN) with attention mechanism (ACNN) that can perceive the occlusion regions of the face and focus on the most discriminative un-occluded regions. ACNN is an end-to-end learning framework. It combines the multiple representations from facial regions of interest (ROIs). Each representation is weighed via a proposed gate unit that computes an adaptive weight from the region itself according to the unobstructedness and importance. Considering different RoIs, we introduce two versions of ACNN: patch-based ACNN (pACNN) and global-local-based ACNN (gACNN). pACNN only pays attention to local facial patches. gACNN integrates local representations at patch-level with global representation at image-level. The proposed ACNNs are evaluated on both real and synthetic occlusions, including a self-collected facial expression dataset with real-world occlusions, the two largest in-the-wild facial expression datasets (RAF-DB and AffectNet) and their modifications with synthesized facial occlusions. Experimental results show that ACNNs improve the recognition accuracy on both the non-occluded faces and occluded faces. Visualization results demonstrate that, compared with the CNN without Gate Unit, ACNNs are capable of shifting the attention from the occluded patches to other related but unobstructed ones. ACNNs also outperform other state-of-the-art methods on several widely used in-the-lab facial expression datasets under the cross-dataset evaluation protocol.",
+    "paper_id": "doi:10.1109/tip.2018.2886767",
+    "source_id": "ZDlHN0JCRkFBRUU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Deep learning-enabled medical computer vision",
+    "year": 2021,
+    "doi": "10.1038/s41746-020-00376-2",
+    "url": "https://doi.org/10.1038/s41746-020-00376-2",
+    "authors": [
+      "Andre Esteva",
+      "Katherine Chou",
+      "Serena Yeung",
+      "Nikhil Naik",
+      "Ali Madani",
+      "Ali Mottaghi",
+      "Yun Liu",
+      "Eric J. Topol",
+      "Jeff Dean",
+      "Richard Socher"
+    ],
+    "abstract": "Abstract A decade of unprecedented progress in artificial intelligence (AI) has demonstrated the potential for many fields—including medicine—to benefit from the insights that AI techniques can extract from data. Here we survey recent progress in the development of modern computer vision techniques—powered by deep learning—for medical applications, focusing on medical imaging, medical video, and clinical deployment. We start by briefly summarizing a decade of progress in convolutional neural networks, including the vision tasks they enable, in the context of healthcare. Next, we discuss several example medical imaging applications that stand to benefit—including cardiology, pathology, dermatology, ophthalmology–and propose new avenues for continued work. We then expand into general medical video, highlighting ways in which clinical workflows can integrate computer vision to enhance care. Finally, we discuss the challenges and hurdles required for real-world clinical deployment of these technologies.",
+    "paper_id": "doi:10.1038/s41746-020-00376-2",
+    "source_id": "ZEE4OTdGR0I4Qzg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Calibrated Decoders for Experimental Quantum Error Correction",
+    "year": 2022,
+    "doi": "10.1103/physrevlett.128.110504",
+    "url": "https://doi.org/10.1103/physrevlett.128.110504",
+    "authors": [
+      "Edward H. Chen",
+      "Theodore J. Yoder",
+      "Young‐Seok Kim",
+      "Neereja Sundaresan",
+      "Srikanth Srinivasan",
+      "Muyuan Li",
+      "Antonio Córcoles",
+      "Andrew W. Cross",
+      "Maika Takita"
+    ],
+    "abstract": "Arbitrarily long quantum computations require quantum memories that can be repeatedly measured without being corrupted. Here, we preserve the state of a quantum memory, notably with the additional use of flagged error events. All error events were extracted using fast, midcircuit measurements and resets of the physical qubits. Among the error decoders we considered, we introduce a perfect matching decoder that was calibrated from measurements containing up to size-four correlated events. To compare the decoders, we used a partial postselection scheme shown to retain ten times more data than full postselection. We observed logical errors per round of 2.2±0.1×10^{-2} (decoded without postselection) and 5.1±0.7×10^{-4} (full postselection), which was less than the physical measurement error of 7×10^{-3} and therefore surpasses a pseudothreshold for repeated logical measurements.",
+    "paper_id": "doi:10.1103/physrevlett.128.110504",
+    "source_id": "ZEE5N0RBRENGQUE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Deep Learning for Anomaly Detection",
+    "year": 2021,
+    "doi": "10.1145/3439950",
+    "url": "https://doi.org/10.1145/3439950",
+    "authors": [
+      "Guansong Pang",
+      "Chunhua Shen",
+      "Longbing Cao",
+      "Anton van den Hengel"
+    ],
+    "abstract": "Anomaly detection, a.k.a. outlier detection or novelty detection, has been a lasting yet active research area in various research communities for several decades. There are still some unique problem complexities and challenges that require advanced approaches. In recent years, deep learning enabled anomaly detection, i.e., deep anomaly detection , has emerged as a critical direction. This article surveys the research of deep anomaly detection with a comprehensive taxonomy, covering advancements in 3 high-level categories and 11 fine-grained categories of the methods. We review their key intuitions, objective functions, underlying assumptions, advantages, and disadvantages and discuss how they address the aforementioned challenges. We further discuss a set of possible future opportunities and new perspectives on addressing the challenges.",
+    "paper_id": "doi:10.1145/3439950",
+    "source_id": "ZEE4QUNDQzdBQzc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "An Intrusion Detection System Based on Deep Belief Networks",
+    "year": 2022,
+    "doi": "10.1007/978-3-031-17551-0_25",
+    "url": "https://doi.org/10.1007/978-3-031-17551-0_25",
+    "authors": [
+      "Othmane Belarbi",
+      "Aftab Khan",
+      "Pietro Carnelli",
+      "Theodoros Spyridopoulos"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-031-17551-0_25",
+    "source_id": "ZEI5RkJERkRERUM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "year": 2023,
+    "doi": "10.48550/arxiv.2305.14314",
+    "url": "https://arxiv.org/abs/2305.14314",
+    "authors": [
+      "Tim Dettmers",
+      "Artidoro Pagnoni",
+      "Ari Holtzman",
+      "Luke Zettlemoyer"
+    ],
+    "abstract": "We present QLoRA, an efficient finetuning approach that reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance. QLoRA backpropagates gradients through a frozen, 4-bit quantized pretrained language model into Low Rank Adapters~(LoRA). Our best model family, which we name Guanaco, outperforms all previous openly released models on the Vicuna benchmark, reaching 99.3% of the performance level of ChatGPT while only requiring 24 hours of finetuning on a single GPU. QLoRA introduces a number of innovations to save memory without sacrificing performance: (a) 4-bit NormalFloat (NF4), a new data type that is information theoretically optimal for normally distributed weights (b) double quantization to reduce the average memory footprint by quantizing the quantization constants, and (c) paged optimziers to manage memory spikes. We use QLoRA to finetune more than 1,000 models, providing a detailed analysis of instruction following and chatbot performance across 8 instruction datasets, multiple model types (LLaMA, T5), and model scales that would be infeasible to run with regular finetuning (e.g. 33B and 65B parameter models). Our results show that QLoRA finetuning on a small high-quality dataset leads to state-of-the-art results, even when using smaller models than the previous SoTA. We provide a detailed analysis of chatbot performance based on both human and GPT-4 evaluations showing that GPT-4 evaluations are a cheap and reasonable alternative to human evaluation. Furthermore, we find that current chatbot benchmarks are not trustworthy to accurately evaluate the performance levels of chatbots. A lemon-picked analysis demonstrates where Guanaco fails compared to ChatGPT. We release all of our models and code, including CUDA kernels for 4-bit training.",
+    "paper_id": "doi:10.48550/arxiv.2305.14314",
+    "source_id": "ZEJBRUZDN0dCQkc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Conditional Image Generation with PixelCNN Decoders",
+    "year": 2016,
+    "doi": "",
+    "url": "http://export.arxiv.org/pdf/1606.05328",
+    "authors": [
+      "Aäron van den Oord",
+      "Nal Kalchbrenner",
+      "Oriol Vinyals",
+      "Lasse Espeholt",
+      "Alex Graves",
+      "Koray Kavukcuoglu"
+    ],
+    "abstract": "This work explores conditional image generation with a new image density model based on the PixelCNN architecture. The model can be conditioned on any vector, including descriptive labels or tags, or latent embeddings created by other networks. When conditioned on class labels from the ImageNet database, the model is able to generate diverse, realistic scenes representing distinct animals, objects, landscapes and structures. When conditioned on an embedding produced by a convolutional network given a single image of an unseen face, it generates a variety of new portraits of the same person with different facial expressions, poses and lighting conditions. We also show that conditional PixelCNN can serve as a powerful decoder in an image autoencoder. Additionally, the gated convolutional layers in the proposed model improve the log-likelihood of PixelCNN to match the state-of-the-art performance of PixelRNN on ImageNet, with greatly reduced computational cost.",
+    "paper_id": "id:ZDlCOUFDQ0VFRjg",
+    "source_id": "ZDlCOUFDQ0VFRjg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Ubiquitin-Binding Proteins: Decoders of Ubiquitin-Mediated Cellular Functions",
+    "year": 2012,
+    "doi": "10.1146/annurev-biochem-051810-094654",
+    "url": "https://doi.org/10.1146/annurev-biochem-051810-094654",
+    "authors": [
+      "Koraljka Husnjak",
+      "Ivan Đikić"
+    ],
+    "abstract": "Ubiquitin acts as a versatile cellular signal that controls a wide range of biological processes including protein degradation, DNA repair, endocytosis, autophagy, transcription, immunity, and inflammation. The specificity of ubiquitin signaling is achieved by alternative conjugation signals (monoubiquitin and ubiquitin chains) and interactions with ubiquitin-binding proteins (known as ubiquitin receptors) that decode ubiquitinated target signals into biochemical cascades in the cell. Herein, we review the current knowledge pertaining to the structural and functional features of ubiquitin-binding proteins and the mechanisms by which they recognize various types of ubiquitin topologies. The combinatorial use of diverse ubiquitin-binding domains (UBDs) in full-length proteins, selective recognition of chains with distinct linkages and length, and posttranslational modifications of ubiquitin receptors or multivalent interactions within protein complexes illustrate a few mechanisms by which a circuitry of signaling networks can be rewired by ubiquitin-binding proteins to control cellular functions in vivo.",
+    "paper_id": "doi:10.1146/annurev-biochem-051810-094654",
+    "source_id": "ZDk4N0FDQzlHOEQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "An Introduction to Variational Autoencoders",
+    "year": 2019,
+    "doi": "10.1561/2200000056",
+    "url": "https://doi.org/10.1561/2200000056",
+    "authors": [
+      "Diederik P. Kingma",
+      "Max Welling"
+    ],
+    "abstract": "Variational autoencoders provide a principled framework for learning deep latent-variable models and corresponding inference models.In this work, we provide an introduction to variational autoencoders and some important extensions.",
+    "paper_id": "doi:10.1561/2200000056",
+    "source_id": "ZDlHQkZHRUZGOUU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition",
+    "year": 2021,
+    "doi": "10.1109/cvpr46437.2021.00702",
+    "url": "https://doi.org/10.1109/cvpr46437.2021.00702",
+    "authors": [
+      "Shancheng Fang",
+      "Hongtao Xie",
+      "Yuxin Wang",
+      "Zhendong Mao",
+      "Yongdong Zhang"
+    ],
+    "abstract": "Linguistic knowledge is of great benefit to scene text recognition. However, how to effectively model linguistic rules in end-to-end deep networks remains a research challenge. In this paper, we argue that the limited capacity of language models comes from: 1) implicitly language modeling; 2) unidirectional feature representation; and 3) language model with noise input. Correspondingly, we propose an autonomous, bidirectional and iterative ABINet for scene text recognition. Firstly, the autonomous suggests to block gradient flow between vision and language models to enforce explicitly language modeling. Secondly, a novel bidirectional cloze network (BCN) as the language model is proposed based on bidirectional feature representation. Thirdly, we propose an execution manner of iterative correction for language model which can effectively alleviate the impact of noise input. Additionally, based on the ensemble of iterative predictions, we propose a self-training method which can learn from unlabeled images effectively. Extensive experiments indicate that ABINet has superiority on low-quality images and achieves state-of-the-art results on several mainstream benchmarks. Besides, the ABINet trained with ensemble self-training shows promising improvement in realizing human-level recognition. Code is available at https://github.com/FangShancheng/ABINet.",
+    "paper_id": "doi:10.1109/cvpr46437.2021.00702",
+    "source_id": "ZEE4Rjg4RkQ4RUQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "CvT: Introducing Convolutions to Vision Transformers",
+    "year": 2021,
+    "doi": "10.1109/iccv48922.2021.00009",
+    "url": "https://doi.org/10.1109/iccv48922.2021.00009",
+    "authors": [
+      "Haiping Wu",
+      "Bin Xiao",
+      "Noel Codella",
+      "Mengchen Liu",
+      "Xiyang Dai",
+      "Lu Yuan",
+      "Lei Zhang"
+    ],
+    "abstract": "We present in this paper a new architecture, named Convolutional vision Transformer (CvT), that improves Vision Transformer (ViT) in performance and efficiency by introducing convolutions into ViT to yield the best of both de-signs. This is accomplished through two primary modifications: a hierarchy of Transformers containing a new convolutional token embedding, and a convolutional Transformer block leveraging a convolutional projection. These changes introduce desirable properties of convolutional neural networks (CNNs) to the ViT architecture (i.e. shift, scale, and distortion invariance) while maintaining the merits of Transformers (i.e. dynamic attention, global context, and better generalization). We validate CvT by conducting extensive experiments, showing that this approach achieves state-of-the-art performance over other Vision Transformers and ResNets on ImageNet-1k, with fewer parameters and lower FLOPs. In addition, performance gains are maintained when pretrained on larger datasets (e.g. ImageNet-22k) and fine-tuned to downstream tasks. Pretrained on ImageNet-22k, our CvT-W24 obtains a top-1 accuracy of 87.7% on the ImageNet-1k val set. Finally, our results show that the positional encoding, a crucial component in existing Vision Transformers, can be safely re-moved in our model, simplifying the design for higher resolution vision tasks. Code will be released at https://github.com/microsoft/CvT.",
+    "paper_id": "doi:10.1109/iccv48922.2021.00009",
+    "source_id": "ZEI5OEJCR0FEREM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "title": "Transformers: State-of-the-Art Natural Language Processing",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-demos.6",
+    "url": "https://doi.org/10.18653/v1/2020.emnlp-demos.6",
+    "authors": [
+      "Thomas Wolf",
+      "Lysandre Debut",
+      "Victor Sanh",
+      "Julien Chaumond",
+      "Clément Delangue",
+      "Anthony Moi",
+      "Pierric Cistac",
+      "Tim Rault",
+      "Rémi Louf",
+      "Morgan Funtowicz",
+      "Joe Davison",
+      "Sam Shleifer",
+      "Patrick von Platen",
+      "Clara Ma",
+      "Yacine Jernite",
+      "Julien Plu",
+      "Canwen Xu",
+      "Teven Le Scao",
+      "Sylvain Gugger",
+      "Mariama Drame",
+      "Quentin Lhoest",
+      "Alexander M. Rush"
+    ],
+    "abstract": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, Remi Louf, Morgan Funtowicz, Joe Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien Plu, Canwen Xu, Teven Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest, Alexander Rush. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. 2020.",
+    "paper_id": "doi:10.18653/v1/2020.emnlp-demos.6",
+    "source_id": "ZDlHRUdGOURFNzk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Techniques for combining fast local decoders with global decoders under circuit-level noise",
+    "year": 2023,
+    "doi": "10.1088/2058-9565/ace64d",
+    "url": "https://doi.org/10.1088/2058-9565/ace64d",
+    "authors": [
+      "Christopher Chamberland",
+      "Luís F. Gonçalves",
+      "Prasahnt Sivarajah",
+      "Eric D. Peterson",
+      "Sebastian Grimberg"
+    ],
+    "abstract": "Implementing algorithms on a fault-tolerant quantum computer will require fast decoding throughput and latency times to prevent an exponential increase in buffer times between the applications of gates. In this work we begin by quantifying these requirements. We then introduce the construction of local neural network (NN) decoders using three-dimensional convolutions. These local decoders are adapted to circuit-level noise and can be applied to surface code volumes of arbitrary size. Their application removes errors arising from a certain number of faults, which serves to substantially reduce the syndrome density. Remaining errors can then be corrected by a global decoder, such as Blossom or Union Find, with their implementation significantly accelerated due to the reduced syndrome density. However, in the circuit-level setting, the corrections applied by the local decoder introduce many vertical pairs of highlighted vertices. To obtain a low syndrome density in the presence of vertical pairs, we consider a strategy of performing a syndrome collapse which removes many vertical pairs and reduces the size of the decoding graph used by the global decoder. We also consider a strategy of performing a vertical cleanup, which consists of removing all local vertical pairs prior to implementing the global decoder. Lastly, we estimate the cost of implementing our local decoders on Field Programmable Gate Arrays (FPGAs).",
+    "paper_id": "doi:10.1088/2058-9565/ace64d",
+    "source_id": "ZEJBRkFGRUFFNzk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Deep learning with coherent nanophotonic circuits",
+    "year": 2017,
+    "doi": "10.1038/nphoton.2017.93",
+    "url": "https://doi.org/10.1038/nphoton.2017.93",
+    "authors": [
+      "Yichen Shen",
+      "Nicholas C. Harris",
+      "Scott A. Skirlo",
+      "Mihika Prabhu",
+      "Tom Baehr‐Jones",
+      "Michael Hochberg",
+      "Xin Sun",
+      "Shijie Zhao",
+      "Hugo Larochelle",
+      "Dirk Englund",
+      "Marin Soljačić"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1038/nphoton.2017.93",
+    "source_id": "ZDlFQzlGQkdHN0Q",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Emerging Properties in Self-Supervised Vision Transformers",
+    "year": 2021,
+    "doi": "10.1109/iccv48922.2021.00951",
+    "url": "https://doi.org/10.1109/iccv48922.2021.00951",
+    "authors": [
+      "Mathilde Caron",
+      "Hugo Touvron",
+      "Ishan Misra",
+      "Hervé Jeǵou",
+      "Julien Mairal",
+      "Piotr Bojanowski",
+      "Armand Joulin"
+    ],
+    "abstract": "In this paper, we question if self-supervised learning provides new properties to Vision Transformer (ViT) [16] that stand out compared to convolutional networks (convnets). Beyond the fact that adapting self-supervised methods to this architecture works particularly well, we make the following observations: first, self-supervised ViT features contain explicit information about the semantic segmentation of an image, which does not emerge as clearly with supervised ViTs, nor with convnets. Second, these features are also excellent k-NN classifiers, reaching 78.3% top-1 on ImageNet with a small ViT. Our study also underlines the importance of momentum encoder [26], multi-crop training [9], and the use of small patches with ViTs. We implement our findings into a simple self-supervised method, called DINO, which we interpret as a form of self-distillation with no labels. We show the synergy between DINO and ViTs by achieving 80.1% top-1 on ImageNet in linear evaluation with ViT-Base.",
+    "paper_id": "doi:10.1109/iccv48922.2021.00951",
+    "source_id": "ZEE4Q0dCRjg5Nzk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "A review on the attention mechanism of deep learning",
+    "year": 2021,
+    "doi": "10.1016/j.neucom.2021.03.091",
+    "url": "https://doi.org/10.1016/j.neucom.2021.03.091",
+    "authors": [
+      "Zhaoyang Niu",
+      "Guoqiang Zhong",
+      "Hui Yu"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neucom.2021.03.091",
+    "source_id": "ZEE4QkRBRERCRkM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json",
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 5
+      },
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Transformers in Vision: A Survey",
+    "year": 2022,
+    "doi": "10.1145/3505244",
+    "url": "https://doi.org/10.1145/3505244",
+    "authors": [
+      "Salman Khan",
+      "Muzammal Naseer",
+      "Munawar Hayat",
+      "Syed Waqas Zamir",
+      "Fahad Shahbaz Khan",
+      "Mubarak Shah"
+    ],
+    "abstract": "Astounding results from Transformer models on natural language tasks have intrigued the vision community to study their application to computer vision problems. Among their salient benefits, Transformers enable modeling long dependencies between input sequence elements and support parallel processing of sequence as compared to recurrent networks e.g., Long short-term memory (LSTM). Different from convolutional networks, Transformers require minimal inductive biases for their design and are naturally suited as set-functions. Furthermore, the straightforward design of Transformers allows processing multiple modalities (e.g., images, videos, text and speech) using similar processing blocks and demonstrates excellent scalability to very large capacity networks and huge datasets. These strengths have led to exciting progress on a number of vision tasks using Transformer networks. This survey aims to provide a comprehensive overview of the Transformer models in the computer vision discipline. We start with an introduction to fundamental concepts behind the success of Transformers i.e., self-attention, large-scale pre-training, and bidirectional encoding. We then cover extensive applications of transformers in vision including popular recognition tasks (e.g., image classification, object detection, action recognition, and segmentation), generative modeling, multi-modal tasks (e.g., visual-question answering, visual reasoning, and visual grounding), video processing (e.g., activity recognition, video forecasting), low-level vision (e.g., image super-resolution, image enhancement, and colorization) and 3D analysis (e.g., point cloud classification and segmentation). We compare the respective advantages and limitations of popular techniques both in terms of architectural design and their experimental value. Finally, we provide an analysis on open research directions and possible future works.",
+    "paper_id": "doi:10.1145/3505244",
+    "source_id": "ZEI5N0RFN0Q5ODg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Object Detection With Deep Learning: A Review",
+    "year": 2019,
+    "doi": "10.1109/tnnls.2018.2876865",
+    "url": "https://doi.org/10.1109/tnnls.2018.2876865",
+    "authors": [
+      "Zhong‐Qiu Zhao",
+      "Peng Zheng",
+      "Shou-Tao Xu",
+      "Xindong Wu"
+    ],
+    "abstract": "Due to object detection's close relationship with video analysis and image understanding, it has attracted much research attention in recent years. Traditional object detection methods are built on handcrafted features and shallow trainable architectures. Their performance easily stagnates by constructing complex ensembles that combine multiple low-level image features with high-level context from object detectors and scene classifiers. With the rapid development in deep learning, more powerful tools, which are able to learn semantic, high-level, deeper features, are introduced to address the problems existing in traditional architectures. These models behave differently in network architecture, training strategy, and optimization function. In this paper, we provide a review of deep learning-based object detection frameworks. Our review begins with a brief introduction on the history of deep learning and its representative tool, namely, the convolutional neural network. Then, we focus on typical generic object detection architectures along with some modifications and useful tricks to improve detection performance further. As distinct specific detection tasks exhibit different characteristics, we also briefly survey several specific tasks, including salient object detection, face detection, and pedestrian detection. Experimental analyses are also provided to compare various methods and draw some meaningful conclusions. Finally, several promising directions and tasks are provided to serve as guidelines for future work in both object detection and relevant neural network-based learning systems.",
+    "paper_id": "doi:10.1109/tnnls.2018.2876865",
+    "source_id": "ZDlGRkJBREVCNzk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Deep Learning Face Attributes in the Wild",
+    "year": 2015,
+    "doi": "10.1109/iccv.2015.425",
+    "url": "https://doi.org/10.1109/iccv.2015.425",
+    "authors": [
+      "Ziwei Liu",
+      "Ping Luo",
+      "Xiaogang Wang",
+      "Xiaoou Tang"
+    ],
+    "abstract": "Predicting face attributes in the wild is challenging due to complex face variations. We propose a novel deep learning framework for attribute prediction in the wild. It cascades two CNNs, LNet and ANet, which are fine-tuned jointly with attribute tags, but pre-trained differently. LNet is pre-trained by massive general object categories for face localization, while ANet is pre-trained by massive face identities for attribute prediction. This framework not only outperforms the state-of-the-art with a large margin, but also reveals valuable facts on learning face representation. (1) It shows how the performances of face localization (LNet) and attribute prediction (ANet) can be improved by different pre-training strategies. (2) It reveals that although the filters of LNet are fine-tuned only with image-level attribute tags, their response maps over entire images have strong indication of face locations. This fact enables training LNet for face localization with only image-level annotations, but without face bounding boxes or landmarks, which are required by all attribute recognition works. (3) It also demonstrates that the high-level hidden neurons of ANet automatically discover semantic concepts after pre-training with massive face identities, and such concepts are significantly enriched after fine-tuning with attribute tags. Each attribute can be well explained with a sparse linear combination of these concepts.",
+    "paper_id": "doi:10.1109/iccv.2015.425",
+    "source_id": "ZDhGQUJEOUU4QUY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/483c2b790b1b350ce0f3ee725f5011c5fea0f2344531d971fcf1e7963c6d832b.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 3,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Lysosomal Ion Channels as Decoders of Cellular Signals",
+    "year": 2018,
+    "doi": "10.1016/j.tibs.2018.10.006",
+    "url": "https://doi.org/10.1016/j.tibs.2018.10.006",
+    "authors": [
+      "Ping Li",
+      "Mingxue Gu",
+      "Haoxing Xu"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.tibs.2018.10.006",
+    "source_id": "ZDlGR0dENzlHOEE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Xception: Deep Learning with Depthwise Separable Convolutions",
+    "year": 2017,
+    "doi": "10.1109/cvpr.2017.195",
+    "url": "https://doi.org/10.1109/cvpr.2017.195",
+    "authors": [
+      "François Chollet"
+    ],
+    "abstract": "We present an interpretation of Inception modules in convolutional neural networks as being an intermediate step in-between regular convolution and the depthwise separable convolution operation (a depthwise convolution followed by a pointwise convolution). In this light, a depthwise separable convolution can be understood as an Inception module with a maximally large number of towers. This observation leads us to propose a novel deep convolutional neural network architecture inspired by Inception, where Inception modules have been replaced with depthwise separable convolutions. We show that this architecture, dubbed Xception, slightly outperforms Inception V3 on the ImageNet dataset (which Inception V3 was designed for), and significantly outperforms Inception V3 on a larger image classification dataset comprising 350 million images and 17,000 classes. Since the Xception architecture has the same number of parameters as Inception V3, the performance gains are not due to increased capacity but rather to a more efficient use of model parameters.",
+    "paper_id": "doi:10.1109/cvpr.2017.195",
+    "source_id": "ZDlDQThCN0dFQzc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Text Data Augmentation for Deep Learning",
+    "year": 2021,
+    "doi": "10.1186/s40537-021-00492-0",
+    "url": "https://doi.org/10.1186/s40537-021-00492-0",
+    "authors": [
+      "Connor Shorten",
+      "Taghi M. Khoshgoftaar",
+      "Borko Furht"
+    ],
+    "abstract": "Natural Language Processing (NLP) is one of the most captivating applications of Deep Learning. In this survey, we consider how the Data Augmentation training strategy can aid in its development. We begin with the major motifs of Data Augmentation summarized into strengthening local decision boundaries, brute force training, causality and counterfactual examples, and the distinction between meaning and form. We follow these motifs with a concrete list of augmentation frameworks that have been developed for text data. Deep Learning generally struggles with the measurement of generalization and characterization of overfitting. We highlight studies that cover how augmentations can construct test sets for generalization. NLP is at an early stage in applying Data Augmentation compared to Computer Vision. We highlight the key differences and promising ideas that have yet to be tested in NLP. For the sake of practical implementation, we describe tools that facilitate Data Augmentation such as the use of consistency regularization, controllers, and offline and online augmentation pipelines, to preview a few. Finally, we discuss interesting topics around Data Augmentation in NLP such as task-specific augmentations, the use of prior knowledge in self-supervised learning versus Data Augmentation, intersections with transfer and multi-task learning, and ideas for AI-GAs (AI-Generating Algorithms). We hope this paper inspires further research interest in Text Data Augmentation.",
+    "paper_id": "doi:10.1186/s40537-021-00492-0",
+    "source_id": "ZEE4RURHOUE4Qkc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "Autoencoders",
+    "year": 2020,
+    "doi": "10.48550/arxiv.2003.05991",
+    "url": "https://arxiv.org/abs/2003.05991",
+    "authors": [
+      "Dor Bank",
+      "Noam Koenigstein",
+      "Raja Giryes"
+    ],
+    "abstract": "An autoencoder is a specific type of a neural network, which is mainly designed to encode the input into a compressed and meaningful representation, and then decode it back such that the reconstructed input is similar as possible to the original one. This chapter surveys the different types of autoencoders that are mainly used today. It also describes various applications and use-cases of autoencoders.",
+    "paper_id": "doi:10.48550/arxiv.2003.05991",
+    "source_id": "ZEJBR0JERDlEQTg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing",
+    "year": 2021,
+    "doi": "10.1145/3458754",
+    "url": "https://doi.org/10.1145/3458754",
+    "authors": [
+      "裕二 池谷",
+      "Robert Tinn",
+      "Hao Cheng",
+      "Michael Lucas",
+      "Naoto Usuyama",
+      "Xiaodong Liu",
+      "Tristan Naumann",
+      "Jianfeng Gao",
+      "Hoifung Poon"
+    ],
+    "abstract": "Pretraining large neural language models, such as BERT, has led to impressive gains on many natural language processing (NLP) tasks. However, most pretraining efforts focus on general domain corpora, such as newswire and Web. A prevailing assumption is that even domain-specific pretraining can benefit by starting from general-domain language models. In this article, we challenge this assumption by showing that for domains with abundant unlabeled text, such as biomedicine, pretraining language models from scratch results in substantial gains over continual pretraining of general-domain language models. To facilitate this investigation, we compile a comprehensive biomedical NLP benchmark from publicly available datasets. Our experiments show that domain-specific pretraining serves as a solid foundation for a wide range of biomedical NLP tasks, leading to new state-of-the-art results across the board. Further, in conducting a thorough evaluation of modeling choices, both for pretraining and task-specific fine-tuning, we discover that some common practices are unnecessary with BERT models, such as using complex tagging schemes in named entity recognition. To help accelerate research in biomedical NLP, we have released our state-of-the-art pretrained and task-specific models for the community, and created a leaderboard featuring our BLURB benchmark (short for Biomedical Language Understanding &amp; Reasoning Benchmark) at https://aka.ms/BLURB .",
+    "paper_id": "doi:10.1145/3458754",
+    "source_id": "ZEE3QkRBRUNBOEY",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "title": "End-to-End Object Detection with Transformers",
+    "year": 2020,
+    "doi": "10.1007/978-3-030-58452-8_13",
+    "url": "https://doi.org/10.1007/978-3-030-58452-8_13",
+    "authors": [
+      "Nicolas Carion",
+      "Francisco Massa",
+      "Gabriel Synnaeve",
+      "Nicolas Usunier",
+      "Alexander Kirillov",
+      "Sergey Zagoruyko"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-030-58452-8_13",
+    "source_id": "ZEE3R0REN0c5RkM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/8ca8233a11a15917436026cb43d34237ffbb809cade0289a89fa9025d2fa597a.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "transformers",
+        "page": 1,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "title": "Do LLMs Understand User Preferences? Evaluating LLMs On User Rating Prediction",
+    "year": 2023,
+    "doi": "10.48550/arxiv.2305.06474",
+    "url": "https://arxiv.org/abs/2305.06474",
+    "authors": [
+      "Wang-Cheng Kang",
+      "Jianmo Ni",
+      "Nikhil Mehta",
+      "Maheswaran Sathiamoorthy",
+      "Lichan Hong",
+      "Ed H.",
+      "Derek Zhiyuan Cheng"
+    ],
+    "abstract": "Large Language Models (LLMs) have demonstrated exceptional capabilities in generalizing to new tasks in a zero-shot or few-shot manner. However, the extent to which LLMs can comprehend user preferences based on their previous behavior remains an emerging and still unclear research question. Traditionally, Collaborative Filtering (CF) has been the most effective method for these tasks, predominantly relying on the extensive volume of rating data. In contrast, LLMs typically demand considerably less data while maintaining an exhaustive world knowledge about each item, such as movies or products. In this paper, we conduct a thorough examination of both CF and LLMs within the classic task of user rating prediction, which involves predicting a user's rating for a candidate item based on their past ratings. We investigate various LLMs in different sizes, ranging from 250M to 540B parameters and evaluate their performance in zero-shot, few-shot, and fine-tuning scenarios. We conduct comprehensive analysis to compare between LLMs and strong CF methods, and find that zero-shot LLMs lag behind traditional recommender models that have the access to user interaction data, indicating the importance of user interaction data. However, through fine-tuning, LLMs achieve comparable or even better performance with only a small fraction of the training data, demonstrating their potential through data efficiency.",
+    "paper_id": "doi:10.48550/arxiv.2305.06474",
+    "source_id": "ZEJBRURBODhHQjc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Riemannian proximal gradient methods",
+    "year": 2021,
+    "doi": "10.1007/s10107-021-01632-3",
+    "url": "https://doi.org/10.1007/s10107-021-01632-3",
+    "authors": [
+      "Wen Huang",
+      "Ke Wei"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s10107-021-01632-3",
+    "source_id": "ZEE4QUNHN0JGODg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Assessing and tuning brain decoders: Cross-validation, caveats, and guidelines",
+    "year": 2016,
+    "doi": "10.1016/j.neuroimage.2016.10.038",
+    "url": "https://doi.org/10.1016/j.neuroimage.2016.10.038",
+    "authors": [
+      "Gaël Varoquaux",
+      "Pradeep Reddy Raamana",
+      "Denis A. Engemann",
+      "Andrés Hoyos-Idrobo",
+      "Yannick Schwartz",
+      "Bertrand Thirion"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neuroimage.2016.10.038",
+    "source_id": "ZDlCOTg4Nzg3OTg",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Deep Residual Learning for Image Recognition",
+    "year": 2016,
+    "doi": "10.1109/cvpr.2016.90",
+    "url": "https://doi.org/10.1109/cvpr.2016.90",
+    "authors": [
+      "Kaiming He",
+      "Xiangyu Zhang",
+      "Shaoqing Ren",
+      "Jian Sun"
+    ],
+    "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers - 8× deeper than VGG nets [40] but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.",
+    "paper_id": "doi:10.1109/cvpr.2016.90",
+    "source_id": "ZDk4R0JFRUNHRzg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "AgentBench: Evaluating LLMs as Agents",
+    "year": 2023,
+    "doi": "10.48550/arxiv.2308.03688",
+    "url": "https://arxiv.org/abs/2308.03688",
+    "authors": [
+      "Xiao Liu",
+      "Hao Yu",
+      "Hanchen Zhang",
+      "Yifan Xu",
+      "Xuanyu Lei",
+      "Hanyu Lai",
+      "Yu‐Cheng Gu",
+      "Hangliang Ding",
+      "Kaiwen Men",
+      "Kejuan Yang",
+      "Shudan Zhang",
+      "Xiang Deng",
+      "Aohan Zeng",
+      "Zhengxiao Du",
+      "Chenhui Zhang",
+      "Sheng Shen",
+      "Tianjun Zhang",
+      "Yu Su",
+      "Huan Sun",
+      "Minlie Huang",
+      "Yuxiao Dong",
+      "Jie Tang"
+    ],
+    "abstract": "Large Language Models (LLMs) are becoming increasingly smart and autonomous, targeting real-world pragmatic missions beyond traditional NLP tasks. As a result, there has been an urgent need to evaluate LLMs as agents on challenging tasks in interactive environments. We present AgentBench, a multi-dimensional evolving benchmark that currently consists of 8 distinct environments to assess LLM-as-Agent's reasoning and decision-making abilities in a multi-turn open-ended generation setting. Our extensive test over 27 API-based and open-sourced (OSS) LLMs shows that, while top commercial LLMs present a strong ability of acting as agents in complex environments, there is a significant disparity in performance between them and OSS competitors. We identify the typical reasons of failures in environments and LLMs, showing that poor long-term reasoning, decision-making, and instruction following abilities are the main obstacles for developing usable LLM agents. Training on code and high quality multi-turn alignment data could improve agent performance. Datasets, environments, and an integrated evaluation package for AgentBench are released at \\url{https://github.com/THUDM/AgentBench}.",
+    "paper_id": "doi:10.48550/arxiv.2308.03688",
+    "source_id": "ZEJBRkNERjk4QUQ",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 8
+      }
+    ]
+  },
+  {
+    "title": "Autoencoders",
+    "year": 2023,
+    "doi": "10.1007/978-3-031-24628-9_16",
+    "url": "https://doi.org/10.1007/978-3-031-24628-9_16",
+    "authors": [
+      "Dor Bank",
+      "Noam Koenigstein",
+      "Raja Giryes"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/978-3-031-24628-9_16",
+    "source_id": "ZEJBRkNHQ0Y3QkM",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "title": "Gradient methods for minimizing composite functions",
+    "year": 2012,
+    "doi": "10.1007/s10107-012-0629-5",
+    "url": "https://doi.org/10.1007/s10107-012-0629-5",
+    "authors": [
+      "Yu. Nesterov"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1007/s10107-012-0629-5",
+    "source_id": "ZDk3QTc4RDhHREE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "title": "Deep Learning in Medical Image Analysis",
+    "year": 2017,
+    "doi": "10.1146/annurev-bioeng-071516-044442",
+    "url": "https://doi.org/10.1146/annurev-bioeng-071516-044442",
+    "authors": [
+      "Dinggang Shen",
+      "Guorong Wu",
+      "Heung‐Il Suk"
+    ],
+    "abstract": "This review covers computer-assisted analysis of images in the field of medical imaging. Recent advances in machine learning, especially with regard to deep learning, are helping to identify, classify, and quantify patterns in medical images. At the core of these advances is the ability to exploit hierarchical feature representations learned solely from data, instead of features designed by hand according to domain-specific knowledge. Deep learning is rapidly becoming the state of the art, leading to enhanced performance in various medical applications. We introduce the fundamentals of deep learning methods and review their successes in image registration, detection of anatomical and cellular structures, tissue segmentation, computer-aided disease diagnosis and prognosis, and so on. We conclude by discussing research issues and suggesting future directions for further improvement.",
+    "paper_id": "doi:10.1146/annurev-bioeng-071516-044442",
+    "source_id": "ZDlDQUFGNzdFRTk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/33646150e751fca280372a196854fc0baf2a4080c6b91a64dfd9068f75304bd1.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 2,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Supporting Human-AI Collaboration in Auditing LLMs with LLMs",
+    "year": 2023,
+    "doi": "10.1145/3600211.3604712",
+    "url": "https://doi.org/10.1145/3600211.3604712",
+    "authors": [
+      "Charvi Rastogi",
+      "Marco Túlio Ribeiro",
+      "Nicholas S. P. King",
+      "Harsha Nori",
+      "Saleema Amershi"
+    ],
+    "abstract": "Large language models (LLMs) are increasingly becoming all-powerful and pervasive via deployment in sociotechnical systems. Yet these language models, be it for classification or generation, have been shown to be biased, behave irresponsibly, causing harm to people at scale. It is crucial to audit these language models rigorously before deployment. Existing auditing tools use either or both humans and AI to find failures. In this work, we draw upon literature in human-AI collaboration and sensemaking, and interview research experts in safe and fair AI, to build upon the auditing tool: AdaTest [36], which is powered by a generative LLM. Through the design process we highlight the importance of sensemaking and human-AI communication to leverage complementary strengths of humans and generative models in collaborative auditing. To evaluate the effectiveness of AdaTest++, the augmented tool, we conduct user studies with participants auditing two commercial language models: OpenAI's GPT-3 and Azure's sentiment analysis model. Qualitative analysis shows that AdaTest++ effectively leverages human strengths such as schematization, hypothesis testing. Further, with our tool, users identified a variety of failures modes, covering 26 different topics over 2 tasks, that have been shown in formal audits and also those previously under-reported.",
+    "paper_id": "doi:10.1145/3600211.3604712",
+    "source_id": "ZEJBRkQ5QkRGQUM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/8875709559f54d82c9311b4e488cd65838c9977a9a736c74581cbada71b5bcd9.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "llms",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Good Quantum LDPC Codes with Linear Time Decoders",
+    "year": 2023,
+    "doi": "10.1145/3564246.3585101",
+    "url": "https://doi.org/10.1145/3564246.3585101",
+    "authors": [
+      "Irit Dinur",
+      "Min-Hsiu Hsieh",
+      "Ting-Chun Lin",
+      "Thomas Vidick"
+    ],
+    "abstract": "We construct a new explicit family of good quantum low-density parity-check codes which additionally have linear time decoders. Our codes are based on a three-term chain (2m× m)V →δ0 (2m)E →δ1 2F where V (X-checks) are the vertices, E (qubits) are the edges, and F (Z-checks) are the squares of a left-right Cayley complex, and where the maps are defined based on a pair of constant-size random codes CA,CB:2m→2Δ where Δ is the regularity of the underlying Cayley graphs.",
+    "paper_id": "doi:10.1145/3564246.3585101",
+    "source_id": "ZEJBRUREQUdDQjc",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/c2914ea5d6ade6fdab0984c9f72884d2512c161bf64b3e78800ab2b4baa79976.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "decoders",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Tutorial on Variational Autoencoders",
+    "year": 2016,
+    "doi": "10.48550/arxiv.1606.05908",
+    "url": "https://arxiv.org/abs/1606.05908",
+    "authors": [
+      "Carl Doersch"
+    ],
+    "abstract": "In just three years, Variational Autoencoders (VAEs) have emerged as one of the most popular approaches to unsupervised learning of complicated distributions. VAEs are appealing because they are built on top of standard function approximators (neural networks), and can be trained with stochastic gradient descent. VAEs have already shown promise in generating many kinds of complicated data, including handwritten digits, faces, house numbers, CIFAR images, physical models of scenes, segmentation, and predicting the future from static images. This tutorial introduces the intuitions behind VAEs, explains the mathematics behind them, and describes some empirical behavior. No prior knowledge of variational Bayesian methods is assumed.",
+    "paper_id": "doi:10.48550/arxiv.1606.05908",
+    "source_id": "ZDlCREVEN0JHNzg",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Acoustic Modeling Using Deep Belief Networks",
+    "year": 2011,
+    "doi": "10.1109/tasl.2011.2109382",
+    "url": "https://doi.org/10.1109/tasl.2011.2109382",
+    "authors": [
+      "Abdelrahman Mohamed",
+      "George E. Dahl",
+      "Geoffrey E. Hinton"
+    ],
+    "abstract": "Gaussian mixture models are currently the dominant technique for modeling the emission distribution of hidden Markov models for speech recognition. We show that better phone recognition on the TIMIT dataset can be achieved by replacing Gaussian mixture models by deep neural networks that contain many layers of features and a very large number of parameters. These networks are first pre-trained as a multi-layer generative model of a window of spectral feature vectors without making use of any discriminative information. Once the generative pre-training has designed the features, we perform discriminative fine-tuning using backpropagation to adjust the features slightly to make them better at predicting a probability distribution over the states of monophone hidden Markov models.",
+    "paper_id": "doi:10.1109/tasl.2011.2109382",
+    "source_id": "ZDhHR0FGRjlFRzk",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/e14f3f57035386c88838ce99ac33ca3ccd013a97eb76122a73cce081182a7543.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep belief networks",
+        "page": 1,
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "title": "Classification of Fake News by Fine-tuning Deep Bidirectional Transformers based Language Model",
+    "year": 2018,
+    "doi": "10.4108/eai.13-7-2018.163973",
+    "url": "https://doi.org/10.4108/eai.13-7-2018.163973",
+    "authors": [
+      "Akshay Aggarwal",
+      "Aniruddha Chauhan",
+      "Deepika Kumar",
+      "Mamta Mittal",
+      "Sharad Verma"
+    ],
+    "abstract": "With the ever-increasing rate of information dissemination and absorption, “Fake News” has become a real menace. People these days often fall prey to fake news that is in line with their perception. Checking the authenticity of news articles manually is a time-consuming and laborious task, thus, g",
+    "paper_id": "doi:10.4108/eai.13-7-2018.163973",
+    "source_id": "ZEE3OENHQUNEREU",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/d064aeb6d3eb1dad0a17b8f9214d4ee91358119bfbb2d707c1c3005357ced6fa.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "bidirectional language model",
+        "page": 1,
+        "rank": 7
+      }
+    ]
+  },
+  {
+    "title": "Adversarial Autoencoders",
+    "year": 2015,
+    "doi": "10.48550/arxiv.1511.05644",
+    "url": "https://arxiv.org/abs/1511.05644",
+    "authors": [
+      "Alireza Makhzani",
+      "Jonathon Shlens",
+      "Navdeep Jaitly",
+      "Ian Goodfellow",
+      "Brendan J. Frey"
+    ],
+    "abstract": "In this paper, we propose the \"adversarial autoencoder\" (AAE), which is a probabilistic autoencoder that uses the recently proposed generative adversarial networks (GAN) to perform variational inference by matching the aggregated posterior of the hidden code vector of the autoencoder with an arbitrary prior distribution. Matching the aggregated posterior to the prior ensures that generating from any part of prior space results in meaningful samples. As a result, the decoder of the adversarial autoencoder learns a deep generative model that maps the imposed prior to the data distribution. We show how the adversarial autoencoder can be used in applications such as semi-supervised classification, disentangling style and content of images, unsupervised clustering, dimensionality reduction and data visualization. We performed experiments on MNIST, Street View House Numbers and Toronto Face datasets and show that adversarial autoencoders achieve competitive results in generative modeling and semi-supervised classification tasks.",
+    "paper_id": "doi:10.48550/arxiv.1511.05644",
+    "source_id": "ZEI5R0FDREZBRUE",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/df47df396a53f79d444ae6246e92b6da216e87536ecf7b4544e7d1e8b2de44ab.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "autoencoders",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Deep learning in neural networks: An overview",
+    "year": 2014,
+    "doi": "10.1016/j.neunet.2014.09.003",
+    "url": "https://doi.org/10.1016/j.neunet.2014.09.003",
+    "authors": [
+      "Jürgen Schmidhuber"
+    ],
+    "abstract": "",
+    "paper_id": "doi:10.1016/j.neunet.2014.09.003",
+    "source_id": "ZDk3RUQ3REFGOEE",
+    "has_abstract": false,
+    "cache_sources": [
+      "data/acemap_cache/04aa7673a51ee363fb6e6efb0dc02138ad4f98790227be7bed9ef068acc95320.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "deep learning",
+        "page": 1,
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "title": "Fast Distributed Gradient Methods",
+    "year": 2014,
+    "doi": "10.1109/tac.2014.2298712",
+    "url": "https://doi.org/10.1109/tac.2014.2298712",
+    "authors": [
+      "Dušan Jakovetić",
+      "João Xavier",
+      "José M. F. Moura"
+    ],
+    "abstract": "We study distributed optimization problems when N nodes minimize the sum of their individual costs subject to a common vector variable. The costs are convex, have Lipschitz continuous gradient (with constant L), and bounded gradient. We propose two fast distributed gradient algorithms based on the centralized Nesterov gradient algorithm and establish their convergence rates in terms of the per-node communications K and the per-node gradient evaluations k. Our first method, Distributed Nesterov Gradient, achieves rates O( logK/K) and O(logk/k). Our second method, Distributed Nesterov gradient with Consensus iterations, assumes at all nodes knowledge of L and μ(W) - the second largest singular value of the N ×N doubly stochastic weight matrix W. It achieves rates O( 1/ K <sup xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2-ξ</sup> ) and O( 1/k <sup xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">2</sup> ) ( ξ > 0 arbitrarily small). Further, we give for both methods explicit dependence of the convergence constants on N and W. Simulation examples illustrate our findings.",
+    "paper_id": "doi:10.1109/tac.2014.2298712",
+    "source_id": "ZDk4OUc4OTlBN0Y",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/171e7142ae5cf326e427e3a7f14dc89d756965f7a39c70c60fa5ccb1e5f2a73c.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "gradient methods",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "title": "Attention Branch Network: Learning of Attention Mechanism for Visual Explanation",
+    "year": 2019,
+    "doi": "10.1109/cvpr.2019.01096",
+    "url": "https://doi.org/10.1109/cvpr.2019.01096",
+    "authors": [
+      "Hiroshi Fukui",
+      "Tsubasa Hirakawa",
+      "Takayoshi Yamashita",
+      "Hironobu Fujiyoshi"
+    ],
+    "abstract": "Visual explanation enables humans to understand the decision making of deep convolutional neural network (CNN), but it is insufficient to contribute to improving CNN performance. In this paper, we focus on the attention map for visual explanation, which represents a high response value as the attention location in image recognition. This attention region significantly improves the performance of CNN by introducing an attention mechanism that focuses on a specific region in an image. In this work, we propose Attention Branch Network (ABN), which extends a response-based visual explanation model by introducing a branch structure with an attention mechanism. ABN can be applicable to several image recognition tasks by introducing a branch for the attention mechanism and is trainable for visual explanation and image recognition in an end-to-end manner. We evaluate ABN on several image recognition tasks such as image classification, fine-grained recognition, and multiple facial attribute recognition. Experimental results indicate that ABN outperforms the baseline models on these image recognition tasks while generating an attention map for visual explanation. Our code is available.",
+    "paper_id": "doi:10.1109/cvpr.2019.01096",
+    "source_id": "ZDlHREFGODhDQUM",
+    "has_abstract": true,
+    "cache_sources": [
+      "data/acemap_cache/9a6edc644b566a4fe4fc418e2104fe8e0aac5cd3b5c78c9b27daea364bea49c2.json"
+    ],
+    "retrieval_hits": [
+      {
+        "query": "attention mechanism",
+        "page": 1,
+        "rank": 5
+      }
+    ]
+  }
+]

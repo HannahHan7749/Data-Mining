@@ -1,0 +1,3628 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=bidirectional+language+model&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "bidirectional language model",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-30T14:46:36.051399+00:00",
+  "response_sha256": "9c7c45abaeb7e53a8ffd63c6da1dd2bf3a7c51e29c2eb12ec384863201df6ac8",
+  "response": {
+    "results": [
+      {
+        "id": "ZDlGR0RCQ0U4RkE",
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "doi": "10.48550/arxiv.1810.04805",
+        "display_name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1810.04805",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1810.04805",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0VCQ0U5RkU",
+              "display_name": "Jacob Devlin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jacob Devlin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RURHN0JCREU",
+              "display_name": "Ming‐Wei Chang",
+              "orcid": "https://orcid.org/0000-0002-0137-8895"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ming-Wei Chang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhGRDlGRkM",
+              "display_name": "Kenton Lee",
+              "orcid": "https://orcid.org/0000-0002-9534-5970"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kenton Lee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0FHQkVGRkM",
+              "display_name": "Kristina Toutanova",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kristina Toutanova",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          }
+        ],
+        "cited_by_count": 38821,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OTc4",
+            "display_name": "Speech Recognition and Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9977,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.6331507
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.49752977
+          },
+          {
+            "id": "SjlFRUU5ODhDQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q17141490",
+            "display_name": "Training (meteorology)",
+            "level": 2,
+            "score": 0.4974585
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.34589326
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.24281916
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.21358117
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.14049533
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.054659605
+          },
+          {
+            "id": "SjhDQTlHQjlHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q25261",
+            "display_name": "Meteorology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).",
+        "cite_info": {
+          "GB/T 7714": "Devlin J, Chang M, Lee K, et al. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding[A]. arXiv (Cornell University), 2018.",
+          "MLA": "Devlin, J, et al. \"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding.\" arXiv (Cornell University) (2018).",
+          "APA": "Devlin, J., Chang, M., Lee, K.,  & Toutanova, K. (2018). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1810.04805,\n  title={BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding},\n  author={Devlin, Jacob and Chang, Ming‐Wei and Lee, Kenton and Toutanova, Kristina},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 55
+      },
+      {
+        "id": "ZEE4OUVCN0JEQ0Q",
+        "title": "A Bidirectional LSTM Language Model for Code Evaluation and Repair",
+        "doi": "10.3390/sym13020247",
+        "display_name": "A Bidirectional LSTM Language Model for Code Evaluation and Repair",
+        "publication_year": 2021,
+        "publication_date": "2021-02-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/sym13020247",
+          "pdf_url": "https://www.mdpi.com/2073-8994/13/2/247/pdf?version=1612347312",
+          "source": {
+            "id": "WjhHN0VGRUVDRA",
+            "display_name": "Symmetry",
+            "issn_l": "2073-8994",
+            "issn": [
+              "2073-8994"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODdHRkU",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "V0JBODdBODdHRkU"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.mdpi.com/2073-8994/13/2/247/pdf?version=1612347312",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUFHOURDN0E",
+              "display_name": "Md. Mostafizer Rahman",
+              "orcid": "https://orcid.org/0000-0001-9368-7638"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOENHODhGOQ",
+                "display_name": "University of Aizu",
+                "ror": "https://ror.org/02pg0e883",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOENHODhGOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Md. Mostafizer Rahman",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer and Information Systems, School of Computer Science and Engineering, The University of Aizu, Aizu-Wakamatsu, Fukushima 965-8580, Japan"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OURBRTc4R0Y",
+              "display_name": "Yutaka Watanobe",
+              "orcid": "https://orcid.org/0000-0002-0030-3859"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOENHODhGOQ",
+                "display_name": "University of Aizu",
+                "ror": "https://ror.org/02pg0e883",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOENHODhGOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Yutaka Watanobe",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer and Information Systems, School of Computer Science and Engineering, The University of Aizu, Aizu-Wakamatsu, Fukushima 965-8580, Japan"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QTdBRUJHN0I",
+              "display_name": "Keita Nakamura",
+              "orcid": "https://orcid.org/0000-0002-3828-7460"
+            },
+            "institutions": [
+              {
+                "id": "UDhCOENHODhGOQ",
+                "display_name": "University of Aizu",
+                "ror": "https://ror.org/02pg0e883",
+                "country_code": "JP",
+                "type": "funder",
+                "lineage": [
+                  "UDhCOENHODhGOQ"
+                ]
+              }
+            ],
+            "countries": [
+              "JP"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Keita Nakamura",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer and Information Systems, School of Computer Science and Engineering, The University of Aizu, Aizu-Wakamatsu, Fukushima 965-8580, Japan"
+            ]
+          }
+        ],
+        "cited_by_count": 90,
+        "topics": [
+          {
+            "id": "YTg3OUQ3",
+            "display_name": "Software Engineering Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUJB",
+            "display_name": "Software Testing and Debugging Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9931,
+            "subfield": {
+              "display_name": "Software",
+              "id": "ejFpbXBsc2t6LzhFODk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5QjlB",
+            "display_name": "Software Reliability and Analysis Research",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9896,
+            "subfield": {
+              "display_name": "Software",
+              "id": "ejFpbXBsc2t6LzhFODk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Code (set theory)",
+            "id": "cmw1M3Z5a3ovanZrbA",
+            "keyword": null,
+            "score": 0.56385857
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.878234
+          },
+          {
+            "id": "SkNDQkFHRkZB",
+            "wikidata": "https://www.wikidata.org/wiki/Q360812",
+            "display_name": "Correctness",
+            "level": 2,
+            "score": 0.7921493
+          },
+          {
+            "id": "SjhER0NHN0dCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q47506",
+            "display_name": "Compiler",
+            "level": 2,
+            "score": 0.63623524
+          },
+          {
+            "id": "SkJBODlEOURB",
+            "wikidata": "https://www.wikidata.org/wiki/Q128751",
+            "display_name": "Source code",
+            "level": 2,
+            "score": 0.620256
+          },
+          {
+            "id": "SjlFRURFRDc4Nzk",
+            "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+            "display_name": "Code (set theory)",
+            "level": 3,
+            "score": 0.56385857
+          },
+          {
+            "id": "SjhCRThERkU3RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q1457734",
+            "display_name": "Recurrent neural network",
+            "level": 3,
+            "score": 0.5032043
+          },
+          {
+            "id": "SjhBQUJGRkJERQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6673524",
+            "display_name": "Long short term memory",
+            "level": 4,
+            "score": 0.49682787
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.43855155
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.43682027
+          },
+          {
+            "id": "SjhCQkNDR0M4OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q2986279",
+            "display_name": "Principal (computer security)",
+            "level": 2,
+            "score": 0.43640882
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.423914
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.41434866
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.32627794
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.08302575
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Programming is a vital skill in computer science and engineering-related disciplines. However, developing source code is an error-prone task. Logical errors in code are particularly hard to identify for both students and professionals, and a single error is unexpected to end-users. At present, conventional compilers have difficulty identifying many of the errors (especially logical errors) that can occur in code. To mitigate this problem, we propose a language model for evaluating source codes using a bidirectional long short-term memory (BiLSTM) neural network. We trained the BiLSTM model with a large number of source codes with tuning various hyperparameters. We then used the model to evaluate incorrect code and assessed the model’s performance in three principal areas: source code error detection, suggestions for incorrect code repair, and erroneous code classification. Experimental results showed that the proposed BiLSTM model achieved 50.88% correctness in identifying errors and providing suggestions. Moreover, the model achieved an F-score of approximately 97%, outperforming other state-of-the-art models (recurrent neural networks (RNNs) and long short-term memory (LSTM)).",
+        "cite_info": {
+          "GB/T 7714": "Rahman M M, Watanobe Y, Nakamura K. A Bidirectional LSTM Language Model for Code Evaluation and Repair[J]. Symmetry, 2021, 13(2): 247-247.",
+          "MLA": "Rahman, M M, Yutaka Watanobe, and Keita Nakamura. \"A Bidirectional LSTM Language Model for Code Evaluation and Repair.\" Symmetry 13.2 (2021): 247-247.",
+          "APA": "Rahman, M. M., Watanobe, Y.,  & Nakamura, K. (2021). A Bidirectional LSTM Language Model for Code Evaluation and Repair. Symmetry, 13(2), 247-247.",
+          "BibTeX": "@article{10.3390/sym13020247,\n  title={A Bidirectional LSTM Language Model for Code Evaluation and Repair},\n  author={Rahman, Md. Mostafizer and Watanobe, Yutaka and Nakamura, Keita},\n  journal={Symmetry},\n  volume={13},\n  issue={2},\n  pages={247--247},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "13",
+          "issue": "2",
+          "first_page": "247",
+          "last_page": "247"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 36
+      },
+      {
+        "id": "ZEI5OTdHRUJHRUI",
+        "title": "Engineering Document Summarization: A Bidirectional Language Model-Based Approach",
+        "doi": "10.1115/1.4054203",
+        "display_name": "Engineering Document Summarization: A Bidirectional Language Model-Based Approach",
+        "publication_year": 2022,
+        "publication_date": "2022-03-29",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1115/1.4054203",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhFQThFRkNHQg",
+            "display_name": "Journal of Computing and Information Science in Engineering",
+            "issn_l": "1530-9827",
+            "issn": [
+              "1530-9827",
+              "1944-7078"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEQ3Q0E",
+            "host_organization_name": "ASM International",
+            "host_organization_lineage": [
+              "V0JBODdBOEQ3Q0E"
+            ],
+            "host_organization_lineage_names": [
+              "ASM International"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkM4RkVCOUc",
+              "display_name": "Yunjian Qiu",
+              "orcid": "https://orcid.org/0009-0003-4312-4046"
+            },
+            "institutions": [
+              {
+                "id": "UDg4RUI5ODk",
+                "display_name": "University of Southern California",
+                "ror": "https://ror.org/03taz7m60",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg4RUI5ODk"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yunjian Qiu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Aerospace and Mechanical Engineering, University of Southern California, 3650 McClintock Avenue, OHE 400, Los Angeles, CA, 90089-1453"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OUFHREc5N0E",
+              "display_name": "Yan Jin",
+              "orcid": "https://orcid.org/0000-0002-6502-5837"
+            },
+            "institutions": [
+              {
+                "id": "UDg4RUI5ODk",
+                "display_name": "University of Southern California",
+                "ror": "https://ror.org/03taz7m60",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg4RUI5ODk"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Yan Jin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Aerospace and Mechanical Engineering, University of Southern California, 3650 McClintock Avenue, OHE 400, Los Angeles, CA, 90089-1453"
+            ]
+          }
+        ],
+        "cited_by_count": 10,
+        "topics": [
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBN0ZB",
+            "display_name": "Advanced Text Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9951,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.9175534
+          },
+          {
+            "id": "SjhFN0ZDRkNDRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1394144",
+            "display_name": "Automatic summarization",
+            "level": 2,
+            "score": 0.86409193
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5852514
+          },
+          {
+            "id": "SjlFRUVDQTc4RDc",
+            "wikidata": "https://www.wikidata.org/wiki/Q41796",
+            "display_name": "Sentence",
+            "level": 2,
+            "score": 0.5746682
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.54266024
+          },
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.5255776
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.49146283
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.4767719
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.46658474
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.4101466
+          },
+          {
+            "id": "SjlBODlBOTk3",
+            "wikidata": "https://www.wikidata.org/wiki/Q816826",
+            "display_name": "Information retrieval",
+            "level": 1,
+            "score": 0.37565592
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.12630966
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract In this study, the extractive summarization using sentence embeddings generated by the finetuned Bidirectional Encoder Representations from Transformers (BERT) models and the k-means clustering method has been investigated. To show how the BERT model can capture the knowledge in specific domains like engineering design and what it can produce after being finetuned based on domain-specific data sets, several BERT models are trained, and the sentence embeddings extracted from the finetuned models are used to generate summaries of a set of papers. Different evaluation methods are then applied to measure the quality of summarization results. Both the machine evaluation method Recall-Oriented Understudy for Gisting Evaluation (ROUGE) and a human-based evaluation method are used for the comparison study. The results indicate that the BERT model finetuned with a larger dataset can generate summaries with more domain terminologies than the pretrained BERT model. Moreover, the summaries generated by BERT models have more contents overlapping with original documents than those obtained through other popular non-BERT-based models. The experimental results indicate that the BERT-based method can provide better and more informative summaries to engineers. It has also been demonstrated that the contextualized representations generated by BERT-based models can capture information in text and have better performance in applications like text summarizations after being trained by domain-specific data sets.",
+        "cite_info": {
+          "GB/T 7714": "Qiu Y, Jin Y. Engineering Document Summarization: A Bidirectional Language Model-Based Approach[J]. Journal of Computing and Information Science in Engineering, 2022, 22(6).",
+          "MLA": "Qiu, Y, and Yan Jin. \"Engineering Document Summarization: A Bidirectional Language Model-Based Approach.\" Journal of Computing and Information Science in Engineering 22.6 (2022).",
+          "APA": "Qiu, Y.,  & Jin, Y. (2022). Engineering Document Summarization: A Bidirectional Language Model-Based Approach. Journal of Computing and Information Science in Engineering, 22(6).",
+          "BibTeX": "@article{10.1115/1.4054203,\n  title={Engineering Document Summarization: A Bidirectional Language Model-Based Approach},\n  author={Qiu, Yunjian and Jin, Yan},\n  journal={Journal of Computing and Information Science in Engineering},\n  volume={22},\n  issue={6},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "22",
+          "issue": "6",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 62
+      },
+      {
+        "id": "ZEE4OUU5QUY4Qjg",
+        "title": "DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome",
+        "doi": "10.1093/bioinformatics/btab083",
+        "display_name": "DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome",
+        "publication_year": 2021,
+        "publication_date": "2021-02-03",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1093/bioinformatics/btab083",
+          "pdf_url": null,
+          "source": {
+            "id": "WkM5QUdDQjg5",
+            "display_name": "Bioinformatics",
+            "issn_l": "1367-4803",
+            "issn": [
+              "1367-4803",
+              "1367-4811"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBODhEQkY",
+            "host_organization_name": "Oxford University Press",
+            "host_organization_lineage": [
+              "V0JBODdBODhEQkU",
+              "V0JBODdBODhEQkY"
+            ],
+            "host_organization_lineage_names": [
+              "University of Oxford",
+              "Oxford University Press"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11025658",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3ODlGN0JDN0M",
+              "display_name": "Yanrong Ji",
+              "orcid": "https://orcid.org/0000-0002-0134-664X"
+            },
+            "institutions": [
+              {
+                "id": "UDg4OEdFR0c5OA",
+                "display_name": "Northwestern University",
+                "ror": "https://ror.org/000e0be47",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg4OEdFR0c5OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yanrong Ji",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Division of Health and Biomedical Informatics, Department of Preventive Medicine, Northwestern University Feinberg School of Medicine , Chicago, IL 60611, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHQ0VFQ0E",
+              "display_name": "Zhihan Zhou",
+              "orcid": "https://orcid.org/0000-0003-3263-7172"
+            },
+            "institutions": [
+              {
+                "id": "UDg4OEdFR0c5OA",
+                "display_name": "Northwestern University",
+                "ror": "https://ror.org/000e0be47",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg4OEdFR0c5OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhihan Zhou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Northwestern University , Evanston, IL 60208, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQkc3QUU",
+              "display_name": "Han Liu",
+              "orcid": "https://orcid.org/0000-0002-2470-1755"
+            },
+            "institutions": [
+              {
+                "id": "UDg4OEdFR0c5OA",
+                "display_name": "Northwestern University",
+                "ror": "https://ror.org/000e0be47",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg4OEdFR0c5OA"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Han Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Northwestern University , Evanston, IL 60208, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEVCOUdCRUY",
+              "display_name": "Ramana V. Davuluri",
+              "orcid": "https://orcid.org/0000-0002-7053-1064"
+            },
+            "institutions": [
+              {
+                "id": "UENHQ0NBQzlE",
+                "display_name": "Stony Brook University",
+                "ror": "https://ror.org/05qghxh33",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UENHQ0NBQzlE"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Ramana V Davuluri",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Biomedical Informatics, Stony Brook University , Stony Brook, NY 11794, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 748,
+        "topics": [
+          {
+            "id": "YTg3NzhD",
+            "display_name": "Genomics and Phylogenetic Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9918,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg5OUNC",
+            "display_name": "Machine Learning in Bioinformatics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9871,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3Qzk4",
+            "display_name": "RNA and protein synthesis mechanisms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9847,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.7776201
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.650084
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.5892119
+          },
+          {
+            "id": "SjhCODlBOEE3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7020",
+            "display_name": "Genome",
+            "level": 3,
+            "score": 0.4374022
+          },
+          {
+            "id": "SkNDOUdHNzhDRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7430",
+            "display_name": "DNA",
+            "level": 2,
+            "score": 0.41477337
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.38444644
+          },
+          {
+            "id": "SkNCQUNDOUFB",
+            "wikidata": "https://www.wikidata.org/wiki/Q7162",
+            "display_name": "Genetics",
+            "level": 1,
+            "score": 0.23902309
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.23694447
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.15746954
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.093281984
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.086390376
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.05890459
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract Motivation Deciphering the language of non-coding DNA is one of the fundamental problems in genome research. Gene regulatory code is highly complex due to the existence of polysemy and distant semantic relationship, which previous informatics methods often fail to capture especially in data-scarce scenarios. Results To address this challenge, we developed a novel pre-trained bidirectional encoder representation, named DNABERT, to capture global and transferrable understanding of genomic DNA sequences based on up and downstream nucleotide contexts. We compared DNABERT to the most widely used programs for genome-wide regulatory elements prediction and demonstrate its ease of use, accuracy and efficiency. We show that the single pre-trained transformers model can simultaneously achieve state-of-the-art performance on prediction of promoters, splice sites and transcription factor binding sites, after easy fine-tuning using small task-specific labeled data. Further, DNABERT enables direct visualization of nucleotide-level importance and semantic relationship within input sequences for better interpretability and accurate identification of conserved sequence motifs and functional genetic variant candidates. Finally, we demonstrate that pre-trained DNABERT with human genome can even be readily applied to other organisms with exceptional performance. We anticipate that the pre-trained DNABERT model can be fined tuned to many other sequence analyses tasks. Availability and implementation The source code, pretrained and finetuned model for DNABERT are available at GitHub (https://github.com/jerryji1993/DNABERT). Supplementary information Supplementary data are available at Bioinformatics online.",
+        "cite_info": {
+          "GB/T 7714": "Ji Y, Zhou Z, Liu H, et al. DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome[J]. Bioinformatics, 2021, 37(15): 2112-2120.",
+          "MLA": "Ji, Y, et al. \"DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome.\" Bioinformatics 37.15 (2021): 2112-2120.",
+          "APA": "Ji, Y., Zhou, Z., Liu, H.,  & Davuluri, R. V. (2021). DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome. Bioinformatics, 37(15), 2112-2120.",
+          "BibTeX": "@article{10.1093/bioinformatics/btab083,\n  title={DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome},\n  author={Ji, Yanrong and Zhou, Zhihan and Liu, Han and Davuluri, Ramana V.},\n  journal={Bioinformatics},\n  volume={37},\n  issue={15},\n  pages={2112--2120},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "37",
+          "issue": "15",
+          "first_page": "2112",
+          "last_page": "2120"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 53
+      },
+      {
+        "id": "ZEE4OEZHOEFEQTg",
+        "title": "A Term Weighted Neural Language Model and Stacked Bidirectional LSTM Based Framework for Sarcasm Identification",
+        "doi": "10.1109/access.2021.3049734",
+        "display_name": "A Term Weighted Neural Language Model and Stacked Bidirectional LSTM Based Framework for Sarcasm Identification",
+        "publication_year": 2021,
+        "publication_date": "2021-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2021.3049734",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09316208.pdf",
+          "source": {
+            "id": "WjlCRkNDQUVCOEM",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdGN0Y",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "V0JBODdBOEdGN0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09316208.pdf",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3NzhBRUJHQ0U",
+              "display_name": "Aytuğ Onan",
+              "orcid": "https://orcid.org/0000-0002-9434-5880"
+            },
+            "institutions": [
+              {
+                "id": "UDlDN0FGQURCRg",
+                "display_name": "Izmir Kâtip Çelebi University",
+                "ror": "https://ror.org/024nx4843",
+                "country_code": "TR",
+                "type": "education",
+                "lineage": [
+                  "UDlDN0FGQURCRg"
+                ]
+              }
+            ],
+            "countries": [
+              "TR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Aytug Onan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Engineering and Architecture, İzmir Katip Çelebi University, İzmir, Turkey"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RkdDQUdFOUU",
+              "display_name": "Mansur Alp Toçoğlu",
+              "orcid": "https://orcid.org/0000-0003-1784-9003"
+            },
+            "institutions": [
+              {
+                "id": "UDhERUJGREFF",
+                "display_name": "Manisa Celal Bayar University",
+                "ror": "https://ror.org/053f2w588",
+                "country_code": "TR",
+                "type": "funder",
+                "lineage": [
+                  "UDhERUJGREFF"
+                ]
+              }
+            ],
+            "countries": [
+              "TR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mansur Alp Tocoglu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Technology, Manisa Celal Bayar University, Manisa, Turkey"
+            ]
+          }
+        ],
+        "cited_by_count": 321,
+        "topics": [
+          {
+            "id": "YTg3RERC",
+            "display_name": "Sentiment Analysis and Opinion Mining",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBN0ZB",
+            "display_name": "Advanced Text Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Sarcasm",
+            "id": "cmw1M3Z5a3ovemh5amh6dA",
+            "keyword": null,
+            "score": 0.93138146
+          },
+          {
+            "display_name": "tf–idf",
+            "id": "cmw1M3Z5a3ovMG3igJNwa20",
+            "keyword": null,
+            "score": 0.52817625
+          },
+          {
+            "display_name": "Word2vec",
+            "id": "cmw1M3Z5a3ovM3Z5azkybGo",
+            "keyword": null,
+            "score": 0.46378696
+          },
+          {
+            "display_name": "Identification",
+            "id": "cmw1M3Z5a3ovcGtsdTBwbXBqaDBwdnU",
+            "keyword": null,
+            "score": 0.43867296
+          },
+          {
+            "display_name": "Word embedding",
+            "id": "cmw1M3Z5a3ovM3Z5ay1sdGlsa2twdW4",
+            "keyword": null,
+            "score": 0.4338833
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRUQ5N0VBQ0M",
+            "wikidata": "https://www.wikidata.org/wiki/Q191035",
+            "display_name": "Sarcasm",
+            "level": 3,
+            "score": 0.93138146
+          },
+          {
+            "id": "SjhBRUNCREJDQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3213474",
+            "display_name": "Trigram",
+            "level": 2,
+            "score": 0.74500906
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7273359
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6867171
+          },
+          {
+            "id": "SjhGQTg4Q0FERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q856577",
+            "display_name": "Weighting",
+            "level": 2,
+            "score": 0.589029
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.58306956
+          },
+          {
+            "id": "SkY4RUNGN0NH",
+            "wikidata": "https://www.wikidata.org/wiki/Q796584",
+            "display_name": "tf–idf",
+            "level": 3,
+            "score": 0.52817625
+          },
+          {
+            "id": "SkQ4RUdFQkRD",
+            "wikidata": "https://www.wikidata.org/wiki/Q1188986",
+            "display_name": "Term (time)",
+            "level": 2,
+            "score": 0.52323383
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.5225429
+          },
+          {
+            "id": "SjlFRURCRDg4Rzc",
+            "wikidata": "https://www.wikidata.org/wiki/Q22673982",
+            "display_name": "Word2vec",
+            "level": 3,
+            "score": 0.46378696
+          },
+          {
+            "id": "Sjg4REZBQjlDQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+            "display_name": "Identification (biology)",
+            "level": 2,
+            "score": 0.43867296
+          },
+          {
+            "id": "SjlFRUVCRDlFQ0c",
+            "wikidata": "https://www.wikidata.org/wiki/Q18395344",
+            "display_name": "Word embedding",
+            "level": 3,
+            "score": 0.4338833
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.38718018
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.37179708
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.17068449
+          },
+          {
+            "id": "SkI4RDdGOTc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q980509",
+            "display_name": "Embedding",
+            "level": 2,
+            "score": 0.13174576
+          },
+          {
+            "id": "SjlFRUdHRUNEREM",
+            "wikidata": "https://www.wikidata.org/wiki/Q131361",
+            "display_name": "Irony",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkU4RzlCODc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q11190",
+            "display_name": "Medicine",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkNHRjk5OEY5",
+            "wikidata": "https://www.wikidata.org/wiki/Q441",
+            "display_name": "Botany",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5REZBRkc3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q77604",
+            "display_name": "Radiology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Sarcasm identification on text documents is one of the most challenging tasks in natural language processing (NLP), has become an essential research direction, due to its prevalence on social media data. The purpose of our research is to present an effective sarcasm identification framework on social media data by pursuing the paradigms of neural language models and deep neural networks. To represent text documents, we introduce inverse gravity moment based term weighted word embedding model with trigrams. In this way, critical words/terms have higher values by keeping the word-ordering information. In our model, we present a three-layer stacked bidirectional long short-term memory architecture to identify sarcastic text documents. For the evaluation task, the presented framework has been evaluated on three-sarcasm identification corpus. In the empirical analysis, three neural language models (i.e., word2vec, fastText and GloVe), two unsupervised term weighting functions (i.e., term-frequency, and TF-IDF) and eight supervised term weighting functions (i.e., odds ratio, relevance frequency, balanced distributional concentration, inverse question frequency-question frequency-inverse category frequency, short text weighting, inverse gravity moment, regularized entropy and inverse false negative-true positive-inverse category frequency) have been evaluated. For sarcasm identification task, the presented model yields promising results with a classification accuracy of 95.30%.",
+        "cite_info": {
+          "GB/T 7714": "Onan A, Toçoğlu M A. A Term Weighted Neural Language Model and Stacked Bidirectional LSTM Based Framework for Sarcasm Identification[J]. IEEE Access, 2021, 9: 7701-7722.",
+          "MLA": "Onan, A, and Mansur Alp Toçoğlu. \"A Term Weighted Neural Language Model and Stacked Bidirectional LSTM Based Framework for Sarcasm Identification.\" IEEE Access 9 (2021): 7701-7722.",
+          "APA": "Onan, A.,  & Toçoğlu, M. A. (2021). A Term Weighted Neural Language Model and Stacked Bidirectional LSTM Based Framework for Sarcasm Identification. IEEE Access, 9, 7701-7722.",
+          "BibTeX": "@article{10.1109/access.2021.3049734,\n  title={A Term Weighted Neural Language Model and Stacked Bidirectional LSTM Based Framework for Sarcasm Identification},\n  author={Onan, Aytuğ and Toçoğlu, Mansur Alp},\n  journal={IEEE Access},\n  volume={9},\n  pages={7701--7722},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "9",
+          "issue": null,
+          "first_page": "7701",
+          "last_page": "7722"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 51
+      },
+      {
+        "id": "ZEE3QkRBRUNBOEY",
+        "title": "Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing",
+        "doi": "10.1145/3458754",
+        "display_name": "Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing",
+        "publication_year": 2021,
+        "publication_date": "2021-10-15",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3458754",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4RUJEQ0E",
+            "display_name": "ACM Transactions on Computing for Healthcare",
+            "issn_l": "2637-8051",
+            "issn": [
+              "2637-8051",
+              "2691-1957"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2007.15779",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkVBRUVDQkY",
+              "display_name": "裕二 池谷",
+              "orcid": "https://orcid.org/0000-0002-1704-1744"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yu Gu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUFCR0RBQ0I",
+              "display_name": "Robert Tinn",
+              "orcid": "https://orcid.org/0000-0003-0182-7280"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Robert Tinn",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhDODhFODk",
+              "display_name": "Hao Cheng",
+              "orcid": "https://orcid.org/0000-0003-4823-0908"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hao Cheng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhGOEZCQkI",
+              "display_name": "Michael Lucas",
+              "orcid": "https://orcid.org/0009-0000-9745-4241"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michael Lucas",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODdFQ0Q5RDc",
+              "display_name": "Naoto Usuyama",
+              "orcid": "https://orcid.org/0000-0003-0888-929X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Naoto Usuyama",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBRUJGODc",
+              "display_name": "Xiaodong Liu",
+              "orcid": "https://orcid.org/0009-0004-6648-2302"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaodong Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUE4OUFGREE",
+              "display_name": "Tristan Naumann",
+              "orcid": "https://orcid.org/0000-0003-2150-1747"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tristan Naumann",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4OEJHODc5R0E",
+              "display_name": "Jianfeng Gao",
+              "orcid": "https://orcid.org/0000-0002-5702-6143"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jianfeng Gao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OEdCR0JHRkM",
+              "display_name": "Hoifung Poon",
+              "orcid": "https://orcid.org/0000-0002-9067-0918"
+            },
+            "institutions": [
+              {
+                "id": "UDg5Rzc5N0Q5Q0E",
+                "display_name": "Microsoft (United States)",
+                "ror": "https://ror.org/00d0nc645",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hoifung Poon",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Research, Redmond, WA"
+            ]
+          }
+        ],
+        "cited_by_count": 1456,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9937,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RTg3",
+            "display_name": "Biomedical Text Mining and Ontologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9901,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Benchmark (surveying)",
+            "id": "cmw1M3Z5a3ovaWx1am90aHly",
+            "keyword": null,
+            "score": 0.79010564
+          },
+          {
+            "display_name": "Biomedicine",
+            "id": "cmw1M3Z5a3ovaXB2dGxrcGpwdWw",
+            "keyword": null,
+            "score": 0.5419283
+          },
+          {
+            "display_name": "AKA",
+            "id": "cmw1M3Z5a3ovaHJo",
+            "keyword": null,
+            "score": 0.5066412
+          },
+          {
+            "display_name": "Language Understanding",
+            "id": "cmw1M3Z5a3ovc2h1bjFobmwtMXVrbHl6MGh1a3B1bg",
+            "keyword": null,
+            "score": 0.49243316
+          },
+          {
+            "display_name": "Named Entity Recognition",
+            "id": "cmw1M3Z5a3ovdWh0bGstbHUwcDA1LXlsanZudXAwcHZ1",
+            "keyword": null,
+            "score": 0.41865095
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.81304383
+          },
+          {
+            "id": "SjhGQ0VHRkFGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+            "display_name": "Benchmark (surveying)",
+            "level": 2,
+            "score": 0.79010564
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6947801
+          },
+          {
+            "id": "SkFEQzdBQkZE",
+            "wikidata": "https://www.wikidata.org/wiki/Q11235244",
+            "display_name": "Domain (mathematical analysis)",
+            "level": 2,
+            "score": 0.67200255
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.6708896
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.66299635
+          },
+          {
+            "id": "SjlFRjdCQzhDQTk",
+            "wikidata": "https://www.wikidata.org/wiki/Q759676",
+            "display_name": "Task (project management)",
+            "level": 2,
+            "score": 0.57447284
+          },
+          {
+            "id": "SkRERUY5QzhB",
+            "wikidata": "https://www.wikidata.org/wiki/Q864601",
+            "display_name": "Biomedicine",
+            "level": 2,
+            "score": 0.5419283
+          },
+          {
+            "id": "Sjg5ODhDRkM3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q4652161",
+            "display_name": "AKA",
+            "level": 2,
+            "score": 0.5066412
+          },
+          {
+            "id": "SjlHRkFCQkY5QUU",
+            "wikidata": "https://www.wikidata.org/wiki/Q1078276",
+            "display_name": "Language understanding",
+            "level": 2,
+            "score": 0.49243316
+          },
+          {
+            "id": "SjhBRDhHRUJEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1729295",
+            "display_name": "Variety (cybernetics)",
+            "level": 2,
+            "score": 0.43026775
+          },
+          {
+            "id": "SjlFRUc4QUNFRTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q403574",
+            "display_name": "Named-entity recognition",
+            "level": 3,
+            "score": 0.41865095
+          },
+          {
+            "id": "SkQ3REJCQUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q128570",
+            "display_name": "Bioinformatics",
+            "level": 1,
+            "score": 0.067058474
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRUVBRDdFQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+            "display_name": "Management",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBOUY3RUJB",
+            "wikidata": "https://www.wikidata.org/wiki/Q131089",
+            "display_name": "Geodesy",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEODhHOEZEQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q199655",
+            "display_name": "Library science",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Pretraining large neural language models, such as BERT, has led to impressive gains on many natural language processing (NLP) tasks. However, most pretraining efforts focus on general domain corpora, such as newswire and Web. A prevailing assumption is that even domain-specific pretraining can benefit by starting from general-domain language models. In this article, we challenge this assumption by showing that for domains with abundant unlabeled text, such as biomedicine, pretraining language models from scratch results in substantial gains over continual pretraining of general-domain language models. To facilitate this investigation, we compile a comprehensive biomedical NLP benchmark from publicly available datasets. Our experiments show that domain-specific pretraining serves as a solid foundation for a wide range of biomedical NLP tasks, leading to new state-of-the-art results across the board. Further, in conducting a thorough evaluation of modeling choices, both for pretraining and task-specific fine-tuning, we discover that some common practices are unnecessary with BERT models, such as using complex tagging schemes in named entity recognition. To help accelerate research in biomedical NLP, we have released our state-of-the-art pretrained and task-specific models for the community, and created a leaderboard featuring our BLURB benchmark (short for Biomedical Language Understanding &amp; Reasoning Benchmark) at https://aka.ms/BLURB .",
+        "cite_info": {
+          "GB/T 7714": "池谷 裕, Tinn R, Cheng H, et al. Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing[J]. ACM Transactions on Computing for Healthcare, 2021, 3(1): 1-23.",
+          "MLA": "池谷, 裕, et al. \"Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing.\" ACM Transactions on Computing for Healthcare 3.1 (2021): 1-23.",
+          "APA": "池谷, 裕., Tinn, R., Cheng, H., Lucas, M., Usuyama, N., Liu, X., ... & Poon, H. (2021). Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing. ACM Transactions on Computing for Healthcare, 3(1), 1-23.",
+          "BibTeX": "@article{10.1145/3458754,\n  title={Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing},\n  author={池谷, 裕二 and Tinn, Robert and Cheng, Hao and Lucas, Michael and Usuyama, Naoto and Liu, Xiaodong and Naumann, Tristan and Gao, Jianfeng and Poon, Hoifung},\n  journal={ACM Transactions on Computing for Healthcare},\n  volume={3},\n  issue={1},\n  pages={1--23},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "3",
+          "issue": "1",
+          "first_page": "1",
+          "last_page": "23"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 66
+      },
+      {
+        "id": "ZEE3OENHQUNEREU",
+        "title": "Classification of Fake News by Fine-tuning Deep Bidirectional Transformers based Language Model",
+        "doi": "10.4108/eai.13-7-2018.163973",
+        "display_name": "Classification of Fake News by Fine-tuning Deep Bidirectional Transformers based Language Model",
+        "publication_year": 2018,
+        "publication_date": "2018-07-13",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.4108/eai.13-7-2018.163973",
+          "pdf_url": "http://eudl.eu/pdf/10.4108/eai.13-7-2018.163973",
+          "source": {
+            "id": "WkI5ODc5QjdGRkQ",
+            "display_name": "ICST Transactions on Scalable Information Systems",
+            "issn_l": "2032-9407",
+            "issn": [
+              "2032-9407"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTg4QkM",
+            "host_organization_name": "European Alliance for Innovation",
+            "host_organization_lineage": [
+              "V0JBODdBOTg4QkM"
+            ],
+            "host_organization_lineage_names": [
+              "European Alliance for Innovation"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "http://eudl.eu/pdf/10.4108/eai.13-7-2018.163973",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0c3QkJGQjc",
+              "display_name": "Akshay Aggarwal",
+              "orcid": "https://orcid.org/0000-0002-4452-7459"
+            },
+            "institutions": [
+              {
+                "id": "UEZGRUdHRkM4QQ",
+                "display_name": "Bharati Vidyapeeth Deemed University",
+                "ror": "https://ror.org/0052mmx10",
+                "country_code": "IN",
+                "type": "education",
+                "lineage": [
+                  "UEZGRUdHRkM4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Akshay Aggarwal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science & Engineering, Bharati Vidyapeeth's College of Engineering, New Delhi-110063"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkY3N0FBN0E",
+              "display_name": "Aniruddha Chauhan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZGRUdHRkM4QQ",
+                "display_name": "Bharati Vidyapeeth Deemed University",
+                "ror": "https://ror.org/0052mmx10",
+                "country_code": "IN",
+                "type": "education",
+                "lineage": [
+                  "UEZGRUdHRkM4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Aniruddha Chauhan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science & Engineering, Bharati Vidyapeeth's College of Engineering, New Delhi-110063"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTg5N0I3Rjc",
+              "display_name": "Deepika Kumar",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEZGRUdHRkM4QQ",
+                "display_name": "Bharati Vidyapeeth Deemed University",
+                "ror": "https://ror.org/0052mmx10",
+                "country_code": "IN",
+                "type": "education",
+                "lineage": [
+                  "UEZGRUdHRkM4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Deepika Kumar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science & Engineering, Bharati Vidyapeeth's College of Engineering, New Delhi-110063"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QThFN0FDQkc",
+              "display_name": "Mamta Mittal",
+              "orcid": "https://orcid.org/0000-0003-0490-4413"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mamta Mittal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science & Engineering, G. B. Government Engineering College, New Delhi-110020"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0dEOUFBRTg",
+              "display_name": "Sharad Verma",
+              "orcid": "https://orcid.org/0000-0002-4140-260X"
+            },
+            "institutions": [
+              {
+                "id": "UEZGRUdHRkM4QQ",
+                "display_name": "Bharati Vidyapeeth Deemed University",
+                "ror": "https://ror.org/0052mmx10",
+                "country_code": "IN",
+                "type": "education",
+                "lineage": [
+                  "UEZGRUdHRkM4QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sharad Verma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science & Engineering, Bharati Vidyapeeth's College of Engineering, New Delhi-110063"
+            ]
+          }
+        ],
+        "cited_by_count": 43,
+        "topics": [
+          {
+            "id": "YTg4OEJF",
+            "display_name": "Misinformation and Its Impacts",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9463,
+            "subfield": {
+              "display_name": "Sociology and Political Science",
+              "id": "ejFpbXBsc2t6L0FBODk"
+            },
+            "field": {
+              "display_name": "Social Sciences",
+              "id": "bXBsc2t6L0FB"
+            },
+            "domain": {
+              "display_name": "Social Sciences",
+              "id": "a3Z0aHB1ei85"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Fake News",
+            "id": "cmw1M3Z5a3ovbWhybC11bDN6",
+            "keyword": null,
+            "score": 0.7101058
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRUdFQ0RFRkc",
+            "wikidata": "https://www.wikidata.org/wiki/Q28549308",
+            "display_name": "Fake news",
+            "level": 2,
+            "score": 0.7101058
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.61937773
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.6050782
+          },
+          {
+            "id": "SjlERUQ3RUI4",
+            "wikidata": "https://www.wikidata.org/wiki/Q160402",
+            "display_name": "Perception",
+            "level": 2,
+            "score": 0.47747326
+          },
+          {
+            "id": "Sjg3RkY5RThERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q175975",
+            "display_name": "Internet privacy",
+            "level": 1,
+            "score": 0.37206084
+          },
+          {
+            "id": "Sjg4OURHRkRFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q37038",
+            "display_name": "Advertising",
+            "level": 1,
+            "score": 0.3683052
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.15917823
+          },
+          {
+            "id": "SjhCQjhBQUNENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.151844
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.13723838
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0650177
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.06447393
+          },
+          {
+            "id": "SjhER0VEN0NCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q207011",
+            "display_name": "Neuroscience",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "With the ever-increasing rate of information dissemination and absorption, “Fake News” has become a real menace. People these days often fall prey to fake news that is in line with their perception. Checking the authenticity of news articles manually is a time-consuming and laborious task, thus, g",
+        "cite_info": {
+          "GB/T 7714": "Aggarwal A, Chauhan A, Kumar D, et al. Classification of Fake News by Fine-tuning Deep Bidirectional Transformers based Language Model[J]. ICST Transactions on Scalable Information Systems, 2018: 163973-163973.",
+          "MLA": "Aggarwal, A, et al. \"Classification of Fake News by Fine-tuning Deep Bidirectional Transformers based Language Model.\" ICST Transactions on Scalable Information Systems (2018): 163973-163973.",
+          "APA": "Aggarwal, A., Chauhan, A., Kumar, D., Mittal, M.,  & Verma, S. (2018). Classification of Fake News by Fine-tuning Deep Bidirectional Transformers based Language Model. ICST Transactions on Scalable Information Systems, 163973-163973.",
+          "BibTeX": "@article{10.4108/eai.13-7-2018.163973,\n  title={Classification of Fake News by Fine-tuning Deep Bidirectional Transformers based Language Model},\n  author={Aggarwal, Akshay and Chauhan, Aniruddha and Kumar, Deepika and Mittal, Mamta and Verma, Sharad},\n  journal={ICST Transactions on Scalable Information Systems},\n  pages={163973--163973},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "163973",
+          "last_page": "163973"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 48
+      },
+      {
+        "id": "ZEJBN0U3N0FFQkY",
+        "title": "Deep Bidirectional Language-Knowledge Graph Pretraining",
+        "doi": "10.48550/arxiv.2210.09338",
+        "display_name": "Deep Bidirectional Language-Knowledge Graph Pretraining",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/2210.09338",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/2210.09338",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0NGR0ZEQUI",
+              "display_name": "Michihiro Yasunaga",
+              "orcid": "https://orcid.org/0009-0003-3008-927X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Yasunaga, Michihiro",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkZCODc3N0Y",
+              "display_name": "Antoine Bosselut",
+              "orcid": "https://orcid.org/0000-0001-8968-9649"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Bosselut, Antoine",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHODlERkI",
+              "display_name": "Hong‐Yu Ren",
+              "orcid": "https://orcid.org/0000-0003-4733-7607"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Ren, Hongyu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODk5RDdCODc",
+              "display_name": "Xikun Zhang",
+              "orcid": "https://orcid.org/0000-0002-8346-8594"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Zhang, Xikun",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkQ3N0Q3RUQ",
+              "display_name": "Christopher D. Manning",
+              "orcid": "https://orcid.org/0000-0001-6155-649X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Manning, Christopher D",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUM5Q0NFRjk",
+              "display_name": "Percy Liang",
+              "orcid": "https://orcid.org/0000-0002-0458-6139"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Liang, Percy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Rzg5RTlFQUY",
+              "display_name": "Jure Leskovec",
+              "orcid": "https://orcid.org/0000-0002-5411-923X"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Leskovec, Jure",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 65,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9955,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RTg3",
+            "display_name": "Biomedical Text Mining and Ontologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9575,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9486,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Complement",
+            "id": "cmw1M3Z5a3ovanZ0d3NsdGx1MA",
+            "keyword": null,
+            "score": 0.5156888
+          },
+          {
+            "display_name": "Modalities",
+            "id": "cmw1M3Z5a3ovdHZraHNwMHBseg",
+            "keyword": null,
+            "score": 0.50764716
+          },
+          {
+            "display_name": "Knowledge graph",
+            "id": "cmw1M3Z5a3ovcnV2M3Nsa25sLW55aHdv",
+            "keyword": null,
+            "score": 0.47921497
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7989428
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.6369977
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.62201256
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5838771
+          },
+          {
+            "id": "Sjg4OUE4QURBQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7886648",
+            "display_name": "Complement (music)",
+            "level": 5,
+            "score": 0.5156888
+          },
+          {
+            "id": "SjhBOUM5QzhCQQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q141488",
+            "display_name": "Graph",
+            "level": 2,
+            "score": 0.51025796
+          },
+          {
+            "id": "SjlFRUdHN0E5Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q6888026",
+            "display_name": "Modalities",
+            "level": 2,
+            "score": 0.50764716
+          },
+          {
+            "id": "SjlHRkU5Q0NDREU",
+            "wikidata": "https://www.wikidata.org/wiki/Q33002955",
+            "display_name": "Knowledge graph",
+            "level": 2,
+            "score": 0.47921497
+          },
+          {
+            "id": "SkJCOUc4R0ZC",
+            "wikidata": "https://www.wikidata.org/wiki/Q1074173",
+            "display_name": "Question answering",
+            "level": 2,
+            "score": 0.47504285
+          },
+          {
+            "id": "SkY3QkJCQTlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+            "display_name": "Theoretical computer science",
+            "level": 1,
+            "score": 0.08981779
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFEOUZHRkJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q34749",
+            "display_name": "Social science",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGRjdGOURCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1780899",
+            "display_name": "Complementation",
+            "level": 4,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCQjc5QkI3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q21201",
+            "display_name": "Sociology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUU4RERCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q104053",
+            "display_name": "Phenotype",
+            "level": 3,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Pretraining a language model (LM) on text has been shown to help various downstream NLP tasks. Recent works show that a knowledge graph (KG) can complement text data, offering structured background knowledge that provides a useful scaffold for reasoning. However, these works are not pretrained to learn a deep fusion of the two modalities at scale, limiting the potential to acquire fully joint representations of text and KG. Here we propose DRAGON (Deep Bidirectional Language-Knowledge Graph Pretraining), a self-supervised approach to pretraining a deeply joint language-knowledge foundation model from text and KG at scale. Specifically, our model takes pairs of text segments and relevant KG subgraphs as input and bidirectionally fuses information from both modalities. We pretrain this model by unifying two self-supervised reasoning tasks, masked language modeling and KG link prediction. DRAGON outperforms existing LM and LM+KG models on diverse downstream tasks including question answering across general and biomedical domains, with +5% absolute gain on average. In particular, DRAGON achieves notable performance on complex reasoning about language and knowledge (+10% on questions involving long contexts or multi-step reasoning) and low-resource QA (+8% on OBQA and RiddleSense), and new state-of-the-art results on various BioNLP tasks. Our code and trained models are available at https://github.com/michiyasunaga/dragon.",
+        "cite_info": {
+          "GB/T 7714": "Yasunaga M, Bosselut A, Ren H, et al. Deep Bidirectional Language-Knowledge Graph Pretraining[A]. arXiv (Cornell University), 2022.",
+          "MLA": "Yasunaga, M, et al. \"Deep Bidirectional Language-Knowledge Graph Pretraining.\" arXiv (Cornell University) (2022).",
+          "APA": "Yasunaga, M., Bosselut, A., Ren, H., Zhang, X., Manning, C. D., Liang, P.,  & Leskovec, J. (2022). Deep Bidirectional Language-Knowledge Graph Pretraining. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.2210.09338,\n  title={Deep Bidirectional Language-Knowledge Graph Pretraining},\n  author={Yasunaga, Michihiro and Bosselut, Antoine and Ren, Hong‐Yu and Zhang, Xikun and Manning, Christopher D. and Liang, Percy and Leskovec, Jure},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZEJBRzlBQzlERkU",
+        "title": "PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks",
+        "doi": "10.1101/2024.02.28.581983",
+        "display_name": "PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks",
+        "publication_year": 2024,
+        "publication_date": "2024-02-29",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1101/2024.02.28.581983",
+          "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2024/02/29/2024.02.28.581983.full.pdf",
+          "source": {
+            "id": "WkJBN0RCNzlDREU",
+            "display_name": "bioRxiv (Cold Spring Harbor Laboratory)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDlFQzc5ODlDOTk",
+            "host_organization_name": "Cold Spring Harbor Laboratory",
+            "host_organization_lineage": [
+              "UDlFQzc5ODlDOTk"
+            ],
+            "host_organization_lineage_names": [
+              "Cold Spring Harbor Laboratory"
+            ],
+            "type": "repository"
+          },
+          "license": "cc-by-nc-nd",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2024/02/29/2024.02.28.581983.full.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3R0FHODc5Rjg",
+              "display_name": "Zhangzhi Peng",
+              "orcid": "https://orcid.org/0009-0006-5335-0241"
+            },
+            "institutions": [
+              {
+                "id": "UDhFN0ZHRUE4RQ",
+                "display_name": "Duke University",
+                "ror": "https://ror.org/00py81415",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhFN0ZHRUE4RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhangzhi Peng",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Biomedical Engineering, Duke University"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3R0I3QkE4Q0c",
+              "display_name": "Benjamin Schussheim",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhFN0ZHRUE4RQ",
+                "display_name": "Duke University",
+                "ror": "https://ror.org/00py81415",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhFN0ZHRUE4RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Benjamin Schussheim",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, Duke University"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3OERBQjlDRDk",
+              "display_name": "Pranam Chatterjee",
+              "orcid": "https://orcid.org/0000-0003-3957-8478"
+            },
+            "institutions": [
+              {
+                "id": "UDhFN0ZHRUE4RQ",
+                "display_name": "Duke University",
+                "ror": "https://ror.org/00py81415",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhFN0ZHRUE4RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Pranam Chatterjee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Biomedical Engineering, Duke University",
+              "Department of Biostatistics and Bioinformatics, Duke University",
+              "Department of Computer Science, Duke University"
+            ]
+          }
+        ],
+        "cited_by_count": 19,
+        "topics": [
+          {
+            "id": "YTg3Qzk4",
+            "display_name": "RNA and protein synthesis mechanisms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg5OUNC",
+            "display_name": "Machine Learning in Bioinformatics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9979,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3N0JC",
+            "display_name": "Protein Structure and Dynamics",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9969,
+            "subfield": {
+              "display_name": "Molecular Biology",
+              "id": "ejFpbXBsc2t6LzhBODk"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Leverage (statistics)",
+            "id": "cmw1M3Z5a3ovc2wybHlobmw",
+            "keyword": null,
+            "score": 0.51221794
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6678026
+          },
+          {
+            "id": "SjhDQTdGQUU4RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6535263",
+            "display_name": "Leverage (statistics)",
+            "level": 2,
+            "score": 0.51221794
+          },
+          {
+            "id": "SjlFRUVENzhERkE",
+            "wikidata": "https://www.wikidata.org/wiki/Q6499736",
+            "display_name": "Vocabulary",
+            "level": 2,
+            "score": 0.45151168
+          },
+          {
+            "id": "SkU3RTk4Qzc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q177005",
+            "display_name": "Computational biology",
+            "level": 1,
+            "score": 0.3485672
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.29061997
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.23025379
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Proteins serve as the workhorses of living organisms, orchestrating a wide array of vital functions. Post-translational modifications (PTMs) of their amino acids greatly influence the structural and functional diversity of different protein types and uphold proteostasis, allowing cells to swiftly respond to environmental changes and intricately regulate complex biological processes. To this point, efforts to model the complex features of proteins have involved the training of large and expressive protein language models (pLMs) such as ESM-2 and ProtT5, which accurately encode structural, functional, and physicochemical properties of input protein sequences. However, the over 200 million sequences that these pLMs were trained on merely scratch the surface of proteomic diversity, as they neither input nor account for the effects of PTMs. In this work, we fill this major gap in protein sequence modeling by introducing PTM tokens into the pLM training regime. We then leverage recent advancements in structured state space models (SSMs), specifically Mamba, which utilizes efficient hardware-aware primitives to overcome the quadratic time complexities of Transformers. After adding a comprehensive set of PTM tokens to the model vocabulary, we train bidirectional Mamba blocks whose outputs are fused with state-of-the-art ESM-2 embeddings via a novel gating mechanism. We demonstrate that our resultant PTM-aware pLM, PTM-Mamba, improves upon ESM-2's performance on various PTM-specific tasks. PTM-Mamba is the first and only pLM that can uniquely input and represent both wild-type and PTM sequences, motivating downstream modeling and design applications specific to post-translationally modified proteins. To facilitate PTM-aware protein language modeling applications, we have made our model available at: https://huggingface.co/ChatterjeeLab/PTM-Mamba.",
+        "cite_info": {
+          "GB/T 7714": "Peng Z, Schussheim B, Chatterjee P. PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks[A]. bioRxiv (Cold Spring Harbor Laboratory), 2024.",
+          "MLA": "Peng, Z, Benjamin Schussheim, and Pranam Chatterjee. \"PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks.\" bioRxiv (Cold Spring Harbor Laboratory) (2024).",
+          "APA": "Peng, Z., Schussheim, B.,  & Chatterjee, P. (2024). PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks. bioRxiv (Cold Spring Harbor Laboratory).",
+          "BibTeX": "@article{10.1101/2024.02.28.581983,\n  title={PTM-Mamba: A PTM-Aware Protein Language Model with Bidirectional Gated Mamba Blocks},\n  author={Peng, Zhangzhi and Schussheim, Benjamin and Chatterjee, Pranam},\n  journal={bioRxiv (Cold Spring Harbor Laboratory)},\n  pages={},\n  year={2024},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 29
+      },
+      {
+        "id": "ZEE4Rjg4RkQ4RUQ",
+        "title": "Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition",
+        "doi": "10.1109/cvpr46437.2021.00702",
+        "display_name": "Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition",
+        "publication_year": 2021,
+        "publication_date": "2021-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr46437.2021.00702",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFNzg",
+            "display_name": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2103.06495",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0ZEN0JHN0M",
+              "display_name": "Shancheng Fang",
+              "orcid": "https://orcid.org/0000-0002-3100-3664"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shancheng Fang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Science and Technology of China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUY4RDlBRjc",
+              "display_name": "Hongtao Xie",
+              "orcid": "https://orcid.org/0000-0002-6249-5315"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hongtao Xie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Science and Technology of China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODhCRkZERkY",
+              "display_name": "Yuxin Wang",
+              "orcid": "https://orcid.org/0000-0002-0305-9820"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yuxin Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Science and Technology of China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUFBQjhGOUc",
+              "display_name": "Zhendong Mao",
+              "orcid": "https://orcid.org/0000-0001-5739-8126"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhendong Mao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Science and Technology of China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkRBN0M3RkQ",
+              "display_name": "Yongdong Zhang",
+              "orcid": "https://orcid.org/0000-0002-1151-1792"
+            },
+            "institutions": [
+              {
+                "id": "UDg5REM5NzdCOA",
+                "display_name": "University of Science and Technology of China",
+                "ror": "https://ror.org/04c4dkn09",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDg5REM5NzdCOA",
+                  "UDhHRjk3QURE"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yongdong Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Science and Technology of China"
+            ]
+          }
+        ],
+        "cited_by_count": 313,
+        "topics": [
+          {
+            "id": "YTg3RDc4",
+            "display_name": "Handwritten Text Recognition Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9951,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9832,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Feature (linguistics)",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bA",
+            "keyword": null,
+            "score": 0.61991113
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.53383917
+          },
+          {
+            "display_name": "Code (set theory)",
+            "id": "cmw1M3Z5a3ovanZrbA",
+            "keyword": null,
+            "score": 0.5036542
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.86266637
+          },
+          {
+            "id": "SjhBRTlHQUVENw",
+            "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+            "display_name": "Language model",
+            "level": 2,
+            "score": 0.67050123
+          },
+          {
+            "id": "SjlFRURCNzg4RUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+            "display_name": "Feature (linguistics)",
+            "level": 2,
+            "score": 0.61991113
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5798698
+          },
+          {
+            "id": "SjlFRUU5ODdFRTg",
+            "wikidata": "https://www.wikidata.org/wiki/Q4927124",
+            "display_name": "Block (permutation group theory)",
+            "level": 2,
+            "score": 0.5356986
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.53383917
+          },
+          {
+            "id": "SkdHQkdGR0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+            "display_name": "Noise (video)",
+            "level": 3,
+            "score": 0.5059728
+          },
+          {
+            "id": "SjlFRURFRDc4Nzk",
+            "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+            "display_name": "Code (set theory)",
+            "level": 3,
+            "score": 0.5036542
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.4599056
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.4172353
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.34031945
+          },
+          {
+            "id": "SjlGQkc3QThC",
+            "wikidata": "https://www.wikidata.org/wiki/Q189436",
+            "display_name": "Speech recognition",
+            "level": 1,
+            "score": 0.3340949
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.2324396
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.07867974
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRTlEQjlERg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+            "display_name": "Set (abstract data type)",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Linguistic knowledge is of great benefit to scene text recognition. However, how to effectively model linguistic rules in end-to-end deep networks remains a research challenge. In this paper, we argue that the limited capacity of language models comes from: 1) implicitly language modeling; 2) unidirectional feature representation; and 3) language model with noise input. Correspondingly, we propose an autonomous, bidirectional and iterative ABINet for scene text recognition. Firstly, the autonomous suggests to block gradient flow between vision and language models to enforce explicitly language modeling. Secondly, a novel bidirectional cloze network (BCN) as the language model is proposed based on bidirectional feature representation. Thirdly, we propose an execution manner of iterative correction for language model which can effectively alleviate the impact of noise input. Additionally, based on the ensemble of iterative predictions, we propose a self-training method which can learn from unlabeled images effectively. Extensive experiments indicate that ABINet has superiority on low-quality images and achieves state-of-the-art results on several mainstream benchmarks. Besides, the ABINet trained with ensemble self-training shows promising improvement in realizing human-level recognition. Code is available at https://github.com/FangShancheng/ABINet.",
+        "cite_info": {
+          "GB/T 7714": "Fang S, Xie H, Wang Y, et al. Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition[C]//2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2021.",
+          "MLA": "Fang, S, et al. \"Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition.\" 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2021.",
+          "APA": "Fang, S., Xie, H., Wang, Y., Mao, Z.,  & Zhang, Y. (2021). Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition. 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR).",
+          "BibTeX": "@inproceedings{10.1109/cvpr46437.2021.00702,\n  title={Read Like Humans: Autonomous, Bidirectional and Iterative Language Modeling for Scene Text Recognition},\n  author={Fang, Shancheng and Xie, Hongtao and Wang, Yuxin and Mao, Zhendong and Zhang, Yongdong},\n  booktitle={2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages={},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 57
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

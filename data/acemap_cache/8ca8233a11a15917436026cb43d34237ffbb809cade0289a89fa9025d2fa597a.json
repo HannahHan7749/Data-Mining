@@ -1,0 +1,4253 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=transformers&order=desc&page=1&size=10",
+  "params": {
+    "keyword": "transformers",
+    "order": "desc",
+    "page": 1,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-30T14:46:34.416225+00:00",
+  "response_sha256": "ca45ca8a368211fda9f82733112566b7d97a388bc6a40078db2e33097f7fdf42",
+  "response": {
+    "results": [
+      {
+        "id": "ZEE3R0REN0c5RkM",
+        "title": "End-to-End Object Detection with Transformers",
+        "doi": "10.1007/978-3-030-58452-8_13",
+        "display_name": "End-to-End Object Detection with Transformers",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-030-58452-8_13",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg3RDlHREU4Qg",
+            "display_name": "Lecture notes in computer science",
+            "issn_l": "0302-9743",
+            "issn": [
+              "0302-9743",
+              "1611-3349"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "book series"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": "https://arxiv.org/pdf/2005.12872",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUdHRjg5N0Q",
+              "display_name": "Nicolas Carion",
+              "orcid": "https://orcid.org/0000-0002-2308-9680"
+            },
+            "institutions": [
+              {
+                "id": "UENEQkFDRTk3",
+                "display_name": "Université Paris Dauphine-PSL",
+                "ror": "https://ror.org/052bz7812",
+                "country_code": "FR",
+                "type": "education",
+                "lineage": [
+                  "UDlFQkQ3QzhDRjc",
+                  "UENEQkFDRTk3"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Nicolas Carion",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Paris Dauphine University, Paris, France"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlDREdCQkE",
+              "display_name": "Francisco Massa",
+              "orcid": "https://orcid.org/0000-0003-0697-6664"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEJCQkI",
+                "display_name": "Meta (United States)",
+                "ror": "https://ror.org/01zbnvs85",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEJCQkI"
+                ]
+              },
+              {
+                "id": "UEI5ODc3R0dBQUQ",
+                "display_name": "Menlo School",
+                "ror": "https://ror.org/01240pn49",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc3R0dBQUQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Francisco Massa",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI, Menlo Park, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhHN0U3RkI",
+              "display_name": "Gabriel Synnaeve",
+              "orcid": "https://orcid.org/0000-0003-1715-3356"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEJCQkI",
+                "display_name": "Meta (United States)",
+                "ror": "https://ror.org/01zbnvs85",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEJCQkI"
+                ]
+              },
+              {
+                "id": "UEI5ODc3R0dBQUQ",
+                "display_name": "Menlo School",
+                "ror": "https://ror.org/01240pn49",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc3R0dBQUQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Gabriel Synnaeve",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI, Menlo Park, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkJBRDdCQkc",
+              "display_name": "Nicolas Usunier",
+              "orcid": "https://orcid.org/0000-0002-9324-1457"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEJCQkI",
+                "display_name": "Meta (United States)",
+                "ror": "https://ror.org/01zbnvs85",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEJCQkI"
+                ]
+              },
+              {
+                "id": "UEI5ODc3R0dBQUQ",
+                "display_name": "Menlo School",
+                "ror": "https://ror.org/01240pn49",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc3R0dBQUQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicolas Usunier",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI, Menlo Park, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHQTdCRTg",
+              "display_name": "Alexander Kirillov",
+              "orcid": "https://orcid.org/0000-0003-3169-3199"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEJCQkI",
+                "display_name": "Meta (United States)",
+                "ror": "https://ror.org/01zbnvs85",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEJCQkI"
+                ]
+              },
+              {
+                "id": "UEI5ODc3R0dBQUQ",
+                "display_name": "Menlo School",
+                "ror": "https://ror.org/01240pn49",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc3R0dBQUQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alexander Kirillov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI, Menlo Park, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3NzlEREZFRDk",
+              "display_name": "Sergey Zagoruyko",
+              "orcid": "https://orcid.org/0000-0001-9684-5240"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEJCQkI",
+                "display_name": "Meta (United States)",
+                "ror": "https://ror.org/01zbnvs85",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEJCQkI"
+                ]
+              },
+              {
+                "id": "UEI5ODc3R0dBQUQ",
+                "display_name": "Menlo School",
+                "ror": "https://ror.org/01240pn49",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc3R0dBQUQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Sergey Zagoruyko",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI, Menlo Park, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 10370,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDlF",
+            "display_name": "Advanced Image and Video Retrieval Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9986,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Pascal (unit)",
+            "id": "cmw1M3Z5a3ovd2h6amhz",
+            "keyword": null,
+            "score": 0.43473548
+          },
+          {
+            "display_name": "ENCODE",
+            "id": "cmw1M3Z5a3ovbHVqdmts",
+            "keyword": null,
+            "score": 0.4162534
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8555261
+          },
+          {
+            "id": "SjlFRUQ4QzhDOUc",
+            "wikidata": "https://www.wikidata.org/wiki/Q3045304",
+            "display_name": "Object detection",
+            "level": 3,
+            "score": 0.6490227
+          },
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.58989334
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.54137665
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5075203
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.45342374
+          },
+          {
+            "id": "SkVDRDdGRENG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44395",
+            "display_name": "Pascal (unit)",
+            "level": 2,
+            "score": 0.43473548
+          },
+          {
+            "id": "SkRERUJEQ0U4",
+            "wikidata": "https://www.wikidata.org/wiki/Q1134833",
+            "display_name": "ENCODE",
+            "level": 3,
+            "score": 0.4162534
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.36793783
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.34790027
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.33362958
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.11057183
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Carion N, Massa F, Synnaeve G, et al. End-to-End Object Detection with Transformers[M]. Lecture notes in computer science, 2020: 213-229.",
+          "MLA": "Carion, N, et al. \"End-to-End Object Detection with Transformers.\" Lecture notes in computer science (2020): 213-229.",
+          "APA": "Carion, N., Massa, F., Synnaeve, G., Usunier, N., Kirillov, A.,  & Zagoruyko, S. (2020). End-to-End Object Detection with Transformers. Lecture notes in computer science, 213-229.",
+          "BibTeX": "@article{10.1007/978-3-030-58452-8_13,\n  title={End-to-End Object Detection with Transformers},\n  author={Carion, Nicolas and Massa, Francisco and Synnaeve, Gabriel and Usunier, Nicolas and Kirillov, Alexander and Zagoruyko, Sergey},\n  journal={Lecture notes in computer science},\n  pages={213--229},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "213",
+          "last_page": "229"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 51
+      },
+      {
+        "id": "ZDlGR0RCQ0U4RkE",
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "doi": "10.48550/arxiv.1810.04805",
+        "display_name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1810.04805",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1810.04805",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0VCQ0U5RkU",
+              "display_name": "Jacob Devlin",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jacob Devlin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RURHN0JCREU",
+              "display_name": "Ming‐Wei Chang",
+              "orcid": "https://orcid.org/0000-0002-0137-8895"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ming-Wei Chang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhGRDlGRkM",
+              "display_name": "Kenton Lee",
+              "orcid": "https://orcid.org/0000-0002-9534-5970"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kenton Lee",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0FHQkVGRkM",
+              "display_name": "Kristina Toutanova",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Kristina Toutanova",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google,,,,,"
+            ]
+          }
+        ],
+        "cited_by_count": 38821,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OTc4",
+            "display_name": "Speech Recognition and Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9977,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.6331507
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.49752977
+          },
+          {
+            "id": "SjlFRUU5ODhDQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q17141490",
+            "display_name": "Training (meteorology)",
+            "level": 2,
+            "score": 0.4974585
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.34589326
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.24281916
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.21358117
+          },
+          {
+            "id": "Sjk3Q0RCRzhEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1071",
+            "display_name": "Geography",
+            "level": 0,
+            "score": 0.14049533
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.054659605
+          },
+          {
+            "id": "SjhDQTlHQjlHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q25261",
+            "display_name": "Meteorology",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).",
+        "cite_info": {
+          "GB/T 7714": "Devlin J, Chang M, Lee K, et al. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding[A]. arXiv (Cornell University), 2018.",
+          "MLA": "Devlin, J, et al. \"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding.\" arXiv (Cornell University) (2018).",
+          "APA": "Devlin, J., Chang, M., Lee, K.,  & Toutanova, K. (2018). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1810.04805,\n  title={BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding},\n  author={Devlin, Jacob and Chang, Ming‐Wei and Lee, Kenton and Toutanova, Kristina},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "datacite"
+        ],
+        "referenced_works_count": 55
+      },
+      {
+        "id": "ZEI5N0RFN0Q5ODg",
+        "title": "Transformers in Vision: A Survey",
+        "doi": "10.1145/3505244",
+        "display_name": "Transformers in Vision: A Survey",
+        "publication_year": 2022,
+        "publication_date": "2022-01-06",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1145/3505244",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhDRUc5OEJERg",
+            "display_name": "ACM Computing Surveys",
+            "issn_l": "0360-0300",
+            "issn": [
+              "0360-0300",
+              "1557-7341"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/2101.01169",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3NzdBNzdFQzg",
+              "display_name": "Salman Khan",
+              "orcid": "https://orcid.org/0000-0002-9502-1749"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEFCRjc",
+                "display_name": "Mohamed bin Zayed University of Artificial Intelligence",
+                "ror": "https://ror.org/0258gkt32",
+                "country_code": "AE",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4OEFCRjc"
+                ]
+              },
+              {
+                "id": "UDg4RkFCRURBRA",
+                "display_name": "Australian National University",
+                "ror": "https://ror.org/019wvm592",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg4RkFCRURBRA"
+                ]
+              }
+            ],
+            "countries": [
+              "AE",
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Salman Khan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MBZUAI, UAE and Australian National University, Canberra, ACT, AU"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkE4N0NFRUI",
+              "display_name": "Muzammal Naseer",
+              "orcid": "https://orcid.org/0000-0001-7663-7161"
+            },
+            "institutions": [
+              {
+                "id": "UDg4RkFCRURBRA",
+                "display_name": "Australian National University",
+                "ror": "https://ror.org/019wvm592",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDg4RkFCRURBRA"
+                ]
+              },
+              {
+                "id": "UEI5ODc4OEFCRjc",
+                "display_name": "Mohamed bin Zayed University of Artificial Intelligence",
+                "ror": "https://ror.org/0258gkt32",
+                "country_code": "AE",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4OEFCRjc"
+                ]
+              }
+            ],
+            "countries": [
+              "AE",
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Muzammal Naseer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MBZUAI, UAE and Australian National University, Canberra, ACT, AU"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhCQUU4Qzc",
+              "display_name": "Munawar Hayat",
+              "orcid": "https://orcid.org/0000-0002-2706-5985"
+            },
+            "institutions": [
+              {
+                "id": "UENEQ0c3RkFE",
+                "display_name": "Monash University",
+                "ror": "https://ror.org/02bfwt286",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UENEQ0c3RkFE"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Munawar Hayat",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of DSAI, Faculty of IT, Monash University, Clayton, Victoria, AU"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdGR0c4OEI",
+              "display_name": "Syed Waqas Zamir",
+              "orcid": "https://orcid.org/0000-0002-7198-0187"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEQ3Qzk",
+                "display_name": "Inception Institute of Artificial Intelligence",
+                "ror": "https://ror.org/02664zk40",
+                "country_code": "AE",
+                "type": "facility",
+                "lineage": [
+                  "UEI5ODc4OEQ3Qzk"
+                ]
+              }
+            ],
+            "countries": [
+              "AE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Syed Waqas Zamir",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Inception Institute of Artificial Intelligence, Masdar City, Abu Dhabi, UAE"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFRDdDRTc",
+              "display_name": "Fahad Shahbaz Khan",
+              "orcid": "https://orcid.org/0000-0002-4263-3143"
+            },
+            "institutions": [
+              {
+                "id": "UDg3OThBQkRFQQ",
+                "display_name": "Linköping University",
+                "ror": "https://ror.org/05ynxx418",
+                "country_code": "SE",
+                "type": "funder",
+                "lineage": [
+                  "UDg3OThBQkRFQQ"
+                ]
+              }
+            ],
+            "countries": [
+              "SE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Fahad Shahbaz Khan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "MBZUAI, UAE and CVL, Linköping University, Linköping, Sweden"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RjdGOUFDQkU",
+              "display_name": "Mubarak Shah",
+              "orcid": "https://orcid.org/0000-0001-6172-5572"
+            },
+            "institutions": [
+              {
+                "id": "UDg3RDhEQ0VFRQ",
+                "display_name": "University of Central Florida",
+                "ror": "https://ror.org/036nfer12",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg3RDhEQ0VFRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mubarak Shah",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "CRCV, University of Central Florida, Orlando, FL, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 2291,
+        "topics": [
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.8297713
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.63074374
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.5198903
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.51221484
+          },
+          {
+            "id": "SkdCOEVHOUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q1070689",
+            "display_name": "Image processing",
+            "level": 3,
+            "score": 0.45489213
+          },
+          {
+            "id": "SkJGN0JCQ0VG",
+            "wikidata": "https://www.wikidata.org/wiki/Q727490",
+            "display_name": "Scalability",
+            "level": 2,
+            "score": 0.4461907
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.37411743
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.1296753
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Astounding results from Transformer models on natural language tasks have intrigued the vision community to study their application to computer vision problems. Among their salient benefits, Transformers enable modeling long dependencies between input sequence elements and support parallel processing of sequence as compared to recurrent networks e.g., Long short-term memory (LSTM). Different from convolutional networks, Transformers require minimal inductive biases for their design and are naturally suited as set-functions. Furthermore, the straightforward design of Transformers allows processing multiple modalities (e.g., images, videos, text and speech) using similar processing blocks and demonstrates excellent scalability to very large capacity networks and huge datasets. These strengths have led to exciting progress on a number of vision tasks using Transformer networks. This survey aims to provide a comprehensive overview of the Transformer models in the computer vision discipline. We start with an introduction to fundamental concepts behind the success of Transformers i.e., self-attention, large-scale pre-training, and bidirectional encoding. We then cover extensive applications of transformers in vision including popular recognition tasks (e.g., image classification, object detection, action recognition, and segmentation), generative modeling, multi-modal tasks (e.g., visual-question answering, visual reasoning, and visual grounding), video processing (e.g., activity recognition, video forecasting), low-level vision (e.g., image super-resolution, image enhancement, and colorization) and 3D analysis (e.g., point cloud classification and segmentation). We compare the respective advantages and limitations of popular techniques both in terms of architectural design and their experimental value. Finally, we provide an analysis on open research directions and possible future works.",
+        "cite_info": {
+          "GB/T 7714": "Khan S, Naseer M, Hayat M, et al. Transformers in Vision: A Survey[J]. ACM Computing Surveys, 2022, 54(10s): 1-41.",
+          "MLA": "Khan, S, et al. \"Transformers in Vision: A Survey.\" ACM Computing Surveys 54.10s (2022): 1-41.",
+          "APA": "Khan, S., Naseer, M., Hayat, M., Zamir, S. W., Khan, F. S.,  & Shah, M. (2022). Transformers in Vision: A Survey. ACM Computing Surveys, 54(10s), 1-41.",
+          "BibTeX": "@article{10.1145/3505244,\n  title={Transformers in Vision: A Survey},\n  author={Khan, Salman and Naseer, Muzammal and Hayat, Munawar and Zamir, Syed Waqas and Khan, Fahad Shahbaz and Shah, Mubarak},\n  journal={ACM Computing Surveys},\n  volume={54},\n  issue={10s},\n  pages={1--41},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "54",
+          "issue": "10s",
+          "first_page": "1",
+          "last_page": "41"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 288
+      },
+      {
+        "id": "ZEI5OEJEOEI4RkE",
+        "title": "Multiscale Vision Transformers",
+        "doi": "10.1109/iccv48922.2021.00675",
+        "display_name": "Multiscale Vision Transformers",
+        "publication_year": 2021,
+        "publication_date": "2021-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iccv48922.2021.00675",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFREI",
+            "display_name": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/2104.11227",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OTlFRzlHREQ",
+              "display_name": "Haoqi Fan",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Haoqi Fan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlGOUVCN0Y",
+              "display_name": "Bo Xiong",
+              "orcid": "https://orcid.org/0000-0001-7161-3144"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bo Xiong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUZCREdCOUU",
+              "display_name": "Karttikeya Mangalam",
+              "orcid": "https://orcid.org/0000-0002-2169-1395"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              },
+              {
+                "id": "UDhBQkJCREQ3OA",
+                "display_name": "Berkeley College",
+                "ror": "https://ror.org/02xewxa75",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UDhBQkJCREQ3OA"
+                ]
+              },
+              {
+                "id": "UEdDQkNFQkZE",
+                "display_name": "University of California, Berkeley",
+                "ror": "https://ror.org/01an7q238",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdDQkNFQkZE"
+                ]
+              }
+            ],
+            "countries": [
+              "IL",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Karttikeya Mangalam",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research",
+              "UC Berkeley"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUdFRDc3Nzc",
+              "display_name": "Yanghao Li",
+              "orcid": "https://orcid.org/0000-0002-5274-1367"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yanghao Li",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzlGREdCRUI",
+              "display_name": "Zhicheng Yan",
+              "orcid": "https://orcid.org/0000-0002-6290-9848"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhicheng Yan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzhDR0JDRUE",
+              "display_name": "Jitendra Malik",
+              "orcid": "https://orcid.org/0000-0003-3695-1580"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              },
+              {
+                "id": "UDhBQkJCREQ3OA",
+                "display_name": "Berkeley College",
+                "ror": "https://ror.org/02xewxa75",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "UDhBQkJCREQ3OA"
+                ]
+              },
+              {
+                "id": "UEdDQkNFQkZE",
+                "display_name": "University of California, Berkeley",
+                "ror": "https://ror.org/01an7q238",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdDQkNFQkZE"
+                ]
+              }
+            ],
+            "countries": [
+              "IL",
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jitendra Malik",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research",
+              "UC Berkeley"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QUQ3REdHRUI",
+              "display_name": "Christoph Feichtenhofer",
+              "orcid": "https://orcid.org/0000-0001-9756-7238"
+            },
+            "institutions": [
+              {
+                "id": "UDk5Qzk3RUZDRDg",
+                "display_name": "Meta (Israel)",
+                "ror": "https://ror.org/02388em19",
+                "country_code": "IL",
+                "type": "company",
+                "lineage": [
+                  "UDk5Qzk3RUZDRDg",
+                  "UEI5ODc4OEJCQkI"
+                ]
+              }
+            ],
+            "countries": [
+              "IL"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Christoph Feichtenhofer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Facebook AI Research"
+            ]
+          }
+        ],
+        "cited_by_count": 913,
+        "topics": [
+          {
+            "id": "YTg5RkNH",
+            "display_name": "Cell Image Analysis Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9988,
+            "subfield": {
+              "display_name": "Biophysics",
+              "id": "ejFpbXBsc2t6LzhBN0I"
+            },
+            "field": {
+              "display_name": "Biochemistry, Genetics and Molecular Biology",
+              "id": "bXBsc2t6LzhB"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9988,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDlF",
+            "display_name": "Advanced Image and Video Retrieval Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9986,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.768057
+          },
+          {
+            "id": "SkJDQUVCQ0ZF",
+            "wikidata": "https://www.wikidata.org/wiki/Q12525525",
+            "display_name": "Computation",
+            "level": 2,
+            "score": 0.6933229
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.6887465
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.679624
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.5507246
+          },
+          {
+            "id": "Sjk3Q0FFOUJGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q210521",
+            "display_name": "Image resolution",
+            "level": 2,
+            "score": 0.5010233
+          },
+          {
+            "id": "SkE3OTc4R0c4Q0Y",
+            "wikidata": "https://www.wikidata.org/wiki/Q210521",
+            "display_name": "High resolution",
+            "level": 2,
+            "score": 0.45847988
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.3972872
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.12553492
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.11446929
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.110516876
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.07319018
+          },
+          {
+            "id": "SkQ5REJHRkNB",
+            "wikidata": "https://www.wikidata.org/wiki/Q199687",
+            "display_name": "Remote sensing",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5RUE4QUI4Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1069",
+            "display_name": "Geology",
+            "level": 0,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We present Multiscale Vision Transformers (MViT) for video and image recognition, by connecting the seminal idea of multiscale feature hierarchies with transformer models. Multiscale Transformers have several channel-resolution scale stages. Starting from the input resolution and a small channel dimension, the stages hierarchically expand the channel capacity while reducing the spatial resolution. This creates a multiscale pyramid of features with early layers operating at high spatial resolution to model simple low-level visual information, and deeper layers at spatially coarse, but complex, high-dimensional features. We evaluate this fundamental architectural prior for modeling the dense nature of visual signals for a variety of video recognition tasks where it outperforms concurrent vision transformers that rely on large scale external pre-training and are 5-10× more costly in computation and parameters. We further remove the temporal dimension and apply our model for image classification where it outperforms prior work on vision transformers. Code is available at: https://github.com/facebookresearch/SlowFast.",
+        "cite_info": {
+          "GB/T 7714": "Fan H, Xiong B, Mangalam K, et al. Multiscale Vision Transformers[C]//2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021: 6804-6815.",
+          "MLA": "Fan, H, et al. \"Multiscale Vision Transformers.\" 2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021.",
+          "APA": "Fan, H., Xiong, B., Mangalam, K., Li, Y., Yan, Z., Malik, J.,  & Feichtenhofer, C. (2021). Multiscale Vision Transformers. 2021 IEEE/CVF International Conference on Computer Vision (ICCV) (pp. 6804-6815).",
+          "BibTeX": "@inproceedings{10.1109/iccv48922.2021.00675,\n  title={Multiscale Vision Transformers},\n  author={Fan, Haoqi and Xiong, Bo and Mangalam, Karttikeya and Li, Yanghao and Yan, Zhicheng and Malik, Jitendra and Feichtenhofer, Christoph},\n  booktitle={2021 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages={6804--6815},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "6804",
+          "last_page": "6815"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 111
+      },
+      {
+        "id": "ZEE4Q0dCRjg5Nzk",
+        "title": "Emerging Properties in Self-Supervised Vision Transformers",
+        "doi": "10.1109/iccv48922.2021.00951",
+        "display_name": "Emerging Properties in Self-Supervised Vision Transformers",
+        "publication_year": 2021,
+        "publication_date": "2021-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iccv48922.2021.00951",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFREI",
+            "display_name": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://hal.science/hal-03323359/document",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RThEOURBOEM",
+              "display_name": "Mathilde Caron",
+              "orcid": "https://orcid.org/0000-0001-6594-6698"
+            },
+            "institutions": [],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mathilde Caron",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "FAIR - Facebook AI Research [Paris] (Paris - France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlEQkJCQkc",
+              "display_name": "Hugo Touvron",
+              "orcid": "https://orcid.org/0000-0003-1678-392X"
+            },
+            "institutions": [],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hugo Touvron",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "FAIR - Facebook AI Research [Paris] (Paris - France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3NzdEOUFDRzk",
+              "display_name": "Ishan Misra",
+              "orcid": "https://orcid.org/0000-0001-7708-7261"
+            },
+            "institutions": [],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ishan Misra",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "FAIR - Facebook AI Research [Paris] (Paris - France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODhGNzlERUY",
+              "display_name": "Hervé Jeǵou",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Herve Jegou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "FAIR - Facebook AI Research [Paris] (Paris - France)"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDlGOEVFQjg",
+              "display_name": "Julien Mairal",
+              "orcid": "https://orcid.org/0000-0001-6991-2110"
+            },
+            "institutions": [
+              {
+                "id": "UDg5R0JERThDRzc",
+                "display_name": "Centre National de la Recherche Scientifique",
+                "ror": "https://ror.org/02feahw73",
+                "country_code": "FR",
+                "type": "government",
+                "lineage": [
+                  "UDg5R0JERThDRzc"
+                ]
+              },
+              {
+                "id": "UEI5ODc4NzhBQkY",
+                "display_name": "Centre Inria de l'Université Grenoble Alpes",
+                "ror": "https://ror.org/00n8d6z93",
+                "country_code": "FR",
+                "type": "facility",
+                "lineage": [
+                  "UDhBOURCR0Y5RkE",
+                  "UEI5ODc4NzhBQkY"
+                ]
+              },
+              {
+                "id": "UEZHR0RBQzc3RA",
+                "display_name": "Université Grenoble Alpes",
+                "ror": "https://ror.org/02rx3b187",
+                "country_code": "FR",
+                "type": "funder",
+                "lineage": [
+                  "UEZHR0RBQzc3RA"
+                ]
+              }
+            ],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Julien Mairal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Univ. Grenoble Alpes, Inria, CNRS,Grenoble,France,38000"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUNCOTc3QUM",
+              "display_name": "Piotr Bojanowski",
+              "orcid": "https://orcid.org/0000-0001-8098-5900"
+            },
+            "institutions": [],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Piotr Bojanowski",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "FAIR - Facebook AI Research [Paris] (Paris - France)"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0VGQ0dBQUY",
+              "display_name": "Armand Joulin",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [
+              "FR"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Armand Joulin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "FAIR - Facebook AI Research [Paris] (Paris - France)"
+            ]
+          }
+        ],
+        "cited_by_count": 3323,
+        "topics": [
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RDlF",
+            "display_name": "Advanced Image and Video Retrieval Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9992,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Supervised Learning",
+            "id": "cmw1M3Z5a3ovejF3bHkycHpsay1zbGh5dXB1bg",
+            "keyword": null,
+            "score": 0.5790724
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.702417
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6985761
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.639631
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.5999558
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.5864722
+          },
+          {
+            "id": "SjhBREFGR0Q5Qw",
+            "wikidata": "https://www.wikidata.org/wiki/Q334384",
+            "display_name": "Supervised learning",
+            "level": 3,
+            "score": 0.5790724
+          },
+          {
+            "id": "Sjg4RkM3Q0RFQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+            "display_name": "Encoder",
+            "level": 2,
+            "score": 0.465499
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.41817382
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.24338597
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.08943656
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In this paper, we question if self-supervised learning provides new properties to Vision Transformer (ViT) [16] that stand out compared to convolutional networks (convnets). Beyond the fact that adapting self-supervised methods to this architecture works particularly well, we make the following observations: first, self-supervised ViT features contain explicit information about the semantic segmentation of an image, which does not emerge as clearly with supervised ViTs, nor with convnets. Second, these features are also excellent k-NN classifiers, reaching 78.3% top-1 on ImageNet with a small ViT. Our study also underlines the importance of momentum encoder [26], multi-crop training [9], and the use of small patches with ViTs. We implement our findings into a simple self-supervised method, called DINO, which we interpret as a form of self-distillation with no labels. We show the synergy between DINO and ViTs by achieving 80.1% top-1 on ImageNet in linear evaluation with ViT-Base.",
+        "cite_info": {
+          "GB/T 7714": "Caron M, Touvron H, Misra I, et al. Emerging Properties in Self-Supervised Vision Transformers[C]//2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021.",
+          "MLA": "Caron, M, et al. \"Emerging Properties in Self-Supervised Vision Transformers.\" 2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021.",
+          "APA": "Caron, M., Touvron, H., Misra, I., Jeǵou, H., Mairal, J., Bojanowski, P.,  & Joulin, A. (2021). Emerging Properties in Self-Supervised Vision Transformers. 2021 IEEE/CVF International Conference on Computer Vision (ICCV).",
+          "BibTeX": "@inproceedings{10.1109/iccv48922.2021.00951,\n  title={Emerging Properties in Self-Supervised Vision Transformers},\n  author={Caron, Mathilde and Touvron, Hugo and Misra, Ishan and Jeǵou, Hervé and Mairal, Julien and Bojanowski, Piotr and Joulin, Armand},\n  booktitle={2021 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages={},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 101
+      },
+      {
+        "id": "ZDlHRUdGOURFNzk",
+        "title": "Transformers: State-of-the-Art Natural Language Processing",
+        "doi": "10.18653/v1/2020.emnlp-demos.6",
+        "display_name": "Transformers: State-of-the-Art Natural Language Processing",
+        "publication_year": 2020,
+        "publication_date": "2020-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.18653/v1/2020.emnlp-demos.6",
+          "pdf_url": "https://www.aclweb.org/anthology/2020.emnlp-demos.6.pdf",
+          "source": null,
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://www.aclweb.org/anthology/2020.emnlp-demos.6.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUZGRENEN0Y",
+              "display_name": "Thomas Wolf",
+              "orcid": "https://orcid.org/0000-0002-7134-7314"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Thomas Wolf",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REdER0RHREQ",
+              "display_name": "Lysandre Debut",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Lysandre Debut",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkdGN0NEQTg",
+              "display_name": "Victor Sanh",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Victor Sanh",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QUZDN0NDR0Q",
+              "display_name": "Julien Chaumond",
+              "orcid": "https://orcid.org/0000-0003-3188-1616"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Julien Chaumond",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0dFOEVCOEE",
+              "display_name": "Clément Delangue",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Clement Delangue",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkVFRkRCRUU",
+              "display_name": "Anthony Moi",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Anthony Moi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUVDQUI3RTk",
+              "display_name": "Pierric Cistac",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Pierric Cistac",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkNEN0M3N0U",
+              "display_name": "Tim Rault",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Tim Rault",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkY5OUNCRkQ",
+              "display_name": "Rémi Louf",
+              "orcid": "https://orcid.org/0000-0001-7929-5507"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Remi Louf",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4Nzg3RDlHRkM",
+              "display_name": "Morgan Funtowicz",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Morgan Funtowicz",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEREN0dHN0I",
+              "display_name": "Joe Davison",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Joe Davison",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjlCQkdCRzc",
+              "display_name": "Sam Shleifer",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sam Shleifer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUM3R0U5QTc",
+              "display_name": "Patrick von Platen",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Patrick von Platen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FEN0I4Q0U",
+              "display_name": "Clara Ma",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Clara Ma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzc4OUQ5QUY",
+              "display_name": "Yacine Jernite",
+              "orcid": "https://orcid.org/0000-0002-8053-6862"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Yacine Jernite",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0VCREJDRUQ",
+              "display_name": "Julien Plu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Julien Plu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlHQjhGRDc",
+              "display_name": "Canwen Xu",
+              "orcid": "https://orcid.org/0000-0002-1552-999X"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Canwen Xu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkJHQ0VDOUU",
+              "display_name": "Teven Le Scao",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Teven Le Scao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhGNzhGRkU",
+              "display_name": "Sylvain Gugger",
+              "orcid": "https://orcid.org/0000-0001-8056-2713"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Sylvain Gugger",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzhGQThDOUI",
+              "display_name": "Mariama Drame",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Mariama Drame",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUJGRkNHOUY",
+              "display_name": "Quentin Lhoest",
+              "orcid": "https://orcid.org/0009-0000-7660-3420"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Quentin Lhoest",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDlDQkQ4QkQ",
+              "display_name": "Alexander M. Rush",
+              "orcid": "https://orcid.org/0000-0002-9900-1606"
+            },
+            "institutions": [
+              {
+                "id": "UEJBRkU4Q0JHRkc",
+                "display_name": "Hugging Face",
+                "ror": "https://ror.org/02grspc61",
+                "country_code": null,
+                "type": "company",
+                "lineage": [
+                  "UEJBRkU4Q0JHRkc"
+                ]
+              }
+            ],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Alexander Rush",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Hugging Face, Brooklyn, USA /"
+            ]
+          }
+        ],
+        "cited_by_count": 6562,
+        "topics": [
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.6569,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OEY4",
+            "display_name": "Natural Language Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.6375,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkM5ODhHNzhB",
+            "wikidata": "https://www.wikidata.org/wiki/Q50637",
+            "display_name": "Art history",
+            "level": 1,
+            "score": 0.51417804
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.49040103
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.48080888
+          },
+          {
+            "id": "SjlFRUREN0Y4RDc",
+            "wikidata": "https://www.wikidata.org/wiki/Q4785462",
+            "display_name": "Natural (archaeology)",
+            "level": 2,
+            "score": 0.45629764
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.42094406
+          },
+          {
+            "id": "SkdDQkNFRTlG",
+            "wikidata": "https://www.wikidata.org/wiki/Q309",
+            "display_name": "History",
+            "level": 0,
+            "score": 0.26137233
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.12461817
+          },
+          {
+            "id": "SjhEREdDRURCQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q23498",
+            "display_name": "Archaeology",
+            "level": 1,
+            "score": 0.12454152
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.11023387
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, Remi Louf, Morgan Funtowicz, Joe Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien Plu, Canwen Xu, Teven Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest, Alexander Rush. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. 2020.",
+        "cite_info": {
+          "GB/T 7714": "Wolf T, Debut L, Sanh V, et al. Transformers: State-of-the-Art Natural Language Processing[Z]. , 2020.",
+          "MLA": "Wolf, T, et al. \"Transformers: State-of-the-Art Natural Language Processing.\"  (2020).",
+          "APA": "Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., ... & Rush, A. M. (2020). Transformers: State-of-the-Art Natural Language Processing. .",
+          "BibTeX": "@article{10.18653/v1/2020.emnlp-demos.6,\n  title={Transformers: State-of-the-Art Natural Language Processing},\n  author={Wolf, Thomas and Debut, Lysandre and Sanh, Victor and Chaumond, Julien and Delangue, Clément and Moi, Anthony and Cistac, Pierric and Rault, Tim and Louf, Rémi and Funtowicz, Morgan and Davison, Joe and Shleifer, Sam and Platen, Patrick von and Ma, Clara and Jernite, Yacine and Plu, Julien and Xu, Canwen and Scao, Teven Le and Gugger, Sylvain and Drame, Mariama and Lhoest, Quentin and Rush, Alexander M.},\n  journal={},\n  pages={},\n  year={2020},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 39
+      },
+      {
+        "id": "ZEI5OEJDOTc4RDc",
+        "title": "Vision Transformers for Dense Prediction",
+        "doi": "10.1109/iccv48922.2021.01196",
+        "display_name": "Vision Transformers for Dense Prediction",
+        "publication_year": 2021,
+        "publication_date": "2021-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iccv48922.2021.01196",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFREI",
+            "display_name": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2103.13413",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RUQ5N0FFRkQ",
+              "display_name": "René Ranftl",
+              "orcid": "https://orcid.org/0000-0003-4158-2759"
+            },
+            "institutions": [
+              {
+                "id": "UDhBQkE4RjdFNzc",
+                "display_name": "Intel (United States)",
+                "ror": "https://ror.org/01ek73717",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBQkE4RjdFNzc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Rene Ranftl",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Intel Labs"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OUY4RUdDRjg",
+              "display_name": "Alexey Bochkovskiy",
+              "orcid": "https://orcid.org/0000-0003-1805-1909"
+            },
+            "institutions": [
+              {
+                "id": "UDhBQkE4RjdFNzc",
+                "display_name": "Intel (United States)",
+                "ror": "https://ror.org/01ek73717",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBQkE4RjdFNzc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alexey Bochkovskiy",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Intel Labs"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0Q4Rjg5Q0M",
+              "display_name": "Vladlen Koltun",
+              "orcid": "https://orcid.org/0000-0003-0858-0970"
+            },
+            "institutions": [
+              {
+                "id": "UDhBQkE4RjdFNzc",
+                "display_name": "Intel (United States)",
+                "ror": "https://ror.org/01ek73717",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBQkE4RjdFNzc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Vladlen Koltun",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Intel Labs"
+            ]
+          }
+        ],
+        "cited_by_count": 1320,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9997,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Q0E4",
+            "display_name": "Advanced Vision and Imaging",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Pascal (unit)",
+            "id": "cmw1M3Z5a3ovd2h6amhz",
+            "keyword": null,
+            "score": 0.6117703
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.77760166
+          },
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.71013147
+          },
+          {
+            "id": "SkVDRDdGRENG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44395",
+            "display_name": "Pascal (unit)",
+            "level": 2,
+            "score": 0.6117703
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.5780339
+          },
+          {
+            "id": "Sjg5QURDRUdHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12271",
+            "display_name": "Architecture",
+            "level": 2,
+            "score": 0.5495587
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.54213023
+          },
+          {
+            "id": "SkZHRDc3R0E3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+            "display_name": "Segmentation",
+            "level": 2,
+            "score": 0.53774434
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.38899106
+          },
+          {
+            "id": "Sjg4QUVFQzhCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q428691",
+            "display_name": "Computer engineering",
+            "level": 1,
+            "score": 0.35878825
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.32444292
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.13611338
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.11259925
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0FEN0ZHRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q9143",
+            "display_name": "Programming language",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "We introduce dense prediction transformers, an architecture that leverages vision transformers in place of convolutional networks as a backbone for dense prediction tasks. We assemble tokens from various stages of the vision transformer into image-like representations at various resolutions and progressively combine them into full-resolution predictions using a convolutional decoder. The transformer backbone processes representations at a constant and relatively high resolution and has a global receptive field at every stage. These properties allow the dense prediction transformer to provide finer-grained and more globally coherent predictions when compared to fully-convolutional networks. Our experiments show that this architecture yields substantial improvements on dense prediction tasks, especially when a large amount of training data is available. For monocular depth estimation, we observe an improvement of up to 28% in relative performance when compared to a state-of-the-art fully-convolutional network. When applied to semantic segmentation, dense prediction transformers set a new state of the art on ADE20K with 49.02% mIoU. We further show that the architecture can be fine-tuned on smaller datasets such as NYUv2, KITTI, and Pascal Context where it also sets the new state of the art. Our models are available at https://github.com/intel-isl/DPT.",
+        "cite_info": {
+          "GB/T 7714": "Ranftl R, Bochkovskiy A, Koltun V. Vision Transformers for Dense Prediction[C]//2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021.",
+          "MLA": "Ranftl, R, Alexey Bochkovskiy, and Vladlen Koltun. \"Vision Transformers for Dense Prediction.\" 2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021.",
+          "APA": "Ranftl, R., Bochkovskiy, A.,  & Koltun, V. (2021). Vision Transformers for Dense Prediction. 2021 IEEE/CVF International Conference on Computer Vision (ICCV).",
+          "BibTeX": "@inproceedings{10.1109/iccv48922.2021.01196,\n  title={Vision Transformers for Dense Prediction},\n  author={Ranftl, René and Bochkovskiy, Alexey and Koltun, Vladlen},\n  booktitle={2021 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages={},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 54
+      },
+      {
+        "id": "ZEE4RTlHQjk3REE",
+        "title": "Scaling Vision Transformers",
+        "doi": "10.1109/cvpr52688.2022.01179",
+        "display_name": "Scaling Vision Transformers",
+        "publication_year": 2022,
+        "publication_date": "2022-06-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/cvpr52688.2022.01179",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFNzg",
+            "display_name": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2106.04560",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RThEREZCOEQ",
+              "display_name": "Xiaohua Zhai",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzdCQTc",
+                "display_name": "Google (Switzerland)",
+                "ror": "https://ror.org/014f9c269",
+                "country_code": "CH",
+                "type": "company",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4NzdCQTc",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaohua Zhai",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Research, Brain Team, Zurich"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzc3OURDRUM",
+              "display_name": "Alexander Kolesnikov",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzdCQTc",
+                "display_name": "Google (Switzerland)",
+                "ror": "https://ror.org/014f9c269",
+                "country_code": "CH",
+                "type": "company",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4NzdCQTc",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alexander Kolesnikov",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Research, Brain Team, Zurich"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3REZGRUZEQkE",
+              "display_name": "Neil Houlsby",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzdCQTc",
+                "display_name": "Google (Switzerland)",
+                "ror": "https://ror.org/014f9c269",
+                "country_code": "CH",
+                "type": "company",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4NzdCQTc",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Neil Houlsby",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Research, Brain Team, Zurich"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0NEOUc3OEI",
+              "display_name": "Lucas Beyer",
+              "orcid": "https://orcid.org/0000-0002-0460-0607"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4NzdCQTc",
+                "display_name": "Google (Switzerland)",
+                "ror": "https://ror.org/014f9c269",
+                "country_code": "CH",
+                "type": "company",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4NzdCQTc",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "CH"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lucas Beyer",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Research, Brain Team, Zurich"
+            ]
+          }
+        ],
+        "cited_by_count": 619,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RThC",
+            "display_name": "Multimodal Machine Learning Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9994,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.8076545
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7428715
+          },
+          {
+            "id": "SkdHRkJCRkE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q102441924",
+            "display_name": "Scaling",
+            "level": 2,
+            "score": 0.6220399
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.55777824
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.42897516
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.42413688
+          },
+          {
+            "id": "Sjg5QURDRUdHRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q12271",
+            "display_name": "Architecture",
+            "level": 2,
+            "score": 0.42284465
+          },
+          {
+            "id": "Sjg4QUVFQzhCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q428691",
+            "display_name": "Computer engineering",
+            "level": 1,
+            "score": 0.35493425
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.14787346
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.11485326
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.09112948
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.078531325
+          },
+          {
+            "id": "SjhCOUFEOTg4OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q735",
+            "display_name": "Art",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDQUFCR0Q3RQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q36649",
+            "display_name": "Visual arts",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Attention-based neural networks such as the Vision Transformer (ViT) have recently attained state-of-the-art results on many computer vision benchmarks. Scale is a primary ingredient in attaining excellent results, therefore, understanding a model's scaling properties is a key to designing future generations effectively. While the laws for scaling Transformer language models have been studied, it is unknown how Vision Transformers scale. To address this, we scale ViT models and data, both up and down, and characterize the relationships between error rate, data, and compute. Along the way, we refine the architecture and training of ViT, reducing memory consumption and increasing accuracy of the resulting models. As a result, we successfully train a ViT model with two billion parameters, which attains a new state-of-the-art on ImageNet of 90.45% top-1 accuracy. The model also performs well for few-shot transfer, for example, reaching 84.86% top-1 accuracy on ImageNet with only 10 examples per class.",
+        "cite_info": {
+          "GB/T 7714": "Zhai X, Kolesnikov A, Houlsby N, et al. Scaling Vision Transformers[C]//2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2022: 1204-1213.",
+          "MLA": "Zhai, X, et al. \"Scaling Vision Transformers.\" 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2022.",
+          "APA": "Zhai, X., Kolesnikov, A., Houlsby, N.,  & Beyer, L. (2022). Scaling Vision Transformers. 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) (pp. 1204-1213).",
+          "BibTeX": "@inproceedings{10.1109/cvpr52688.2022.01179,\n  title={Scaling Vision Transformers},\n  author={Zhai, Xiaohua and Kolesnikov, Alexander and Houlsby, Neil and Beyer, Lucas},\n  booktitle={2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages={1204--1213},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "1204",
+          "last_page": "1213"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 59
+      },
+      {
+        "id": "ZEJBN0RHQ0NCRkI",
+        "title": "A survey of transformers",
+        "doi": "10.1016/j.aiopen.2022.10.001",
+        "display_name": "A survey of transformers",
+        "publication_year": 2022,
+        "publication_date": "2022-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.aiopen.2022.10.001",
+          "pdf_url": null,
+          "source": {
+            "id": "WkI5ODc4R0JBRUQ",
+            "display_name": "AI Open",
+            "issn_l": "2666-6510",
+            "issn": [
+              "2666-6510"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://doi.org/10.1016/j.aiopen.2022.10.001",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3Q0JCRTg5RDc",
+              "display_name": "Tianyang Lin",
+              "orcid": "https://orcid.org/0000-0003-1193-6472"
+            },
+            "institutions": [
+              {
+                "id": "UDlCR0JBN0RF",
+                "display_name": "Fudan University",
+                "ror": "https://ror.org/013q1eq08",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlCR0JBN0RF"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tianyang Lin",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, Fudan University, 2005 Songhu Road, Shanghai, 200433, China",
+              "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUNEOUY3OUU",
+              "display_name": "Yuxin Wang",
+              "orcid": "https://orcid.org/0000-0001-6551-000X"
+            },
+            "institutions": [
+              {
+                "id": "UDlCR0JBN0RF",
+                "display_name": "Fudan University",
+                "ror": "https://ror.org/013q1eq08",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlCR0JBN0RF"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yuxin Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, Fudan University, 2005 Songhu Road, Shanghai, 200433, China",
+              "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBQjhGODc",
+              "display_name": "Xiangyang Liu",
+              "orcid": "https://orcid.org/0000-0003-0698-4162"
+            },
+            "institutions": [
+              {
+                "id": "UDlCR0JBN0RF",
+                "display_name": "Fudan University",
+                "ror": "https://ror.org/013q1eq08",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlCR0JBN0RF"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiangyang Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, Fudan University, 2005 Songhu Road, Shanghai, 200433, China",
+              "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3QkJERENHR0E",
+              "display_name": "Xipeng Qiu",
+              "orcid": "https://orcid.org/0000-0001-7163-5247"
+            },
+            "institutions": [
+              {
+                "id": "UDlCR0JBN0RF",
+                "display_name": "Fudan University",
+                "ror": "https://ror.org/013q1eq08",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDlCR0JBN0RF"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Xipeng Qiu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, Fudan University, 2005 Songhu Road, Shanghai, 200433, China",
+              "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University, China"
+            ]
+          }
+        ],
+        "cited_by_count": 800,
+        "topics": [
+          {
+            "id": "YTg5NzhE",
+            "display_name": "Web Data Mining and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9534,
+            "subfield": {
+              "display_name": "Information Systems",
+              "id": "ejFpbXBsc2t6LzhFODc"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdH",
+            "display_name": "Music and Audio Processing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9324,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9315,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.75798965
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5305448
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.37980962
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.36122435
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.34058565
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.18543106
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Transformers have achieved great success in many artificial intelligence fields, such as natural language processing, computer vision, and audio processing. Therefore, it is natural to attract lots of interest from academic and industry researchers. Up to the present, a great variety of Transformer variants (a.k.a. X-formers) have been proposed, however, a systematic and comprehensive literature review on these Transformer variants is still missing. In this survey, we provide a comprehensive review of various X-formers. We first briefly introduce the vanilla Transformer and then propose a new taxonomy of X-formers. Next, we introduce the various X-formers from three perspectives: architectural modification, pre-training, and applications. Finally, we outline some potential directions for future research.",
+        "cite_info": {
+          "GB/T 7714": "Lin T, Wang Y, Liu X, et al. A survey of transformers[J]. AI Open, 2022, 3: 111-132.",
+          "MLA": "Lin, T, et al. \"A survey of transformers.\" AI Open 3 (2022): 111-132.",
+          "APA": "Lin, T., Wang, Y., Liu, X.,  & Qiu, X. (2022). A survey of transformers. AI Open, 3, 111-132.",
+          "BibTeX": "@article{10.1016/j.aiopen.2022.10.001,\n  title={A survey of transformers},\n  author={Lin, Tianyang and Wang, Yuxin and Liu, Xiangyang and Qiu, Xipeng},\n  journal={AI Open},\n  volume={3},\n  pages={111--132},\n  year={2022},\n}"
+        },
+        "biblio": {
+          "volume": "3",
+          "issue": null,
+          "first_page": "111",
+          "last_page": "132"
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj"
+        ],
+        "referenced_works_count": 95
+      },
+      {
+        "id": "ZEI5OEJCR0FEREM",
+        "title": "CvT: Introducing Convolutions to Vision Transformers",
+        "doi": "10.1109/iccv48922.2021.00009",
+        "display_name": "CvT: Introducing Convolutions to Vision Transformers",
+        "publication_year": 2021,
+        "publication_date": "2021-10-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iccv48922.2021.00009",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBREFEN0VFREI",
+            "display_name": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/pdf/2103.15808",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3NzlHR0VBOEY",
+              "display_name": "Haiping Wu",
+              "orcid": "https://orcid.org/0000-0003-1904-652X"
+            },
+            "institutions": [
+              {
+                "id": "UEM3OUFEQzg",
+                "display_name": "McGill University",
+                "ror": "https://ror.org/01pxwe438",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UEM3OUFEQzg"
+                ]
+              },
+              {
+                "id": "UEI5ODc3RkU3Q0E",
+                "display_name": "Microsoft (Germany)",
+                "ror": "https://ror.org/001dd4s60",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc3RkU3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "CA",
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Haiping Wu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "McGill University",
+              "Microsoft Cloud + AI"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0E5OEZGRzg",
+              "display_name": "Bin Xiao",
+              "orcid": "https://orcid.org/0000-0001-6477-5911"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkU3Q0E",
+                "display_name": "Microsoft (Germany)",
+                "ror": "https://ror.org/001dd4s60",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc3RkU3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Bin Xiao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Cloud + AI"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUdERUE4REI",
+              "display_name": "Noel Codella",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkU3Q0E",
+                "display_name": "Microsoft (Germany)",
+                "ror": "https://ror.org/001dd4s60",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc3RkU3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Noel Codella",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Cloud + AI"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHOUY4N0c",
+              "display_name": "Mengchen Liu",
+              "orcid": "https://orcid.org/0000-0002-9040-1013"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkU3Q0E",
+                "display_name": "Microsoft (Germany)",
+                "ror": "https://ror.org/001dd4s60",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc3RkU3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mengchen Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Cloud + AI"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0U5R0FGRDg",
+              "display_name": "Xiyang Dai",
+              "orcid": "https://orcid.org/0000-0003-1761-8715"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkU3Q0E",
+                "display_name": "Microsoft (Germany)",
+                "ror": "https://ror.org/001dd4s60",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc3RkU3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiyang Dai",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Cloud + AI"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdBRzdGOTc",
+              "display_name": "Lu Yuan",
+              "orcid": "https://orcid.org/0000-0001-7879-0389"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkU3Q0E",
+                "display_name": "Microsoft (Germany)",
+                "ror": "https://ror.org/001dd4s60",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc3RkU3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lu Yuan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Cloud + AI"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4NzhBR0U4QkU",
+              "display_name": "Lei Zhang",
+              "orcid": "https://orcid.org/0000-0002-9554-1824"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc3RkU3Q0E",
+                "display_name": "Microsoft (Germany)",
+                "ror": "https://ror.org/001dd4s60",
+                "country_code": "DE",
+                "type": "company",
+                "lineage": [
+                  "UDg5Rzc5N0Q5Q0E",
+                  "UEI5ODc3RkU3Q0E"
+                ]
+              }
+            ],
+            "countries": [
+              "DE"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Lei Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Microsoft Cloud + AI"
+            ]
+          }
+        ],
+        "cited_by_count": 1748,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4R0c5",
+            "display_name": "CCD and CMOS Imaging Sensors",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9995,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3Qzc5",
+            "display_name": "Advanced Memory and Neural Computing",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9984,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "FLOPS",
+            "id": "cmw1M3Z5a3ovbXN2d3o",
+            "keyword": null,
+            "score": 0.6037167
+          },
+          {
+            "display_name": "Convolutional code",
+            "id": "cmw1M3Z5a3ovanZ1MnZzMTBwdnVocy1qdmts",
+            "keyword": null,
+            "score": 0.46462542
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkREQTk5R0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q11658",
+            "display_name": "Transformer",
+            "level": 3,
+            "score": 0.7824288
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7203813
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.6442199
+          },
+          {
+            "id": "SkFGOURGQkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q188768",
+            "display_name": "FLOPS",
+            "level": 2,
+            "score": 0.6037167
+          },
+          {
+            "id": "SkI4RDdGOTc4",
+            "wikidata": "https://www.wikidata.org/wiki/Q980509",
+            "display_name": "Embedding",
+            "level": 2,
+            "score": 0.49495143
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.47096115
+          },
+          {
+            "id": "SjhDRUZHRzk4Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1395022",
+            "display_name": "Convolutional code",
+            "level": 3,
+            "score": 0.46462542
+          },
+          {
+            "id": "Sjg4QUVFQzhCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q428691",
+            "display_name": "Computer engineering",
+            "level": 1,
+            "score": 0.37035662
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.3210782
+          },
+          {
+            "id": "Sjg4QjhBQzlH",
+            "wikidata": "https://www.wikidata.org/wiki/Q8366",
+            "display_name": "Algorithm",
+            "level": 1,
+            "score": 0.278952
+          },
+          {
+            "id": "SjhFQUQ3RjhFQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q232661",
+            "display_name": "Parallel computing",
+            "level": 1,
+            "score": 0.16708681
+          },
+          {
+            "id": "SkNFOUVBQUQ5",
+            "wikidata": "https://www.wikidata.org/wiki/Q576722",
+            "display_name": "Decoding methods",
+            "level": 2,
+            "score": 0.14569652
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.14565518
+          },
+          {
+            "id": "Sjg4R0NHR0JGQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q43035",
+            "display_name": "Electrical engineering",
+            "level": 1,
+            "score": 0.103025556
+          },
+          {
+            "id": "SjhEQ0Y3OEFHRw",
+            "wikidata": "https://www.wikidata.org/wiki/Q25428",
+            "display_name": "Voltage",
+            "level": 2,
+            "score": 0.07937038
+          }
+        ],
+        "abstract": "We present in this paper a new architecture, named Convolutional vision Transformer (CvT), that improves Vision Transformer (ViT) in performance and efficiency by introducing convolutions into ViT to yield the best of both de-signs. This is accomplished through two primary modifications: a hierarchy of Transformers containing a new convolutional token embedding, and a convolutional Transformer block leveraging a convolutional projection. These changes introduce desirable properties of convolutional neural networks (CNNs) to the ViT architecture (i.e. shift, scale, and distortion invariance) while maintaining the merits of Transformers (i.e. dynamic attention, global context, and better generalization). We validate CvT by conducting extensive experiments, showing that this approach achieves state-of-the-art performance over other Vision Transformers and ResNets on ImageNet-1k, with fewer parameters and lower FLOPs. In addition, performance gains are maintained when pretrained on larger datasets (e.g. ImageNet-22k) and fine-tuned to downstream tasks. Pretrained on ImageNet-22k, our CvT-W24 obtains a top-1 accuracy of 87.7% on the ImageNet-1k val set. Finally, our results show that the positional encoding, a crucial component in existing Vision Transformers, can be safely re-moved in our model, simplifying the design for higher resolution vision tasks. Code will be released at https://github.com/microsoft/CvT.",
+        "cite_info": {
+          "GB/T 7714": "Wu H, Xiao B, Codella N, et al. CvT: Introducing Convolutions to Vision Transformers[C]//2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021: 22-31.",
+          "MLA": "Wu, H, et al. \"CvT: Introducing Convolutions to Vision Transformers.\" 2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021.",
+          "APA": "Wu, H., Xiao, B., Codella, N., Liu, M., Dai, X., Yuan, L.,  & Zhang, L. (2021). CvT: Introducing Convolutions to Vision Transformers. 2021 IEEE/CVF International Conference on Computer Vision (ICCV) (pp. 22-31).",
+          "BibTeX": "@inproceedings{10.1109/iccv48922.2021.00009,\n  title={CvT: Introducing Convolutions to Vision Transformers},\n  author={Wu, Haiping and Xiao, Bin and Codella, Noel and Liu, Mengchen and Dai, Xiyang and Yuan, Lu and Zhang, Lei},\n  booktitle={2021 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages={22--31},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "22",
+          "last_page": "31"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 39
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 1,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 2,
+      "prev_page": 1
+    }
+  }
+}

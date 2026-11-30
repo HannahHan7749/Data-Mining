@@ -1,0 +1,4248 @@
+{
+  "url": "https://acemap.info/api/v1/work/search?keyword=deep+learning&order=desc&page=3&size=10",
+  "params": {
+    "keyword": "deep learning",
+    "order": "desc",
+    "page": 3,
+    "size": 10
+  },
+  "retrieved_at": "2026-11-30T14:46:25.037119+00:00",
+  "response_sha256": "745c07b8a3169240d68811fede02f2d818d2271c5924aa83e5e6dea74b9c0240",
+  "response": {
+    "results": [
+      {
+        "id": "ZDhGQUJEOUU4QUY",
+        "title": "Deep Learning Face Attributes in the Wild",
+        "doi": "10.1109/iccv.2015.425",
+        "display_name": "Deep Learning Face Attributes in the Wild",
+        "publication_year": 2015,
+        "publication_date": "2015-12-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1109/iccv.2015.425",
+          "pdf_url": null,
+          "source": null,
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1411.7766",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzdCN0Q3Qzc",
+              "display_name": "Ziwei Liu",
+              "orcid": "https://orcid.org/0000-0002-4220-5958"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              },
+              {
+                "id": "UEI5ODc4QkNFRDg",
+                "display_name": "Shenzhen Institutes of Advanced Technology",
+                "ror": "https://ror.org/04gh4er46",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRjk3QURE",
+                  "UEI5ODc4QkNFRDg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ziwei Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "CAS, Shenzhen Institutes of Advanced Technology, China",
+              "Department of Information Engineering, The Chinese University of Hong Kong"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdFQzlERkQ",
+              "display_name": "Ping Luo",
+              "orcid": "https://orcid.org/0000-0002-6685-7950"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              },
+              {
+                "id": "UEI5ODc4QkNFRDg",
+                "display_name": "Shenzhen Institutes of Advanced Technology",
+                "ror": "https://ror.org/04gh4er46",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRjk3QURE",
+                  "UEI5ODc4QkNFRDg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ping Luo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "CAS, Shenzhen Institutes of Advanced Technology, China",
+              "Department of Information Engineering, The Chinese University of Hong Kong"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCQkJGOTc",
+              "display_name": "Xiaogang Wang",
+              "orcid": "https://orcid.org/0000-0002-7929-5889"
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              },
+              {
+                "id": "UEI5ODc4QkNFRDg",
+                "display_name": "Shenzhen Institutes of Advanced Technology",
+                "ror": "https://ror.org/04gh4er46",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRjk3QURE",
+                  "UEI5ODc4QkNFRDg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaogang Wang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "CAS, Shenzhen Institutes of Advanced Technology, China",
+              "Department of Electronic Engineering, The Chinese University of Hong Kong"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4ODdBRjdBRkU",
+              "display_name": "Xiaoou Tang",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhFRUU5Q0RBQQ",
+                "display_name": "Chinese University of Hong Kong",
+                "ror": "https://ror.org/00t33hh48",
+                "country_code": "HK",
+                "type": "funder",
+                "lineage": [
+                  "UDhFRUU5Q0RBQQ"
+                ]
+              },
+              {
+                "id": "UEI5ODc4QkNFRDg",
+                "display_name": "Shenzhen Institutes of Advanced Technology",
+                "ror": "https://ror.org/04gh4er46",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UDhHRjk3QURE",
+                  "UEI5ODc4QkNFRDg"
+                ]
+              }
+            ],
+            "countries": [
+              "CN",
+              "HK"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xiaoou Tang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "CAS, Shenzhen Institutes of Advanced Technology, China",
+              "Department of Information Engineering, The Chinese University of Hong Kong"
+            ]
+          }
+        ],
+        "cited_by_count": 7221,
+        "topics": [
+          {
+            "id": "YTg4QkJG",
+            "display_name": "Face recognition and analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3N0NF",
+            "display_name": "Face and Expression Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.996,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RjlG",
+            "display_name": "Biometric Identification and Security",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9891,
+            "subfield": {
+              "display_name": "Signal Processing",
+              "id": "ejFpbXBsc2t6LzhFODg"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Margin (machine learning)",
+            "id": "cmw1M3Z5a3ovdGh5bnB1",
+            "keyword": null,
+            "score": 0.59422845
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.52910274
+          },
+          {
+            "display_name": "Bounding overwatch",
+            "id": "cmw1M3Z5a3ovaXYxdWtwdW4tdjJseTNoMGpv",
+            "keyword": null,
+            "score": 0.52070767
+          },
+          {
+            "display_name": "Minimum bounding box",
+            "id": "cmw1M3Z5a3ovdHB1cHQxdC1pdjF1a3B1bi1pdjQ",
+            "keyword": null,
+            "score": 0.44292334
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.79885113
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.7980646
+          },
+          {
+            "id": "SjlFRUdBN0JEOUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q3503480",
+            "display_name": "Face (sociological concept)",
+            "level": 2,
+            "score": 0.7518585
+          },
+          {
+            "id": "SjhDQThGN0ZHQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+            "display_name": "Pattern recognition (psychology)",
+            "level": 2,
+            "score": 0.6133636
+          },
+          {
+            "id": "SkVFQkJFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6760393",
+            "display_name": "Margin (machine learning)",
+            "level": 2,
+            "score": 0.59422845
+          },
+          {
+            "id": "SkE4Qzg3OEdB",
+            "wikidata": "https://www.wikidata.org/wiki/Q1192553",
+            "display_name": "Facial recognition system",
+            "level": 3,
+            "score": 0.53835285
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.52910274
+          },
+          {
+            "id": "SkRBQ0ZCRzhF",
+            "wikidata": "https://www.wikidata.org/wiki/Q333286",
+            "display_name": "Bounding overwatch",
+            "level": 2,
+            "score": 0.52070767
+          },
+          {
+            "id": "Sjg4Q0dEOERGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q860623",
+            "display_name": "Image (mathematics)",
+            "level": 2,
+            "score": 0.47467375
+          },
+          {
+            "id": "SjlFRjg5QUY3R0U",
+            "wikidata": "https://www.wikidata.org/wiki/Q175026",
+            "display_name": "Object (grammar)",
+            "level": 2,
+            "score": 0.44294238
+          },
+          {
+            "id": "SjhCRTdBRThBOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q6865426",
+            "display_name": "Minimum bounding box",
+            "level": 3,
+            "score": 0.44292334
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.43622422
+          },
+          {
+            "id": "SkE4R0U5REE3",
+            "wikidata": "https://www.wikidata.org/wiki/Q844240",
+            "display_name": "Computer vision",
+            "level": 1,
+            "score": 0.34217602
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.33610782
+          },
+          {
+            "id": "SkFEOUZHRkJH",
+            "wikidata": "https://www.wikidata.org/wiki/Q34749",
+            "display_name": "Social science",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhCQjc5QkI3Nw",
+            "wikidata": "https://www.wikidata.org/wiki/Q21201",
+            "display_name": "Sociology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Predicting face attributes in the wild is challenging due to complex face variations. We propose a novel deep learning framework for attribute prediction in the wild. It cascades two CNNs, LNet and ANet, which are fine-tuned jointly with attribute tags, but pre-trained differently. LNet is pre-trained by massive general object categories for face localization, while ANet is pre-trained by massive face identities for attribute prediction. This framework not only outperforms the state-of-the-art with a large margin, but also reveals valuable facts on learning face representation. (1) It shows how the performances of face localization (LNet) and attribute prediction (ANet) can be improved by different pre-training strategies. (2) It reveals that although the filters of LNet are fine-tuned only with image-level attribute tags, their response maps over entire images have strong indication of face locations. This fact enables training LNet for face localization with only image-level annotations, but without face bounding boxes or landmarks, which are required by all attribute recognition works. (3) It also demonstrates that the high-level hidden neurons of ANet automatically discover semantic concepts after pre-training with massive face identities, and such concepts are significantly enriched after fine-tuning with attribute tags. Each attribute can be well explained with a sparse linear combination of these concepts.",
+        "cite_info": {
+          "GB/T 7714": "Liu Z, Luo P, Wang X, et al. Deep Learning Face Attributes in the Wild[Z]. , 2015: 3730-3738.",
+          "MLA": "Liu, Z, et al. \"Deep Learning Face Attributes in the Wild.\"  (2015): 3730-3738.",
+          "APA": "Liu, Z., Luo, P., Wang, X.,  & Tang, X. (2015). Deep Learning Face Attributes in the Wild. , 3730-3738.",
+          "BibTeX": "@article{10.1109/iccv.2015.425,\n  title={Deep Learning Face Attributes in the Wild},\n  author={Liu, Ziwei and Luo, Ping and Wang, Xiaogang and Tang, Xiaoou},\n  journal={},\n  pages={3730--3738},\n  year={2015},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "3730",
+          "last_page": "3738"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 39
+      },
+      {
+        "id": "ZEI5R0FGQkQ5Nzg",
+        "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+        "doi": "10.48550/arxiv.1706.06083",
+        "display_name": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+        "publication_year": 2017,
+        "publication_date": "2017-01-01",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://arxiv.org/abs/1706.06083",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCNzc4R0I",
+            "display_name": "arXiv (Cornell University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": true,
+            "is_in_doaj": false,
+            "host_organization": "UDk3Q0VGQTlHQw",
+            "host_organization_name": "Cornell University",
+            "host_organization_lineage": [
+              "UDk3Q0VGQTlHQw"
+            ],
+            "host_organization_lineage_names": [
+              "Cornell University"
+            ],
+            "type": "repository"
+          },
+          "license": "other-oa",
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://arxiv.org/abs/1706.06083",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3QTlDRUJER0E",
+              "display_name": "Aleksander Mądry",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Madry, Aleksander",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0JGQzdGRTk",
+              "display_name": "Aleksandar Makelov",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Makelov, Aleksandar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4ODhCRzc4RkI",
+              "display_name": "Ludwig Schmidt",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Schmidt, Ludwig",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QThDRTc5QUE",
+              "display_name": "Dimitris Tsipras",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Tsipras, Dimitris",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RzhBRzlCRkM",
+              "display_name": "Adrian Vladu",
+              "orcid": "https://orcid.org/0009-0006-1169-3158"
+            },
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "raw_author_name": "Vladu, Adrian",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": []
+          }
+        ],
+        "cited_by_count": 4186,
+        "topics": [
+          {
+            "id": "YTg4REZH",
+            "display_name": "Adversarial Robustness in Machine Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9221,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "MNIST database",
+            "id": "cmw1M3Z5a3ovdHVwejAta2gwaGloemw",
+            "keyword": null,
+            "score": 0.79906374
+          },
+          {
+            "display_name": "Robustness",
+            "id": "cmw1M3Z5a3oveXZpMXowdWx6eg",
+            "keyword": null,
+            "score": 0.7432916
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.6522474
+          },
+          {
+            "display_name": "Threat model",
+            "id": "cmw1M3Z5a3ovMG95bGgwLXR2a2xz",
+            "keyword": null,
+            "score": 0.48104313
+          },
+          {
+            "display_name": "Through-the-lens metering",
+            "id": "cmw1M3Z5a3ovMG95djFuby0wb2wtc2x1ei10bDBseXB1bg",
+            "keyword": null,
+            "score": 0.44814157
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkFFRUFEOEQ3",
+            "wikidata": "https://www.wikidata.org/wiki/Q1801315",
+            "display_name": "Adversarial system",
+            "level": 2,
+            "score": 0.932588
+          },
+          {
+            "id": "SkI4N0RDN0FB",
+            "wikidata": "https://www.wikidata.org/wiki/Q2825412",
+            "display_name": "Adversary",
+            "level": 2,
+            "score": 0.8502359
+          },
+          {
+            "id": "SjhHN0M3OTlEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q17069496",
+            "display_name": "MNIST database",
+            "level": 3,
+            "score": 0.79906374
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7694474
+          },
+          {
+            "id": "SkRBQkVHOUFH",
+            "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+            "display_name": "Robustness (evolution)",
+            "level": 3,
+            "score": 0.7432916
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.6532386
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.6522474
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.62619
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.53017306
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.48121312
+          },
+          {
+            "id": "SjhCN0NCRUdCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7797194",
+            "display_name": "Threat model",
+            "level": 2,
+            "score": 0.48104313
+          },
+          {
+            "id": "SkJBN0c4N0dH",
+            "wikidata": "https://www.wikidata.org/wiki/Q1067788",
+            "display_name": "Through-the-lens metering",
+            "level": 3,
+            "score": 0.44814157
+          },
+          {
+            "id": "SkFGREM5ODdC",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.44563532
+          },
+          {
+            "id": "Sjg5RUI4QUQ3QQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11023",
+            "display_name": "Engineering",
+            "level": 0,
+            "score": 0.08904615
+          },
+          {
+            "id": "SjhDQUFEQTdF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1766051",
+            "display_name": "Lens (geology)",
+            "level": 2,
+            "score": 0.074131966
+          },
+          {
+            "id": "SkNDQkdBRkRF",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhGQ0NHOURGNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVGRUQ5OUJF",
+            "wikidata": "https://www.wikidata.org/wiki/Q1273174",
+            "display_name": "Petroleum engineering",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg3QkE4RURGQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Recent work has demonstrated that deep neural networks are vulnerable to adversarial examples---inputs that are almost indistinguishable from natural data and yet classified incorrectly by the network. In fact, some of the latest findings suggest that the existence of adversarial attacks may be an inherent weakness of deep learning models. To address this problem, we study the adversarial robustness of neural networks through the lens of robust optimization. This approach provides us with a broad and unifying view on much of the prior work on this topic. Its principled nature also enables us to identify methods for both training and attacking neural networks that are reliable and, in a certain sense, universal. In particular, they specify a concrete security guarantee that would protect against any adversary. These methods let us train networks with significantly improved resistance to a wide range of adversarial attacks. They also suggest the notion of security against a first-order adversary as a natural and broad security guarantee. We believe that robustness against such well-defined classes of adversaries is an important stepping stone towards fully resistant deep learning models. Code and pre-trained models are available at https://github.com/MadryLab/mnist_challenge and https://github.com/MadryLab/cifar10_challenge.",
+        "cite_info": {
+          "GB/T 7714": "Mądry A, Makelov A, Schmidt L, et al. Towards Deep Learning Models Resistant to Adversarial Attacks[A]. arXiv (Cornell University), 2017.",
+          "MLA": "Mądry, A, et al. \"Towards Deep Learning Models Resistant to Adversarial Attacks.\" arXiv (Cornell University) (2017).",
+          "APA": "Mądry, A., Makelov, A., Schmidt, L., Tsipras, D.,  & Vladu, A. (2017). Towards Deep Learning Models Resistant to Adversarial Attacks. arXiv (Cornell University).",
+          "BibTeX": "@article{10.48550/arxiv.1706.06083,\n  title={Towards Deep Learning Models Resistant to Adversarial Attacks},\n  author={Mądry, Aleksander and Makelov, Aleksandar and Schmidt, Ludwig and Tsipras, Dimitris and Vladu, Adrian},\n  journal={arXiv (Cornell University)},\n  pages={},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "arxiv",
+          "datacite"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDk4QkNBQUc5N0U",
+        "title": "Human-level control through deep reinforcement learning",
+        "doi": "10.1038/nature14236",
+        "display_name": "Human-level control through deep reinforcement learning",
+        "publication_year": 2015,
+        "publication_date": "2015-02-24",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1038/nature14236",
+          "pdf_url": null,
+          "source": {
+            "id": "WjhBRUVFQUQ3Rg",
+            "display_name": "Nature",
+            "issn_l": "0028-0836",
+            "issn": [
+              "0028-0836",
+              "1476-4687"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3N0ZHN0I4Qjk",
+              "display_name": "Volodymyr Mnih",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Volodymyr Mnih",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdBQjhFN0M",
+              "display_name": "Koray Kavukcuoglu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Koray Kavukcuoglu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzhFRTg5Rzc",
+              "display_name": "David Silver",
+              "orcid": "https://orcid.org/0000-0002-5197-2892"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "David Silver",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhFQjlBOUU",
+              "display_name": "Andrei A. Rusu",
+              "orcid": "https://orcid.org/0000-0001-9395-8223"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andrei A. Rusu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RDdFN0c3OTg",
+              "display_name": "Joel Veness",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Joel Veness",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzg3RkU5Rzk",
+              "display_name": "Marc G. Bellemare",
+              "orcid": "https://orcid.org/0000-0002-6096-0105"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marc G. Bellemare",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkFCRUE3Rkc",
+              "display_name": "Alex Graves",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Alex Graves",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QjhBOUE5RUM",
+              "display_name": "Martin Riedmiller",
+              "orcid": "https://orcid.org/0000-0002-8465-5690"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Martin Riedmiller",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QTlGRENDRkU",
+              "display_name": "Andreas Fidjeland",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Andreas K. Fidjeland",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEREOEZBQ0M",
+              "display_name": "Georg Ostrovski",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Georg Ostrovski",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qzc4N0c4REI",
+              "display_name": "Stig Petersen",
+              "orcid": "https://orcid.org/0000-0002-5043-2325"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Stig Petersen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEZBRkZGQ0I",
+              "display_name": "Charles Beattie",
+              "orcid": "https://orcid.org/0000-0003-1840-054X"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Charles Beattie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODk5QzdERkE",
+              "display_name": "Amir Sadik",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Amir Sadik",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OTg5OEVBRkE",
+              "display_name": "Ioannis Antonoglou",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ioannis Antonoglou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkZBRTg4R0M",
+              "display_name": "Helen King",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Helen King",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkZDQzhCRDc",
+              "display_name": "Dharshan Kumaran",
+              "orcid": "https://orcid.org/0000-0001-5995-5264"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dharshan Kumaran",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0FHRzdDQTg",
+              "display_name": "Daan Wierstra",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Daan Wierstra",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZHRkVFQTk",
+              "display_name": "Shane Legg",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shane Legg",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0NBQkc5OEE",
+              "display_name": "Demis Hassabis",
+              "orcid": "https://orcid.org/0000-0003-2812-9917"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Demis Hassabis",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google DeepMind, 5 New Street Square, London EC4A 3TW, UK."
+            ]
+          }
+        ],
+        "cited_by_count": 26756,
+        "topics": [
+          {
+            "id": "YTg3Q0Y4",
+            "display_name": "Neural dynamics and brain function",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9991,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3QkJG",
+            "display_name": "Memory and Neural Mechanisms",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9912,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          },
+          {
+            "id": "YTg3N0I5",
+            "display_name": "Neural and Behavioral Psychology Studies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9879,
+            "subfield": {
+              "display_name": "Cognitive Neuroscience",
+              "id": "ejFpbXBsc2t6LzlGN0M"
+            },
+            "field": {
+              "display_name": "Neuroscience",
+              "id": "bXBsc2t6LzlG"
+            },
+            "domain": {
+              "display_name": "Life Sciences",
+              "id": "a3Z0aHB1ei84"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkdFQ0I4RkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q830687",
+            "display_name": "Reinforcement learning",
+            "level": 2,
+            "score": 0.8512902
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7745994
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.66364443
+          },
+          {
+            "id": "SjhBRDhHRUJEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1729295",
+            "display_name": "Variety (cybernetics)",
+            "level": 2,
+            "score": 0.49360955
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.47887415
+          },
+          {
+            "id": "SjlFRUNHOUI3Rjg",
+            "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+            "display_name": "Control (management)",
+            "level": 2,
+            "score": 0.4245751
+          },
+          {
+            "id": "SjlERUQ3RUI4",
+            "wikidata": "https://www.wikidata.org/wiki/Q160402",
+            "display_name": "Perception",
+            "level": 2,
+            "score": 0.42322847
+          },
+          {
+            "id": "Sjg3RUJDRURCRA",
+            "wikidata": "https://www.wikidata.org/wiki/Q207434",
+            "display_name": "Human–computer interaction",
+            "level": 1,
+            "score": 0.41536796
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.3331061
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhER0VEN0NCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q207011",
+            "display_name": "Neuroscience",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Mnih V, Kavukcuoglu K, Silver D, et al. Human-level control through deep reinforcement learning[J]. Nature, 2015, 518(7540): 529-533.",
+          "MLA": "Mnih, V, et al. \"Human-level control through deep reinforcement learning.\" Nature 518.7540 (2015): 529-533.",
+          "APA": "Mnih, V., Kavukcuoglu, K., Silver, D., Rusu, A. A., Veness, J., Bellemare, M. G., ... & Hassabis, D. (2015). Human-level control through deep reinforcement learning. Nature, 518(7540), 529-533.",
+          "BibTeX": "@article{10.1038/nature14236,\n  title={Human-level control through deep reinforcement learning},\n  author={Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A. and Veness, Joel and Bellemare, Marc G. and Graves, Alex and Riedmiller, Martin and Fidjeland, Andreas and Ostrovski, Georg and Petersen, Stig and Beattie, Charles and Sadik, Amir and Antonoglou, Ioannis and King, Helen and Kumaran, Dharshan and Wierstra, Daan and Legg, Shane and Hassabis, Demis},\n  journal={Nature},\n  volume={518},\n  issue={7540},\n  pages={529--533},\n  year={2015},\n}"
+        },
+        "biblio": {
+          "volume": "518",
+          "issue": "7540",
+          "first_page": "529",
+          "last_page": "533"
+        },
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "referenced_works_count": 38
+      },
+      {
+        "id": "ZEE4QjdGQ0JCQUU",
+        "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+        "doi": "10.1186/s40537-021-00444-8",
+        "display_name": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+        "publication_year": 2021,
+        "publication_date": "2021-03-31",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1186/s40537-021-00444-8",
+          "pdf_url": "https://journalofbigdata.springeropen.com/counter/pdf/10.1186/s40537-021-00444-8",
+          "source": {
+            "id": "WjlFQUVHQ0M3Rzg",
+            "display_name": "Journal Of Big Data",
+            "issn_l": "2196-1115",
+            "issn": [
+              "2196-1115"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://journalofbigdata.springeropen.com/counter/pdf/10.1186/s40537-021-00444-8",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlGRkdHREc",
+              "display_name": "Laith Alzubaidi",
+              "orcid": "https://orcid.org/0000-0002-7296-5413"
+            },
+            "institutions": [
+              {
+                "id": "UDhEN0dHQUc4OA",
+                "display_name": "Queensland University of Technology",
+                "ror": "https://ror.org/03pnv4752",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhEN0dHQUc4OA"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Laith Alzubaidi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, Queensland University of Technology, Brisbane, QLD, 4000, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhHRUc5OUI",
+              "display_name": "Jinglan Zhang",
+              "orcid": "https://orcid.org/0000-0001-6459-2963"
+            },
+            "institutions": [
+              {
+                "id": "UDhEN0dHQUc4OA",
+                "display_name": "Queensland University of Technology",
+                "ror": "https://ror.org/03pnv4752",
+                "country_code": "AU",
+                "type": "funder",
+                "lineage": [
+                  "UDhEN0dHQUc4OA"
+                ]
+              }
+            ],
+            "countries": [
+              "AU"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jinglan Zhang",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Computer Science, Queensland University of Technology, Brisbane, QLD, 4000, Australia"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEQ4Q0FFOTg",
+              "display_name": "Amjad J. Humaidi",
+              "orcid": "https://orcid.org/0000-0002-9071-1329"
+            },
+            "institutions": [
+              {
+                "id": "UDhFODlDREJGRQ",
+                "display_name": "University of Technology - Iraq",
+                "ror": "https://ror.org/01w1ehb86",
+                "country_code": "IQ",
+                "type": "funder",
+                "lineage": [
+                  "UDhFODlDREJGRQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Amjad J. Humaidi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Control and Systems Engineering Department, University of Technology, Baghdad, 10001, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QzlCRThER0Q",
+              "display_name": "Ayad Q. Al-Dujaili",
+              "orcid": "https://orcid.org/0000-0002-1126-3290"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEM3RUY",
+                "display_name": "Middle Technical University",
+                "ror": "https://ror.org/02fvkg758",
+                "country_code": "IQ",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4OEM3RUY"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ayad Al-Dujaili",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Electrical Engineering Technical College, Middle Technical University, Baghdad, 10001, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzhCQTdBQ0Q",
+              "display_name": "Ye Duan",
+              "orcid": "https://orcid.org/0000-0002-1166-7703"
+            },
+            "institutions": [
+              {
+                "id": "UEVERkFDRDhC",
+                "display_name": "University of Missouri",
+                "ror": "https://ror.org/02ymw8z06",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVERkFDRDhC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ye Duan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Electrical Engineering & Computer Science, University of Missouri, Columbia, MO, 65211, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3N0ZDQUJCRkc",
+              "display_name": "Omran Al-Shamma",
+              "orcid": "https://orcid.org/0000-0001-5930-6176"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4OEc5Q0U",
+                "display_name": "University of Information Technology and Communications",
+                "ror": "https://ror.org/028h0pd91",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UEI5ODc4OEc5Q0U"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Omran Al-Shamma",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "AlNidhal Campus, University of Information Technology & Communications, Baghdad, 10001, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODdFRENGREM",
+              "display_name": "José Santamaría",
+              "orcid": "https://orcid.org/0000-0002-2022-6838"
+            },
+            "institutions": [
+              {
+                "id": "UDhHOEI5N0JHOA",
+                "display_name": "Universidad de Jaén",
+                "ror": "https://ror.org/0122p5f64",
+                "country_code": "ES",
+                "type": "funder",
+                "lineage": [
+                  "UDhHOEI5N0JHOA"
+                ]
+              }
+            ],
+            "countries": [
+              "ES"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "J. Santamaría",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science, University of Jaén, 23071, Jaén, Spain"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RzdHRERHR0U",
+              "display_name": "Mohammed A. Fadhel",
+              "orcid": "https://orcid.org/0000-0001-9877-049X"
+            },
+            "institutions": [
+              {
+                "id": "UDk3OUVBQzg5QQ",
+                "display_name": "Thi Qar University",
+                "ror": "https://ror.org/02ypa8k59",
+                "country_code": "IQ",
+                "type": "education",
+                "lineage": [
+                  "UDk3OUVBQzg5QQ"
+                ]
+              }
+            ],
+            "countries": [
+              "IQ"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mohammed A. Fadhel",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "College of Computer Science and Information Technology, University of Sumer, Thi Qar, 64005, Iraq"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QURDQUQ3Qjk",
+              "display_name": "Muthana Al‐Amidie",
+              "orcid": "https://orcid.org/0000-0002-8116-1871"
+            },
+            "institutions": [
+              {
+                "id": "UEVERkFDRDhC",
+                "display_name": "University of Missouri",
+                "ror": "https://ror.org/02ymw8z06",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEVERkFDRDhC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Muthana Al-Amidie",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Faculty of Electrical Engineering & Computer Science, University of Missouri, Columbia, MO, 65211, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0c5RERGRjg",
+              "display_name": "Laith Farhan",
+              "orcid": "https://orcid.org/0000-0001-8256-7323"
+            },
+            "institutions": [
+              {
+                "id": "UDg4R0ZBQUZH",
+                "display_name": "Manchester Metropolitan University",
+                "ror": "https://ror.org/02hstj355",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UDg4R0ZBQUZH"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Laith Farhan",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Engineering, Manchester Metropolitan University, Manchester, M1 5GD, UK"
+            ]
+          }
+        ],
+        "cited_by_count": 5689,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9984,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RUVD",
+            "display_name": "COVID-19 diagnosis using AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9983,
+            "subfield": {
+              "display_name": "Radiology, Nuclear Medicine and Imaging",
+              "id": "ejFpbXBsc2t6LzlFQjg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg4Qzg5",
+            "display_name": "Anomaly Detection Techniques and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.997,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.81889224
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.7149687
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.6821713
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.64070153
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.50752056
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.48254627
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.42905414
+          },
+          {
+            "id": "SjlGRThHN0dG",
+            "wikidata": "https://www.wikidata.org/wiki/Q44946",
+            "display_name": "Point (geometry)",
+            "level": 2,
+            "score": 0.42275575
+          },
+          {
+            "id": "SjhEQzdEQkZCNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q1321061",
+            "display_name": "Matching (statistics)",
+            "level": 2,
+            "score": 0.422419
+          },
+          {
+            "id": "Sjg3Q0VHQ0RHRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q12483",
+            "display_name": "Statistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjlDOUI3ODc",
+            "wikidata": "https://www.wikidata.org/wiki/Q8087",
+            "display_name": "Geometry",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "In the last few years, the deep learning (DL) computing paradigm has been deemed the Gold Standard in the machine learning (ML) community. Moreover, it has gradually become the most widely used computational approach in the field of ML, thus achieving outstanding results on several complex cognitive tasks, matching or even beating those provided by human performance. One of the benefits of DL is the ability to learn massive amounts of data. The DL field has grown fast in the last few years and it has been extensively used to successfully address a wide range of traditional applications. More importantly, DL has outperformed well-known ML techniques in many domains, e.g., cybersecurity, natural language processing, bioinformatics, robotics and control, and medical information processing, among many others. Despite it has been contributed several works reviewing the State-of-the-Art on DL, all of them only tackled one aspect of the DL, which leads to an overall lack of knowledge about it. Therefore, in this contribution, we propose using a more holistic approach in order to provide a more suitable starting point from which to develop a full understanding of DL. Specifically, this review attempts to provide a more comprehensive survey of the most important aspects of DL and including those enhancements recently added to the field. In particular, this paper outlines the importance of DL, presents the types of DL techniques and networks. It then presents convolutional neural networks (CNNs) which the most utilized DL network type and describes the development of CNNs architectures together with their main features, e.g., starting with the AlexNet network and closing with the High-Resolution network (HR.Net). Finally, we further present the challenges and suggested solutions to help researchers understand the existing research gaps. It is followed by a list of the major DL applications. Computational tools including FPGA, GPU, and CPU are summarized along with a description of their influence on DL. The paper ends with the evolution matrix, benchmark datasets, and summary and conclusion.",
+        "cite_info": {
+          "GB/T 7714": "Alzubaidi L, Zhang J, Humaidi A J, et al. Review of deep learning: concepts, CNN architectures, challenges, applications, future directions[J]. Journal Of Big Data, 2021, 8(1).",
+          "MLA": "Alzubaidi, L, et al. \"Review of deep learning: concepts, CNN architectures, challenges, applications, future directions.\" Journal Of Big Data 8.1 (2021).",
+          "APA": "Alzubaidi, L., Zhang, J., Humaidi, A. J., Al-Dujaili, A. Q., Duan, Y., Al-Shamma, O., ... & Farhan, L. (2021). Review of deep learning: concepts, CNN architectures, challenges, applications, future directions. Journal Of Big Data, 8(1).",
+          "BibTeX": "@article{10.1186/s40537-021-00444-8,\n  title={Review of deep learning: concepts, CNN architectures, challenges, applications, future directions},\n  author={Alzubaidi, Laith and Zhang, Jinglan and Humaidi, Amjad J. and Al-Dujaili, Ayad Q. and Duan, Ye and Al-Shamma, Omran and Santamaría, José and Fadhel, Mohammed A. and Al‐Amidie, Muthana and Farhan, Laith},\n  journal={Journal Of Big Data},\n  volume={8},\n  issue={1},\n  pages={},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "8",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj",
+          "pubmed"
+        ],
+        "referenced_works_count": 338
+      },
+      {
+        "id": "ZEE4QkRBRERCRkM",
+        "title": "A review on the attention mechanism of deep learning",
+        "doi": "10.1016/j.neucom.2021.03.091",
+        "display_name": "A review on the attention mechanism of deep learning",
+        "publication_year": 2021,
+        "publication_date": "2021-04-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.neucom.2021.03.091",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJDREdBRjc5",
+            "display_name": "Neurocomputing",
+            "issn_l": "0925-2312",
+            "issn": [
+              "0925-2312",
+              "1872-8286"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOTdHRzc",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "V0JBODdBOTdHRzc"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkY5R0ZGRUM",
+              "display_name": "Zhaoyang Niu",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UENHNzlGRzdB",
+                "display_name": "Ocean University of China",
+                "ror": "https://ror.org/04rdtx186",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UENHNzlGRzdB"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Zhaoyang Niu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Technology, Ocean University of China, Qingdao 266100, China"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3QkRFOUZCQTk",
+              "display_name": "Guoqiang Zhong",
+              "orcid": "https://orcid.org/0000-0002-2952-6642"
+            },
+            "institutions": [
+              {
+                "id": "UENHNzlGRzdB",
+                "display_name": "Ocean University of China",
+                "ror": "https://ror.org/04rdtx186",
+                "country_code": "CN",
+                "type": "funder",
+                "lineage": [
+                  "UENHNzlGRzdB"
+                ]
+              }
+            ],
+            "countries": [
+              "CN"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Guoqiang Zhong",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Technology, Ocean University of China, Qingdao 266100, China"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3N0RDRjdCOUE",
+              "display_name": "Hui Yu",
+              "orcid": "https://orcid.org/0000-0002-7655-9228"
+            },
+            "institutions": [
+              {
+                "id": "UERBN0U5N0dC",
+                "display_name": "University of Portsmouth",
+                "ror": "https://ror.org/03ykbk197",
+                "country_code": "GB",
+                "type": "funder",
+                "lineage": [
+                  "UERBN0U5N0dC"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Hui Yu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "School of Creative Technologies, University of Portsmouth, Portsmouth PO1 2DJ, UK"
+            ]
+          }
+        ],
+        "cited_by_count": 2459,
+        "topics": [
+          {
+            "id": "YTg3N0FE",
+            "display_name": "Advanced Neural Network Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9984,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4RDdD",
+            "display_name": "Visual Attention and Saliency Detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9912,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9876,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Interpretability",
+            "id": "cmw1M3Z5a3ovcHUwbHl3eWwwaGlwc3AwNQ",
+            "keyword": null,
+            "score": 0.8813372
+          },
+          {
+            "display_name": "Representation",
+            "id": "cmw1M3Z5a3oveWx3eWx6bHUwaDBwdnU",
+            "keyword": null,
+            "score": 0.584402
+          },
+          {
+            "display_name": "Feature (linguistics)",
+            "id": "cmw1M3Z5a3ovbWxoMDF5bA",
+            "keyword": null,
+            "score": 0.45263138
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.413112
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFRjg3REVBRUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q17027399",
+            "display_name": "Interpretability",
+            "level": 2,
+            "score": 0.8813372
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.7943697
+          },
+          {
+            "id": "SkZHRDg4QkND",
+            "wikidata": "https://www.wikidata.org/wiki/Q6804646",
+            "display_name": "Mechanism (biology)",
+            "level": 2,
+            "score": 0.76536703
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.69603926
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.6634403
+          },
+          {
+            "id": "SjlFRURBQ0dBRDk",
+            "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+            "display_name": "Representation (politics)",
+            "level": 3,
+            "score": 0.584402
+          },
+          {
+            "id": "SjhHOTk3R0Q5RA",
+            "wikidata": "https://www.wikidata.org/wiki/Q190909",
+            "display_name": "Focus (optics)",
+            "level": 2,
+            "score": 0.5027771
+          },
+          {
+            "id": "SkdEQzlEOUE",
+            "wikidata": "https://www.wikidata.org/wiki/Q190109",
+            "display_name": "Field (mathematics)",
+            "level": 2,
+            "score": 0.5019021
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.4649998
+          },
+          {
+            "id": "SjlFRURCNzg4RUY",
+            "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+            "display_name": "Feature (linguistics)",
+            "level": 2,
+            "score": 0.45263138
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.413112
+          },
+          {
+            "id": "SjhGRjhCRUZHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q147638",
+            "display_name": "Cognitive science",
+            "level": 1,
+            "score": 0.39170972
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.06939271
+          },
+          {
+            "id": "SjhBRkZGQ0REOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q5891",
+            "display_name": "Philosophy",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkI4RkdDOTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q8162",
+            "display_name": "Linguistics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg5N0REQ0ZBNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q14620",
+            "display_name": "Optics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEJFOUU5Rg",
+            "wikidata": "https://www.wikidata.org/wiki/Q9471",
+            "display_name": "Epistemology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkdCRDlDRUNG",
+            "wikidata": "https://www.wikidata.org/wiki/Q7163",
+            "display_name": "Politics",
+            "level": 2,
+            "score": 0.0
+          },
+          {
+            "id": "SjhFRUJCQkJD",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "Sjk3OUJCQkNGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q837863",
+            "display_name": "Pure mathematics",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhHR0NBRzlCOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Niu Z, Zhong G, Yu H. A review on the attention mechanism of deep learning[J]. Neurocomputing, 2021, 452: 48-62.",
+          "MLA": "Niu, Z, Guoqiang Zhong, and Hui Yu. \"A review on the attention mechanism of deep learning.\" Neurocomputing 452 (2021): 48-62.",
+          "APA": "Niu, Z., Zhong, G.,  & Yu, H. (2021). A review on the attention mechanism of deep learning. Neurocomputing, 452, 48-62.",
+          "BibTeX": "@article{10.1016/j.neucom.2021.03.091,\n  title={A review on the attention mechanism of deep learning},\n  author={Niu, Zhaoyang and Zhong, Guoqiang and Yu, Hui},\n  journal={Neurocomputing},\n  volume={452},\n  pages={48--62},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "452",
+          "issue": null,
+          "first_page": "48",
+          "last_page": "62"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 143
+      },
+      {
+        "id": "ZDlFQzlGQkdHN0Q",
+        "title": "Deep learning with coherent nanophotonic circuits",
+        "doi": "10.1038/nphoton.2017.93",
+        "display_name": "Deep learning with coherent nanophotonic circuits",
+        "publication_year": 2017,
+        "publication_date": "2017-06-12",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1038/nphoton.2017.93",
+          "pdf_url": null,
+          "source": {
+            "id": "Wjg5N0FHOTk4Qw",
+            "display_name": "Nature Photonics",
+            "issn_l": "1749-4885",
+            "issn": [
+              "1749-4885",
+              "1749-4893"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "http://arxiv.org/pdf/1610.02365",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM4NzlGOUdGQUQ",
+              "display_name": "Yichen Shen",
+              "orcid": "https://orcid.org/0000-0003-3800-2143"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Yichen Shen",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzlHRUZGREQ",
+              "display_name": "Nicholas C. Harris",
+              "orcid": "https://orcid.org/0000-0003-3009-563X"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nicholas C. Harris",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUY4OEJFQjc",
+              "display_name": "Scott A. Skirlo",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Scott Skirlo",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0RER0ZGRDc",
+              "display_name": "Mihika Prabhu",
+              "orcid": "https://orcid.org/0000-0003-1367-4509"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Mihika Prabhu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4N0dGRUVFQUI",
+              "display_name": "Tom Baehr‐Jones",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Tom Baehr-Jones",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Elenion, 171 Madison Avenue, Suite 1100, New York, 10016, New York, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OERBODhHREY",
+              "display_name": "Michael Hochberg",
+              "orcid": null
+            },
+            "institutions": [],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Michael Hochberg",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Elenion, 171 Madison Avenue, Suite 1100, New York, 10016, New York, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM4NzdCOUVFODc",
+              "display_name": "Xin Sun",
+              "orcid": "https://orcid.org/0000-0001-8922-6361"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Xin Sun",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Mathematics, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjdDRkFBOEM",
+              "display_name": "Shijie Zhao",
+              "orcid": "https://orcid.org/0000-0001-9102-5294"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Shijie Zhao",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Department of Biology, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3OEdGRDlDOUc",
+              "display_name": "Hugo Larochelle",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhBQzg4RUY3RQ",
+                "display_name": "Université de Sherbrooke",
+                "ror": "https://ror.org/00kybxq39",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhBQzg4RUY3RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Hugo Larochelle",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Université de Sherbrooke, Administration, 2500 Boulevard de l'Université, Sherbrooke, J1K 2R1, Quebec, Canada"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Qkc4OTdDQUE",
+              "display_name": "Dirk Englund",
+              "orcid": "https://orcid.org/0000-0002-1043-3489"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Dirk Englund",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3RDdCOURGRUM",
+              "display_name": "Marin Soljačić",
+              "orcid": "https://orcid.org/0000-0002-7184-5831"
+            },
+            "institutions": [
+              {
+                "id": "UERBR0RENzdF",
+                "display_name": "Massachusetts Institute of Technology",
+                "ror": "https://ror.org/042nb2s44",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBR0RENzdF"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Marin Soljačić",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, 02139, Massachusetts, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 2638,
+        "topics": [
+          {
+            "id": "YTg5RDg4",
+            "display_name": "Neural Networks and Reservoir Computing",
+            "count": 0,
+            "value": 0.0,
+            "score": 1.0,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUdH",
+            "display_name": "Photonic and Optical Devices",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9996,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3OUE5",
+            "display_name": "Optical Network Technologies",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9993,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Nanophotonics",
+            "id": "cmw1M3Z5a3ovdWh1dndvdjB2dXBqeg",
+            "keyword": null,
+            "score": 0.7570432
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SjlFOUZHRTc5",
+            "wikidata": "https://www.wikidata.org/wiki/Q2475861",
+            "display_name": "Nanophotonics",
+            "level": 2,
+            "score": 0.7570432
+          },
+          {
+            "id": "SjhBQjhCREFBRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q1815901",
+            "display_name": "Electronic circuit",
+            "level": 2,
+            "score": 0.56239927
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.46721852
+          },
+          {
+            "id": "SkJHN0I3RjhF",
+            "wikidata": "https://www.wikidata.org/wiki/Q193091",
+            "display_name": "Optoelectronics",
+            "level": 1,
+            "score": 0.36253428
+          },
+          {
+            "id": "Sjg5OEFBOUdEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q413",
+            "display_name": "Physics",
+            "level": 0,
+            "score": 0.33130902
+          },
+          {
+            "id": "SkQ5Qzk3REFE",
+            "wikidata": "https://www.wikidata.org/wiki/Q944",
+            "display_name": "Quantum mechanics",
+            "level": 1,
+            "score": 0.08827722
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Shen Y, Harris N C, Skirlo S A, et al. Deep learning with coherent nanophotonic circuits[J]. Nature Photonics, 2017, 11(7): 441-446.",
+          "MLA": "Shen, Y, et al. \"Deep learning with coherent nanophotonic circuits.\" Nature Photonics 11.7 (2017): 441-446.",
+          "APA": "Shen, Y., Harris, N. C., Skirlo, S. A., Prabhu, M., Baehr‐Jones, T., Hochberg, M., ... & Soljačić, M. (2017). Deep learning with coherent nanophotonic circuits. Nature Photonics, 11(7), 441-446.",
+          "BibTeX": "@article{10.1038/nphoton.2017.93,\n  title={Deep learning with coherent nanophotonic circuits},\n  author={Shen, Yichen and Harris, Nicholas C. and Skirlo, Scott A. and Prabhu, Mihika and Baehr‐Jones, Tom and Hochberg, Michael and Sun, Xin and Zhao, Shijie and Larochelle, Hugo and Englund, Dirk and Soljačić, Marin},\n  journal={Nature Photonics},\n  volume={11},\n  issue={7},\n  pages={441--446},\n  year={2017},\n}"
+        },
+        "biblio": {
+          "volume": "11",
+          "issue": "7",
+          "first_page": "441",
+          "last_page": "446"
+        },
+        "indexed_in": [
+          "arxiv",
+          "crossref",
+          "datacite"
+        ],
+        "referenced_works_count": 57
+      },
+      {
+        "id": "ZEE4RURFN0U4Q0U",
+        "title": "Deep learning for AI",
+        "doi": "10.1145/3448250",
+        "display_name": "Deep learning for AI",
+        "publication_year": 2021,
+        "publication_date": "2021-06-21",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1145/3448250",
+          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3448250",
+          "source": {
+            "id": "Wjg3QUJGOUZBRg",
+            "display_name": "Communications of the ACM",
+            "issn_l": "0001-0782",
+            "issn": [
+              "0001-0782",
+              "1557-7317"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdFR0Y",
+            "host_organization_name": "Association for Computing Machinery",
+            "host_organization_lineage": [
+              "V0JBODdBOEdFR0Y"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Computing Machinery"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "bronze",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3448250",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RkQ4R0Y5RDk",
+              "display_name": "Yoshua Bengio",
+              "orcid": "https://orcid.org/0000-0002-9322-3515"
+            },
+            "institutions": [
+              {
+                "id": "UEU3R0E4R0RE",
+                "display_name": "Université de Montréal",
+                "ror": "https://ror.org/0161xgx34",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UEU3R0E4R0RE"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yoshua Bengio",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Université de Montréal"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Nzg5OURHRTc",
+              "display_name": "Yann LeCun",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UENFOTdER0VC",
+                "display_name": "New York University",
+                "ror": "https://ror.org/0190ak572",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UENFOTdER0VC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yann Lecun",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "New York University"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM4N0Y3R0FHREE",
+              "display_name": "Geoffrey E. Hinton",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDhGQzlEOEVDNw",
+                "display_name": "University of Toronto",
+                "ror": "https://ror.org/03dbr7087",
+                "country_code": "CA",
+                "type": "funder",
+                "lineage": [
+                  "UDhGQzlEOEVDNw"
+                ]
+              }
+            ],
+            "countries": [
+              "CA"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Geoffrey Hinton",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "University of Toronto, Canada"
+            ]
+          }
+        ],
+        "cited_by_count": 506,
+        "topics": [
+          {
+            "id": "YTg4QTdF",
+            "display_name": "Domain Adaptation and Few-Shot Learning",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.999,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3NzlG",
+            "display_name": "Topic Modeling",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9982,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg3RUVD",
+            "display_name": "Generative Adversarial Networks and Image Synthesis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9968,
+            "subfield": {
+              "display_name": "Computer Vision and Pattern Recognition",
+              "id": "ejFpbXBsc2t6LzhFN0U"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.78011036
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.65163696
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.51247483
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.44747987
+          },
+          {
+            "id": "Sjk3QkE5OEJCRQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q30642",
+            "display_name": "Natural language processing",
+            "level": 1,
+            "score": 0.41660517
+          },
+          {
+            "id": "SjhGRjhCRUZHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q147638",
+            "display_name": "Cognitive science",
+            "level": 1,
+            "score": 0.38342687
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.33475953
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.11365652
+          }
+        ],
+        "abstract": "How can neural networks learn the rich internal representations required for difficult tasks such as recognizing objects or understanding language?",
+        "cite_info": {
+          "GB/T 7714": "Bengio Y, LeCun Y, Hinton G E. Deep learning for AI[J]. Communications of the ACM, 2021, 64(7): 58-65.",
+          "MLA": "Bengio, Y, Yann LeCun, and Geoffrey E. Hinton. \"Deep learning for AI.\" Communications of the ACM 64.7 (2021): 58-65.",
+          "APA": "Bengio, Y., LeCun, Y.,  & Hinton, G. E. (2021). Deep learning for AI. Communications of the ACM, 64(7), 58-65.",
+          "BibTeX": "@article{10.1145/3448250,\n  title={Deep learning for AI},\n  author={Bengio, Yoshua and LeCun, Yann and Hinton, Geoffrey E.},\n  journal={Communications of the ACM},\n  volume={64},\n  issue={7},\n  pages={58--65},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "64",
+          "issue": "7",
+          "first_page": "58",
+          "last_page": "65"
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 92
+      },
+      {
+        "id": "ZDlGR0RDQ0RBQkI",
+        "title": "Neural Networks and Deep Learning",
+        "doi": "10.1007/978-3-319-94463-0",
+        "display_name": "Neural Networks and Deep Learning",
+        "publication_year": 2018,
+        "publication_date": "2018-01-01",
+        "primary_location": {
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1007/978-3-319-94463-0",
+          "pdf_url": null,
+          "source": {
+            "id": "WkJBN0RCREFHQUU",
+            "display_name": "Springer eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "host_organization": "V0JBODdBOEdHREM",
+            "host_organization_name": "Springer Nature",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false
+        },
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OUY3RkdDQjk",
+              "display_name": "Charų C. Aggarwal",
+              "orcid": "https://orcid.org/0000-0003-2579-7581"
+            },
+            "institutions": [
+              {
+                "id": "UDhBQjhCODk5OUU",
+                "display_name": "IBM (United States)",
+                "ror": "https://ror.org/05hh8d621",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDhBQjhCODk5OUU"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Charu C. Aggarwal",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "IBM T. J. Watson Research Center, International Business Machines, Yorktown Heights, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 2369,
+        "topics": [
+          {
+            "id": "YTg3QTk3",
+            "display_name": "Neural Networks and Applications",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.064,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThCQkU3",
+            "display_name": "Advanced Data Processing Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.0485,
+            "subfield": {
+              "display_name": "Control and Systems Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0U"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.5589372
+          }
+        ],
+        "concepts": [
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.68543994
+          },
+          {
+            "id": "SkM3REJCRjdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q192776",
+            "display_name": "Artificial neural network",
+            "level": 2,
+            "score": 0.6796307
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.5589372
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.54863876
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.546476
+          },
+          {
+            "id": "SjhGRjhCRUZHOA",
+            "wikidata": "https://www.wikidata.org/wiki/Q147638",
+            "display_name": "Cognitive science",
+            "level": 1,
+            "score": 0.4479522
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.26138747
+          }
+        ],
+        "abstract": "",
+        "cite_info": {
+          "GB/T 7714": "Aggarwal C C. Neural Networks and Deep Learning[M]. Springer eBooks, 2018.",
+          "MLA": "Aggarwal, C C. \"Neural Networks and Deep Learning.\" Springer eBooks (2018).",
+          "APA": "Aggarwal, C. C. (2018). Neural Networks and Deep Learning. Springer eBooks.",
+          "BibTeX": "@article{10.1007/978-3-319-94463-0,\n  title={Neural Networks and Deep Learning},\n  author={Aggarwal, Charų C.},\n  journal={Springer eBooks},\n  pages={},\n  year={2018},\n}"
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 0
+      },
+      {
+        "id": "ZDlHQURDN0E3OUU",
+        "title": "Survey on deep learning with class imbalance",
+        "doi": "10.1186/s40537-019-0192-5",
+        "display_name": "Survey on deep learning with class imbalance",
+        "publication_year": 2019,
+        "publication_date": "2019-03-19",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1186/s40537-019-0192-5",
+          "pdf_url": "https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-019-0192-5",
+          "source": {
+            "id": "WjlFQUVHQ0M3Rzg",
+            "display_name": "Journal Of Big Data",
+            "issn_l": "2196-1115",
+            "issn": [
+              "2196-1115"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdHNzc",
+            "host_organization_name": "Springer Science+Business Media",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHREM",
+              "V0JBODdBOEdHNzc"
+            ],
+            "host_organization_lineage_names": [
+              "Springer Nature",
+              "Springer Science+Business Media"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-019-0192-5",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3OEZGRUM5Q0E",
+              "display_name": "Justin Johnson",
+              "orcid": "https://orcid.org/0000-0003-3511-0624"
+            },
+            "institutions": [
+              {
+                "id": "UERBRUU5RUFH",
+                "display_name": "Florida Atlantic University",
+                "ror": "https://ror.org/05p8w6387",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBRUU5RUFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Justin M. Johnson",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Florida Atlantic University, 777 Glades Road, Boca Raton, FL, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Rkc4RTdDRDk",
+              "display_name": "Taghi M. Khoshgoftaar",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UERBRUU5RUFH",
+                "display_name": "Florida Atlantic University",
+                "ror": "https://ror.org/05p8w6387",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UERBRUU5RUFH"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Taghi M. Khoshgoftaar",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Florida Atlantic University, 777 Glades Road, Boca Raton, FL, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 2346,
+        "topics": [
+          {
+            "id": "YTg4REM5",
+            "display_name": "Imbalanced Data Classification Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9998,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YThBQjlH",
+            "display_name": "Electricity Theft Detection Techniques",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9889,
+            "subfield": {
+              "display_name": "Electrical and Electronic Engineering",
+              "id": "ejFpbXBsc2t6Lzk5N0Y"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          },
+          {
+            "id": "YTg5RTdF",
+            "display_name": "Vehicle License Plate Recognition",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9868,
+            "subfield": {
+              "display_name": "Media Technology",
+              "id": "ejFpbXBsc2t6Lzk5OEI"
+            },
+            "field": {
+              "display_name": "Engineering",
+              "id": "bXBsc2t6Lzk5"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "display_name": "Popularity",
+            "id": "cmw1M3Z5a3ovd3Z3MXNoeXAwNQ",
+            "keyword": null,
+            "score": 0.5728483
+          },
+          {
+            "display_name": "Deep Neural Networks",
+            "id": "cmw1M3Z5a3ova2xsdy11bDF5aHMtdWwwM3Z5cno",
+            "keyword": null,
+            "score": 0.43410164
+          }
+        ],
+        "concepts": [
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.80904126
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.79973453
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.77420753
+          },
+          {
+            "id": "Sjg4R0ZDRTdGOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2539",
+            "display_name": "Machine learning",
+            "level": 1,
+            "score": 0.74112564
+          },
+          {
+            "id": "SjlFRUU5ODlBRDg",
+            "wikidata": "https://www.wikidata.org/wiki/Q5127848",
+            "display_name": "Class (philosophy)",
+            "level": 2,
+            "score": 0.6482224
+          },
+          {
+            "id": "SjlFRjdDRkRHRTc",
+            "wikidata": "https://www.wikidata.org/wiki/Q1357284",
+            "display_name": "Popularity",
+            "level": 2,
+            "score": 0.5728483
+          },
+          {
+            "id": "SkVDREZCRUFD",
+            "wikidata": "https://www.wikidata.org/wiki/Q858810",
+            "display_name": "Big data",
+            "level": 2,
+            "score": 0.50829357
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.47979572
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.47453606
+          },
+          {
+            "id": "SjhFRThCRkE4Qg",
+            "wikidata": "https://www.wikidata.org/wiki/Q170084",
+            "display_name": "Generalization",
+            "level": 2,
+            "score": 0.4342823
+          },
+          {
+            "id": "SjlHRkJGQjk5QkU",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep neural networks",
+            "level": 3,
+            "score": 0.43410164
+          },
+          {
+            "id": "Sjg5Qjg3OEFCRg",
+            "wikidata": "https://www.wikidata.org/wiki/Q172491",
+            "display_name": "Data mining",
+            "level": 1,
+            "score": 0.19766018
+          },
+          {
+            "id": "SkFBRzlBQ0JF",
+            "wikidata": "https://www.wikidata.org/wiki/Q395",
+            "display_name": "Mathematics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SjhDRUJCR0RF",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFRjdDODlB",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhBQkE3REFFOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q7754",
+            "display_name": "Mathematical analysis",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "The purpose of this study is to examine existing deep learning techniques for addressing class imbalanced data. Effective classification with imbalanced data is an important area of research, as high class imbalance is naturally inherent in many real-world applications, e.g., fraud detection and cancer detection. Moreover, highly imbalanced data poses added difficulty, as most learners will exhibit bias towards the majority class, and in extreme cases, may ignore the minority class altogether. Class imbalance has been studied thoroughly over the last two decades using traditional machine learning models, i.e. non-deep learning. Despite recent advances in deep learning, along with its increasing popularity, very little empirical work in the area of deep learning with class imbalance exists. Having achieved record-breaking performance results in several complex domains, investigating the use of deep neural networks for problems containing high levels of class imbalance is of great interest. Available studies regarding class imbalance and deep learning are surveyed in order to better understand the efficacy of deep learning when applied to class imbalanced data. This survey discusses the implementation details and experimental results for each study, and offers additional insight into their strengths and weaknesses. Several areas of focus include: data complexity, architectures tested, performance interpretation, ease of use, big data application, and generalization to other domains. We have found that research in this area is very limited, that most existing work focuses on computer vision tasks with convolutional neural networks, and that the effects of big data are rarely considered. Several traditional methods for class imbalance, e.g. data sampling and cost-sensitive learning, prove to be applicable in deep learning, while more advanced methods that exploit neural network feature learning abilities show promising results. The survey concludes with a discussion that highlights various gaps in deep learning from class imbalanced data for the purpose of guiding future research.",
+        "cite_info": {
+          "GB/T 7714": "Johnson J, Khoshgoftaar T M. Survey on deep learning with class imbalance[J]. Journal Of Big Data, 2019, 6(1).",
+          "MLA": "Johnson, J, and Taghi M. Khoshgoftaar. \"Survey on deep learning with class imbalance.\" Journal Of Big Data 6.1 (2019).",
+          "APA": "Johnson, J.,  & Khoshgoftaar, T. M. (2019). Survey on deep learning with class imbalance. Journal Of Big Data, 6(1).",
+          "BibTeX": "@article{10.1186/s40537-019-0192-5,\n  title={Survey on deep learning with class imbalance},\n  author={Johnson, Justin and Khoshgoftaar, Taghi M.},\n  journal={Journal Of Big Data},\n  volume={6},\n  issue={1},\n  pages={},\n  year={2019},\n}"
+        },
+        "biblio": {
+          "volume": "6",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref"
+        ],
+        "referenced_works_count": 116
+      },
+      {
+        "id": "ZEE4OTdGR0I4Qzg",
+        "title": "Deep learning-enabled medical computer vision",
+        "doi": "10.1038/s41746-020-00376-2",
+        "display_name": "Deep learning-enabled medical computer vision",
+        "publication_year": 2021,
+        "publication_date": "2021-01-08",
+        "primary_location": {
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1038/s41746-020-00376-2",
+          "pdf_url": "https://www.nature.com/articles/s41746-020-00376-2.pdf",
+          "source": {
+            "id": "WkI5ODc4R0NCQTg",
+            "display_name": "npj Digital Medicine",
+            "issn_l": "2398-6352",
+            "issn": [
+              "2398-6352"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "host_organization": "V0JBODdBOEdHN0Y",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "V0JBODdBOEdHN0Y",
+              "V0JBODdBOEdHREM"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true
+        },
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "gold",
+          "oa_url": "https://www.nature.com/articles/s41746-020-00376-2.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "SEM3RTc3OENFQkE",
+              "display_name": "Andre Esteva",
+              "orcid": "https://orcid.org/0000-0003-1937-9682"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4Q0M5REY",
+                "display_name": "Salesforce (United States)",
+                "ror": "https://ror.org/057315g56",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4Q0M5REY"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": true,
+            "raw_author_name": "Andre Esteva",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Salesforce AI Research, San Francisco, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RTdBREQ3Qjk",
+              "display_name": "Katherine Chou",
+              "orcid": "https://orcid.org/0000-0002-0318-7857"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Katherine Chou",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Research, Mountain View, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhDODhGN0E",
+              "display_name": "Serena Yeung",
+              "orcid": "https://orcid.org/0000-0003-0529-0628"
+            },
+            "institutions": [
+              {
+                "id": "UEdFNzhGNzdC",
+                "display_name": "Stanford University",
+                "ror": "https://ror.org/00f54p054",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdFNzhGNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Serena Yeung",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Stanford University, Stanford, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RjhCRUdHQUU",
+              "display_name": "Nikhil Naik",
+              "orcid": "https://orcid.org/0000-0002-5191-2726"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4Q0M5REY",
+                "display_name": "Salesforce (United States)",
+                "ror": "https://ror.org/057315g56",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4Q0M5REY"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Nikhil Naik",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Salesforce AI Research, San Francisco, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkFFR0Q5Nzg",
+              "display_name": "Ali Madani",
+              "orcid": "https://orcid.org/0000-0002-3092-1295"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4Q0M5REY",
+                "display_name": "Salesforce (United States)",
+                "ror": "https://ror.org/057315g56",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4Q0M5REY"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ali Madani",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Salesforce AI Research, San Francisco, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3Q0REREY3RUE",
+              "display_name": "Ali Mottaghi",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UEdFNzhGNzdC",
+                "display_name": "Stanford University",
+                "ror": "https://ror.org/00f54p054",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEdFNzhGNzdC"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Ali Mottaghi",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Stanford University, Stanford, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RUZFRkJHRUQ",
+              "display_name": "Yun Liu",
+              "orcid": "https://orcid.org/0000-0003-4079-8275"
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Yun Liu",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Research, Mountain View, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3RkJDOENBRjg",
+              "display_name": "Eric J. Topol",
+              "orcid": "https://orcid.org/0000-0002-1478-4729"
+            },
+            "institutions": [
+              {
+                "id": "UDg5QUJBOEI4RQ",
+                "display_name": "Scripps Research Institute",
+                "ror": "https://ror.org/02dxx6824",
+                "country_code": "US",
+                "type": "nonprofit",
+                "lineage": [
+                  "UDg5QUJBOEI4RQ"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Eric Topol",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Scripps Research Translational Institute, La Jolla, CA, USA"
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "SEM3ODhGRkdEN0Q",
+              "display_name": "Jeff Dean",
+              "orcid": null
+            },
+            "institutions": [
+              {
+                "id": "UDg5RzhCOUM4Q0Y",
+                "display_name": "Google (United States)",
+                "ror": "https://ror.org/00njsd438",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UDg5RzhCOUM4Q0Y",
+                  "UEI5ODc4OUZHREc"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Jeff Dean",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Google Research, Mountain View, CA, USA"
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "SEM3Q0dHQ0NDQUI",
+              "display_name": "Richard Socher",
+              "orcid": "https://orcid.org/0000-0002-3577-639X"
+            },
+            "institutions": [
+              {
+                "id": "UEI5ODc4Q0M5REY",
+                "display_name": "Salesforce (United States)",
+                "ror": "https://ror.org/057315g56",
+                "country_code": "US",
+                "type": "funder",
+                "lineage": [
+                  "UEI5ODc4Q0M5REY"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "raw_author_name": "Richard Socher",
+            "raw_affiliation_string": null,
+            "raw_affiliation_strings": [
+              "Salesforce AI Research, San Francisco, CA, USA"
+            ]
+          }
+        ],
+        "cited_by_count": 981,
+        "topics": [
+          {
+            "id": "YTg4RUVD",
+            "display_name": "COVID-19 diagnosis using AI",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9978,
+            "subfield": {
+              "display_name": "Radiology, Nuclear Medicine and Imaging",
+              "id": "ejFpbXBsc2t6LzlFQjg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg4QkFG",
+            "display_name": "Retinal Imaging and Analysis",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9973,
+            "subfield": {
+              "display_name": "Radiology, Nuclear Medicine and Imaging",
+              "id": "ejFpbXBsc2t6LzlFQjg"
+            },
+            "field": {
+              "display_name": "Medicine",
+              "id": "bXBsc2t6LzlF"
+            },
+            "domain": {
+              "display_name": "Health Sciences",
+              "id": "a3Z0aHB1ei9C"
+            }
+          },
+          {
+            "id": "YTg3RkQ5",
+            "display_name": "AI in cancer detection",
+            "count": 0,
+            "value": 0.0,
+            "score": 0.9957,
+            "subfield": {
+              "display_name": "Artificial Intelligence",
+              "id": "ejFpbXBsc2t6LzhFNzk"
+            },
+            "field": {
+              "display_name": "Computer Science",
+              "id": "bXBsc2t6LzhF"
+            },
+            "domain": {
+              "display_name": "Physical Sciences",
+              "id": "a3Z0aHB1ei9B"
+            }
+          }
+        ],
+        "keywords": [],
+        "concepts": [
+          {
+            "id": "Sjg3Q0FBR0FEQg",
+            "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+            "display_name": "Software deployment",
+            "level": 2,
+            "score": 0.7607187
+          },
+          {
+            "id": "SjhFRTk4OUVEQw",
+            "wikidata": "https://www.wikidata.org/wiki/Q627335",
+            "display_name": "Workflow",
+            "level": 2,
+            "score": 0.7296148
+          },
+          {
+            "id": "Sjg3RkNGQTk4Rw",
+            "wikidata": "https://www.wikidata.org/wiki/Q197536",
+            "display_name": "Deep learning",
+            "level": 2,
+            "score": 0.6418276
+          },
+          {
+            "id": "SkY4QURBRTdG",
+            "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+            "display_name": "Convolutional neural network",
+            "level": 2,
+            "score": 0.6097025
+          },
+          {
+            "id": "SkI4NzdGOEJG",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.5989861
+          },
+          {
+            "id": "SjlFRUdBQkFCRUI",
+            "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+            "display_name": "Context (archaeology)",
+            "level": 2,
+            "score": 0.5772352
+          },
+          {
+            "id": "SjlDOTlFREU4REQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+            "display_name": "Data science",
+            "level": 1,
+            "score": 0.5081911
+          },
+          {
+            "id": "SkE4RDc4R0NH",
+            "wikidata": "https://www.wikidata.org/wiki/Q931309",
+            "display_name": "Medical imaging",
+            "level": 2,
+            "score": 0.48986575
+          },
+          {
+            "id": "SjhDQkdCQ0E3OQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q11660",
+            "display_name": "Artificial intelligence",
+            "level": 1,
+            "score": 0.47515365
+          },
+          {
+            "id": "SjhEN0VBQ0JHOQ",
+            "wikidata": "https://www.wikidata.org/wiki/Q31207",
+            "display_name": "Health care",
+            "level": 2,
+            "score": 0.44098946
+          },
+          {
+            "id": "SjhDOEVBN0RERA",
+            "wikidata": "https://www.wikidata.org/wiki/Q7205",
+            "display_name": "Paleontology",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SkVFN0ZGQUc3",
+            "wikidata": "https://www.wikidata.org/wiki/Q8513",
+            "display_name": "Database",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "SjhEOUE5QkVDNw",
+            "wikidata": "https://www.wikidata.org/wiki/Q8134",
+            "display_name": "Economics",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkZERjdBOUI3",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.0
+          },
+          {
+            "id": "SkM3Qzk5REZG",
+            "wikidata": "https://www.wikidata.org/wiki/Q189833",
+            "display_name": "Economic growth",
+            "level": 1,
+            "score": 0.0
+          },
+          {
+            "id": "Sjg4OEc4R0U3OA",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.0
+          }
+        ],
+        "abstract": "Abstract A decade of unprecedented progress in artificial intelligence (AI) has demonstrated the potential for many fields—including medicine—to benefit from the insights that AI techniques can extract from data. Here we survey recent progress in the development of modern computer vision techniques—powered by deep learning—for medical applications, focusing on medical imaging, medical video, and clinical deployment. We start by briefly summarizing a decade of progress in convolutional neural networks, including the vision tasks they enable, in the context of healthcare. Next, we discuss several example medical imaging applications that stand to benefit—including cardiology, pathology, dermatology, ophthalmology–and propose new avenues for continued work. We then expand into general medical video, highlighting ways in which clinical workflows can integrate computer vision to enhance care. Finally, we discuss the challenges and hurdles required for real-world clinical deployment of these technologies.",
+        "cite_info": {
+          "GB/T 7714": "Esteva A, Chou K, Yeung S, et al. Deep learning-enabled medical computer vision[J]. npj Digital Medicine, 2021, 4(1).",
+          "MLA": "Esteva, A, et al. \"Deep learning-enabled medical computer vision.\" npj Digital Medicine 4.1 (2021).",
+          "APA": "Esteva, A., Chou, K., Yeung, S., Naik, N., Madani, A., Mottaghi, A., ... & Socher, R. (2021). Deep learning-enabled medical computer vision. npj Digital Medicine, 4(1).",
+          "BibTeX": "@article{10.1038/s41746-020-00376-2,\n  title={Deep learning-enabled medical computer vision},\n  author={Esteva, Andre and Chou, Katherine and Yeung, Serena and Naik, Nikhil and Madani, Ali and Mottaghi, Ali and Liu, Yun and Topol, Eric J. and Dean, Jeff and Socher, Richard},\n  journal={npj Digital Medicine},\n  volume={4},\n  issue={1},\n  pages={},\n  year={2021},\n}"
+        },
+        "biblio": {
+          "volume": "4",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "indexed_in": [
+          "crossref",
+          "doaj",
+          "pubmed"
+        ],
+        "referenced_works_count": 159
+      }
+    ],
+    "meta": {
+      "count": 10000,
+      "page": 3,
+      "size": 10,
+      "total_pages": 1000,
+      "next_page": 4,
+      "prev_page": 2
+    }
+  }
+}

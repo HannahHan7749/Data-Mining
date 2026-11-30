@@ -1,5 +1,5 @@
 import {api} from './api.js?v=12';
-import {renderMap} from './components/map.js?v=17';
+import {renderMap} from './components/map.js?v=18';
 import {buildRegionLayout} from './components/map-regions.js?v=6';
 import {renderPapers} from './components/papers.js?v=11';
 import {paperSource} from './components/paper-source.js';
@@ -8,7 +8,7 @@ import {renderResearchText} from './components/research-report.js?v=2';
 
 const $ = id => document.getElementById(id);
 const state = {domain: '', ready: false, papers: [], map: null, topics: new Map(),
-  path: [], otherTopicsOpen: false, selectedId: '', paperHistory: [], highlighted: [], coveredBranches: [], query: '', recommendationRequest: 0, recommendationMode: '',
+  path: [], otherTopicsOpen: false, selectedId: '', paperHistory: [], highlighted: [], query: '', recommendationRequest: 0, recommendationMode: '',
   searchIds: null, searchReasons: {}, searchRequest: 0, domainRequest: 0, facetRequest: 0, pilotRequest: 0,
   facetSource: '', facetLoading: false, canExtract: false, paperQuery: '',
   libraryRankingKey: '', libraryRanking: null, libraryRankingError: '', libraryRankRequest: 0,
@@ -73,13 +73,26 @@ function clearRecommendations() {
   state.recommendationRequest += 1;
   state.pendingRecommendation = null;
   state.highlighted = [];
-  state.coveredBranches = [];
   setActiveMode();
   $('recommendations').textContent = '选择上方推荐方式，探索相关论文。';
   $('recommendation-heading').textContent = '推荐结果';
   $('recommendation-status').textContent = '';
   $('coverage-summary').textContent = '从当前话题选出最多 10 篇论文';
   $('coverage-list').textContent = '点击生成，从右侧候选中选择少量论文。';
+}
+function clearCoverageMapHighlight() {
+  if (state.recommendationMode !== 'coverage' && state.pendingRecommendation !== $('coverage-summary')) return;
+  const pending = state.pendingRecommendation === $('coverage-summary');
+  state.recommendationRequest++;
+  state.pendingRecommendation = null;
+  state.highlighted = [];
+  setActiveMode();
+  if (pending) {
+    $('coverage-summary').textContent = '已切换操作；可重新生成导览。';
+    $('coverage-list').textContent = '点击生成，从右侧候选中选择少量论文。';
+  } else if (!$('coverage-summary').textContent.includes('地图高亮已清除')) {
+    $('coverage-summary').textContent += ' · 地图高亮已清除';
+  }
 }
 function clearPaper() {
   state.selectedId = '';
@@ -325,16 +338,18 @@ function showMap(papers = visiblePapers()) {
       $('topic-picker').open = true;
       choosePath([...state.path, id]);
     }, onOtherTopics: () => {
+      clearCoverageMapHighlight();
       state.otherTopicsOpen = true;
       showMap();
       map.querySelector('.map-back-to-topics')?.focus({preventScroll: true});
     }, onBack: inOtherTopics ? () => {
+      clearCoverageMapHighlight();
       state.otherTopicsOpen = false;
       showMap();
       map.querySelector(`[data-map-topic="${mainLayout.otherId}"]`)?.focus({preventScroll: true});
     } : null, mapTitle: inOtherTopics ? `其他 ${otherCount} 个子话题` : '',
     papers: state.papers, layout, selectedId: state.selectedId,
-    highlightedIds: state.highlighted, coveredBranches: state.coveredBranches, visibleIds,
+    highlightedIds: state.highlighted, visibleIds,
     mode: state.recommendationMode});
 }
 function showTopics() {
@@ -385,11 +400,26 @@ async function selectPaper(id, {fromMap = false, openDetails = false, recordHist
   if (!paper) return;
   const visible = visiblePapers().includes(paper);
   if (recordHistory && state.selectedId && state.selectedId !== id) {
-    state.paperHistory.push({paperId: state.selectedId, mode: state.recommendationMode});
+    state.paperHistory.push({paperId: state.selectedId,
+      mode: state.recommendationMode === 'coverage' ? '' : state.recommendationMode});
     if (state.paperHistory.length > 20) state.paperHistory.shift();
   }
-  if (state.selectedId !== id && state.recommendationMode !== 'coverage') clearRecommendations();
+  if (state.selectedId !== id) {
+    if (state.recommendationMode === 'coverage' || state.pendingRecommendation === $('coverage-summary'))
+      clearCoverageMapHighlight();
+    else clearRecommendations();
+  }
   state.selectedId = id;
+  for (const card of $('coverage-list').querySelectorAll('[data-paper-id]')) {
+    const selected = card.dataset.paperId === id;
+    card.classList.toggle('paper-selected', selected);
+    const button = card.querySelector('button');
+    if (button) {
+      button.textContent = selected ? '当前种子' : '选为种子';
+      button.setAttribute('aria-pressed', String(selected));
+      button.classList.toggle('selected', selected);
+    }
+  }
   state.facetSource = '';
   state.facetLoading = true;
   $('seed').textContent = paper.title;
@@ -574,7 +604,6 @@ async function recommend(mode) {
   list.replaceChildren();
   setActiveMode();
   state.highlighted = [];
-  state.coveredBranches = [];
   showMap();
   try {
     const query = mode === 'coverage' && $('search-mode').value === 'topic' && state.path.length === 1
@@ -589,7 +618,6 @@ async function recommend(mode) {
     }
     setActiveMode(mode);
     state.highlighted = result.items.map(x => x.paper_id);
-    state.coveredBranches = mode === 'coverage' ? result.covered_subtopic_ids || [] : [];
     showMap();
     const reasons = Object.fromEntries(result.items.map(x => [x.paper_id, x.reason]));
     const ranking = Object.fromEntries(result.items.map(x => [x.paper_id, x]));
@@ -692,6 +720,10 @@ async function executeSearchIntent() {
   const target = $('intent-target').value.trim();
   if (!target && !['other_methods', 'other_applications'].includes(action)) {
     $('assistant-status').textContent = '请填写关键词或问题。'; return;
+  }
+  if (action !== 'coverage') {
+    clearCoverageMapHighlight();
+    showMap();
   }
   $('assistant-answer').replaceChildren();
   if (action === 'deep_research') {
