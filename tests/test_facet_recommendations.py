@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 from backend.facet_search import canonical_label, recommend_facets
 
 
@@ -43,6 +44,22 @@ class FacetRecommendationTests(unittest.TestCase):
     def test_ablation_can_switch_off_filter_without_changing_pool(self):
         result = recommend_facets(self.papers,self.facets,mode="other_methods",seed_id="seed",enforce_difference=False)
         self.assertIn("same",[x["paper_id"] for x in result["items"]])
+
+    def test_method_thresholds_are_inclusive_for_problem_and_strict_for_method(self):
+        pair = {"paper_id": "different", "target_similarity": .10,
+                "difference_similarity": .349999, "identical_difference": False}
+        with patch("backend.facet_search.facet_comparisons", return_value=[pair]):
+            methods = recommend_facets(self.papers, self.facets, mode="other_methods", seed_id="seed")
+            applications = recommend_facets(self.papers, self.facets, mode="other_applications", seed_id="seed")
+        self.assertEqual([item["paper_id"] for item in methods["items"]], ["different"])
+        comparison = methods["items"][0]["comparison"]
+        self.assertEqual((comparison["min_target_similarity"], comparison["max_difference_similarity"]), (.10, .35))
+        self.assertEqual(applications["items"], [])
+
+        pair["difference_similarity"] = .35
+        with patch("backend.facet_search.facet_comparisons", return_value=[pair]):
+            methods = recommend_facets(self.papers, self.facets, mode="other_methods", seed_id="seed")
+        self.assertEqual(methods["items"], [])
 
     def test_missing_seed_fields_and_invalid_mode(self):
         result = recommend_facets(self.papers,self.facets,mode="other_methods",seed_id="missing")

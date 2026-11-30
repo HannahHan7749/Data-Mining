@@ -88,7 +88,7 @@ export function renderPapers(element, papers, onSelect, selectedId = '', reasons
       summary.textContent = `比较依据：${targetName}文本相似度 ${comparison.target_similarity.toFixed(3)}，${differenceName}文本相似度 ${comparison.difference_similarity.toFixed(3)}`;
       details.append(summary);
       const note = document.createElement('p');
-      note.textContent = `按标题和摘要抽取的标签计算 TF-IDF 文本相似度；相近项需达到 0.40，差异项需低于 0.80 且标签不能完全相同。这是候选推荐，不能证明两篇论文研究相同问题或使用相同方法。分面来源：原论文 ${comparison.seed_source || '未记录'}；推荐论文 ${comparison.candidate_source || '未记录'}。`;
+      note.textContent = `相似度由标题和摘要的分面标签计算。相近项至少为 ${comparison.min_target_similarity.toFixed(2)}，差异项低于 ${comparison.max_difference_similarity.toFixed(2)}，且差异项标签须不同。请结合原文证据判断关联。分面来源：原论文 ${comparison.seed_source || '未记录'}，推荐论文 ${comparison.candidate_source || '未记录'}。`;
       details.append(note);
       const names = {problems:'研究问题 / Problem', methods:'方法 / Method', applications:'应用场景 / Application'};
       for (const [label, entries] of [

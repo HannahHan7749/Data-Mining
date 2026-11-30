@@ -5,10 +5,13 @@ from algorithms.embeddings import Encoder, cosine
 
 FIELDS = {"other_methods": ("problems", "methods"), "other_applications": ("methods", "applications")}
 NAMES = {"problems": "研究问题", "methods": "方法", "applications": "应用场景"}
-# TF-IDF overlap below this level can be caused by a generic term such as
-# "learning". This is a candidate filter, not proof of the same research problem.
+# The application mode retains its original cutoffs.
 MIN_TARGET_SIMILARITY = .40
 MAX_DIFFERENCE_SIMILARITY = .80
+MODE_THRESHOLDS = {
+    "other_methods": (.10, .35),
+    "other_applications": (MIN_TARGET_SIMILARITY, MAX_DIFFERENCE_SIMILARITY),
+}
 ALIASES = {
     "pomdp": "partially observable markov decision process", "mdp": "markov decision process",
     "dqn": "deep q network", "ppo": "proximal policy optimization", "sac": "soft actor critic",
@@ -82,18 +85,21 @@ def recommend_facets(papers, facets, *, mode, seed_id, limit=5, use_difference=T
                  for p, vector in zip(pool, vectors[1:]) if cosine(vectors[0], vector) > 0]
     else:
         target, difference = FIELDS[mode]
+        min_target, max_difference = MODE_THRESHOLDS[mode]
         if not facet_text(facets.get(seed_id, {}), target) or not facet_text(facets.get(seed_id, {}), difference):
             return {"status":"needs_facets", "mode":mode, "items":[], "message":"当前论文还缺少所需分面，请先完成抽取。"}
         items = []
         for comparison in facet_comparisons(papers, facets, mode=mode, seed_id=seed_id):
             same, other = comparison["target_similarity"], comparison["difference_similarity"]
-            if same < MIN_TARGET_SIMILARITY: continue
-            if enforce_difference and (comparison["identical_difference"] or other >= MAX_DIFFERENCE_SIMILARITY): continue
+            if same < min_target: continue
+            if enforce_difference and (comparison["identical_difference"] or other >= max_difference): continue
             score = .7 * same + .3 * (1-other) if use_difference else same
             original = facet_text(facets[seed_id], difference)
             alternative = facet_text(facets[comparison["paper_id"]], difference)
             reason = f"抽取的{NAMES[target]}文本相近；{NAMES[difference]}标签不同：{original} → {alternative}"
-            items.append({"paper_id":comparison["paper_id"], "score":round(score, 6), "reason":reason, "comparison":comparison})
+            items.append({"paper_id":comparison["paper_id"], "score":round(score, 6), "reason":reason,
+                          "comparison":{**comparison, "min_target_similarity":min_target,
+                                        "max_difference_similarity":max_difference}})
     items.sort(key=lambda x:(-x["score"], x["paper_id"]))
     items = items[:limit]
     return {"status":"ready", "mode":mode, "seed_id":seed_id, "items":items,
