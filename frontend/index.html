@@ -51,11 +51,22 @@
         <button id="create-domain" hidden>创建领域并在线获取论文</button>
       </section>
       <p id="domain-notice" class="help" role="status">新领域将按领域主词、等价名称和多个 CSO 下位话题获取候选论文；分面需另行抽取。</p>
-      <details class="usage-guide"><summary>第一次使用？查看完整搜索流程</summary><ol><li>在“新领域”输入英文方向，查找并确认 CSO 概念，再点“创建领域并在线获取论文”；已有领域直接在“领域”中选择。</li><li>想扩充整个方向，点地图上方“扩充领域论文池”；想找特定方向，在“主题关键词”输入词后点“在线查找”，或在 CSO 话题树选择下位话题后点“在线补充”。补充后仍停留在所选话题。</li><li>地图和右侧“论文库”按当前话题相关性展示已保存候选，可展开核查分数与来源。点击一个点或论文，查看摘要；“探索主题”只筛选已保存论文，不会联网。</li><li>选中论文后试“整体相近”等推荐；需要问题和方法的详细分析时，按需点击 DeepSeek 按钮。</li><li>想了解该领域有哪些不同分支，就点“生成跨方向导览”：它从右侧同一论文池选最多 10 篇，兼顾相关性、分支覆盖和减少重复；叶子话题则提供相关论文精选。入选顺序不是必读顺序，也不会增加论文库数量。</li></ol></details>
+      <details class="usage-guide">
+        <summary>第一次使用？查看完整研究流程</summary>
+        <ol>
+          <li>先在“领域”选择已有方向；如需新方向，在“新领域”输入英文概念，确认 CSO 匹配后创建并在线获取论文。</li>
+          <li>在“智能检索与论文问答”输入主题、论文信息或研究问题，点“识别意图”，核对并可修改执行方式与关键词，再点“执行”。主题探索、查找论文和近五年筛选使用已保存论文。</li>
+          <li>选择“基于论文证据问答”可回答具体问题；选择“分步骤研究概览”可先拆解子问题再生成报告。两者仅使用当前话题已保存论文的标题与摘要，需配置模型密钥，可能产生 API 费用；请点击引用核查来源。</li>
+          <li>需要更多论文时，点“扩充领域论文池”；或输入“主题关键词”后点“在线查找”，也可在 CSO 话题树选下位话题后点“在线补充”。这些操作才会联网获取论文。</li>
+          <li>在地图点击话题区域或论文点，右侧查看摘要与来源；“论文库”按当前话题相关性排列已保存候选，可展开核查分数与采集来源。</li>
+          <li>选中论文后切换“整体相近”“相近问题的不同方法”等探索角度；新论文缺少分面时，可按需点击 DeepSeek 按钮抽取，结果仍需核查。</li>
+          <li>想先读不同研究分支的论文，可生成“跨方向导览”：它从同一论文池选最多 10 篇，兼顾相关性、分支覆盖与减少重复；叶子话题则提供相关论文精选。入选顺序不是质量排名。</li>
+        </ol>
+      </details>
       <p id="search-help" class="help">探索主题，或切换“查找论文”输入标题、DOI、作者。 / Explore a topic, or find a paper by title, DOI or author.</p>
       <nav class="workspace-nav" aria-label="页面模块">
         <span class="workspace-nav-label">研究工作台</span>
-        <a href="#research-assistant"><span>01</span> 智能问答</a>
+        <a href="#research-assistant"><span>01</span> 智能检索与问答</a>
         <a href="#explore-map"><span>02</span> 研究地图</a>
         <a href="#coverage-panel"><span>03</span> 跨方向选读</a>
         <a href="#library-panel"><span>04</span> 论文库</a>
@@ -92,7 +103,7 @@
         </div>
         <p id="assistant-status" class="help" role="status"></p>
         <div id="assistant-answer" class="assistant-answer" aria-live="polite"></div>
-        <p class="assistant-footnote">回答只使用当前话题已保存论文的标题和摘要。检索候选与引用编号不代表事实已核实；需要更多论文请在地图中在线补充。</p>
+        <p class="assistant-footnote">问答与研究概览只使用当前话题已保存论文的标题和摘要。检索候选与引用编号不代表事实已核实；需要更多论文请在地图中在线补充。</p>
       </section>
       <p id="expansion" role="status"></p>
       <p id="notice" role="status">正在加载……</p>
@@ -109,7 +120,7 @@
           </div>
           <p id="map-scope" class="scope-label" aria-live="polite">当前范围：正在加载……</p>
           <div class="map-intro">
-            <div class="map-legend" aria-label="地图颜色说明"><span><i class="legend-blue"></i>已保存论文</span><span><i class="legend-orange"></i>当前选中的论文</span><span><i class="legend-green"></i>推荐或导览入选</span></div>
+            <div class="map-legend" aria-label="地图颜色说明"><span><i class="legend-blue"></i>已保存论文</span><span><i class="legend-orange"></i>当前选中的论文</span><span><i class="legend-green"></i>推荐或导览入选</span><span><i class="legend-outline"></i>当前论文所在区域</span></div>
             <button id="collect-domain" type="button" disabled>扩充领域论文池</button>
             <button id="open-topic-picker" type="button">按 CSO 话题补充论文</button>
           </div>

@@ -29,7 +29,7 @@ export function buildRegionLayout(points, papers, topic, branches, maxNamedRegio
 
   for (const paper of papers) {
     const matches = memberships.get(paper.paper_id);
-    // Prefer a direct concept hit. Keep all memberships for counts and highlighting.
+    // Prefer a direct concept hit. Keep all memberships for counts and explanation.
     const direct = matches.find(branch => paper.concept_ids?.includes(branch.id));
     const primary = direct || matches[0];
     const region = !branches.length ? leaf
@@ -55,6 +55,11 @@ export function buildRegionLayout(points, papers, topic, branches, maxNamedRegio
   colorRegions(regions);
   return {regions, positions, memberships, scopeSize: papers.length, otherId: OTHER, otherBranches: hidden,
     hasUnmatched: unmatched.members.size > 0};
+}
+
+export function regionContainingPaper(layout, paperId) {
+  return layout?.regions.find(region =>
+    region.points.some(point => point.paper_id === paperId)) || null;
 }
 
 function colorRegions(regions) {

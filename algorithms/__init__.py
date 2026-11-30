@@ -1,1 +1,1 @@
-"""成员 B：共享文本表示、地图坐标、覆盖式清单；不包含前端或分面排序。"""
+"""Shared text representation, map layout, and reading-guide algorithms."""

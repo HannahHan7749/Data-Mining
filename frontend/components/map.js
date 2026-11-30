@@ -1,3 +1,5 @@
+import {regionContainingPaper} from './map-regions.js?v=6';
+
 const views = new WeakMap();
 const NS = 'http://www.w3.org/2000/svg';
 const modeLabels = {overall: '整体相近', other_methods: '相近问题的不同方法',
@@ -88,7 +90,8 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
   const xy = point => layout?.positions.get(point.paper_id) || outsidePositions.get(point.paper_id) ||
     [50 + point.x * 900, 40 + point.y * 520];
   const selectedBranches = layout?.memberships.get(selectedId) || [];
-  const activeBranchIds = new Set(selectedBranches.map(branch => branch.id));
+  // A paper can match several topics, but its dot is placed in exactly one region.
+  const selectedRegion = regionContainingPaper(layout, selectedId);
   const coverageIds = new Set(coveredBranches);
   const shownIds = new Set(points.filter(point => !visibleIds || visibleIds.has(point.paper_id)).map(point => point.paper_id));
   const activateTopic = id => id === layout.otherId ? onOtherTopics() : onTopic(id);
@@ -96,12 +99,12 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
   for (const region of (layout?.regions || [])) {
     const {polygon, center: [x, y], labelWidth} = region;
     const covered = region.branchIds.some(id => coverageIds.has(id));
-    const linked = region.branchIds.some(id => activeBranchIds.has(id));
+    const selected = region === selectedRegion;
     const count = [...region.members].filter(id => shownIds.has(id)).length;
     const placed = region.points.filter(point => shownIds.has(point.paper_id)).length;
     const countLabel = placed === count ? `${count} 篇` : `匹配 ${count} 篇 · 本区 ${placed} 点`;
-    const label = `${region.label}，${countLabel}${covered ? '，导览已覆盖' : ''}${linked ? '，当前论文匹配' : ''}`;
-    const classes = ['map-region', `map-region--${region.color}`, covered && 'map-region--covered', linked && 'map-region--linked'];
+    const label = `${region.label}，${countLabel}${covered ? '，导览已覆盖' : ''}${selected ? '，当前论文所在区域' : ''}`;
+    const classes = ['map-region', `map-region--${region.color}`, covered && 'map-region--covered'];
     const group = create('g', {class: classes.filter(Boolean).join(' ')});
     if (region.branchIds.length) {
       group.setAttribute('data-map-topic', region.id);
@@ -130,6 +133,10 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
     countNode.textContent =
       `${countLabel}${covered ? ' · 导览已覆盖' : ''}${region.id === layout.otherId ? ' · 进入地图 ›' : ''}`;
     regionLabels.push(title, countNode);
+  }
+  if (selectedRegion) {
+    create('path', {d: `M ${selectedRegion.polygon.join(' L ')} Z`, class: 'map-region-selection',
+      'vector-effect': 'non-scaling-stroke'});
   }
   if (outsideScope.length) {
     create('rect', {x: 20, y: 545, width: 960, height: 46, rx: 9, class: 'map-region-overflow'});
@@ -244,6 +251,8 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
   const outsideRecommendations = outside.length - Number(outsideSeed);
   caption.textContent = `当前范围 ${points.length - outside.length} / ${layout?.scopeSize ?? data.points.length} 篇` +
     (outsideSeed ? ' · 当前论文在筛选范围外' : '') +
+    (selectedRegion ? ` · 虚线：当前论文所在「${selectedRegion.label}」区`
+      : selectedId && seed && layout ? ' · 当前论文在此话题区域外' : '') +
     (outsideRecommendations ? ` · 另标出范围外推荐 ${outsideRecommendations} 篇` : '') + ' · ' +
     (modeLabels[mode] ? `${edges} 条“${modeLabels[mode]}”推荐连线`
       : mode === 'coverage' ? '绿色描边为导览已覆盖的话题' : '点击彩色区域进入子话题');
@@ -255,7 +264,8 @@ export function renderMap(element, data, {onSelect, onTopic, onOtherTopics, onBa
   const method = document.createElement('p'); method.className = 'map-method';
   method.textContent = '当前范围内每篇论文画一个点。匹配数包含在其他区落点的论文，本区点数只数画在这里的点。' +
     (layout?.hasUnmatched ? '系统按标题、摘要和检索来源判断话题归属。暂未归入任何下位话题的论文放在「未匹配子话题」区，仍可点击查看。' : '') +
-    (selectedBranches.length ? ` 当前论文匹配：${selectedBranches.map(branch => branch.label).join('、')}。` : '');
+    (selectedRegion ? ` 当前论文显示在「${selectedRegion.label}」区。` : '') +
+    (selectedBranches.length ? ` 另可匹配的话题：${selectedBranches.map(branch => branch.label).join('、')}。` : '');
   explanation.append(explanationSummary, hint, method);
   footer.append(caption, explanation);
   element.append(toolbar, canvas, footer); update();

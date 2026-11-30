@@ -63,8 +63,7 @@ select { font: inherit; padding: 10px 12px; border: 1px solid #b8c7d8; border-ra
 .map-region[data-map-topic] { cursor: pointer; outline: none; }
 .map-region[data-map-topic]:hover .map-region-land, .map-region[data-map-topic]:focus-visible .map-region-land { stroke-width: 3px; filter: drop-shadow(0 2px 4px #315b5440); }
 .map-region--covered .map-region-land { stroke: #348b72; stroke-width: 2.6px; }
-.map-region--linked .map-region-land { stroke: #a65127; stroke-width: 2.5px; stroke-dasharray: 6 3; }
-.map-region--covered.map-region--linked .map-region-land { stroke: #28705c; }
+.map-region-selection { fill: none; stroke: #a65127; stroke-width: 3px; stroke-dasharray: 7 5; stroke-linejoin: round; pointer-events: none; }
 .map-region-name { fill: #244c52; fill-opacity: .94; font-weight: 700; paint-order: stroke; stroke: #f8fbfa; stroke-opacity: .92; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
 .map-region-count { fill: #405e6b; fill-opacity: .88; font-size: 12px; font-weight: 600; pointer-events: none; }
 .map-region-count--covered { fill: #28705c; font-weight: 700; }
@@ -152,6 +151,7 @@ main { padding-top: 12px; }
 .legend-blue { background: #6688ad; }
 .legend-orange { background: #dc7745; }
 .legend-green { background: #348b72; }
+.map-legend .legend-outline { border: 2px dashed #a65127; border-radius: 2px; background: transparent; }
 .topic-picker { margin-bottom: 14px; border-bottom: 1px solid #e3e9f1; padding-bottom: 12px; }
 .topic-collection { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin: 4px 0 10px; }
 .topic-collection button { padding: 7px 10px; font-size: 13px; }
