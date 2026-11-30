@@ -86,6 +86,7 @@ def recommend_facets(papers, facets, *, mode, seed_id, limit=5, use_difference=T
     else:
         target, difference = FIELDS[mode]
         min_target, max_difference = MODE_THRESHOLDS[mode]
+        target_weight, difference_weight = (.30, .70) if mode == "other_methods" else (.70, .30)
         if not facet_text(facets.get(seed_id, {}), target) or not facet_text(facets.get(seed_id, {}), difference):
             return {"status":"needs_facets", "mode":mode, "items":[], "message":"当前论文还缺少所需分面，请先完成抽取。"}
         items = []
@@ -93,7 +94,7 @@ def recommend_facets(papers, facets, *, mode, seed_id, limit=5, use_difference=T
             same, other = comparison["target_similarity"], comparison["difference_similarity"]
             if same < min_target: continue
             if enforce_difference and (comparison["identical_difference"] or other >= max_difference): continue
-            score = .7 * same + .3 * (1-other) if use_difference else same
+            score = target_weight * same + difference_weight * (1-other) if use_difference else same
             original = facet_text(facets[seed_id], difference)
             alternative = facet_text(facets[comparison["paper_id"]], difference)
             reason = f"抽取的{NAMES[target]}文本相近；{NAMES[difference]}标签不同：{original} → {alternative}"
