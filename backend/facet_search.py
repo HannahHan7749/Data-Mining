@@ -5,11 +5,10 @@ from algorithms.embeddings import Encoder, cosine
 
 FIELDS = {"other_methods": ("problems", "methods"), "other_applications": ("methods", "applications")}
 NAMES = {"problems": "研究问题", "methods": "方法", "applications": "应用场景"}
-# The application mode retains its original cutoffs.
-MIN_TARGET_SIMILARITY = .40
-MAX_DIFFERENCE_SIMILARITY = .80
+MIN_TARGET_SIMILARITY = .10
+MAX_DIFFERENCE_SIMILARITY = .35
 MODE_THRESHOLDS = {
-    "other_methods": (.10, .35),
+    "other_methods": (MIN_TARGET_SIMILARITY, MAX_DIFFERENCE_SIMILARITY),
     "other_applications": (MIN_TARGET_SIMILARITY, MAX_DIFFERENCE_SIMILARITY),
 }
 ALIASES = {
@@ -86,7 +85,7 @@ def recommend_facets(papers, facets, *, mode, seed_id, limit=5, use_difference=T
     else:
         target, difference = FIELDS[mode]
         min_target, max_difference = MODE_THRESHOLDS[mode]
-        target_weight, difference_weight = (.30, .70) if mode == "other_methods" else (.70, .30)
+        target_weight, difference_weight = .30, .70
         if not facet_text(facets.get(seed_id, {}), target) or not facet_text(facets.get(seed_id, {}), difference):
             return {"status":"needs_facets", "mode":mode, "items":[], "message":"当前论文还缺少所需分面，请先完成抽取。"}
         items = []
