@@ -5,7 +5,6 @@ import json
 import os
 import re
 import urllib.request
-from pathlib import Path
 from backend.domains import ROOT
 from backend.repository import get_papers
 from backend.domains import DOMAINS

@@ -199,7 +199,7 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description="Research map local server")
     parser.add_argument("--port", type=int, default=8766)
-    parser.add_argument("--proxy", help="Optional HTTP proxy, e.g. http://127.0.0.1:7897")
+    parser.add_argument("--proxy", help="Optional HTTP proxy URL for Acemap requests")
     args = parser.parse_args()
     with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
         server.proxy = args.proxy

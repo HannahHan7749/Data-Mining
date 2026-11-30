@@ -1,6 +1,6 @@
-# A：对照与消融实验结果
+# 对照与消融实验结果
 
-本次实验全部离线运行，没有调用模型或论文 API。输入数据副本、哈希、种子与参数见 snapshot/ 和 manifest.json。
+本报告保留当时的冻结数据与代码版本的运行结果；当前源码复跑可能得到不同数值。本次实验全部离线运行，没有调用模型或论文 API。输入数据副本、哈希、种子与参数见 snapshot/ 和 manifest.json。
 
 ## 数据
 
@@ -73,14 +73,6 @@
 - 相同标签过滤后的零违规是功能约束检查；不同措辞仍可能表示相同方法，近似规则也可能排除有细微差别的方法。
 - 覆盖数是 CSO 短语映射计数，可能包含层级重复；必须连同相关性和论文间相似度一起看，不能只挑覆盖数。
 - 短摘要、概念词歧义、跨领域噪声、缺失分面会影响结果。cases.json 保留可追查的种子、推荐、标签和原文证据。
-
-## Poster 可用材料
-
-- poster_search.svg：扩词与重排的机制对照图。
-- poster_facets.svg：分面消融图；建议结合 cases.json 的具体问题／方法变化案例。
-- poster_coverage.svg：清单消融图；同时报告 coverage_ablation.csv 的相关性、去重复量。
-- poster_topic_coverage.svg：当前话题下的直接子分支覆盖对照；逐话题结果见 topic_coverage_ablation.csv。
-- 建议标题使用‘系统行为对照与消融 / System behavior and ablations’，不写‘准确率提升’。
 
 ## 复跑
 

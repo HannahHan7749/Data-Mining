@@ -1,6 +1,5 @@
 """Stable 2D random projection of the same TF-IDF paper vectors."""
 import hashlib
-import math
 from algorithms.embeddings import Encoder
 
 

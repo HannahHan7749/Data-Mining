@@ -10,5 +10,7 @@
 - `author_hops.py`：已保存论文内的一跳和两跳作者关系。
 - `search_enhancements.py`：Pilot 检索对照、CSO 概念重排与简单近期意图规则。
 - `library_ranking.py`：对当前 CSO 话题下的已保存候选按标题、摘要和概念命中做可解释的本地重排；不同于 Pilot 的 Acemap 融合对照。
+- `query_intent.py`：对自然语言查询给出可核对的规则路由，用户可以修改执行方式与检索词。
+- `research_assistant.py`、`deep_research.py`：在当前 CSO 话题已保存的标题与摘要上进行证据问答、子问题规划和分步骤研究概览；模型调用由用户显式触发，结果仍需核查引用支持情况。
 
-后续职责建议见 [分工文档](../docs/TEAM.md)，接口字段见 [接口约定](../docs/interfaces.md)。密钥只通过环境变量提供，不写入仓库。
+接口字段见 [接口约定](../docs/interfaces.md)。密钥只通过环境变量提供，不写入仓库。

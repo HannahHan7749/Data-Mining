@@ -7,7 +7,6 @@ import itertools
 import json
 import statistics
 import time
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -259,7 +258,7 @@ def run(output, snapshot=None, seed_count=12):
     figure(output/"poster_facets.svg", "Facet recommendation ablation", "Mean alternative-facet text similarity; lower means less similar wording", summary["facet_alternative_similarity"])
     figure(output/"poster_coverage.svg", "Reading-path ablation", "Mean mapped CSO concepts in top 10, across 12 fixed queries", summary["coverage_concepts"])
     figure(output/"poster_topic_coverage.svg", "Topic reading-path ablation", "Mean direct child branches covered; populated branch cases only", summary["topic_branch_coverage"])
-    lines = ["# A：对照与消融实验结果", "", "本次实验全部离线运行，没有调用模型或论文 API。输入数据副本、哈希、种子与参数见 snapshot/ 和 manifest.json。", "",
+    lines = ["# 对照与消融实验结果", "", "本报告使用冻结的历史快照，数据量与当前领域快照不同。本次实验全部离线运行，没有调用模型或论文 API。输入数据副本、哈希、种子与参数见 snapshot/ 和 manifest.json。", "",
              "## 数据", "", "| 领域 | 论文 | 有摘要 | 已有模型分面 |", "|---|---:|---:|---:|"]
     for domain, count in counts.items(): lines.append(f'| {domain} | {count["papers"]} | {count["abstracts"]} | {count["model_facets"]} |')
     lines += ["", "## 实验设置", "", "1. 检索：5 个固定缓存查询；各消融使用完整方案的同一请求预算，删掉的扩词请求用原词后续页补足。比较原词、仅等价词、仅下位词、扩词无重排、完整方案。", "2. 分面：每领域取 SHA256(paper_id) 排序前 N 篇三分面完整论文作种子；所有变体在同一完整分面候选池内运行。比较全文、仅目标分面、差异打分、差异打分加排除规则。", "3. 清单：两个领域各 6 个固定查询；根话题使用与页面相同的分支映射。比较纯相关性、去掉概念覆盖、去掉去重复、去掉分支覆盖和完整方案；固定候选池和 K=10。另在根话题及最多各 3 个有摘要的分支／叶子话题上使用页面默认查询，记录范围、策略、分支覆盖数；叶子话题的各变体均按相关性排序。", "",
@@ -280,7 +279,7 @@ def run(output, snapshot=None, seed_count=12):
         "## 结果怎么解释", "", "- 这些结果衡量实际候选、排序和标签行为。没有独立人工相关性标注，不能据此宣称 Precision、Recall 或 nDCG 提升。", "- 目标相似度、另一分面相似度与图谱命中率使用了算法本身的表示／标签，是内部诊断量，不是独立效果评价。", "- 相同标签过滤后的零违规是功能约束检查；不同措辞仍可能表示相同方法，近似规则也可能排除有细微差别的方法。", "- 覆盖数是 CSO 短语映射计数，可能包含层级重复；必须连同相关性和论文间相似度一起看，不能只挑覆盖数。", "- 短摘要、概念词歧义、跨领域噪声、缺失分面会影响结果。cases.json 保留可追查的种子、推荐、标签和原文证据。", "",
         "## Poster 可用材料", "", "- poster_search.svg：扩词与重排的机制对照图。", "- poster_facets.svg：分面消融图；建议结合 cases.json 的具体问题／方法变化案例。", "- poster_coverage.svg：清单消融图；同时报告 coverage_ablation.csv 的相关性、去重复量。", "- poster_topic_coverage.svg：当前话题下的直接子分支覆盖对照；逐话题结果见 topic_coverage_ablation.csv。", "- 建议标题使用‘系统行为对照与消融 / System behavior and ablations’，不写‘准确率提升’。", "",
         "## 复跑", "", "```sh", "python -m experiments.run", "# 使用已冻结的同一批输入复跑", "python -m experiments.run --snapshot experiments/results/snapshot --output outputs/reproduced", "```", ""]
-    (output/"A_REPORT.md").write_text("\n".join(lines), encoding="utf-8")
+    (output/"REPORT.md").write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
     print("Saved:", output, flush=True)
 

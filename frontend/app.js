@@ -585,7 +585,7 @@ async function recommend(mode) {
     if (request !== state.recommendationRequest) return;
     if (mode === 'coverage' && (result.topic_id !== topicId || !result.strategy ||
         result.items.some(item => !item.selection?.new_subtopic_ids))) {
-      throw new Error('本地服务仍在运行旧版程序。请在运行服务的终端按 Ctrl+C，重新运行 python3 run.py，再刷新页面。');
+      throw new Error('本地服务仍在运行旧版程序。请在运行服务的终端按 Ctrl+C，重新运行 python run.py，再刷新页面。');
     }
     setActiveMode(mode);
     state.highlighted = result.items.map(x => x.paper_id);
@@ -995,7 +995,7 @@ async function start() {
     state.canExtract = health.facet_extraction_available === true;
     const warning = $('server-warning');
     warning.hidden = health.api_version === 'deep-research-v1';
-    if (!warning.hidden) warning.textContent = '页面代码已更新，但本地服务仍在运行旧版程序。请在运行服务的终端按 Ctrl+C，重新运行 python3 run.py，再刷新页面。';
+    if (!warning.hidden) warning.textContent = '页面代码已更新，但本地服务仍在运行旧版程序。请在运行服务的终端按 Ctrl+C，重新运行 python run.py，再刷新页面。';
     if (!data.domains.length) throw new Error('服务尚未配置可用领域。');
     $('domain').replaceChildren();
     for (const domain of data.domains) {

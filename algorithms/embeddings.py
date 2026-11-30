@@ -26,11 +26,6 @@ class Encoder:
         return [self.encode(text) for text in texts]
 
 
-def encode_texts(texts):
-    encoder = Encoder(texts)
-    return encoder.encode_texts(texts)
-
-
 def cosine(a, b):
     if len(a) > len(b):
         a, b = b, a

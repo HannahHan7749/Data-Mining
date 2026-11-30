@@ -1,4 +1,4 @@
-"""Start the local research-map service: python3 run.py."""
+"""Start the local research-map service: python run.py."""
 
 from backend.server import main
 
