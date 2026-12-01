@@ -1,0 +1,55 @@
+{
+  "created_at": "2026-11-30T11:33:49.726992+00:00",
+  "primary_case": "reinforcement_learning",
+  "cases_chosen_before_run": [
+    "reinforcement_learning",
+    "data_mining"
+  ],
+  "query_rule": "server default query at domain root, no user query",
+  "budget": 10,
+  "strategies": {
+    "relevance_only": {
+      "strategy": "relevance"
+    },
+    "no_branch": {
+      "strategy": "diverse",
+      "branch_weight": 0
+    },
+    "full": {
+      "strategy": "diverse"
+    }
+  },
+  "metrics": "CSO direct-child coverage and TF-IDF similarity proxies, not human relevance",
+  "source_hashes": {
+    "algorithms/ranking.py": "556eb34116bd572776270ea6cb38cb11dae233ab4859ef33f30f1094077a6250",
+    "algorithms/embeddings.py": "833698c38a53f3bbf7cecfd0f9254011f8541494620e9ad9cffbbf69324c9056",
+    "backend/domains.py": "17003e039f9b46fe668a0516e2e1570872b42c7d6d5e823a0ac1bed6f3940bba",
+    "backend/repository.py": "31e14bb1f8fb70e6ea233a807a62c36223debf18acc6e5538a758240393986e1",
+    "backend/topic_scope.py": "c45eddd4997197075032bdbbc9c5eba3d61ea35be4bfcf419bd65c4f39a1424c",
+    "data/CSO.3.5.csv.zip": "5b16a3902e90b704bc90536034665022b2b3d074c7bf3fbf4291e5d6cc0aae20",
+    "run_guide_experiment.py": "3c47a650eaf09b47e48bab42c427905b864fa39eff90c856324c13f7f8f8d1c0"
+  },
+  "cases": {
+    "reinforcement_learning": {
+      "raw_snapshot_hash": "8074c49d06db4f2ce759e6a8ffea98f69a50c5b19bd0457680999f47b4e8e8f6",
+      "normalized_snapshot_hash": "08bfe62564157d948f35e52ae79361fd3dcb04f63d52f3d8ef9fdd8decc85068",
+      "topic_id": "https://cso.kmi.open.ac.uk/topics/reinforcement_learning",
+      "query": "reinforcement learning",
+      "papers": 313,
+      "abstracts": 276,
+      "total_direct_branches": 26,
+      "available_direct_branches": 23
+    },
+    "data_mining": {
+      "raw_snapshot_hash": "bc91cf9b464c9f02b9c5453c39c790a6f0ee3a5e03fab03a099b694d20be3034",
+      "normalized_snapshot_hash": "a080dca879d4270a51396bdb22dfc44334c1929a83814054e5769f220ff32efe",
+      "topic_id": "https://cso.kmi.open.ac.uk/topics/data_mining",
+      "query": "data mining",
+      "papers": 207,
+      "abstracts": 176,
+      "total_direct_branches": 29,
+      "available_direct_branches": 17
+    }
+  },
+  "git_head": "c8ffae54d159dd79827debd4f870a92ef3fdc68f"
+}

@@ -37,4 +37,6 @@ python -m experiments.run --snapshot experiments/results/snapshot --output outpu
 
 ## 历史归档
 
+跨方向导览的根话题对照、分支奖励批量检查、聚类案例及冻结输入见 [导览实验](guide/README.md)。
+
 `results/ARCHIVED_REPORT.md`、同目录 CSV／SVG／JSON 及 `snapshot/` 保存早期实验的输入、参数和结果，运行版本通过 `manifest.json` 中的代码哈希记录。当前运行结果使用独立输出目录保存。
