@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+import os
 import subprocess
 import sys
 from collections import defaultdict
@@ -9,13 +10,13 @@ from itertools import product
 from statistics import mean
 from typing import NamedTuple
 
-from run_facets import GUIDE_SWEEPS, PRODUCT_DEFAULT, QUERY_IDS, ROOT, TOP_K, is_positive, rank, write_csv, write_json, write_report
-from run_web_facets import PROJECT, inputs, load_cache
+from .run_facets import GUIDE_SWEEPS, PRODUCT_DEFAULT, QUERY_IDS, ROOT, TOP_K, is_positive, rank, write_csv, write_json, write_report
+from .run_web_facets import PROJECT, inputs, load_cache
 
 
 WEB_RESULTS = ROOT / "web_short_labels"
 OUTPUT = WEB_RESULTS / "parameter_tuning"
-TUNED_RESULTS = WEB_RESULTS / "tuned"
+RESULTS = PROJECT / "outputs" / "facet_evaluation"
 REFERENCE = (0.10, 0.80, 0.70)
 SELECTED = (0.10, 0.35, 0.70)
 RANKING_SELECTED = (0.10, 0.35, 0.30)
@@ -163,21 +164,21 @@ def report_selected():
             if [r["paper_id"] for r in live["items"]] != [r["paper_id"] for r in expected]:
                 raise ValueError(f"{configuration} differs from the local webpage on {query}.")
     ranking_sweeps = {**TUNED_SWEEPS, "alpha": (0.30, *TUNED_SWEEPS["alpha"])}
-    write_report(pools, RANKING_SELECTED, ranking_sweeps, TUNED_RESULTS)
+    write_report(pools, RANKING_SELECTED, ranking_sweeps, RESULTS)
     source = json.loads((WEB_RESULTS / "facet_protocol.json").read_text(encoding="utf-8"))
     backend_commit = subprocess.check_output(["git", "-C", str(PROJECT), "rev-parse", "HEAD"], text=True).strip()
     backend_changes = subprocess.check_output(
         ["git", "-C", str(PROJECT), "diff", "--name-only", "HEAD"], text=True
     ).splitlines()
-    write_json(TUNED_RESULTS / "facet_protocol.json", {
+    write_json(RESULTS / "facet_protocol.json", {
         **{key: source[key] for key in ("project", "dataset", "extraction", "queries", "relevance", "retained_pairs")},
         "recommender": {"base_commit": backend_commit, "changed_files": backend_changes},
         "default": parameter_row(RANKING_SELECTED),
         "sweeps": ranking_sweeps,
-        "score_cache": "../facet_scores.csv",
+        "score_cache": os.path.relpath(WEB_RESULTS / "facet_scores.csv", RESULTS),
         "webpage_b_and_c_verified": True,
     })
-    print("Figures 5 and 6 re-evaluated. B and C match local webpage orders on all five queries.")
+    print(f"Facet evaluation saved to {RESULTS}. B and C match the recommendation backend on all five queries.")
 
 
 if __name__ == "__main__":

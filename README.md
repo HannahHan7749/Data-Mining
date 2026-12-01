@@ -109,7 +109,7 @@ python run.py
 
 强化学习 Pilot 对照使用已缓存的 Acemap 响应；历史离线实验与冻结输入见 `experiments/results/ARCHIVED_REPORT.md`。
 
-实验运行方式、指标和结果文件见 [实验说明](experiments/README.md)。
+实验运行方式、指标和结果文件见 [实验说明](experiments/README.md)。分面推荐的 CSFCube 消融与参数敏感性评测见 [分面推荐评测](experiments/facet_evaluation/README.md)。
 
 ## 验证与更多说明
 

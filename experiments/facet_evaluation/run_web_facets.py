@@ -1,4 +1,4 @@
-"""Run the CSFCube poster experiment with the webpage's model-generated facet labels."""
+"""Build the CSFCube evaluation cache with the project's model-generated facet labels."""
 import argparse
 import csv
 import json
@@ -10,7 +10,7 @@ from statistics import mean
 from time import sleep
 from urllib.error import HTTPError, URLError
 
-from run_facets import (
+from .run_facets import (
     GUIDE_SWEEPS, PRODUCT_DEFAULT, PROJECT_COMMIT, QUERY_IDS, ROOT, TOP_K,
     evaluate, is_positive, rank, use_project, write_csv, write_json, write_report,
 )

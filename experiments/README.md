@@ -31,9 +31,9 @@ python -m experiments.run --snapshot experiments/results/snapshot --output outpu
 - `summary.json`、`REPORT.md`：汇总指标与实验报告。
 - `poster_search.svg`、`poster_facets.svg`、`poster_coverage.svg`、`poster_topic_coverage.svg`：检索、分面与导览的汇总图。
 
-## 海报图 5、图 6
+## 分面推荐评测
 
-海报最终版图 5、图 6 使用 CSFCube 人工评分评价网页分面推荐。运行步骤见 [海报分面实验](poster_facets/README.md)。
+使用 CSFCube 人工评分评估项目的「相近问题的不同方法」推荐，包含分面消融和参数敏感性实验。准备评测缓存后，从仓库根目录运行 `python -m experiments.facet_evaluation`，结果保存在 `outputs/facet_evaluation/`。数据准备、指标定义与运行步骤见 [分面推荐评测](facet_evaluation/README.md)。
 
 ## 历史归档
 

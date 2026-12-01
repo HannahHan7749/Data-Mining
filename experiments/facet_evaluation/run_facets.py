@@ -1,4 +1,4 @@
-"""Build the fixed CSFCube score cache and evaluate the Figure 5 and 6 protocols."""
+"""Build the fixed CSFCube score cache and evaluate ablation and sensitivity."""
 import argparse
 import csv
 import hashlib
@@ -115,7 +115,7 @@ def prepare(project, data):
     from backend.facet_search import facet_comparisons, recommend_facets
 
     if PRODUCT_DEFAULT[:2] != (MIN_TARGET_SIMILARITY, MAX_DIFFERENCE_SIMILARITY):
-        raise ValueError("The project's thresholds differ from the poster protocol.")
+        raise ValueError("The baseline thresholds differ from the evaluation protocol.")
 
     manifest = {
         "project": {"repository": "https://github.com/HannahHan7749/Data-Mining",
@@ -351,7 +351,7 @@ def write_report(pools, default, sweeps, directory):
     sensitivity = evaluate(pools, sensitivity_cases)
     a_summary = summarize(ablation, ("configuration", "label_definition"))
     s_summary = summarize(sensitivity, ("parameter", "value", "label_definition"))
-    directory.mkdir(exist_ok=True)
+    directory.mkdir(parents=True, exist_ok=True)
     write_csv(directory / "facet_ablation.csv", ablation)
     write_csv(directory / "facet_sensitivity.csv", sensitivity)
     write_csv(directory / "facet_ablation_summary.csv", a_summary)
