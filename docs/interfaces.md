@@ -10,11 +10,11 @@
 | `GET /api/papers?domain=...` | 论文列表、总数和有摘要数 |
 | `GET /api/search?domain=...&query=...&limit=100` | 本地标题／DOI／作者检索，返回排序后的 `items[{paper_id, score, reason}]` 与匹配总数 `total`；limit 为 1–100 |
 | `GET /api/intent?domain=...&query=...` | 规则识别搜索或问答意图，返回建议执行方式及理由；用户可修改后再执行 |
-| `GET /api/library_ranking?domain=...&topic_id=...&query=...` | 当前 CSO 话题内的候选论文相关性重排，返回分数及解释；不是 Acemap 原始排名 |
+| `GET /api/library_ranking?domain=...&topic_id=...&query=...` | 当前 CSO 话题内的候选论文相关性重排，返回分数及解释，包含标题、摘要相似度和概念命中分项 |
 | `GET /api/concepts?domain=...`、`GET /api/topics?domain=...` | CSO 概念列表与领域概念树 |
 | `GET /api/expansion?domain=...&query=...` | 查询概念匹配和图谱扩展依据 |
 | `GET /api/facets?domain=...&paper_id=...` | 一篇论文的分面和证据 |
-| `GET /api/map?domain=...` | 论文二维坐标，按 `paper_id` 对应列表 |
+| `GET /api/map?domain=...` | 服务端论文坐标与概念信息，按 `paper_id` 对应列表；网页另按 CSO 分区重新布局可见论文点 |
 | `GET /api/recommendations?domain=...&mode=...&seed_id=...&query=...&limit=...` | 推荐或阅读清单 |
 | `GET /api/pilot_compare?domain=reinforcement_learning&query=...` | 仅强化学习已缓存查询的 Pilot 检索对照 |
 | `POST /api/collect` | JSON 请求体 `{ "domain": "data_mining", "query": "data mining" }`，按关键词在线采集并保存；或传 `{ "domain": "data_mining", "scope": "domain" }` 执行领域扩充 |
