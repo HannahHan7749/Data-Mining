@@ -35,8 +35,10 @@ python -m experiments.run --snapshot experiments/results/snapshot --output outpu
 
 使用 CSFCube 人工评分评估项目的「相近问题的不同方法」推荐，包含分面消融和参数敏感性实验。准备评测缓存后，从仓库根目录运行 `python -m experiments.facet_evaluation`，结果保存在 `outputs/facet_evaluation/`。数据准备、指标定义与运行步骤见 [分面推荐评测](facet_evaluation/README.md)。
 
-## 历史归档
+## 跨方向导览评测
 
-跨方向导览的根话题对照、分支奖励批量检查、聚类案例及冻结输入见 [导览实验](guide/README.md)。
+比较仅相关性、去掉分支奖励和完整导览，统计累计分支覆盖、平均主题相似度和论文间相似度。包含两个根话题对照、非叶子话题批量检查和聚类案例，提供冻结输入、逐条结果及绘图脚本。运行命令见 [导览实验](guide/README.md)，新结果保存到 `outputs/guide/` 下各命令指定的目录。
+
+## 历史归档
 
 `results/ARCHIVED_REPORT.md`、同目录 CSV／SVG／JSON 及 `snapshot/` 保存早期实验的输入、参数和结果，运行版本通过 `manifest.json` 中的代码哈希记录。当前运行结果使用独立输出目录保存。
