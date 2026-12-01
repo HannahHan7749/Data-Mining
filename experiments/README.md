@@ -31,6 +31,10 @@ python -m experiments.run --snapshot experiments/results/snapshot --output outpu
 - `summary.json`、`REPORT.md`：汇总指标与实验报告。
 - `poster_search.svg`、`poster_facets.svg`、`poster_coverage.svg`、`poster_topic_coverage.svg`：检索、分面与导览的汇总图。
 
+## 海报图 5、图 6
+
+海报最终版图 5、图 6 使用 CSFCube 人工评分评价网页分面推荐。运行步骤见 [海报分面实验](poster_facets/README.md)。
+
 ## 历史归档
 
 `results/ARCHIVED_REPORT.md`、同目录 CSV／SVG／JSON 及 `snapshot/` 保存早期实验的输入、参数和结果，运行版本通过 `manifest.json` 中的代码哈希记录。当前运行结果使用独立输出目录保存。
