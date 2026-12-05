@@ -5,13 +5,13 @@ import hashlib
 import itertools
 import json
 import statistics
-import subprocess
 import sys
 from datetime import datetime, timezone
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 sys.path.insert(0, str(REPO))
+from experiments.provenance import source_record
 from algorithms.embeddings import Encoder, cosine
 from algorithms.ranking import recommend_coverage
 from backend.repository import get_papers
@@ -51,11 +51,11 @@ def run(out, snapshot=None):
                 'budget': 10, 'strategies': STRATEGIES,
                 'metrics': 'CSO direct-child coverage, mean query cosine and mean pairwise cosine',
                 'source_hashes': {}, 'cases': {}}
-    for rel in ['algorithms/ranking.py', 'algorithms/embeddings.py', 'backend/domains.py',
-                'backend/repository.py', 'backend/topic_scope.py', 'data/CSO.3.5.csv.zip']:
-        manifest['source_hashes'][rel] = digest(REPO / rel)
-    manifest['source_hashes']['run_guide_experiment.py'] = digest(Path(__file__))
-    manifest['git_head'] = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=REPO, text=True).strip()
+    manifest.update(source_record(REPO, [
+        'algorithms/ranking.py', 'algorithms/embeddings.py', 'backend/domains.py',
+        'backend/repository.py', 'backend/topic_scope.py', 'data/CSO.3.5.csv.zip',
+        'experiments/guide/run_guide_experiment.py', 'experiments/provenance.py',
+    ]))
     curves, summaries, selections = [], [], []
     for domain in manifest['cases_chosen_before_run']:
         raw_path = REPO / f'data/open_project/{domain}.json'

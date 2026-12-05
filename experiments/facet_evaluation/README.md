@@ -26,12 +26,15 @@ python -B -m experiments.facet_evaluation
 
 输出写到 `outputs/facet_evaluation/`。逐查询和汇总 CSV 分别记录消融和参数扫描，`facet_protocol.json` 记录版本与参数，`figures/` 包含两组评测图的 SVG 和 PNG。默认使用 Windows 微软雅黑，可通过 `--font` 指定简体中文字体文件。
 
+已有评测缓存时，支持在 GitHub ZIP 解压目录中运行。运行记录包含当前代码哈希；Git 工作区另外记录提交号，ZIP 来源记录为 `source_archive`，提交号为 `null`。
+
 ## 从源数据生成评测缓存
 
-从仓库根目录执行。历史工作树固定抽取与相似度缓存的原始代码。正式评测调用当前版本的推荐后端核对排序。
+从项目根目录执行。先用 Git 克隆独立的历史基线，固定抽取与相似度缓存的原始代码；这一步也适用于当前项目由 ZIP 解压的情况。正式评测调用当前版本的推荐后端核对排序。
 
 ~~~powershell
-git worktree add --detach ../Data-Mining-baseline c8ffae54d159dd79827debd4f870a92ef3fdc68f
+git clone --no-checkout https://github.com/HannahHan7749/Data-Mining.git ../Data-Mining-baseline
+git -C ../Data-Mining-baseline checkout --detach c8ffae54d159dd79827debd4f870a92ef3fdc68f
 git clone https://github.com/iesl/CSFCube.git experiments/facet_evaluation/CSFCube
 git -C experiments/facet_evaluation/CSFCube checkout --detach 7ffe012c1d92c470f185fc086086caf5b8e05ef3
 python -B -m experiments.facet_evaluation.run_facets score

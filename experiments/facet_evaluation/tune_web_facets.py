@@ -3,7 +3,6 @@ import argparse
 import csv
 import json
 import os
-import subprocess
 import sys
 from collections import defaultdict
 from itertools import product
@@ -12,6 +11,7 @@ from typing import NamedTuple
 
 from .run_facets import GUIDE_SWEEPS, PRODUCT_DEFAULT, QUERY_IDS, ROOT, TOP_K, is_positive, rank, write_csv, write_json, write_report
 from .run_web_facets import PROJECT, inputs, load_cache
+from experiments.provenance import source_record
 
 
 WEB_RESULTS = ROOT / "web_short_labels"
@@ -166,13 +166,18 @@ def report_selected():
     ranking_sweeps = {**TUNED_SWEEPS, "alpha": (0.30, *TUNED_SWEEPS["alpha"])}
     write_report(pools, RANKING_SELECTED, ranking_sweeps, RESULTS)
     source = json.loads((WEB_RESULTS / "facet_protocol.json").read_text(encoding="utf-8"))
-    backend_commit = subprocess.check_output(["git", "-C", str(PROJECT), "rev-parse", "HEAD"], text=True).strip()
-    backend_changes = subprocess.check_output(
-        ["git", "-C", str(PROJECT), "diff", "--name-only", "HEAD"], text=True
-    ).splitlines()
+    provenance = source_record(PROJECT, [
+        "backend/facet_search.py", "algorithms/embeddings.py",
+        "backend/extract_facets.py", "experiments/facet_evaluation/run_facets.py",
+        "experiments/facet_evaluation/run_web_facets.py",
+        "experiments/facet_evaluation/tune_web_facets.py", "experiments/provenance.py",
+    ])
     write_json(RESULTS / "facet_protocol.json", {
         **{key: source[key] for key in ("project", "dataset", "extraction", "queries", "relevance", "retained_pairs")},
-        "recommender": {"base_commit": backend_commit, "changed_files": backend_changes},
+        "recommender": {"base_commit": provenance["git_head"],
+                        "changed_files": provenance["git_changes"],
+                        "source_type": provenance["source_type"],
+                        "source_hashes": provenance["source_hashes"]},
         "default": parameter_row(RANKING_SELECTED),
         "sweeps": ranking_sweeps,
         "score_cache": os.path.relpath(WEB_RESULTS / "facet_scores.csv", RESULTS),

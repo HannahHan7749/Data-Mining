@@ -25,6 +25,8 @@ python experiments/guide/plot_clustering_guide_case.py --audit outputs/guide/aud
 
 `--output` 指定一个新目录。根话题脚本省略 `--snapshot` 时读取当前论文库；批量检查和聚类脚本通过 `--source` 指定含规范化论文快照的目录。绘图在 Windows 使用微软雅黑，在其他系统使用 Noto Sans CJK SC 等中文字体。
 
+支持下载 GitHub ZIP 后解压运行。实验记录始终保存源文件哈希；从 Git 工作区运行时还记录提交号，从 ZIP 运行时记录来源类型为 `source_archive`，提交号为 `null`。
+
 ## 策略与指标
 
 - **仅相关性**：按查询与论文标题、摘要的 TF-IDF 余弦相似度排序。
